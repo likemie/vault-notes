@@ -7,7 +7,7 @@ title: "Argument_Terhart_2014_HolyGrail"
 argument_key: "Argument_Terhart_2014_HolyGrail"
 argument_display_title: "Der Heilige Gral der Schul- und Unterrichtsforschung – gefunden? Eine Auseinandersetzung mit Visible Learning"
 argument_kind: "book-chapter"
-argument_related_count: 62
+argument_related_count: 65
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -84,6 +84,7 @@ related_concepts:
   - "[[Creativity]]"
   - "[[Primary and Secondary Documents]]"
 related_theories:
+  - "[[Foucault's Disciplinary Power]]"
   - "[[Process-Product Paradigm]]"
   - "[[Panopticism]]"
   - "[[Behaviorism]]"
@@ -98,12 +99,14 @@ related_methods:
   - "[[Cohort Study]]"
 related_persons:
   - "[[John Hattie]]"
+  - "[[Michel Foucault]]"
   - "[[Ewald Terhart]]"
 related_facts:
+  - "[[German Translation of Visible Learning]]"
   - "[[Tennessee Value-Added Assessment System]]"
 status: draft
 created: 2026-11-23
-updated: 2026-11-28
+updated: 2026-12-29
 ---
 
 ---
@@ -112,7 +115,7 @@ updated: 2026-11-28
 > 针对[[John Hattie|约翰·哈蒂]]在《[[Visible Learning|可见的学习]]》（Hattie, 2009）中所汇总的 800 多项[[Meta-analysis|元分析]]巨型综合，[[International Education|国际教育]]界与公众舆论将其誉为寻获了学校与课堂教学研究的圣杯。这一基于[[Meta-meta-analysis|二阶元分析]]的研究体系究竟采用了何种统计综合方法？其倡导的[[Didaktik|教学理论]]与教师角色模型具有何种实质内涵？该研究的方法学质量、理论假设以及权力哲学机制存在哪些根本局限与现实盲区？
 
 > [!claim] 核心主张
-> 哈蒂未曾寻得教学研究的终极圣杯；《可见的学习》提供了规模空前的经验研究整理与综合框架，展现出结构化直接指导与即时反馈在提高测验成绩上的优势，但该体系依赖缺乏质量准入控制且年代陈旧的[[Document|文献]]底册，陷入只在可测数据处探寻线索的[[Streetlight Effect|路灯效应]]，其以双向注视为核心的可见性教学隐喻在福柯哲学视角下构成了精细内化的全景规训权力技术，机械推导单项指标结论将对教育实践产生严重误导。
+> 哈蒂未曾寻得教学研究的终极圣杯；《可见的学习》提供了规模空前的经验研究整理与综合框架，展现出结构化直接指导与即时反馈在提高测验成绩上的优势，但该体系依赖缺乏质量准入控制且年代陈旧的[[Document|文献]]底册，陷入只在可测数据处探寻线索的[[Streetlight Effect|路灯效应]]，其以双向注视为核心的可见性教学隐喻在[[Michel Foucault|福柯]]哲学视角下构成了精细内化的全景[[Foucault's Disciplinary Power|规训权力]]技术，机械推导单项指标结论将对教育实践产生严重误导。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 聚焦约翰·哈蒂《[[Visible Learning|可见的学习]]》（Hattie, 2009）所依托的 816 项元分析、138 项影响因素及其建构的二阶统计汇总模型、教学理论命题与教师角色模型，并结合德语学界对德译本（Hattie, 2013）的讨论。
@@ -146,7 +149,7 @@ updated: 2026-11-28
 > [!sample-panel]- 样本与材料快照
 > | 样本层面 | 构成 |
 > |---|---|
-> | **文本样本** | 约翰·哈蒂《可见的学习》（Hattie, 2009，全书 378 页，含约 1,700 条参考书目）及其德译本《让学习可见》（*Lernen sichtbar machen*, Hattie, 2013）。 |
+> | **文本样本** | 约翰·哈蒂《可见的学习》（Hattie, 2009，全书 378 页，含约 1,700 条参考书目）及其德译本《[[German Translation of Visible Learning\|让学习可见]]》（*Lernen sichtbar machen*, Hattie, 2013）。 |
 > | **底层数据样本** | 哈蒂综合的 816 项[[Meta-analysis\|元分析]]、52,649 项初级研究、83,033,433 名学生人次与 146,626 个[[Effect Size\|效应量]]，涵盖 138 个影响因素。 |
 > | **德语舆论与政策样本** | 涵盖德国联邦总统、各州文化部长、教师教育机构、一线教师与家长热议报道，包括《明镜》、《时代周报》等主流媒体专题评价。 |
 > | **拓展对照实证[[Study Population and Sample\|研究样本]]** | Nye et al. (2004) 的[[Teacher Effects\|教师效应]][[Analysis of Variance\|方差分析]]，以及桑德斯与里弗斯（Sanders & Rivers, 1996；Sanders, 2000）基于[[Tennessee Value-Added Assessment System\|田纳西增值评价系统]]（TVAAS）的纵向追踪实证。 |

@@ -35,6 +35,7 @@ related_concepts:
   - "[[Global Education]]"
   - "[[Discourse]]"
   - "[[Value Neutrality]]"
+  - "[[Aesthetic Semblance]]"
   - "[[Educational Diplomacy]]"
   - "[[Development Education]]"
   - "[[Global Perspectives]]"
@@ -79,7 +80,9 @@ related_persons:
   - "[[Michael Crossley]]"
   - "[[Patricia Broadfoot]]"
   - "[[Robert G. Hanvey]]"
+  - "[[Milton Friedman]]"
   - "[[Manfred B. Steger]]"
+  - "[[Michel Foucault]]"
   - "[[Johann Heinrich Pestalozzi]]"
   - "[[Ian Hill]]"
   - "[[Immanuel Kant]]"
@@ -110,14 +113,14 @@ sources:
 part_of:
 status: draft
 created: 2026-12-14
-updated: 2026-12-17
+updated: 2026-12-29
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Chiu_2012_JCST"
 argument_key: "Argument_Chiu_2012_JCST"
 argument_display_title: "全球化时代国际教育中的意识形态"
 argument_kind: "journal-article"
-argument_related_count: 80
+argument_related_count: 83
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -153,7 +156,7 @@ issuing_organization: ""
 > | **国际学校连续谱与国际主义民主逻辑**<br>Matthews (1989); Jones (1998) | 以意识形态型—市场型两极刻画高度分化的国际学校，并以民主责任功能主义对比不受限制的资本主义市场逻辑，解释国际主义在全球化下的务实转向。 |
 
 > [!warrant]- 理论如何支撑论证
-> 批判[[Discourse Analysis|话语分析]]与葛兰西霸权理论为拆解国际教育[[Value Neutrality|价值中立]]假象提供了方法前提，说明为何必须透过政策话语与潜在课程追问背后的利益格局；教育国际化四象限模型把具体的跨国教学活动与深层目的分开，使同样活动服务于不同意识形态目的的机制得以显露；Steger (2009)、Matthews (1989) 与 Jones (1998) 分别提供全球主义三分法、国际学校两极连续谱与民主对市场逻辑的剖析工具，共同支撑最终双轴三同心圆坐标架构的整合建构。
+> 批判[[Discourse Analysis|话语分析]]与葛兰西霸权理论为拆解国际教育[[Value Neutrality|价值中立]][[Aesthetic Semblance|假象]]提供了方法前提，说明为何必须透过政策话语与潜在课程追问背后的利益格局；教育国际化四象限模型把具体的跨国教学活动与深层目的分开，使同样活动服务于不同意识形态目的的机制得以显露；Steger (2009)、Matthews (1989) 与 Jones (1998) 分别提供全球主义三分法、国际学校两极连续谱与民主对市场逻辑的剖析工具，共同支撑最终双轴三同心圆坐标架构的整合建构。
 
 ---
 
@@ -248,7 +251,7 @@ issuing_organization: ""
 >
 > - **第一次全球化（19 世纪中期—1920 年代末）**
 >
->   托马斯·弗里德曼（Thomas L. Friedman）将 19 世纪中期至 1920 年代末期界定为第一次全球化，主要由俄罗斯革命、第一次世界大战与经济大恐慌促成（Friedman, 2000）。
+>   托马斯·[[Milton Friedman|弗里德曼]]（Thomas L. Friedman）将 19 世纪中期至 1920 年代末期界定为第一次全球化，主要由俄罗斯革命、第一次世界大战与经济大恐慌促成（Friedman, 2000）。
 >
 > - **第二次全球化与非国家行动体兴起（1970 年代中期以来）**
 >
@@ -306,7 +309,7 @@ issuing_organization: ""
 > [!case] 五项案例：民族主义如何借国际教育发力
 > - **美国：从外交资产到经济—军事双重国家安全计划** 2000 年美国总统比尔·克林顿（Bill Clinton）发布《国际教育政策》，推出鼓励外籍生赴美、倡议美生出国留学、扩大富布赖特计划以及支持州与地方推进外语和文化学习四项举措。时任国务卿马德琳·奥尔布赖特（Madeleine Albright）直言：“美国外交政策的目标因国际教育而获益无穷，即外交政策透过至国外留学的美国人民，以及曾经访问美国而对美国文化及政府体系有深一层了解的各国领袖来推动。我见证这些计划都是美国最宝贵的资产”（NAFSA, 2000）。2008 年贝拉克·奥巴马（Barack Hussein Obama II）上任后基于国家安全导入 Start Talk 等外语计划，联邦与各州投入巨资推动《迈向巅峰》方案带动全美外语潮（US Department of Education, 2009）。沃尔特·帕克（Walter Parker）据此将美国国际教育定性为民族主义主导的国家安全计划，兼备两层意涵：经济上确保维持或重获国家[[Competitiveness|竞争力]]，军事上因沟通是军事要务、了解敌人语言文化为致胜关键，借此强化战备力量（Parker, 2008）。
 > - **加拿大：[[Internationalization of Higher Education|高等教育国际化]]的外交软实力转化** 加拿大联邦政府在海外发展援助与国际文化关系两大领域成功运用高等教育国际化达成外交目的，使国际教育成为加拿大外交软实力（Trilokekar, 2010）。
-> - **日本：1980—1990 年代课程改革中的[[Japanese New Nationalism|新民族主义]]三策** 戚与张（Qi & Zhang）借助米歇尔·福柯（Michel Foucault）权力概念检视日本课改论述，发现其有组织地推动新民族主义，落实在三项政策上：国际化必须先日本化；语言政策强调日语应成为国际流通语言；突出日本文化的重要性（Qi & Zhang, 2008）。这种新民族主义作为对全球化的反作用，表面标榜贡献世界社会，实质意在向外传播日本文化以扩大影响力。
+> - **日本：1980—1990 年代课程改革中的[[Japanese New Nationalism|新民族主义]]三策** 戚与张（Qi & Zhang）借助[[Michel Foucault|米歇尔·福柯]]（Michel Foucault）权力概念检视日本课改论述，发现其有组织地推动新民族主义，落实在三项政策上：国际化必须先日本化；语言政策强调日语应成为国际流通语言；突出日本文化的重要性（Qi & Zhang, 2008）。这种新民族主义作为对全球化的反作用，表面标榜贡献世界社会，实质意在向外传播日本文化以扩大影响力。
 > - **新加坡：国家忠诚、英语枢纽与经济规划的三重整合** 乔尔·斯普林（Joel Spring）从三方面剖析新加坡如何借教育强化国家忠诚：第一，坚持民族主义传统教育形式，使新加坡人无论身处何地都维系对国家与经济体系的认同与忠诚；第二，政府通过[[Multilingualism|多元语言]]文化支持化解多族群张力，同时凸显英语作为全球语言的重要地位；第三，将经济规划直接融入教育规划，调整课程对接经济需求，引导学生在观念上把工作等同于报效国家经济，同时向跨国公司领导者传递新加坡是安全经济活动天堂的信号（Spring, 2004）。
 > - **国际文凭组织（IBO）：非国家行动体中的隐性民族主义渗透** 若以为跨国企业或国际学校等有条件忠诚社会代表因不效忠特定国家便无民族主义意识形态，则脱离现实；盛行全球的国际文凭（IB）虽宣称培养国际了解与[[Multiculturalism|多元文化]]欣赏，内外部对其过度单一化、西方化的批评从未间断，印证民族主义即便没有国家头衔同样能够运作（Taylor & Porath, 2006）。
 

@@ -9,7 +9,7 @@ title: "Argument_Cowen_2023_CE"
 argument_key: "Argument_Cowen_2023_CE"
 argument_display_title: "Comparative education: and now? Comparative Education, 59(3), 326–340"
 argument_kind: "journal-article"
-argument_related_count: 80
+argument_related_count: 81
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -75,6 +75,7 @@ related_persons:
   - "[[Daniel Tröhler]]"
   - "[[António Nóvoa]]"
   - "[[Pierre Bourdieu]]"
+  - "[[Michel Foucault]]"
   - "[[Jürgen Habermas]]"
   - "[[Niklas Luhmann]]"
   - "[[Harold Noah]]"
@@ -108,7 +109,7 @@ related_arguments:
   - "[[Argument_Cowen_2019_ERE]]"
 status: draft
 created: 2026-06-06
-updated: 2026-12-21
+updated: 2026-12-29
 year: 2023
 doi: "https://doi.org/10.1080/03050068.2023.2240207"
 citation_aliases:
@@ -190,7 +191,7 @@ sources:
 
 > [!feature] 学科[[Legitimation Crisis|合法化危机]]与理论碎片化的三重病灶
 > - **三大历史陈词滥调** 学科极少清理旧信条：援引萨德勒（Sadler, 1900 [1964]）从外国政策中汲取实用价值，把比较教育矮化为应付政策危机的应急修补匠（犹如四处救急的社会管道工，emergency social plumbing）；援引朱利安（Fraser, 1964）1817 年倡导成为科学的口号，却两百年未明科学究竟指因果解释还是精准预测；沿用密尔（J. S. Mill）的求同存异法，将复杂比较简化为精妙地对比苹果与橘子。
-> - **盲目套用理论的俄式轮盘赌** 学界跳过对学科的狭隘争论与对跨学科的空洞标榜，转而直接搬出一位时尚理论家（如 [[Pierre Bourdieu]]、Michel Foucault、[[Jürgen Habermas]]、[[Niklas Luhmann]]、Jacques Derrida 或 Gilles Deleuze 与 Félix Guattari）来生硬推演比较教育；另一极端则将其拆散为若干社会科学概念再各自推演（Jules et al., 2021），导致理论工作像退潮后沙滩上的水痕一样零散，难以累积成连贯体系。
+> - **盲目套用理论的俄式轮盘赌** 学界跳过对学科的狭隘争论与对跨学科的空洞标榜，转而直接搬出一位时尚理论家（如 [[Pierre Bourdieu]]、[[Michel Foucault]]、[[Jürgen Habermas]]、[[Niklas Luhmann]]、Jacques Derrida 或 Gilles Deleuze 与 Félix Guattari）来生硬推演比较教育；另一极端则将其拆散为若干社会科学概念再各自推演（Jules et al., 2021），导致理论工作像退潮后沙滩上的水痕一样零散，难以累积成连贯体系。
 > - **学科命名摇摆与概念替换傲慢** 自我称谓在比较教育（comparative education）、比较与[[International Education|国际教育]]（comparative and international education）、国际比较教育（international comparative education）与超越比较教育（beyond comparative education）之间不断变形；而[[Harold Noah|哈罗德·诺亚]]（Harold Noah）提出尽可能以概念（[[Variable|变量]]）名称取代系统（国家）名称（Noah, 1973, p. 114），虽是打破传统的突破，却也是一次充满自负的邀请，极易把学科引向思想僵化。
 
 > [!sub-claim] 3. 每代学者常把学术失误当成突破，犯下四种老毛病

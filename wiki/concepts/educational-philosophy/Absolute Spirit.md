@@ -6,7 +6,7 @@ aliases:
 summary: "黑格尔哲学体系中超越主观精神与客观精神的最高阶段，通过艺术、启示宗教与哲学实现自我认识；阿多诺在现代将其批判为吞噬异己客体的同一性概念暴力。"
 type: concept
 domain: "educational-philosophy"
-related_count: 22
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -39,20 +39,21 @@ related_persons:
   - "[[Theodor Adorno]]"
   - "[[Immanuel Kant]]"
   - "[[Vittorio Hösle]]"
-related_facts: []
+related_facts:
+  - "[[Negative Dialectics]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch10]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-12-17
+updated: 2026-12-29
 ---
 
 ---
 
 > [!def] Absolute Spirit
-> **绝对精神（Absolute Spirit，德语 *absoluter Geist*）** 是[[Georg Wilhelm Friedrich Hegel|黑格尔]]（Georg Wilhelm Friedrich Hegel）在《哲学科学百科全书》（1817/1827/1830）中界定的精神发展最高阶段，紧随[[Subjective Spirit|主观精神]]与[[Objective Spirit|客观精神]]之后，通过艺术、启示宗教与哲学三种形态实现精神对总体真理的完全自我认识；[[Theodor Adorno|阿多诺]]（Theodor Adorno）在 20 世纪否定辩证法中对这一范畴展开彻底批判，指认绝对精神的概念综合实质上是对异己客体的强制同化与暴力镇压。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 90–91)]]；[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194–195)]]
+> **绝对精神（Absolute Spirit，德语 *absoluter Geist*）** 是[[Georg Wilhelm Friedrich Hegel|黑格尔]]（Georg Wilhelm Friedrich Hegel）在《哲学科学百科全书》（1817/1827/1830）中界定的精神发展最高阶段，紧随[[Subjective Spirit|主观精神]]与[[Objective Spirit|客观精神]]之后，通过艺术、启示宗教与哲学三种形态实现精神对总体真理的完全自我认识；[[Theodor Adorno|阿多诺]]（Theodor Adorno）在 20 世纪[[Negative Dialectics|否定辩证法]]中对这一范畴展开彻底批判，指认绝对精神的概念综合实质上是对异己客体的强制同化与暴力镇压。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 90–91)]]；[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194–195)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 精神在历经“自在”（尚不自知的纯粹精神）与“自为”（[[Externalization|外化]]于客观制度的物质具身）后，超越一切有限制度达成的“自在自为”（in-and-for-itself）总体自我认识。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 90–91)]]

@@ -9,7 +9,7 @@ title: "Argument_Grek_2009_JEdPolicy"
 argument_key: "Argument_Grek_2009_JEdPolicy"
 argument_display_title: "Governing by numbers: the PISA 'effect' in Europe"
 argument_kind: "journal-article"
-argument_related_count: 81
+argument_related_count: 83
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -59,6 +59,7 @@ related_concepts:
   - "[[School Choice]]"
   - "[[School Autonomy]]"
   - "[[Performance Indicators]]"
+  - "[[Institutional Embeddedness]]"
   - "[[Individualised Instruction]]"
   - "[[Transnational Education]]"
   - "[[Epoché]]"
@@ -85,6 +86,7 @@ related_persons:
   - "[[Alain Desrosières]]"
   - "[[Kerstin Martens]]"
   - "[[António Nóvoa]]"
+  - "[[Michel Foucault]]"
   - "[[Nikolas Rose]]"
   - "[[Stephen Ball]]"
   - "[[Martin Luther]]"
@@ -119,7 +121,7 @@ related_arguments: []
 sources:
   - "[[sources/Grek_2009_JEdPolicy|Grek_2009_JEdPolicy]]"
 created: 2026-10-21
-updated: 2026-12-13
+updated: 2026-12-29
 status: draft
 ---
 ---
@@ -218,7 +220,7 @@ PISA 的技术设计彻底脱离了各个国家具体的教学大纲与文化背
 > [!method-position] 测评[[Epistemology|认识论]]转向的三项重构
 > - **去情境化实用导向** 评估聚焦于测量学生进入劳动力市场所需的应用素养（确立以 [[PISA Reading Literacy]] 与 [[PISA Mathematical Literacy]] 为支柱的测评[[Construct|构念]]），替代了对具体学校课程知识掌握程度的传统考查，同时使无法量化的公民参与、政治理解和历史文化素养边缘化。
 > - **[[Lifelong Learning|终身学习]]理念的前置化** 将传统仅针对成人的终身学习概念拓展至义务教育阶段，要求学生自我报告[[Student Motivation|学习动机]]、[[Self-Efficacy|自我效能]]与[[Learning Strategies|学习策略]]。
-> - **自我规制主体塑造** 将量化数据的生产与学习主体的积极自我治理相连，把持续技能提升与自我优化的责任深植于个体内部，形成福柯式的[[Governmentality|治理术]]。
+> - **自我规制主体塑造** 将量化数据的生产与学习主体的积极自我治理相连，把持续技能提升与自我优化的责任深植于个体内部，形成[[Michel Foucault|福柯]]式的[[Governmentality|治理术]]。
 
 > [!warrant]- 技能外包与自我调节主体的生成逻辑
 > 传统学校考试主要检视课程大纲的内部达成度；PISA 明确将测评目的定位于考查学校是否有效帮助学生为踏入成人社会与劳动力市场做好准备（OECD, 2001, p. 27）。[[Nikolas Rose|尼古拉斯·罗斯]]（Nikolas Rose）与[[Stephen Ball|斯蒂芬·鲍尔]]（Stephen Ball）的研究表明，这种将终身学习前置至基础教育的做法，把适应不确定经济竞争的责任转嫁至受教育者个人，通过持续的数据反馈驱动个体成为主动追求自我增值与自我调节的行动主体（Ball, 1998; Rose, 1992; pp. 27–28）。
@@ -296,7 +298,7 @@ PISA 的技术设计彻底脱离了各个国家具体的教学大纲与文化背
 > [!policy-context] 欧盟与经合组织在超国家治理中的资源与职能互补
 > - **财政资助机制** 欧盟委员会通过联盟预算直接为成员国承担 80% 的 PISA 调查国家参与成本，有效保障了数据采集的覆盖广度。
 > - **数据同源共享** 欧盟[[Lisbon Strategy|里斯本战略]][[Performance Indicators|教育指标]]报告中 50% 至 60% 的基础数据直接采购于经合组织；[[UNESCO|联合国教科文组织]]-经合组织-欧盟统计局联合数据收集机制（[[UOE Data Collection|UNESCO-OECD-Eurostat]], UOE）构成核心支撑。
-> - **常态制度嵌入** 欧盟委员会在经合组织国家教育指标系统（Indicators of National Education Systems, [[International Indicators of Education Systems|INES]]）及其所有下属科学委员会中享有正式法定席位，实现双方决策网络的深度嵌合。
+> - **常态[[Institutional Embeddedness|制度嵌入]]** 欧盟委员会在经合组织国家教育指标系统（Indicators of National Education Systems, [[International Indicators of Education Systems|INES]]）及其所有下属科学委员会中享有正式法定席位，实现双方决策网络的深度嵌合。
 
 > [!voice] 欧盟决策官员论经合组织与欧盟委员会的共生同盟
 > 欧盟委员会政策官员（EU3）指出：两大机构历史上曾存在竞争，经合组织长于科研，欧盟长于政策。双方互相需要对方的优势；经合组织需要欧盟的政策渠道动员欧洲意识，双方如今合作日益紧密，完全消除了冲突。
@@ -323,7 +325,7 @@ PISA 的技术设计彻底脱离了各个国家具体的教学大纲与文化背
 >
 > *We see the very big reports they publish and it is always Australians, Canadians, Americans that run away with the money. Always. It is ACER that is the Australian one, ACER that sits on the big contracts … France protests, they say this is Anglosaxon, American controlled organisation, we don’t want it. Therefore we should develop a European capability … (EU3)*
 
-> [!sub-claim] 3. 跨国排名倒逼各国暗中看齐，但欧盟内部对能否用单一指标治教存在分歧
+> [!sub-claim] 3. 跨国排名促使各国暗中看齐，但欧盟内部对能否用单一指标治教存在分歧
 
 在布鲁塞尔决策网络内部，关于量化数据在欧洲治理中的角色存在深刻的哲学分歧。
 

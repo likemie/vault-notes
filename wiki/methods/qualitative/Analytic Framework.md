@@ -9,7 +9,7 @@ summary: "质性研究与比较教育研究中超越参与者日常语言、运�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 137
+method_related_count: 139
 method_related_level: 13
 method_related_stars: "💎💎💎💎⭐"
 method_related_color: "#dbeafe"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Rich and Thick Description]]"
   - "[[Research Question]]"
   - "[[Literature Search]]"
+  - "[[Lifeworld]]"
   - "[[Alienation]]"
   - "[[Educational Privatisation]]"
   - "[[Network Governance]]"
@@ -128,6 +129,7 @@ related_instruments: []
 related_persons:
   - "[[Basil Bernstein]]"
   - "[[Pierre Bourdieu]]"
+  - "[[Michel Foucault]]"
 related_facts:
   - "[[OECD]]"
   - "[[UNESCO]]"
@@ -167,7 +169,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-01
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 ---
@@ -226,7 +228,7 @@ updated: 2026-12-21
 > | 框架类型 | 核心分析操作 | 适用[[Research Question\|研究问题]] | 代表学者与经典来源 |
 > |---|---|---|---|
 > | **[[Narrative Research\|叙事研究]]框架** | 借助情节、场景、转折与高潮等时间结构重述行动者生命史 | 个体职业认同、教育经历的生命史意义建构 | Clandinin and Connelly (2000) |
-> | **[[Phenomenology\|现象学]]框架** | 提取本质意义陈述，组合为意义单元，生成现象本质结构 | 某种教育体验的直观共性、生活世界主观意义 | Moustakas (1994) |
+> | **[[Phenomenology\|现象学]]框架** | 提取本质意义陈述，组合为意义单元，生成现象本质结构 | 某种教育体验的直观共性、[[Lifeworld\|生活世界]]主观意义 | Moustakas (1994) |
 > | **[[Grounded Theory\|扎根理论]]框架** | [[Open Coding\|开放编码]]生成范畴 ➔ [[Axial Coding\|轴心编码]]建立条件-因果条件矩阵 ➔ [[Selective Coding\|选择性编码]]导出核心范畴 | 缺乏先验理论时的微观机制发现与草根理论生成 | Strauss and Corbin (1998) |
 > | **[[Case Study\|案例研究]]与[[Ethnography\|民族志]]** | 深度情境化[[Rich and Thick Description\|深描]]、场所活动解析与文化主题分类 | 特定[[Organizational Culture\|组织文化]]、特定社群内部的日常生活实践 | Stake (1995); Wolcott (1994) |
 > | **宏观比较政治经济学框架** | 运用资本积累、国家合法性危机、[[State Corporatism\|国家法团主义]]与[[Conditioned State Theory\|受限国家]]四重维度解构教育制度 | 解释发展中国家跨期教育扩张的动力矛盾与依附结构 | [[Argument_Olmos_Torres_2009_StateTheories\|Olmos and Torres (2009, pp. 74–76)]] |
@@ -295,7 +297,7 @@ updated: 2026-12-21
 > - [[Argument_Zapp_2017_IJED|Zapp (2017)]] — 整合[[Three Pillars of Institutions|制度三支柱]]与治理工具分类构建国际组织全球教育认知[[Educational Governance Framework|治理分析框架]]，实证解构世界银行知识权力机制（pp. 2, 5）。
 > - [[Argument_Stone_2020_PolSoc|Stone et al. (2020)]] — 引入发展合作透镜构建多标量跨国政策循环分析框架，系统解构全球南方制度创新外溢机制。
 > - [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] — 构建以政策指引与政策背书为轴的二维四象限分析框架，系统解构多国应对 [[PISA]] 治理压力的政策反应类型学与传导机制（pp. 419–420）。
-> - [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] — 融合福柯权力-知识理论与全景敞视主义构建四层级超国家教育治理分析框架，系统解构[[EU|欧盟]][[Open Method of Coordination|开放协调法]]背后的软法监视与专家控制技术。（pp. 480–481, 486–487, 492–493）
+> - [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] — 融合[[Michel Foucault|福柯]]权力-知识理论与全景敞视主义构建四层级超国家教育治理分析框架，系统解构[[EU|欧盟]][[Open Method of Coordination|开放协调法]]背后的软法监视与专家控制技术。（pp. 480–481, 486–487, 492–493）
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 通过三级扎根编码提炼[[System-Wide Improvement|全系统改进]]的关键驱动力，构建以宏微观治理桥接与教学实践为核心的整合性分析框架（p. 5）。
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 构建整合跨国政策批判、五十年历史制度演化考证与千余节常态课堂录像实证的三维分析框架，系统解构高绩效神话并阐释[[Pedagogical Hybridity|教学杂糅]]机理。（pp. 450–452）
 > - [[Argument_Chua_2011_CILP|Chua (2011)]] — 运用卡普兰与鲍尔道夫（Kaplan & Baldauf, 1997）的八维语言教育规划分析框架，系统解构新加坡从非英语社会转型为懂英语国家的政策协同机制与非预期语言接触后果（pp. 127–130）。

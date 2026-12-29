@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 41
+person_related_count: 42
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -54,6 +54,7 @@ related_persons:
   - "[[Jerome E. Schnee]]"
   - "[[Georg Simmel]]"
   - "[[Georg Lukács]]"
+  - "[[Frankfurt School]]"
   - "[[Pierre Bourdieu]]"
   - "[[Ann Swidler]]"
   - "[[Eric Hobsbawm]]"
@@ -72,7 +73,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-08
-updated: 2026-12-24
+updated: 2026-12-29
 ---
 
 ---
@@ -193,7 +194,7 @@ updated: 2026-12-24
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 开创理解社会学传统；深刻启发法兰克福学派对工具理性[[Alienation|异化]]的批判；[[Pierre Bourdieu\|皮埃尔·布迪厄]]（[[Pierre Bourdieu]]）继承其支配合法性关照，建构[[Habitus|习性]]与[[Champ\|场域]]实践理论；[[Ann Swidler\|安·斯威德勒]]（[[Ann Swidler]]）以其价值观驱动模式为对照，建构[[Culture as Toolkit\|文化工具箱]]理论。
+> - **理论路径** 开创理解社会学传统；深刻启发[[Frankfurt School|法兰克福学派]]对工具理性[[Alienation|异化]]的批判；[[Pierre Bourdieu\|皮埃尔·布迪厄]]（[[Pierre Bourdieu]]）继承其支配合法性关照，建构[[Habitus|习性]]与[[Champ\|场域]]实践理论；[[Ann Swidler\|安·斯威德勒]]（[[Ann Swidler]]）以其价值观驱动模式为对照，建构[[Culture as Toolkit\|文化工具箱]]理论。
 > - **方法路径** 确立理想类型、价值关联与[[Value Neutrality\|价值中立]]的方法论规程，强调文化科学研究中主观意义阐释与客观因果验证的统一。
 > - **组织与政策路径** [[Tullock's Bureaucracy Theory\|官僚制理论]]成为公共行政与组织社会学的理论基石；权力与合法权威的区分为新制度主义的[[Institutional Isomorphism\|制度同构]]机制提供核心分析透镜。
 > - **教育研究与文化社会学路径** 为教育社会学中的生涯决策、阶层[[Cultural Capital\|文化资本]]与工作价值图式分析提供核心概念框架（如[[Argument_Zheng_2023_ShanghaiSanlian\|郑雅君, 2023]]）。

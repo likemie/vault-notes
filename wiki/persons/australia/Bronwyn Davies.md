@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: australia
 person_region: "australia"
-person_related_count: 30
+person_related_count: 31
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -55,7 +55,8 @@ related_methods:
   - "[[Analytic Framework]]"
   - "[[Critical Discourse Analysis]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Michel Foucault]]"
 related_facts:
   - "[[American Educational Research Association]]"
 related_arguments:
@@ -63,14 +64,14 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-25
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 澳大利亚教育社会学家、[[Post-structuralism|后结构主义]]女性主义哲学学者，西悉尼大学教育学荣休教授（Emeritus Professor）、墨尔本大学教育研究生院名誉研究员。
-> - **核心角色** 后结构主义[[Pedagogical Subject|教育主体]]化研究与女性主义质性方法论的领军人物；将朱迪斯·巴特勒与米歇尔·福柯的权力[[Discourse|话语]]学说引入教育[[Champ|场域]]，创立了主体生成的“屈从与精熟”双重悖论分析模型。
+> - **核心角色** 后结构主义[[Pedagogical Subject|教育主体]]化研究与女性主义质性方法论的领军人物；将朱迪斯·巴特勒与[[Michel Foucault|米歇尔·福柯]]的权力[[Discourse|话语]]学说引入教育[[Champ|场域]]，创立了主体生成的“屈从与精熟”双重悖论分析模型。
 > - **代表贡献** 创立[[Davies' Subjectification Theory|戴维斯主体化理论]]；开创[[Qualitative Research|质性研究]]中的“集体自传法”（Collective Biography）；系统剖析[[Neoliberalism|新自由主义]]高校[[Audit Cultures|审计文化]]对学者心智与劳动的微观治理。
 
 > [!citation-card] 戴维斯论主体化中从属与能动的共生悖论

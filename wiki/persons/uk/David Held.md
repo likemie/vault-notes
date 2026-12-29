@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 24
+person_related_count: 25
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -44,6 +44,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Liliana Esther Olmos]]"
+  - "[[Frankfurt School]]"
   - "[[Anthony Giddens]]"
   - "[[Karl Marx]]"
   - "[[Robert Arnove]]"
@@ -56,7 +57,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-28
-updated: 2026-11-19
+updated: 2026-12-29
 ---
 
 ---
@@ -75,7 +76,7 @@ updated: 2026-11-19
 
 > [!timeline] 生平与职涯
 > - **1951** 出生于英国伦敦。
-> - **1970–1976** 先后就读于曼彻斯特大学，并在美国麻省理工学院（MIT）获得政治学博士学位，受法兰克福学派[[Critical Theory|批判理论]]深刻影响。
+> - **1970–1976** 先后就读于曼彻斯特大学，并在美国麻省理工学院（MIT）获得政治学博士学位，受[[Frankfurt School|法兰克福学派]][[Critical Theory|批判理论]]深刻影响。
 > - **1984** 与[[Anthony Giddens|安东尼·吉登斯]]（Anthony Giddens）等人共同创立政体出版社（Polity Press），致力于出版社会科学与人文前沿经典。
 > - **1987** 出版经典名著《民主的模式》（*Models of Democracy*），成为全球政治学界研习国家与民主形态的标准教科书。
 > - **1991** 出版《当今政治理论》（*Political Theory Today*），全面系统阐发关于全球化与主权国家的理论批判。[[Argument_Olmos_Torres_2009_StateTheories|(Olmos & Torres, 2009, p. 86)]]

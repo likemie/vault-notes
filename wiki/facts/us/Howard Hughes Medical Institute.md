@@ -52,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-05
-updated: 2026-11-05
+updated: 2026-12-29
 ---
 
 ---
@@ -118,15 +118,16 @@ updated: 2026-11-05
 
 > [!indicators] 影响力维度与指标
 > - **资源规模** 捐赠基金总资产逾 200 亿美元，每年直接投入生命科学基础科研的经费达数亿美元。
-> - **学术突破密度** 累计有数十位研究员获得[[Nobel Prize in Physiology or Medicine|诺贝尔生理学或医学奖]]、化学奖，在真核细胞基因调控、染色体端粒、冷冻电镜、结构生物学等领域产出一批奠基性成果。
+> - **学术突破密度** 累计有数十位研究员获得[[Nobel Prize in Physiology or Medicine|诺贝尔生理学或医学奖]]、化学奖，在真核细胞基因调控、染色体端粒、冷冻电镜、结构生物学等领域产出一批开创性成果。
 > - **引文极端分布** 准实验计量检验表明，相比同期资质相当且获得 NIH 顶尖支持的对照学者，HHMI 研究员产出全球排名前 1% 高影响力成果的概率提升逾 60%，同时低被引探索试错成果亦同步增加。[[Argument_Azoulay_2011_RJE|(Azoulay et al., 2011, pp. 540–544)]]
 
 > [!finding-cards] 关键成效与辐射影响
 > - **拓宽科研探索边界** 促使资助学者在关键词新生度、跨领域引用广度上展现出显著高于常规课题制学者的探索活跃度。[[Argument_Azoulay_2011_RJE|(Azoulay et al., 2011, pp. 548–550)]]
-> - **倒逼公共资助机制革新** HHMI 的成功经验促使美国联邦政府与 NIH 反思传统 R01 课题制评审中的避险偏误，推动设立 NIH 主任先锋奖等长周期对人资助试点。[[Argument_Azoulay_2011_RJE|(Azoulay et al., 2011, p. 552)]]
+> - **推动公共资助机制革新** HHMI 的成功经验促使美国联邦政府与 NIH 反思传统 R01 课题制评审中的避险偏误，推动设立 NIH 主任先锋奖等长周期对人资助试点。[[Argument_Azoulay_2011_RJE|(Azoulay et al., 2011, p. 552)]]
 
 > [!stat-cards]- 核心规模数据
-> - **5** （年） 基础任命周期，考核合格后续聘 5 年，赋予极高选题自主权。
+> - **5** （年） 早期研究员基础任命周期，考核合格后续聘 5 年，赋予极高选题自主权。
+> - **7 / ≈ \$10M** （年 / 美元） 当代政策参照中记载的 HHMI 长期个人支持周期与资助强度（约 1000 万美元），报告要求极低并容忍早期失败。[[Argument_Lin_2026_JECNUES|(林炊利, 2026)]]; [[Argument_Kratsios_2026_OSTP|(Kratsios, 2026)]]
 > - **2** （年） 未能续聘时的全额退坡缓冲资助期，免除实验骤停风险。[[Argument_Azoulay_2011_RJE|(Azoulay et al., 2011, p. 532)]]
 > - **≈ 80%** HHMI 研究员聘期届满时的续聘比例。[[Argument_Azoulay_2011_RJE|(Azoulay et al., 2011, p. 532)]]
 > - **> 60%** 相较对照组，入选 HHMI 对产出全球前 1% 高被引成果发生率的半参数[[Difference-in-Differences|双重差分]]净增幅。[[Argument_Azoulay_2011_RJE|(Azoulay et al., 2011, p. 544)]]
@@ -163,5 +164,6 @@ updated: 2026-11-05
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Heinze_2009_RP|Heinze et al. (2009)]] — 比较欧美 20 起重[[Big Science|大科学]]突破，实证确证 HHMI 等长期弹性大额资助为科研团队探索非常规高风险假说提供了抵御短期考核压力的关键组织缓冲（pp. 614, 619–620）。
+> - [[Argument_Lin_2026_JECNUES|林炊利 (2026)]] — 将 HHMI “支持人而非项目”的长期低干预资助（约 7 年 1000 万美元）作为跨系统治理接口的说明性案例，对照讨论科研评价与人才信任机制（转引自 [[Argument_Kratsios_2026_OSTP|Kratsios, 2026]]）。
+> - [[Argument_Heinze_2009_RP|Heinze et al. (2009)]] — 比较欧美 20 起重大科学突破，实证确证 HHMI 等长期弹性大额资助为科研团队探索非常规高风险假说提供了抵御短期考核压力的关键组织缓冲（pp. 614, 619–620）。
 > - [[Argument_Azoulay_2011_RJE|Azoulay et al. (2011)]] — 运用倾向得分加权与双重差分模型比较 HHMI 研究员与 NIH 优质课题学者，证实长周期资助与宽容失败机制显著提升突破性创新产出与学术探索广度。

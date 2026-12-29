@@ -7,7 +7,7 @@ aliases:
 summary: "围绕 John Hattie Visible Learning 展开的批评谱系，集中讨论效应量排名、元-元分析、教学理论、教育哲学、可见性政治和商业化政策扩张等争议。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 270
+related_count: 274
 related_level: 27
 related_stars: "💎💎💎💎💎💎💎💎💎"
 related_color: "#ddd6fe"
@@ -113,6 +113,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Cultural Capital]]"
   - "[[Teacher as Activator]]"
+  - "[[Lifeworld]]"
   - "[[Champ]]"
   - "[[Communicative Rationality]]"
   - "[[Value Neutrality]]"
@@ -124,6 +125,7 @@ related_concepts:
   - "[[Scientific Paradigm]]"
   - "[[Ecological Validity]]"
   - "[[Ontology]]"
+  - "[[Aesthetic Semblance]]"
   - "[[Ethics of Care]]"
   - "[[Learning Intentions]]"
   - "[[Reflexivity]]"
@@ -172,6 +174,7 @@ related_theories:
   - "[[Creative Problem Solving]]"
   - "[[Critical Theory]]"
   - "[[Legitimation Crisis]]"
+  - "[[Foucault's Disciplinary Power]]"
   - "[[Phenomenology]]"
   - "[[Ecology of the Brain]]"
   - "[[Knowledge Building Theory]]"
@@ -215,6 +218,7 @@ related_persons:
   - "[[Reinhart Koselleck]]"
   - "[[Carl Bereiter]]"
   - "[[Elliott Eisner]]"
+  - "[[Michel Foucault]]"
   - "[[Peter Sloterdijk]]"
   - "[[Basil Bernstein]]"
   - "[[Roy Nash]]"
@@ -297,7 +301,7 @@ related_instruments:
 confidence: medium
 status: active
 created: 2026-05-21
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 > [!tip] 知识网络与批评条目维护分流指引
@@ -687,7 +691,7 @@ updated: 2026-12-21
 > [!proc] 评价逻辑拆解教育传统的三个步骤（[[Argument_Rømer_2018_EPT|Rømer, 2018, p. 5]]）
 > 1. **起点：完整的教育传统** 面对的是历经两百年争论与积淀形成的有机教育学传统。
 > 2. **拆解为原子化指标** 哈蒂从这一整体中切出 138 个彼此孤立的简单概念，逐一检验其效应量是否高于 $d > 0.40$。
-> 3. **用数字反向规训实践** 带着统计结果回到教育实践时，原有传统已被肢解；教育的内在生命力被抽空，转而服从简单指标的量化考核。
+> 3. **用数字反向[[Foucault's Disciplinary Power|规训实践]]** 带着统计结果回到教育实践时，原有传统已被肢解；教育的内在生命力被抽空，转而服从简单指标的量化考核。
 
 > [!tension] [[Dependent Variable|因变量]][[Operationalization|操作化]]模糊与[[Research Cage|研究牢笼]]的高[[Reliability|信度]]陷阱（[[Argument_Rømer_2018_EPT|Rømer, 2018, pp. 5–6]]；[[Argument_Qvortrup_2015_Paideia|Qvortrup, 2015]]）
 > - **学业成就的层次含糊** 哈蒂在概念上区分了表层、深层与建构性理解，但在 60,000 项[[Research Synthesis|研究综合]]中从未交代“学业成就”究竟对应哪一层次，实际测量严重偏向纸笔测验中的表层记忆。
@@ -725,7 +729,7 @@ updated: 2026-12-21
 > - **剔除校外结构因素** 哈蒂自称将阶级、贫困、家庭资源和健康营养排除在讨论范围之外，甚至把缩小班额和改善学校硬件等公共投入贬称为“干扰政治”（Politics of Distraction）。
 > - **单向删改印证先验偏见** 这种预设立场直接左右了数据处理：全书唯一一次通过手动删除正向研究来压低效应量的操作，恰好发生在全语言阅读教学上，与他的理论偏好完全吻合。
 
-> [!tension] 三个生活世界的不可通约与学习主体的缺席（[[Argument_Larsen_2019_EducSci|Larsen, 2019, pp. 4, 7]]）
+> [!tension] 三个[[Lifeworld|生活世界]]的不可通约与学习主体的缺席（[[Argument_Larsen_2019_EducSci|Larsen, 2019, pp. 4, 7]]）
 > 教育[[Champ|场域]]并存着三个理性与编码各异的世界：学生身处其中的一阶现象学世界（being-in-the-world）、教师追求成绩最大化的评估世界，以及追求透明问责的科学模板世界。三者无法直接通约；可见学习口头上强调倾听学生，实际上从未与活生生的学习者展开真正的现象学对话。
 
 ---
@@ -776,7 +780,7 @@ updated: 2026-12-21
 
 ---
 > [!concept-proposition] 命题四｜可见性全景监控与标准化清单压缩了[[Teacher Professional Agency|教师专业能动性]]，诱发[[Performativity|表演性危机]]
-> **微观权力、劳动过程理论与新泰勒制规训** 这一脉络从福柯的微观权力分析和劳动过程理论出发，揭示“可见性”如何沦为精致的现代支配技术，剖析指标化软件和白板板书核查怎样削弱教师的情境化[[Professional Judgment|专业判断]]，把日常教学推向应付审查的[[Performativity|表演性危机]]。
+> **微观权力、劳动过程理论与新泰勒制规训** 这一脉络从[[Michel Foucault|福柯]]的微观权力分析和劳动过程理论出发，揭示“可见性”如何沦为精致的现代支配技术，剖析指标化软件和白板板书核查怎样削弱教师的情境化[[Professional Judgment|专业判断]]，把日常教学推向应付审查的[[Performativity|表演性危机]]。
 
 #### 互看互见话语与视觉中心主义的全景规训
 
@@ -791,7 +795,7 @@ updated: 2026-12-21
 
 > [!dimension] 文化政治视角对视觉霸权的七点批判（[[Argument_McKnight_2020_Discourse|McKnight & Whitburn, 2020, pp. 34–42]]）
 > - **政治隐喻与[[Ontology|本体论]]不安全**
->   视觉作为带有支配与殖民色彩的感官，营造出师生仿佛全能的假象，却掩盖了国家强制课程和标准化测试的制度压力，滋生全景监控文化，让教师长期处于本体论不安全之中。
+>   视觉作为带有支配与殖民色彩的感官，营造出师生仿佛全能的[[Aesthetic Semblance|假象]]，却掩盖了国家强制课程和标准化测试的制度压力，滋生全景监控文化，让教师长期处于本体论不安全之中。
 > - **沉迷立竿见影的量化指标**
 >   过度追逐短期可见的数据结果，把国家测试分数和排行榜当成新自由主义的金钱标尺，边缘化难以量化的师生关怀，催生追逐极端数字的指标成瘾。
 > - **拒绝对话并垄断教师知识**

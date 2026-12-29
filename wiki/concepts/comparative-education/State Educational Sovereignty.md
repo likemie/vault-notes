@@ -10,7 +10,7 @@ aliases:
 summary: "近代世俗民族国家在打破宗教神权与宗族私权中确立的最高教育管辖权与视察责任，主张教育属神圣国家公共资源。20世纪末以来，国家教育主权面临超国家测评治理、WTO/GATS经贸协定、影子国家外包与认识论基础设施微观数据互操作性的多重重塑，并在多层网络治理中转型为跨国软法测评、元标准互联与国内改革合法化共同维系的权力共享行使机制。"
 type: concept
 domain: "comparative-education"
-related_count: 82
+related_count: 84
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -48,6 +48,7 @@ related_concepts:
   - "[[Enlightenment]]"
   - "[[Aggressive Intergovernmentalism]]"
   - "[[Subsidiarity Principle]]"
+  - "[[Aesthetic Semblance]]"
   - "[[Open Method of Coordination]]"
   - "[[Peer Pressure]]"
   - "[[Developmentalism]]"
@@ -83,6 +84,7 @@ related_persons:
   - "[[Bob Lingard]]"
   - "[[Michael Sadler]]"
   - "[[Marc-Antoine Jullien]]"
+  - "[[Michel Foucault]]"
 related_facts:
   - "[[World Trade Organization]]"
   - "[[GATS and Trade in Education Services]]"
@@ -113,7 +115,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-06
-updated: 2026-12-14
+updated: 2026-12-29
 ---
 
 ---
@@ -276,7 +278,7 @@ updated: 2026-12-14
 > - **1830s–1860s — 北美[[Common School Movement|公学运动]]与州级公权法制化** [[Horace Mann|霍勒斯·曼]]推动马萨诸塞州设立州立教育委员会，斯托与巴纳德推动俄亥俄与康涅狄格等州立法，确立以公税维持、面向全体平民的州级公学管理体制。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|(Kaloyannaki & Kazamias, 2009, pp. 31–33)]]
 > - **20世纪中叶 — 福利国家义务教育全面垄断与比较研究容器化** 二战后西方福利国家全面延长义务教育年限，国家教育权扩展至国家课程大纲、全国学业统考与教育补偿；冷战时期东西阵营对峙进一步强化了国家容器意识，比较教育以国家学制为排他单元。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 87, 94–95)]]
 > - **20世纪末至今 — 经贸穿透、[[Pluri-Scalar Governance|多标度治理]]、跨国网络权力共享与次国家解构危机** 一方面，[[World Trade Organization|世贸组织]]（WTO/[[GATS and Trade in Education Services|GATS]]）推进教育商业化市场准入，侵蚀主权国家宏观调控权（[[Argument_Arnove_2009_WorldSystems|Arnove, 2009]]）；国际援助方绕过政府直接资助非政府组织造成[[Shadow State|影子国家]]现象；在[[EU|欧洲联盟]]多层级治理下，各成员国对外严防死守主权边界，对内则面临激进分权与次国家民族主义争夺独立教育系统的分裂危机（[[Argument_Garcia_Garrido_2009_SpainEU|García Garrido, 2009]]）。另一方面，[[OECD|经济合作与发展组织]]（OECD）推行软法治理与[[PISA]]量化测评，国家教育主权在跨国多层[[Network Governance|网络治理]]中转型为由多边组织与国内精英“权力共享行使”并用于破除国内改革阻力的外部合法化机制（Held & McGrew, 2005; [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi & Lingard, 2009]]）。
-> - **2009 — 超国家[[Panopticism|全景敞视]]对主权防线的主动消解** 帕西亚斯与鲁萨基斯揭示欧盟成员国推行“[[Aggressive Intergovernmentalism|进取型政府间主义]]”，在恪守[[Subsidiarity Principle|辅助性原则]]的宪制假象下，主动将国家教育主权让渡给以[[Open Method of Coordination|开放协调法]]、量化指标凝视与[[Peer Pressure|同侪压力]]为核心的超国家全景敞视监视网络。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 481, 485–487, 492–493)]]
+> - **2009 — 超国家[[Panopticism|全景敞视]]对主权防线的主动消解** 帕西亚斯与鲁萨基斯揭示欧盟成员国推行“[[Aggressive Intergovernmentalism|进取型政府间主义]]”，在恪守[[Subsidiarity Principle|辅助性原则]]的宪制[[Aesthetic Semblance|假象]]下，主动将国家教育主权让渡给以[[Open Method of Coordination|开放协调法]]、量化指标凝视与[[Peer Pressure|同侪压力]]为核心的超国家全景敞视监视网络。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 481, 485–487, 492–493)]]
 > - **2024 — 认识论基础设施对宪制主权壁垒的技术规避与实质重构** 索蒂里亚·格雷克与伊恩·拉塞尔（[[Argument_Grek_2024_EERJ|Grek & Russell, 2024]]）揭示，面对欧盟条约第 165 条禁止超国家立法协调的宪制限制，欧委会依托 ESG 元标准、EQAR 官方注册局与 DEQAR/ETER 数据库互操作性，绕开正面主权对抗，将跨国文凭互认下沉为数据系统的自动化校验，实现了对国家教育主权防线的底层穿透。
 > - **2026 — 去殖民反思与受援国教育主权权柄辩护** [[Argument_Santos_Silova_2026_Discourse|Santos and Silova (2026)]] 深入访谈国际组织内部的芬兰教育专家，揭示[[Developmentalism|发展主义]]危机叙事与[[White Saviour Mentality|白人救世主心态]]对全球南方国家教育主权的系统性侵蚀，强调教育作为公民身份基石的不可让渡性，主张国际合作重回受援国本土主权主体性。
 
@@ -344,7 +346,7 @@ updated: 2026-12-14
 > - [[Argument_Mitter_2009_Europe|Mitter (2009)]] — 系统阐明民族国家对教育主权的垄断如何确立了整个 20 世纪比较教育的经验容器，剖析主权多样性与欧洲统一性的结构张力，并揭示当代超国家测评规训与[[Intercultural Education|跨文化教育]]对国家教育主权的双向重塑。
 > - [[Argument_Garcia_Garrido_2009_SpainEU|García Garrido (2009)]] — 从欧洲多层级治理视角阐释国家教育主权的现实边界，揭示[[EU|欧盟]]成员国对教育主权的严密固守，以及后发转型国家激进分权过程中次国家地方民族主义对独立教育系统的争夺与体系解体风险。
 > - [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009)]] — 结合赫尔德与麦克格鲁的主权理论，深刻阐明全球化下国家教育主权在跨国多层[[Network Governance|网络治理]]中转型为“权力共享行使”机制，揭示国内政策精英如何将[[OECD|经合组织]]多边测评工具化为推进本土改革的外部合法化工具（pp. 443–444, 447）。
-> - [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] — 结合福柯权力-规训理论揭示欧盟成员国如何推行“进取型政府间主义”，在表面维系宪制辅助性原则防线的同时，通过开放协调法与量化[[Technologies of Surveillance|监视技术]]主动将国家教育主权让渡于超国家全景敞视治理（pp. 481, 485–487, 492–493）。
+> - [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] — 结合[[Michel Foucault|福柯]]权力-规训理论揭示欧盟成员国如何推行“进取型政府间主义”，在表面维系宪制辅助性原则防线的同时，通过开放协调法与量化[[Technologies of Surveillance|监视技术]]主动将国家教育主权让渡于超国家全景敞视治理（pp. 481, 485–487, 492–493）。
 > - [[Argument_Grek_2024_EERJ|Grek and Russell (2024)]] — 阐释在欧盟条约禁止法规协调的宪制约束下，超国家机构如何依托认识论基础设施（ESG、EQAR、DEQAR）实现跨国文凭自动互认，底层穿透并重塑传统国家教育主权。
 > - [[Argument_Santos_Silova_2026_Discourse|Santos and Silova (2026)]] — [[In-depth Interview|深度访谈]]三大国际组织的芬兰教育专家，揭示白人救世主心态对全球南方国家教育主权的侵蚀，辩护教育主权的不可让渡性。
 > - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 阐明新加坡强[[Developmental State|发展型国家]]在面对全球化教育规制压力时，如何通过[[Tactical Marketisation|战术性全球化]]与远程操纵维系国家教育主权，在有限放权的同时牢固掌握核心课程与意识形态主导权。

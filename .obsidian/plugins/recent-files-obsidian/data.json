@@ -1,8 +1,36 @@
 {
   "recentFiles": [
     {
+      "basename": "01_FrontMatter_Introduction",
+      "path": "output/Heinonen_2025_PerspectivaPress_英汉对照/01_FrontMatter_Introduction.md"
+    },
+    {
+      "basename": "09 海德格尔、伽达默尔",
+      "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/09 海德格尔、伽达默尔.md"
+    },
+    {
+      "basename": "Learning as If Life Depended on It",
+      "path": "raw/Learning as If Life Depended on It.md"
+    },
+    {
+      "basename": "Hammermeister_2002_Cambridge",
+      "path": "books/Hammermeister_2002_Cambridge/Hammermeister_2002_Cambridge.md"
+    },
+    {
+      "basename": "Argument_Hammermeister_2002_Cambridge_Ch01",
+      "path": "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch01.md"
+    },
+    {
       "basename": "Argument_Hammermeister_2002_Cambridge",
       "path": "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge.md"
+    },
+    {
+      "basename": "Hammermeister_2002_Ch10_Adorno",
+      "path": "books/Hammermeister_2002_Cambridge/bilingual/Hammermeister_2002_Ch10_Adorno.md"
+    },
+    {
+      "basename": "draft",
+      "path": "output/est-2026-annual-report/draft.md"
     },
     {
       "basename": "Argument_Zhao_2018_TeachersCollegePress",
@@ -11,10 +39,6 @@
     {
       "basename": "Argument_Karp_Zamiska_2025_Technological_Republic",
       "path": "wiki/arguments/books/Karp_Zamiska_2025_Technological_Republic/Argument_Karp_Zamiska_2025_Technological_Republic.md"
-    },
-    {
-      "basename": "09 海德格尔、伽达默尔",
-      "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/09 海德格尔、伽达默尔.md"
     },
     {
       "basename": "Argument_Zhao_2018_TeachersCollegePress_Ch08",
@@ -59,10 +83,6 @@
     {
       "basename": "result",
       "path": "file:/Users/shaoyangwu/Documents/MyNotes/.gemini-task/20261221-221256/result.md"
-    },
-    {
-      "basename": "draft",
-      "path": "output/est-2026-annual-report/draft.md"
     },
     {
       "basename": "Argument_Liu_Qiu_2026_JECNUES",
@@ -179,26 +199,6 @@
     {
       "basename": "Argument_Steiner-Khamsi_2018_JCS",
       "path": "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
-    },
-    {
-      "basename": "Argument_Bunnell_2019_Emerald_Ch05",
-      "path": "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
-    },
-    {
-      "basename": "Argument_Bunnell_2019_Emerald_Ch04",
-      "path": "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
-    },
-    {
-      "basename": "05 黑格尔",
-      "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/05 黑格尔.md"
-    },
-    {
-      "basename": "张玉娴 知识论作为元课程：AI时代课程重构的一种设想（修改稿）",
-      "path": "output/论文修改/张玉娴 知识论作为元课程：AI时代课程重构的一种设想（修改稿）.md"
-    },
-    {
-      "basename": "Argument_Peng_2023_TJE",
-      "path": "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
     }
   ],
   "omittedPaths": [],

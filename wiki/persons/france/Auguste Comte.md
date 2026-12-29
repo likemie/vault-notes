@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: "france"
 person_region: "france"
-person_related_count: 41
+person_related_count: 43
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Instrumental Rationality]]"
   - "[[Technopole]]"
   - "[[Alienation]]"
+  - "[[Lifeworld]]"
   - "[[Self Explanation]]"
   - "[[Emergence]]"
   - "[[Falsification]]"
@@ -63,6 +64,7 @@ related_persons:
   - "[[Émile Durkheim]]"
   - "[[Marc-Antoine Jullien]]"
   - "[[Søren Kierkegaard]]"
+  - "[[Frankfurt School]]"
   - "[[Jürgen Habermas]]"
   - "[[Karl Popper]]"
 related_facts:
@@ -73,7 +75,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-06-13
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 ## 简介
@@ -197,7 +199,7 @@ updated: 2026-12-21
 > - **学术继承者与改造者** 爱弥尔·[[Émile Durkheim|涂尔干]]（Émile Durkheim） 继承并改造了孔德的社会学独立学科诉求，摒弃其晚期先验宗教色彩，以经验统计与实证功能主义彻底完成社会学的[[Disciplinary Institutionalization|学科制度化]]。
 > - **英国呼应者与批判者** 约翰·斯图尔特·密尔（John Stuart Mill） 积极在英语世界译介孔德的前期实证哲学体系，但在孔德晚期创立极权化实证政治体系与人道教后与之保持明确思想界限。
 > - **反实证存在主义论敌** [[Søren Kierkegaard]] 激烈抨击[[Positivism\|实证主义]]将普遍冷酷法则强加于人、试图抹杀人类主观存在与生存体验的“客观性幻觉”。
-> - **法兰克福学派批判者** [[Jürgen Habermas]] 深入解构实证主义的[[Scientism\|科学主义]]迷思，批判孔德以来的实证论将所有知识等同于技术控制工具、彻底放逐了人类的[[Communicative Rationality|交往理性]]与批判反思。
+> - **[[Frankfurt School|法兰克福学派]]批判者** [[Jürgen Habermas]] 深入解构实证主义的[[Scientism\|科学主义]]迷思，批判孔德以来的实证论将所有知识等同于技术控制工具、彻底放逐了人类的[[Communicative Rationality|交往理性]]与批判反思。
 
 ---
 
@@ -211,7 +213,7 @@ updated: 2026-12-21
 > > 争论焦点在于：将[[Scientific Method\|科学方法]]推广至全人类领域，究竟是对神权迷信与主观武断的理性解放，还是确立了一种剥夺人类价值维度的新型[[Technopole|技术极]]权？
 > > 
 > > - **孔德与古典实证派** 坚信经验观察与法则发现是人类摆脱神学狂热与形而上学教条的唯一可靠路径，唯有依靠实证法则才能建立真正稳定有序、理性进步的现代文明。
-> > - **法兰克福学派（Habermas, 1972; Horkheimer, 1972）** 批评[[Positivism\|实证主义]]已将科学心态[[Alienation|异化]]为一种不容置疑的新宗教（[[Scientism\|科学主义]]），将全部人类知识等同于经验科学知识，导致工具理性对生活世界的彻底统治，造就了“没有良知的社会”。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al., 2011, Ch. 1, pp. 17–18]]
+> > - **[[Frankfurt School|法兰克福学派]]（Habermas, 1972; Horkheimer, 1972）** 批评[[Positivism\|实证主义]]已将科学心态[[Alienation|异化]]为一种不容置疑的新宗教（[[Scientism\|科学主义]]），将全部人类知识等同于经验科学知识，导致工具理性对[[Lifeworld|生活世界]]的彻底统治，造就了“没有良知的社会”。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al., 2011, Ch. 1, pp. 17–18]]
 > 
 > > [!axis] 社会因果法则的客观性 vs 人类行动主体的自我诠释
 > > 争论焦点在于：人类社会是否存在与自然界相同的客观因果规律？研究者能否采取冷漠中立的“主-客体二元对立”[[Paradigm\|研究范式]]？

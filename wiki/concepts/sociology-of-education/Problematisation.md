@@ -9,7 +9,7 @@ aliases:
 summary: "源自福柯后结构主义谱系学与批判政策分析的核心认识论概念。主张政策通过话语与实践主动生产、界定并框定“问题何以成为问题”的治理技术；通过解构政策文本中隐含的问题表征及其底层预设、历史渊源与政策沉默，揭示统治知识与主体化效应的生成机制。"
 type: concept
 domain: "sociology-of-education"
-related_count: 31
+related_count: 32
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -54,13 +54,14 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Carol Bacchi]]"
+  - "[[Michel Foucault]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Kuortti_2025_JEdPolicy]]"
 confidence: high
 status: completed
 created: 2026-11-09
-updated: 2026-12-08
+updated: 2026-12-29
 ---
 
 ---
@@ -142,7 +143,7 @@ updated: 2026-12-08
 ---
 
 > [!dev-timeline] 概念演变
-> - **1980 年代 — 福柯哲学奠基** 米歇尔·福柯在晚年访谈与《快感的享用》中正式阐述问题化概念，将思想史研究重心由“观念的演进”转向“问题化方式的谱系学考察”。
+> - **1980 年代 — [[Michel Foucault|福柯]]哲学奠基** 米歇尔·福柯在晚年访谈与《快感的享用》中正式阐述问题化概念，将思想史研究重心由“观念的演进”转向“问题化方式的谱系学考察”。
 > - **2000 年代末–2010 年代 — WPR [[Analytic Framework|分析框架]]系统化** 卡罗尔·巴奇（Carol Bacchi, 2009, 2012, 2016）将福柯的问题化思想[[Operationalization|操作化]]为政策研究领域的 WPR（What's the Problem Represented to be?）六步分析法，使后结构主义政策解构成为可复制的学术范式。
 > - **2020 年代 — 教育出口与治理理性解构** 库尔蒂（[[Argument_Kuortti_2025_JEdPolicy|Kuortti, 2025]]）将问题化概念深度拓展至北欧高福利国家教育出口与准市场建构的文本细读中，确立了政策文本作为权力表征物质性载体的分析范式。
 

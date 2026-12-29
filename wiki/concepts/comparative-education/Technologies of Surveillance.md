@@ -9,7 +9,7 @@ aliases:
 summary: "在跨国教育软法治理与比较教育研究中，指依托数据化表征、跨国排位与同行评审促成政策合规的整套操作化技术工具，主要由凝视技术（Theasis）、绩效技术（Performance）与治理技术（Governance）三重维度构成，促使被监视国家在无行政强制的情境下实现政策自我审查与看齐。"
 type: concept
 domain: "comparative-education"
-related_count: 22
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -43,6 +43,7 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[António Nóvoa]]"
+  - "[[Michel Foucault]]"
 related_facts:
   - "[[CREATES Project]]"
   - "[[International Monetary Fund]]"
@@ -52,7 +53,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-28
-updated: 2026-12-13
+updated: 2026-12-29
 ---
 
 ---
@@ -62,7 +63,7 @@ updated: 2026-12-13
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向权力主体用于捕获、呈现并考核行动者表现的具体规程与工具形态，旨在制造可见性差距与合规焦虑。
-> - **用途** 为米歇尔·福柯（Michel Foucault）的宏观[[Panopticism|全景敞视]]理论提供微观实操层面的技术解析，说明无警察与无硬法的软治理如何产生实质性控制。
+> - **用途** 为[[Michel Foucault|米歇尔·福柯]]（Michel Foucault）的宏观[[Panopticism|全景敞视]]理论提供微观实操层面的技术解析，说明无警察与无硬法的软治理如何产生实质性控制。
 > - **边界** 侧重政策与制度层面的知识-数据监管技术，不指向物理设备层面的闭路电视监控（CCTV）或单纯的信息安全技术。
 
 > [!citation-card] 关键表述

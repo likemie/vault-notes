@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: new-zealand
 person_region: "new-zealand"
-person_related_count: 242
+person_related_count: 246
 person_related_level: 24
 person_related_stars: "💎💎💎💎💎💎💎💎"
 person_related_color: "#fef3c7"
@@ -112,6 +112,8 @@ related_concepts:
   - "[[Domain Specificity]]"
   - "[[Didactic Analysis]]"
   - "[[Democratic Education]]"
+  - "[[Unproductive Success]]"
+  - "[[Talent Suppression]]"
   - "[[Dependent Variable]]"
   - "[[Discourse]]"
   - "[[Cargo Cult Science]]"
@@ -173,6 +175,7 @@ related_persons:
   - "[[Ivan Snook]]"
   - "[[John O'Neill]]"
   - "[[Scott Eacott]]"
+  - "[[Michel Foucault]]"
   - "[[Olaf Köller]]"
   - "[[Hans-Joachim von Olberg]]"
   - "[[Hilbert Meyer]]"
@@ -242,6 +245,7 @@ related_arguments:
   - "[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]"
   - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
   - "[[Argument_Pant_2014_VisibleEvidence]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch05]]"
   - "[[Argument_Nielsen_2021_NordPsych]]"
   - "[[Argument_Lilley_2022_TeacherExpertise]]"
   - "[[Argument_Hagevold_Forsstrom_Keles_2026_ERR]]"
@@ -275,7 +279,7 @@ related_instruments:
 confidence: high
 status: active
 created: '2026-05-02'
-updated: 2026-12-20
+updated: 2026-12-29
 ---
 
 ---
@@ -438,7 +442,7 @@ updated: 2026-12-20
 > - **继承者与本土化转译者** [[Thomas Nordahl]]、Ane Qvortrup、Claus Nygaard（斯堪的纳维亚本土化引介与转译，运用系统论为可见学习辩护）；Deb Masters（[[Visible Learning]] 教师培训实施与全球实践案例库联合编著者）；[[Christian Wolff|沃尔夫]]冈·贝伊夫尔（[[Wolfgang Beywl]]）与[[Klaus Zierer|克劳斯·齐勒]]（Klaus Zierer，德译修订本《[[German Translation of Visible Learning|让学习可见]]》译者，与哈蒂协作重校全书 CLE 数值并建配套互动网站）。
 > - **统计方法学审查者** [[Christof Wecker]] 等人（推导两级[[Fixed-Effect Model|固定效应]]代数等价性，实证判定[[Meta-meta-analysis|二阶元分析]]不可行）；[[Hans Anand Pant]]（揭露二阶聚合省略异质性检验与[[Standard Error|标准误]]无加权偏差，并以研究数加权重算直接教学至 $d = 0.39$ 及[[Inductive Teaching|归纳教学]]矛盾动摇排名稳定性）；[[Pierre-Jérôme Bergeron]] 与 Lysanne Rivard（揭示 [[Common Language Effect Size|CLES]] 负概率、基线反转与公式颠倒，定性为伪科学纸牌屋）；Kalmendal et al.（针对 322 个因素开展[[Preregistration|预注册]][[Metascience|元科学]]审计，证实数据提取复现率仅 0.66%）。
 > - **新西兰论战与政策批判者** [[Ivan Snook]]、John Clark、[[John O'Neill]]、Roger Openshaw（新西兰论战首发批判团队，质询二阶元分析质控缺位、截断值武断性与生源归因偏误）；[[Gerald Grace]]（批判学者良知角色与技术辩护矛盾）；[[Scott Eacott]]、McKnight & Whitburn（批判澳大利亚[[School Leadership|学校领导力]]的[[Cult of the Guru|大师崇拜]]与[[Neo-Taylorism|新泰勒主义]]规训）。
-> - **教育哲学与教化传统反思者** [[Ewald Terhart]]（指出理论教化实质真空、双向可见性的福柯式全景规训与修补金字塔双重困境）；[[Olaf Köller]]（肯定深层教学质量划分，但依据 [[COACTIV]] 实证直接驳斥哈蒂低估教师学科专业知识的论断）；[[Hans-Joachim von Olberg]]（对照一般教学论与教学[[Knowledge Integration|知识整合]]图式将哈蒂定性为缺乏目标、制度与内容论证的方面教学论）；[[Hilbert Meyer]]（将哈蒂定性为“实用主义改革教育学者”与资料收集者，批判其仅测度现状均值而缺乏教学论内容建构，并重排其表深层变量与学习[[Scaffolding|脚手架]]）；Hans Brügelmann（从本土教学实践与方法论审读其抹杀组内方差离散度、[[Document|文献]]历史断代滞后及指标评价自相矛盾）；[[Steen Nepper Larsen]]（从[[Phenomenology|现象学]]自由批判观看盲视并主张 [[Bildung]] 替代）；[[Klaus Nielsen]] & Jørgen Klitmøller、[[Thomas Aastrup Rømer]]（从[[Jürgen Habermas|哈贝马斯]][[Critical Theory|批判理论]]揭示[[Technical Rationality|技术理性]]的[[Legitimation Crisis|合法化危机]]）。
+> - **教育哲学与教化传统反思者** [[Ewald Terhart]]（指出理论教化实质真空、双向可见性的[[Michel Foucault|福柯]]式全景规训与修补金字塔双重困境）；[[Olaf Köller]]（肯定深层教学质量划分，但依据 [[COACTIV]] 实证直接驳斥哈蒂低估教师学科专业知识的论断）；[[Hans-Joachim von Olberg]]（对照一般教学论与教学[[Knowledge Integration|知识整合]]图式将哈蒂定性为缺乏目标、制度与内容论证的方面教学论）；[[Hilbert Meyer]]（将哈蒂定性为“实用主义改革教育学者”与资料收集者，批判其仅测度现状均值而缺乏教学论内容建构，并重排其表深层变量与学习[[Scaffolding|脚手架]]）；Hans Brügelmann（从本土教学实践与方法论审读其抹杀组内方差离散度、[[Document|文献]]历史断代滞后及指标评价自相矛盾）；[[Steen Nepper Larsen]]（从[[Phenomenology|现象学]]自由批判观看盲视并主张 [[Bildung]] 替代）；[[Klaus Nielsen]] & Jørgen Klitmøller、[[Thomas Aastrup Rømer]]（从[[Jürgen Habermas|哈贝马斯]][[Critical Theory|批判理论]]揭示[[Technical Rationality|技术理性]]的[[Legitimation Crisis|合法化危机]]）。
 
 ---
 
@@ -517,8 +521,8 @@ updated: 2026-12-20
 > - [[Argument_Wrigley_2018_BERJ|Wrigley, 2018]] — 循证教育[[Critical Realism|批判实在论]]审计：剖析从 [[Randomised Controlled Trials|RCT]]、元分析到元-元分析的三级统计简化与异质抹除，批判 0.40 关节点忽视时长与学龄差异。
 > - [[Argument_Simpson_2019_ERE|Simpson, 2019]] — 匈牙利语 *oktatás* 思想实验：论证榜首效应量反映低噪声实验清晰度，澄清信噪比与真实教育影响力的范畴混淆。
 > - [[Argument_Wrigley_2019_ERE|Wrigley & McCusker, 2019]] — 统计聚合跨级失真审查：追踪 EEF 与 VL 均值如何掩盖内部异质性并挤压多元课程与[[Democratic Education|民主教育]]讨论。
-> - [[Argument_Zhao_2017_JEC|Zhao, 2017]] — 直接教学（DI）效应量证据背后的创造力抑制与非生产性成功副作用。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]] — 指出政策界忽略《可见的学习》仅测学业成绩的开篇限定，借生态学交互隐喻与效应量公式解构其同质化人才压制、短期损害长期与认知侵蚀非认知三条副作用链条（pp. 105–121）。
+> - [[Argument_Zhao_2017_JEC|Zhao, 2017]] — 直接教学（DI）效应量证据背后的创造力抑制与[[Unproductive Success|非生产性成功]]副作用。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]] — 指出政策界忽略《可见的学习》仅测学业成绩的开篇限定，借生态学交互隐喻与效应量公式解构其同质化[[Talent Suppression|人才压制]]、短期损害长期与认知侵蚀非认知三条副作用链条（pp. 105–121）。
 > - [[Argument_Rømer_2018_EPT|Rømer, 2018]] — 五线哲学批判：评价理论篡位教育、激进[[Constructivist Paradigm|建构主义]]消解教学与[[Dependent Variable|因变量]]不清。
 > - [[Argument_Larsen_2019_EducSci|Larsen, 2019]] — [[Phenomenology|现象学]]与自由哲学视角的“盲视”（Blindness）框架批判与 Bildung 替代。
 > - [[Argument_Golovchin_2019_ESC|Golovchin, 2019]] — 变差系数过高与数据集极端不均匀性批评。

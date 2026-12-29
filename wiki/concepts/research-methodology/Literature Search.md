@@ -8,7 +8,7 @@ aliases:
 summary: "运用系统策略与数据库工具从多元渠道定位、筛选和获取相关研究文献的操作性环节（Creswell & Creswell, 2022; Cohen et al., 2011）；服务于理论框架构建与信效度支撑，数字化搜索与平衡前沿经典的知识热点架构显著拓宽了学术共同体记忆并促进重大突破（Wang & Barabási, 2021）。"
 type: concept
 domain: "research-methodology"
-related_count: 114
+related_count: 118
 related_level: 11
 related_stars: "💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -63,6 +63,7 @@ related_concepts:
   - "[[Automaticity]]"
   - "[[Knowledge Production]]"
   - "[[Critical Pedagogy]]"
+  - "[[Aesthetic Semblance]]"
   - "[[Publication Bias]]"
   - "[[Technical Rationality]]"
   - "[[Central Question]]"
@@ -84,6 +85,7 @@ related_methods:
   - "[[Record Linkage]]"
   - "[[Convenience Sampling]]"
 related_persons:
+  - "[[Karl Marx]]"
   - "[[Louis Cohen]]"
   - "[[Lawrence Manion]]"
   - "[[Keith Morrison]]"
@@ -95,6 +97,7 @@ related_facts:
   - "[[Google Scholar]]"
   - "[[Education Resources Information Center]]"
   - "[[Web of Science]]"
+  - "[[Elsevier]]"
   - "[[World Bank]]"
   - "[[Open Knowledge Repository]]"
   - "[[British Educational Research Association]]"
@@ -115,6 +118,7 @@ related_facts:
   - "[[United States Congress]]"
   - "[[Institute of Education Sciences]]"
   - "[[Ministry of Education of the People's Republic of China]]"
+  - "[[National Council of Teachers of Mathematics]]"
   - "[[Comparative and International Education Society]]"
   - "[[British Association for International and Comparative Education]]"
   - "[[What Works Clearinghouse]]"
@@ -140,7 +144,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-06-21
-updated: 2026-12-20
+updated: 2026-12-29
 ---
 
 ---
@@ -219,7 +223,7 @@ updated: 2026-12-20
 > | [爱学术（iResearch）](https://www.iresearchbook.cn/f) | 外文原版学术电子书平台（中国教育图书进出口），集成数百家国际出版机构专著与教材全文；机构订阅 |
 > | [ProQuest Ebook Central](https://ebookcentral.proquest.com/lib/ecnu/home.action) | 科睿唯安（Clarivate）旗下外文学术电子书平台，汇集全球数千家出版机构与大学出版社专著全文；机构订阅 |
 > | [畅想之星（CXSTAR）](https://www.cxstar.com/) | 北京畅想之星研发的中文正版数字图书平台，涵盖国内数百家主流出版社学术专著与教材；机构订阅 |
-> | [ScienceDirect](https://www.sciencedirect.com/) | Elsevier 旗下同行评审全文数据库，涵盖社科、教育、工程与医学高水平期刊与专著；机构订阅 |
+> | [ScienceDirect](https://www.sciencedirect.com/) | [[Elsevier]] 旗下同行评审全文数据库，涵盖社科、教育、工程与医学高水平期刊与专著；机构订阅 |
 > | [Scopus](https://www.scopus.com) | 同行评审文献摘要与引文数据库；机构订阅，支持引文追踪 |
 > | [DOAJ](https://doaj.org) | 开放获取期刊目录，700 万篇文章全免费；无需订阅 |
 > | [Open Knowledge Repository (OKR)](https://openknowledge.worldbank.org/) | [[World Bank\|世界银行]]官方[[Open Knowledge Repository\|开放知识库]]，收录数万份旗舰研究报告、政策工作底稿（WPS）与学术专著，提供全文开放获取 |
@@ -277,6 +281,7 @@ updated: 2026-12-20
 > | [NDLTD](https://www.ndltd.org/find) | 全球学位论文数字图书馆，跨国检索 |
 > | [Aslib Index to Theses](https://www.theses.com) | 英国学位论文索引 |
 > | [AbeBooks](https://www.abebooks.com) | 旧书、绝版书与珍本检索 |
+> | [中文马克思主义文库（Marxists Internet Archive）](https://www.marxists.org/chinese/index.html) | 非营利性[[Karl Marx\|马克思]]主义与共产主义历史文献数字档案馆，收录《马克思恩格斯全集》《列宁全集》及各国左翼思想家原著、国际共运史料与 PDF 文库，免费开放获取 |
 
 > [!index-table] 期刊与出版平台
 > | 平台 | 说明 |
@@ -500,7 +505,7 @@ updated: 2026-12-20
 > | [Intervention in School and Clinic](http://isc.sagepub.com/) | Sage Publications Inc；ISSN: 1053-4512 / eISSN: 1538-4810；Education, Special |
 > | [IRAL-International Review of Applied Linguistics in Language Teaching](https://portal.issn.org/resource/ISSN/0019-042X) | Walter de Gruyter Gmbh；ISSN: 0019-042X / eISSN: 1613-4141；Education & Educational Research / Linguistics |
 > | [Irish Educational Studies](https://www.tandfonline.com/toc/ries20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0332-3315 / eISSN: 1747-4965；Education & Educational Research |
-> | [Journal for Research in Mathematics Education](http://www.nctm.org/publications/jrme.aspx) | Natl Council Teachers Mathematics-Nctm；ISSN: 0021-8251 / eISSN: 1945-2306；Education & Educational Research |
+> | [Journal for Research in Mathematics Education](http://www.nctm.org/publications/jrme.aspx) | Natl Council Teachers Mathematics-[[National Council of Teachers of Mathematics\|Nctm]]；ISSN: 0021-8251 / eISSN: 1945-2306；Education & Educational Research |
 > | [Journal for the Study of Education and Development](https://www.tandfonline.com/toc/riya20/38/3) | Sage Publications Inc；ISSN: 0210-3702 / eISSN: 1578-4126；Psychology, Educational / Psychology, Development；语种：Multi-Language |
 > | [Journal of Adolescent & Adult Literacy](http://onlinelibrary.wiley.com/journal/10.1002/(ISSN)1936-2706) | Wiley；ISSN: 1081-3004 / eISSN: 1936-2706；Education & Educational Research |
 > | [Journal of Agricultural Education & Extension](https://www.tandfonline.com/toc/raee20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1389-224X / eISSN: 1750-8622；Education & Educational Research / Environmental Studies |
@@ -822,7 +827,7 @@ updated: 2026-12-20
 > > 国际主流系统综述过度依赖单一英语索引库，是否在方法学上造成了[[Knowledge Production|知识生产]]的学术中心主义。
 > >
 > > - **标准化计量学者** 认为锁定知名核心索引库能够保证纳入文献的方法学严谨性与数据质量。
-> > - **[[Critical Pedagogy|批判教育学]]者（[[Argument_Verger_2019_Discourse|Verger et al., 2019]]）** 指出这种检索策略系统性排除了广阔的南方国家本土文献，强化了英美经验的普遍化假象。
+> > - **[[Critical Pedagogy|批判教育学]]者（[[Argument_Verger_2019_Discourse|Verger et al., 2019]]）** 指出这种检索策略系统性排除了广阔的南方国家本土文献，强化了英美经验的普遍化[[Aesthetic Semblance|假象]]。
 
 > [!tension|notitle] 核心张力
 > - **检索范围穷尽性的理想诉求** 推动研究者尽可能覆盖所有相关未发表报告、灰色文献与多语种文献。

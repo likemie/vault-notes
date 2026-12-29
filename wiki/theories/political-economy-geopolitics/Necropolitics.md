@@ -6,7 +6,7 @@ aliases:
 summary: "阿奇勒·姆本贝提出的批判政治哲学理论，主张主权权力的最终表达在于决定谁可以活、谁必须死的能力，构成对福柯生命政治的激进拓展；在民族教育与语言政策研究中，学者进一步拓展出语言死亡政治与“自我牺牲”式死亡政治框架，揭示国家如何通过制度性剥夺与同化重塑少数群体的生存与认同。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 15
+theory_related_count: 16
 theory_related_level: 1
 theory_related_stars: "⭐"
 theory_related_color: "#dbeafe"
@@ -32,6 +32,7 @@ related_methods:
   - "[[Analytic Framework]]"
 related_instruments: []
 related_persons:
+  - "[[Michel Foucault]]"
   - "[[Frantz Fanon]]"
 related_facts:
   - "[[2020 Inner Mongolia Bilingual Education Reform]]"
@@ -40,7 +41,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-25
-updated: 2026-11-14
+updated: 2026-12-29
 ---
 
 ---
@@ -49,7 +50,7 @@ updated: 2026-11-14
 > - **解释对象** 主权权力对可牺牲性生命的裁决、国家暴力与死亡生产机制，以及在语言、文化和教育领域的象征性与肉体性消亡。
 > - **理论问题** 批判传统政治哲学仅将主权理解为法律理性契约或纯粹生命管理（生命政治），揭示国家主权如何以制造死亡、极端[[Schmittian Sovereignty|例外状态]]与生存剥夺作为终极权力展现。
 > - **理论类型** 批判政治哲学与后殖民社会[[Analytic Framework|理论分析框架]]。
-> - **知识位置** 承接并激进化福柯生命政治理论，吸纳施米特例外状态说与阿甘本神[[Sage|圣人]]理论，延伸至比较教育学与民族政治学。
+> - **知识位置** 承接并激进化[[Michel Foucault|福柯]]生命政治理论，吸纳施米特例外状态说与阿甘本神[[Sage|圣人]]理论，延伸至比较教育学与民族政治学。
 
 > [!claim] 核心判断
 > 主权权力的最高表达在于裁决谁可以活、谁必须死的权力和能力。在现代政治中，死亡政治不仅表现为肉体消亡与集中营式的极端例外空间，在文化与教育领域更体现为语言死亡政治以及要求少数群体为国家共同体大一统乌托邦进行“自我牺牲”的[[Discourse|话语]]规训与制度同化。[[Argument_Bulag_2024_CE|(Bulag, 2024, pp. 98, 109)]]

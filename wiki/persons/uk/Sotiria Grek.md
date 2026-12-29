@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 53
+person_related_count: 57
 person_related_level: 5
 person_related_stars: "💎⭐⭐"
 person_related_color: "#ffedd5"
@@ -25,6 +25,7 @@ tags:
   - theme/governing-by-numbers
   - theme/educational-governance
 related_concepts:
+  - "[[Global Education]]"
   - "[[Science and Technology Studies]]"
   - "[[Governing by Numbers]]"
   - "[[Epistemic Infrastructure]]"
@@ -36,6 +37,7 @@ related_concepts:
   - "[[Comparative Turn in Education Policy]]"
   - "[[Research Translation]]"
   - "[[Champ]]"
+  - "[[Educational Space]]"
   - "[[Data Infrastructure]]"
   - "[[Commensuration]]"
   - "[[Peer Pressure]]"
@@ -66,11 +68,13 @@ related_instruments: []
 related_persons:
   - "[[Jenny Ozga]]"
   - "[[Christian Ydesen]]"
+  - "[[Michel Foucault]]"
   - "[[Bob Lingard]]"
   - "[[António Nóvoa]]"
   - "[[Kerstin Martens]]"
 related_facts:
   - "[[The Royal Society]]"
+  - "[[European Education]]"
   - "[[OECD]]"
   - "[[EU]]"
   - "[[Comparative and International Education Society]]"
@@ -87,14 +91,14 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-21
-updated: 2026-11-19
+updated: 2026-12-29
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 英国与希腊比较教育社会学家，爱丁堡大学社会与政治科学学院欧洲与全球教育治理讲席教授（Professor of European and Global Education Governance）、英国国家学术院院士（Fellow of the British Academy, FBA）、爱丁堡[[The Royal Society|皇家学会]]院士（Fellow of the Royal Society of Edinburgh, FRSE）。
-> - **核心角色** 当代欧洲教育政策社会学与跨国治理研究的核心代表；将批判社会学、科学技术论（[[Science and Technology Studies|STS]]）与治理研究结合，系统阐释以数治教（[[Governing by Numbers]]）与[[Epistemic Infrastructure|认识论基础设施]]如何在欧洲与全球层面重塑[[State Educational Sovereignty|国家教育主权]]。
+> - **身份位置** 英国与希腊比较教育社会学家，爱丁堡大学社会与政治科学学院欧洲与全球教育治理讲席教授（Professor of European and [[Global Education]] Governance）、英国国家学术院院士（Fellow of the British Academy, FBA）、爱丁堡[[The Royal Society|皇家学会]]院士（Fellow of the Royal Society of Edinburgh, FRSE）。
+> - **核心角色** 当代[[European Education|欧洲教育]]政策社会学与跨国治理研究的核心代表；将批判社会学、科学技术论（[[Science and Technology Studies|STS]]）与治理研究结合，系统阐释以数治教（[[Governing by Numbers]]）与[[Epistemic Infrastructure|认识论基础设施]]如何在欧洲与全球层面重塑[[State Educational Sovereignty|国家教育主权]]。
 > - **代表贡献** 论证[[OECD|经合组织]]（[[OECD]]）与[[EU|欧盟]]（[[EU]]）在跨国指标生产中的制度共生；阐明跨国测评数据自建等价空间与[[European Education Space|欧洲教育空间]]的传导路径；提出认识论基础设施框架解构欧洲高等教育质量保障的物质载体与[[Network Governance|网络治理]]机制。
 
 > [!citation-card] 人物定位的关键来源
@@ -114,7 +118,7 @@ updated: 2026-11-19
 ---
 
 > [!work-line] 主要著作
-> - **2009 — *Governing by numbers: the PISA 'effect' in Europe*** 实证剖析芬兰、德国与英国对 PISA 的政策反响，揭示跨国组织以数据重塑欧洲教育空间的机制。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 23–37)]]
+> - **2009 — *Governing by numbers: the PISA 'effect' in Europe*** 实证剖析芬兰、德国与英国对 PISA 的政策反响，揭示跨国组织以数据重塑欧洲[[Educational Space|教育空间]]的机制。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 23–37)]]
 > - **2012 — *Fabricating Europe: The Formation of an Education Space*（与 Martin Lawn 合著）** 系统阐发欧洲教育空间的历史制度生成，论述跨国专家网络与统计等价性在欧洲一体化中的构造功能。
 > - **2015 — *[[Governing by Inspection]]*（与 [[Jenny Ozga]] 等合著）** 比较欧洲各国督导制度的数字化转型，揭示视学评估由层级官僚问责向量化自我规训的技术演变。
 > - **2021 — *The New Production of Users: Making Education Data Productive*（与 [[Christian Ydesen]] 等合著）** 考察跨国[[Data Infrastructure|教育数据基础设施]]的用户生产与算法治理逻辑。
@@ -138,7 +142,7 @@ updated: 2026-11-19
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 开创“以数治教”政策社会学分析范式，将福柯[[Governmentality|治理术]]、STS 基础设施研究与[[Historical Institutionalism|历史制度主义]]引入比较教育学，拓展了跨国组织软法治理与[[Epistemology|认识论]]权力的理论边界。
+> - **理论路径** 开创“以数治教”政策社会学分析范式，将[[Michel Foucault|福柯]][[Governmentality|治理术]]、STS 基础设施研究与[[Historical Institutionalism|历史制度主义]]引入比较教育学，拓展了跨国组织软法治理与[[Epistemology|认识论]]权力的理论边界。
 > - **方法路径** 倡导多源质性[[Cohort Study|追踪研究]]，结合高层[[Elite Interview|精英访谈]]、政策文本修辞分析与数据载体物质性透视，为跨国[[Policy Network|政策网络]]与规制工具研究确立经验操作范例。
 > - **政策路径** 其对 PISA 政治效应与欧洲质量保障体系的批判性解构，深刻影响了[[European Commission|欧盟委员会]]、欧洲教育研究协会及欧洲多国教育部门对量化指标与外部质保非预期后果的反思。
 > - **跨国／跨领域传播** 从欧洲教育空间延伸至全球[[UN Sustainable Development Goals|可持续发展目标]]（SDG 4）度量场域，促进了教育社会学、国际关系学与全球公共政策研究之间的跨学科对话。

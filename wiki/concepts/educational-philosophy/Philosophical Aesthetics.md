@@ -7,9 +7,9 @@ aliases:
 summary: "以感性认识、美与艺术的本体论、认识论及实践功能为研究对象的独立哲学分支，18世纪中期由鲍姆加登在德国首次命名并开创体系。"
 type: concept
 domain: "educational-philosophy"
-related_count: 112
-related_level: 11
-related_stars: "💎💎💎⭐⭐"
+related_count: 128
+related_level: 12
+related_stars: "💎💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - field/philosophy
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Aesthetic Autonomy]]"
   - "[[Epistemology]]"
   - "[[Analogon Rationis]]"
+  - "[[Aesthetic Experience]]"
   - "[[Regelpoetik]]"
   - "[[Independent Knowing]]"
   - "[[Mimesis]]"
@@ -60,10 +61,17 @@ related_concepts:
   - "[[Philosophical Hermeneutics]]"
   - "[[Fusion of Horizons]]"
   - "[[World and Earth]]"
+  - "[[Aesthetic Consciousness]]"
+  - "[[Lifeworld]]"
   - "[[Aesthetic Nondifferentiation]]"
   - "[[The Nonidentical]]"
-  - "[[Instrumental Rationality]]"
+  - "[[Total Society]]"
+  - "[[Ecological Aesthetics]]"
+  - "[[Post-histoire]]"
+  - "[[Faust]]"
+  - "[[Kunstreligion]]"
   - "[[Voluntarism]]"
+  - "[[Aesthetic Contemplation]]"
   - "[[The Sublime]]"
   - "[[Thing-in-Itself]]"
   - "[[Phronesis]]"
@@ -92,6 +100,8 @@ related_persons:
   - "[[Ernst Cassirer]]"
   - "[[Herbert Marcuse]]"
   - "[[Hans-Georg Gadamer]]"
+  - "[[Michel Foucault]]"
+  - "[[Thomas Mann]]"
   - "[[Friedrich Wilhelm Joseph Schelling]]"
   - "[[Friedrich Schlegel]]"
   - "[[Georg Friedrich Meier]]"
@@ -116,27 +126,33 @@ related_theories:
   - "[[Critical Theory]]"
   - "[[Schiller's Theory of Drives]]"
   - "[[Neoplatonic Aesthetics]]"
+  - "[[Post-structuralism]]"
   - "[[Kierkegaard's Aesthetics]]"
   - "[[Nietzsche's Aesthetics]]"
   - "[[Cassirer's Aesthetics]]"
   - "[[Lukács's Aesthetics]]"
   - "[[Marcuse's Aesthetics]]"
+  - "[[Heidegger's Aesthetics]]"
+  - "[[Gadamer's Aesthetics]]"
   - "[[Adorno's Aesthetics]]"
 related_facts:
   - "[[System of Transcendental Idealism]]"
   - "[[Philosophy of Art]]"
   - "[[The World as Will and Representation]]"
   - "[[The Birth of Tragedy]]"
+  - "[[Negative Dialectics]]"
   - "[[Aesthetic Theory]]"
   - "[[Critique of Judgment]]"
   - "[[Either Or]]"
   - "[[An Essay on Man]]"
   - "[[Die Eigenart des Ästhetischen]]"
   - "[[The Aesthetic Dimension]]"
+  - "[[The Origin of the Work of Art]]"
+  - "[[Truth and Method]]"
 confidence: high
 status: active
 created: "2026-11-14"
-updated: 2026-12-25
+updated: 2026-12-29
 ---
 
 ---
@@ -156,7 +172,7 @@ updated: 2026-12-25
 
 > [!boundary]- 概念边界
 > - 不等于 艺术批评（Art Criticism）— 艺术批评侧重对具体作品的价值判断与文本细读，哲学美学侧重对美、艺术与感性认识的本体论地位与认识论合法性展开先验探究。
-> - 不等于 实验心理美学（Empirical Aesthetics）— 实验心理学运用生理与量化测量分析审美快感与反应，哲学美学聚焦审美经验的意义建构、真理承诺与伦理维度。
+> - 不等于 实验心理美学（Empirical Aesthetics）— 实验心理学运用生理与量化测量分析审美快感与反应，哲学美学聚焦[[Aesthetic Experience|审美经验]]的意义建构、真理承诺与伦理维度。
 > - 不等于 传统[[Regelpoetik|规则诗学]]（Regelpoetik）— 规则诗学提供规范性的创作技法指南，哲学美学将感性提升为与理性并立的[[Independent Knowing|独立认知]]方式。
 
 ---
@@ -251,15 +267,15 @@ updated: 2026-12-25
 > **本体论逆转与并入哲学诠释学** 20 世纪[[Phenomenology|现象学]]与诠释学美学在表面上与鲍姆加登、康德以来的学科传统决裂，实际上将谢林确立的艺术真理发生范式推进至本体论守护与理解经验层面。
 
 > [!claim] Hammermeister, K.
-> **海德格尔的物性逆转与伽达默尔的[[Fusion of Horizons|视域融合]]** [[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）论证实体与偶性、感性之物及赋形质料三种传统物性学说均无法区分物与非物，遂逆转提问次序，主张经由艺术体验领悟器具性与物性；真理在[[World and Earth|世界与大地]]的古希腊“竞技”（*agon*）式争执中自行设置入作品，既抗衡计算理性的侵入以守护万物，又创立历史并凝聚共同体。[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）批判康德式审美意识将作品剥离出历史与生活世界，借[[Aesthetic Nondifferentiation|审美无区分]]、游戏（*Spiel*）、[[Fusion of Horizons|视域融合]]及毕达哥拉斯学派的三重秩序[[Mimesis|摹仿]]，论证艺术带来真实存在的扩充，最终将美学并入[[Philosophical Hermeneutics|哲学诠释学]]，并确立艺术比永无止境的哲学追问更早抵达完满归宿。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173–193)]]
+> **海德格尔的物性逆转与伽达默尔的[[Fusion of Horizons|视域融合]]** [[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）论证实体与偶性、感性之物及赋形质料三种传统物性学说均无法区分物与非物，遂逆转提问次序，主张经由艺术体验领悟器具性与物性；真理在[[World and Earth|世界与大地]]的古希腊“竞技”（*agon*）式争执中自行设置入作品，既抗衡计算理性的侵入以守护万物，又创立历史并凝聚共同体。[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）批判康德式[[Aesthetic Consciousness|审美意识]]将作品剥离出历史与[[Lifeworld|生活世界]]，借[[Aesthetic Nondifferentiation|审美无区分]]、游戏（*Spiel*）、[[Fusion of Horizons|视域融合]]及毕达哥拉斯学派的三重秩序[[Mimesis|摹仿]]，论证艺术带来真实存在的扩充，最终将美学并入[[Philosophical Hermeneutics|哲学诠释学]]，并确立艺术比永无止境的哲学追问更早抵达完满归宿。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173–193)]]
 
 ---
 
-> [!concept-proposition] 命题九｜阿多诺借非同一物重续艺术作为真理工具的浪漫派传统，当代美学在自律终结后亟待重联超验真理
-> **否定的辩证法与当代美学两难** [[Theodor Adorno|阿多诺]]暗中承接[[Friedrich Wilhelm Joseph Schelling|谢林]]将艺术视作“真理的工具”的范式，以自律艺术抗衡总体社会的同化；而在艺术自律时代终结的当代境遇下，哲学美学面临泛化为感官文化研究与退缩为无言赞叹的双重困境，唯有当艺术出于自由意志重联超验真理时方能找回自身功用。
+> [!concept-proposition] 命题九｜阿多诺借[[The Nonidentical|非同一物]]重续艺术作为真理工具的浪漫派传统，当代美学在自律终结后亟待重联超验真理
+> **[[Negative Dialectics|否定的辩证法]]与当代美学两难** [[Theodor Adorno|阿多诺]]暗中承接谢林将艺术视作“真理的工具”的范式，以自律艺术抗衡[[Total Society|总体社会]]的同化；而在艺术自律时代终结的当代境遇下，哲学美学面临泛化为感官文化研究与退缩为无言赞叹的双重困境，唯有当艺术出于自由意志重联超验真理时方能找回自身功用。
 
 > [!claim] Adorno, T. W. & Hammermeister, K.
-> **非同一物真理与当代五股复古潮流的两难** 阿多诺在《否定的辩证法》（1966）与《[[Aesthetic Theory|美学理论]]》（1970）中既承接又拆解黑格尔体系，赋予艺术自律性与社会事实（*fait social*）双重品格，借非强制性综合、依偎顺应式[[Mimesis|摹仿]]与[[Natural Beauty|自然美]]庇护[[The Nonidentical|非同一物]]，却因拒斥交流、禁绝享乐与现代主义独断而使谢林范式缩减成幽暗残影。在全书结语中，汉默迈斯特将当代美学的复古潮流归纳为五条路径：回归鲍姆加登的感官知觉论与生态美学，卸除哲学认知重担的纯艺术立场，复兴早期浪漫派对真理融贯论的挑战，借黑格尔[[End of Art|艺术终结]]转向欢快的“怎么都行”后历史多元论，以及米歇尔·福柯（Michel Foucault）等人延续尼采反唯心主义的疆域拓展。这五股思潮暴露出两条同样缺乏吸引力的出路：一旦泛化为普遍感官知觉研究，实证学科与文化研究涌入将令美学失去哲学特质；一旦推向彻底的[[Aesthetic Autonomy|审美自律]]，哲学在描摹完审美经验与康德主观美学之后便再无话可说，最终归于无言的赞叹。这种混乱根源于艺术自律时代的终结，犹如[[Thomas Mann|托马斯·曼]]《[[Faust|浮士德]]博士》所写艺术的无所归属。哲学美学唯有期冀艺术出于自由意志主动超越单纯自律，仿效黑格尔所论有别于古希腊[[Kunstreligion|艺术宗教]]（*Kunstreligion*）的浪漫型艺术，重新承认居于自身之外却构成其根基的形而上学真理，方能寻回自身功用。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194–216)]]
+> **非同一物真理与当代五股复古潮流的两难** 阿多诺在《否定的辩证法》（1966）与《[[Aesthetic Theory|美学理论]]》（1970）中既承接又拆解黑格尔体系，赋予艺术自律性与社会事实（*fait social*）双重品格，借非强制性综合、依偎顺应式[[Mimesis|摹仿]]与[[Natural Beauty|自然美]]庇护[[The Nonidentical|非同一物]]，却因拒斥交流、禁绝享乐与现代主义独断而使谢林范式缩减成幽暗残影。在全书结语中，汉默迈斯特将当代美学的复古潮流归纳为五条路径：回归鲍姆加登的感官知觉论与[[Ecological Aesthetics|生态美学]]，卸除哲学认知重担的纯艺术立场，复兴早期浪漫派对真理融贯论的挑战，借黑格尔艺术终结转向欢快的“怎么都行”[[Post-histoire|后历史]]多元论，以及[[Michel Foucault|米歇尔·福柯]]（Michel Foucault）等人延续尼采反唯心主义的疆域拓展。这五股思潮暴露出两条同样缺乏吸引力的出路：一旦泛化为普遍感官知觉研究，实证学科与文化研究涌入将令美学失去哲学特质；一旦推向彻底的[[Aesthetic Autonomy|审美自律]]，哲学在描摹完审美经验与康德主观美学之后便再无话可说，最终归于无言的赞叹。这种混乱根源于艺术自律时代的终结，犹如[[Thomas Mann|托马斯·曼]]《[[Faust|浮士德]]博士》所写艺术的无所归属。哲学美学唯有期冀艺术出于自由意志主动超越单纯自律，仿效黑格尔所论有别于古希腊[[Kunstreligion|艺术宗教]]（*Kunstreligion*）的浪漫型艺术，重新承认居于自身之外却构成其根基的形而上学真理，方能寻回自身功用。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194–216)]]
 
 ---
 
@@ -279,7 +295,7 @@ updated: 2026-12-25
 ---
 
 > [!dev-timeline] 概念演变
-> - **1735 — 学科命名** 鲍姆加登在《关于诗的若干哲学沉思》中首次提出“美学（aesthetics）”作为独立哲学学科的名称，意指感性知觉理论。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. 4)]]
+> - **1735 — 学科命名** 鲍姆加登在《关于诗的若干哲学[[Aesthetic Contemplation|沉思]]》中首次提出“美学（aesthetics）”作为独立哲学学科的名称，意指感性知觉理论。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. 4)]]
 > - **1750–1758 — 体系创立** 鲍姆加登出版《美学》，将其界定为感性认识科学和自由艺术理论；其学生[[Georg Friedrich Meier|迈尔]]于 1748 年率先以德文出版讲义使之广为传播。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 6–7)]]
 > - **1755–1761 — 情感与心理转向** 门德尔松发表《论情感的书信》与《狂想曲》，将美学从认识论转向主体愉悦、[[The Sublime|崇高]]与审美教育。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 14–19)]]
 > - **1781–1790 — 语义定型与独立学科确立** [[Immanuel Kant|康德]]在《纯粹理性批判》（1781）“先验感性论”中沿用感性经验先验条件之旧义，而在 1790 年《[[Critique of Judgment|判断力批判]]》中正式将其转为关于鉴赏、美与艺术的哲学（同时区分哲学的“批判”即可能性条件探究与[[Johann Gottfried von Herder|约翰·戈特弗里德·赫尔德]]（Johann Gottfried Herder）、[[Gotthold Ephraim Lessing|莱辛]]的艺术批评），借由论证美独立于理论与道德两方面的概念知识，首次将哲学美学确立为一门独立学科，开启以形式主义、主观化及脱离认知与道德为特征的首个强美学范式；奥多·马夸德（Odo Marquard）将 18 世纪哲学美学的兴起解释为科学理性无法把握现实总体（[[Thing-in-Itself|物自体]]不可知）与[[Phronesis|实践理性]]脱离善的具体存在之双重挫折下的居间调停。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 23–24, 39–41, 219 n.2)]]
@@ -291,10 +307,10 @@ updated: 2026-12-25
 > - **1920s–1944 — 新康德主义符号美学复兴** [[Ernst Cassirer|卡西尔]]以[[Animal Symbolicum|符号的动物]]重铸康德艺术自律原则，在[[An Essay on Man|《人论》]]（1944）及瓦尔堡文化科学图书馆演讲中提出艺术对现实的强化浓缩与形式转化，但面临非历史性与纯形式真理连接困境。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 153–158)]]
 > - **1930s–1963 — 马克思主义现实主义美学体系化** [[Georg Lukács|卢卡奇]]在[[Die Eigenart des Ästhetischen|《审美特性》]]（1963）等著述中以[[Typicality|典型性]]、党性与理性[[Catharsis|卡塔西斯]]重构[[Mimesis|摹仿]]论，试图通过艺术克服现代[[Alienation|异化]]，却因外部理论认知特权引发艺术自主性悖论。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 160–169)]]
 > - **1966–1978 — 批判理论与伟大艺术否定性回调** [[Herbert Marcuse|马尔库塞]]从《论解放》（1969）的反艺术去升华转向《反革命与造反》（1972）与[[The Aesthetic Dimension|《审美之维》]]（1978），在[[Repressive Tolerance|压抑性容忍]]体制下重申自律伟大艺术改造意识与冲动、抗衡死亡本能的永恒否定力量。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 169–172)]]
-> - **1935–1969 — 本体论转向与艺术真理之发生** [[Martin Heidegger|海德格尔]]在《艺术作品的本源》（1935/1950）及战后空间、物性随笔中驳斥传统物性学说，以[[World and Earth|世界与大地]]的竞技争执确立艺术作为真理之发生与抵御计算理性的本体论守护者。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173–189)]]
-> - **1960–1990s — 美学并入哲学诠释学** [[Hans-Georg Gadamer|伽达默尔]]在《真理与方法》（1960）及后期随笔中批判康德式审美意识，借[[Aesthetic Nondifferentiation|审美无区分]]、游戏、[[Fusion of Horizons|视域融合]]与毕达哥拉斯学派三重秩序[[Mimesis|摹仿]]将美学并入[[Philosophical Hermeneutics|哲学诠释学]]。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 189–193)]]
+> - **1935–1969 — 本体论转向与艺术真理之发生** [[Martin Heidegger|海德格尔]]在《[[The Origin of the Work of Art|艺术作品的本源]]》（1935/1950）及战后空间、物性随笔中驳斥传统物性学说，以[[World and Earth|世界与大地]]的竞技争执确立艺术作为真理之发生与抵御计算理性的本体论守护者。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173–189)]]
+> - **1960–1990s — 美学并入哲学诠释学** [[Hans-Georg Gadamer|伽达默尔]]在《[[Truth and Method|真理与方法]]》（1960）及后期随笔中批判康德式审美意识，借[[Aesthetic Nondifferentiation|审美无区分]]、游戏、[[Fusion of Horizons|视域融合]]与毕达哥拉斯学派三重秩序[[Mimesis|摹仿]]将美学并入[[Philosophical Hermeneutics|哲学诠释学]]。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 189–193)]]
 > - **1966–1970 — 否定的辩证法与非同一物真理工具** [[Theodor Adorno|阿多诺]]在《否定的辩证法》（1966）与《[[Aesthetic Theory|美学理论]]》（1970）中重续谢林“真理的工具”传统，将兼具自律与社会事实品格的艺术确立为抗拒总体社会同化、守护[[The Nonidentical|非同一物]]与苦难历史的最后阵地。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194–207)]]
-> - **当代 — 五股复古思潮、自律终结与浪漫型归属** 当代美学虽呈现出回归鲍姆加登、纯艺术、早期浪漫派、黑格尔艺术终结及尼采后结构主义五股复兴潮流，却因艺术自律时代终结而陷入泛感官文化研究与无言赞叹的两难，亟待艺术出于自由意志重联超验形而上学真理。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 213–216)]]
+> - **当代 — 五股复古思潮、自律终结与浪漫型归属** 当代美学虽呈现出回归鲍姆加登、纯艺术、早期浪漫派、黑格尔艺术终结及尼采[[Post-structuralism|后结构主义]]五股复兴潮流，却因艺术自律时代终结而陷入泛感官文化研究与无言赞叹的两难，亟待艺术出于自由意志重联超验形而上学真理。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 213–216)]]
 
 ---
 

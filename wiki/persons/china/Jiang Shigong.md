@@ -8,7 +8,7 @@ cssclasses:
   - person-page
 nationality: "china"
 person_region: "china"
-person_related_count: 11
+person_related_count: 12
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -29,6 +29,7 @@ related_concepts:
 related_theories: []
 related_methods: []
 related_persons:
+  - "[[Michel Foucault]]"
   - "[[Paul Morris]]"
 related_facts:
   - "[[Citizenship and Social Development]]"
@@ -40,7 +41,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-07-12'
-updated: 2026-10-22
+updated: 2026-12-29
 ---
 
 ---
@@ -72,7 +73,7 @@ updated: 2026-10-22
 ---
 
 > [!claim] 核心思想
-> 强世功主张一种融合了卡尔·施米特决断论主权观与福柯权力规训学的复合威权法治观。他认为宪政规范的成立必须依赖于主权者决断所维护的政治和平秩序；在主权与国家安全面临威胁的例外时刻，中央行使不受司法审查的决断权是捍卫宪法的终极法理基础。因此，教育和文化大纲不应是中立的专业领域，而必须作为国家意志单向传导的规训渠道，通过“思想改造”消除地方心性的政治抵抗（[[Argument_Vickers_2024_CE\|Vickers, 2024, pp.139, 154, 155]]）。
+> 强世功主张一种融合了卡尔·施米特决断论主权观与[[Michel Foucault|福柯]]权力规训学的复合威权法治观。他认为宪政规范的成立必须依赖于主权者决断所维护的政治和平秩序；在主权与国家安全面临威胁的例外时刻，中央行使不受司法审查的决断权是捍卫宪法的终极法理基础。因此，教育和文化大纲不应是中立的专业领域，而必须作为国家意志单向传导的规训渠道，通过“思想改造”消除地方心性的政治抵抗（[[Argument_Vickers_2024_CE\|Vickers, 2024, pp.139, 154, 155]]）。
 
 > [!citation-card] 关键表述
 > 强世功关于[[One Country, Two Systems\|一国两制]]宪制地位的法理解构，直接从施米特关于“主权在于[[Schmittian Sovereignty\|例外状态]]的决断”以及福柯关于微观权力网络的关系论述中汲取灵感。

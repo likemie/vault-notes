@@ -23,12 +23,15 @@ related_concepts:
   - "[[Natural Education]]"
   - "[[Democratic Education]]"
   - "[[Inclusive Education]]"
+  - "[[Aesthetic Contemplation]]"
   - "[[Instrumental Rationality]]"
   - "[[From Status to Contract]]"
+  - "[[Aesthetic Experience]]"
   - "[[Enlightenment]]"
   - "[[Alienation]]"
   - "[[Progressive Education]]"
   - "[[Ways of Knowing]]"
+  - "[[Lifeworld]]"
   - "[[Grand Theory]]"
   - "[[Language Skills]]"
   - "[[Multiculturalism]]"
@@ -52,11 +55,13 @@ related_persons:
   - "[[Max Horkheimer]]"
   - "[[Theodor Adorno]]"
   - "[[John Rawls]]"
+  - "[[Frankfurt School]]"
   - "[[Socrates]]"
   - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Johann Friedrich Herbart]]"
   - "[[Jürgen Habermas]]"
   - "[[Martin Heidegger]]"
+  - "[[Michel Foucault]]"
   - "[[Jean-François Lyotard]]"
   - "[[Confucius]]"
   - "[[Mencius]]"
@@ -73,17 +78,17 @@ sources:
 part_of:
 status: active
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-29
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Peng_2009_GEO"
 argument_key: "Argument_Peng_2009_GEO"
 argument_display_title: "高贵的幻象:教育理想的历史考察"
 argument_kind: "journal-article"
-argument_related_count: 45
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#dbeafe"
+argument_related_count: 50
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 journal: "Global Education Outlook"
 book_title: ""
 publication_place: ""
@@ -109,14 +114,14 @@ issuing_organization: ""
 > [!framework-table] 理论工具箱
 > | 理论工具 | 解释功能 |
 > |---|---|
-> | **保护性幻象**<br>（[[Friedrich Nietzsche\|尼采]]） | 出自《不合时宜的沉思》，指出个体、群体与民族需要依恋未经反思的信仰云层才能生存与创造，解释教育理想超越实证科学的必然功能。 |
+> | **保护性幻象**<br>（[[Friedrich Nietzsche\|尼采]]） | 出自《不合时宜的[[Aesthetic Contemplation\|沉思]]》，指出个体、群体与民族需要依恋未经反思的信仰云层才能生存与创造，解释教育理想超越实证科学的必然功能。 |
 > | **从身份到契约**<br>（亨利·梅因，Henry Maine） | 区分个人对父权制家族先赋固定的隶属关系（身份）与自由订立协定创设权利义务（契约），划定前现代与现代教育理想的社会史分水岭。 |
 > | **主体性即理性**<br>（[[René Descartes\|笛卡尔]]与[[Immanuel Kant\|康德]]） | 借笛卡尔“我思故我在”与康德启蒙“独立运用理智的成年状态”，界定现代性作为理性主体性的哲学根基。 |
 > | **启蒙辩证法与反二元论**<br>（[[Max Horkheimer\|霍克海默]]、[[Theodor Adorno\|阿多诺]]与后现代哲学） | 揭示启蒙知性与[[Instrumental Rationality\|工具理性]]如何将他者对象化并导致控制与排斥，说明现代民主教育理想潜力耗尽的哲学根源。 |
 > | **社会正义观转型**<br>（[[John Rawls\|罗尔斯]]） | 勾勒西方社会正义从等级正义、最大多数人利益正义向“利于处境不利人群”正义的演变，为全纳教育提供规范定位。 |
 
 > [!warrant]- 理论如何支撑论证
-> 尼采的保护性幻象概念构成整个思想史考察的元视角，说明缺乏理想支撑的教育如同“干瘪的橘子”，一旦旧幻象耗尽潜力，人类必然寻求新的理想牵引（尼采, 2007, pp. 131–240）；梅因“[[From Status to Contract|从身份到契约]]”与笛卡尔—康德的主体哲学解释了现代教育何以告别柏拉图等级秩序而转向自由契约主体；法兰克福学派与后现代哲学对理性主体对象化倾向的诊断，阐明了科学性民主教育为何难以穿透现代科层社会的五重隔离；罗尔斯的正义观则将全纳教育定位为当代社会正义向实质平等与处境不利群体倾斜的制度体现。
+> 尼采的保护性幻象概念构成整个思想史考察的元视角，说明缺乏理想支撑的教育如同“干瘪的橘子”，一旦旧幻象耗尽潜力，人类必然寻求新的理想牵引（尼采, 2007, pp. 131–240）；梅因“[[From Status to Contract|从身份到契约]]”与笛卡尔—康德的主体哲学解释了现代教育何以告别柏拉图等级秩序而转向自由契约主体；[[Frankfurt School|法兰克福学派]]与后现代哲学对理性主体对象化倾向的诊断，阐明了科学性民主教育为何难以穿透现代科层社会的五重隔离；罗尔斯的正义观则将全纳教育定位为当代社会正义向实质平等与处境不利群体倾斜的制度体现。
 
 ---
 
@@ -163,7 +168,7 @@ issuing_organization: ""
 > [!feature] 前现代教育幻象的结构特征与历史延续
 > - **城邦优先于个体自由** 在古代教育理想中只有作为国家与社会的森林，没有作为个体的树木，个体完全湮没于城邦整体之中。
 > - **人的可塑性受限于等级预设** 教育虽承担挑选与锻造统治阶层的功能，却不存在现代意义上的平等，教育被严格界定为城邦与政治的工具。
-> - **八百余年的中世纪延续** 这一等级幻象经基督教改造后演变为欧洲中世纪的教育理想，牵引西方社会、政治与教育发展八百余年，直到现代世界开启才退入审美经验之中。
+> - **八百余年的中世纪延续** 这一等级幻象经基督教改造后演变为欧洲中世纪的教育理想，牵引西方社会、政治与教育发展八百余年，直到现代世界开启才退入[[Aesthetic Experience|审美经验]]之中。
 
 ---
 
@@ -234,8 +239,8 @@ issuing_organization: ""
 > [!feature] 对启蒙认知主体的六重哲学批判与反二元论转向
 > - **启蒙自我异化（霍克海默与阿多诺）** 1944 年《启蒙的辩证法》质问笛卡尔数学宇宙为何在奥斯威辛集中营化为泡影，指出崇尚数学、逻辑与实证知性的启蒙运动沦为新的独断论与神话，在带来进步与自由的同时，也制造了野蛮与奴役，亟需第二次启蒙（霍克海默 & 阿多诺, 1993, p. 1）。
 > - **主体性形而上学（[[Martin Heidegger|海德格尔]]）** [[Martin Heidegger|海德格尔]]批评近代人道主义将人简化为具抽象理性规定性的“在者”，使“在者”之“在”蔽而不明。
-> - **知识—权力共谋（福柯）** 福柯从知识与权力关系揭示理性知识的合法性危机，指出理性作为启蒙神话是一种模糊社会多元分化的极权化理论模式。
-> - **生活世界殖民化（哈贝马斯）** 哈贝马斯将工具理性对其他社会实践领域的入侵概括为“日常生活的殖民化”，表现为技术兴趣对实践兴趣与解放兴趣的覆盖。
+> - **知识—权力共谋（[[Michel Foucault|福柯]]）** 福柯从知识与权力关系揭示理性知识的合法性危机，指出理性作为启蒙神话是一种模糊社会多元分化的极权化理论模式。
+> - **[[Lifeworld|生活世界]]殖民化（哈贝马斯）** 哈贝马斯将工具理性对其他社会实践领域的入侵概括为“日常生活的殖民化”，表现为技术兴趣对实践兴趣与解放兴趣的覆盖。
 > - **逻各斯中心主义（德里达）** 德里达指出理性主体实质上构成排斥异质的逻各斯中心主义（logoscentrism）。
 > - **整体性[[Grand Theory|元叙事]]（[[Jean-François Lyotard|利奥塔]]）** [[Jean-François Lyotard|利奥塔]]将启蒙主体斥为压抑差异的整体性叙事与元叙事，与上述学者共同致力于消解主客、心物、价值与事实的二元对立，走向互为主体（主体间性）。
 

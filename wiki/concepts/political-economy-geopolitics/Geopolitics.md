@@ -11,7 +11,7 @@ aliases:
 summary: "探讨地理空间、权力运作与国际秩序构建相互关系的政治学与政治地理学核心概念及分析视角，涵盖物质—实践端的古典领土博弈范式、观念—科学端的新地缘与批判地缘范式，并在当代跨国高等教育、科技竞争与冷战后学科资助偏向中体现为制度性知识权力与全球空间秩序的争夺。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 98
+related_count: 99
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -95,6 +95,7 @@ related_persons:
   - "[[Confucius]]"
   - "[[Sotiria Grek]]"
   - "[[Iveta Silova]]"
+  - "[[Michel Foucault]]"
 related_facts:
   - "[[Web of Science]]"
   - "[[EU]]"
@@ -129,7 +130,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-18
-updated: 2026-12-22
+updated: 2026-12-29
 ---
 
 ---
@@ -318,7 +319,7 @@ updated: 2026-12-22
 > - [[Argument_Custer_2021_AidData|Custer et al. (2021)]] — 针对南亚与中亚 13 国实证分析地缘博弈与公共外交的互动机制，以中印边境安全危机导致孔子学院与高校合作备忘录遭遇安全合规排查为例，揭示高位地缘政治冲突对跨国教育合作网络的阻断与安全化重塑（pp. 31, 34）。
 > - [[Argument_Velasco_2022_CSJ|Velasco (2022)]] — 结合东南亚在华留学生定向招募、境外实体分校与孔子学院布局，揭示南海领土主权争议等核心地缘政治关切对跨国教育公共产品政治转化效能的结构性阻滞（pp. 83–86）。
 > - [[Argument_Dang_2017_ORE|Dang (2017)]] — 运用[[Process Tracing|过程追踪法]]剖析东盟[[Global Regionalisms|高等教育区域主义]]，揭示东南亚中小国家如何依托弱连接网络化治理将周边强邻带入多边轨道，防范外部大国地缘控制并重塑战略自主（pp. 423–426）。
-> - [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] — 结合福柯权力理论解构欧盟教育政策话语，阐明无形投资与科研培训如何被建构为决定欧洲全球地缘政治前途的关键支柱（p. 486）。
+> - [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] — 结合[[Michel Foucault|福柯]]权力理论解构欧盟教育政策话语，阐明无形投资与科研培训如何被建构为决定欧洲全球地缘政治前途的关键支柱（p. 486）。
 > - [[Argument_Grek_2024_EERJ|Grek and Russell (2024)]] — 论证欧洲质量保障认识论基础设施如何促使大学成为服务于全球欧洲与[[European Education Area|欧洲教育区]]的地缘政治灯塔。
 > - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 从后殖民城邦的地缘生存脆弱性出发，揭示新加坡强[[Developmental State|发展型国家]]如何将双语教育、[[National Education|国民教育]]与技能形成深度嵌入地缘防卫与国家认同维系之中。
 > - [[Argument_Silova_2009_EE|Silova (2009)]] — 考证冷战美苏地缘博弈与 1958 年《国防教育法》资助如何深度引导比较教育学科重心从欧洲转向苏联与第三世界（pp. 19–22）。

@@ -9,7 +9,7 @@ aliases:
 summary: "教育包容与排斥的双重问题式是托马斯·S·波普科维茨与斯韦克·林德布拉德提出的教育社会学批判分析框架，区隔了聚焦入学机会、资源分配与国家制度代表性的“公平-参与问题式”，以及聚焦思维理性系统、文化分类图式与主体资格筛选的“知识问题式”；在比较教育学中，空间治理实践被视作沟通并统一这两大问题式的关键纽带。"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 33
+theory_related_count: 34
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -52,6 +52,7 @@ related_instruments: []
 related_persons:
   - "[[Thomas S. Popkewitz]]"
   - "[[Noah Sobe]]"
+  - "[[Michel Foucault]]"
 related_facts:
   - "[[Plyler v. Doe 1982]]"
   - "[[Hukou System]]"
@@ -62,7 +63,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-10
-updated: 2026-12-15
+updated: 2026-12-29
 ---
 
 ---
@@ -108,7 +109,7 @@ graph TD
 
 ### 2. 知识问题式（Problematic of Knowledge）
 - **核心关切** 主导教育决策与日常教学的“推理系统”（Systems of Reasoning）、认知分类图式与文化实践。
-- **分析逻辑** 源于福柯的知识-权力学说。该问题式关注：教育系统通过何种语言、[[Scale of Measurement|测量尺度]]与专业概念来界定“合规与不合规”（Proper and Improper）、“德性与匮乏”（Virtuous and Deficient）？
+- **分析逻辑** 源于[[Michel Foucault|福柯]]的知识-权力学说。该问题式关注：教育系统通过何种语言、[[Scale of Measurement|测量尺度]]与专业概念来界定“合规与不合规”（Proper and Improper）、“德性与匮乏”（Virtuous and Deficient）？
 - **制度反讽** 许多旨在实现“包容”的改革方案（如[[Multiculturalism|多元文化教育]]、特殊教育支持、弱势群体补偿项目），在其[[Discourse|话语]]体系内部已预设了该群体属于“落后”、“病态”或“缺乏[[Cultural Capital|文化资本]]”的存在。这种[[Epistemology|认识论]]层面的分类机制，实际上在把弱势儿童引入学校物理空间的同时，在象征空间内完成了对他们主体身份的再排斥（Abjection）。
 
 > [!contrast-table] 两大问题式分析[[Operationalization|操作化]]对比表
@@ -144,20 +145,20 @@ graph TD
 ### 命题三　微观空间实践是连接宏观行政资源配置与微观知识理性规训的统一纽带
 
 > [!claim] [[Argument_Sobe_Fischer_2009_MobilityMigration|Sobe and Fischer (2009)]]
-> **空间实践对双重治理逻辑的实体统合** 现代学校兼具物理领地圈禁与社会资格筛选的双重属性。从公平-参与维度看，校舍建筑、围墙与行政编制是将学龄人口物理圈禁并分配资源的物质场所；从[[Knowledge Questions|知识问题]]式维度看，教室课桌排列、作息节律以及对身体移动的合规性审查，将主流文化理性具象化为空间纪律。考察具体的空间实践，能够完整展现国家行政力量与微观知识话语如何协同运作。
+> **空间实践对双重治理逻辑的实体整合** 现代学校兼具物理领地圈禁与社会资格筛选的双重属性。从公平-参与维度看，校舍建筑、围墙与行政编制是将学龄人口物理圈禁并分配资源的物质场所；从[[Knowledge Questions|知识问题]]式维度看，教室课桌排列、作息节律以及对身体移动的合规性审查，将主流文化理性具象化为空间纪律。考察具体的空间实践，能够完整展现国家行政力量与微观知识话语如何协同运作。
 
 ---
 
-## 理论拓展：空间实践作为统合纽带
+## 理论拓展：空间实践作为整合纽带
 
-将这两大问题式有机统合起来，长期是教育社会学与比较教育研究中的重大分析难题。[[Noah Sobe|诺亚·索比]]与梅丽莎·菲舍尔（[[Argument_Sobe_Fischer_2009_MobilityMigration|Sobe & Fischer, 2009]]）提出，**空间实践（Spatial Practices）** 是弥合二者鸿沟的核心钥匙：
+将这两大问题式有机整合起来，长期是教育社会学与比较教育研究中的重大分析难题。[[Noah Sobe|诺亚·索比]]与梅丽莎·菲舍尔（[[Argument_Sobe_Fischer_2009_MobilityMigration|Sobe & Fischer, 2009]]）提出，**空间实践（Spatial Practices）** 是弥合二者鸿沟的核心钥匙：
 
-> [!citation-card] 空间实践对双重问题式的统合
+> [!citation-card] 空间实践对双重问题式的整合
 > 现代学校不仅坐落在特定的地理坐标上，学校本身就是一种生产治理空间的权力装置。从公平-参与维度看，学校是通过校舍建筑、学区围墙与行政编制将特定人群圈禁（Enclosure）并分配资源的物理场所；从[[Knowledge Questions|知识问题]]式维度看，学校通过课桌排列、时间节律、学籍档案分类以及对学生身体流动的合规性界定，将抽象的文化价值具象化为空间纪律。因此，考察空间实践（包括边界设立、地理流动与停留阻断）能够完整呈现国家行政力量与微观知识[[Discourse|话语]]如何协同运作，既制造出物理准入的限制，又塑造出谁具备进入主流社会空间资格的判定标准。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, pp. 367–368)]]
 
 ### 在流动儿童教育中的实证阐释
 
-[[Argument_Sobe_Fischer_2009_MobilityMigration|Sobe and Fischer (2009)]] 借助五国经验材料，系统展现了空间实践如何统合两大问题式：
+[[Argument_Sobe_Fischer_2009_MobilityMigration|Sobe and Fischer (2009)]] 借助五国经验材料，系统展现了空间实践如何整合两大问题式：
 1. **中国进城务工随迁学童** 在公平-参与层面，二元[[Hukou System|户籍制度]]直接在物理空间上将[[Migrant Children|随迁子女]]排斥在城市公立学校之外；在知识问题式层面，政策与社会话语将城市常住视为合规，将流动自发创办的学校定性为缺乏资质与秩序的“黑校”，即便公立学校逐步接纳随迁儿童，仍通过借读标签与积分制实施隐性筛选。
 2. **美国农业流动儿童** 在公平-参与层面，1982 年《[[Plyler v. Doe 1982|普莱勒诉多伊案]]》裁定公立学校不得核查[[Immigrant Status|移民身份]]并赋予无证儿童受教育权；但在知识问题式层面，2001 年《[[No Child Left Behind Act 2001|不让一个孩子掉队法案]]》（NCLB）的问责指标将学生学年中途流动编码为拉低 [[Adequate Yearly Progress|AYP]] 达标率的“漂泊”失范，在校园内部诱发隐性的分班隔离与教学排斥。
 3. **英国大篷车游民儿童** 在公平-参与层面，地方教育当局推行[[Multiculturalism|多元文化]]接纳与巡回[[Teacher Support for Students|教师支持]]；但在知识问题式层面，学校建筑高度结构化的物理微观空间（固定课桌椅、封闭走廊、严苛考勤节律）与游民自由迁徙的生活节律产生剧烈[[Cultural Dissonance|文化失调]]，游民儿童被病理化为具有多动或注意力障碍的“异常学生”。

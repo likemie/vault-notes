@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 37
-person_related_level: 3
-person_related_stars: "💎"
-person_related_color: "#ede9fe"
+person_related_count: 43
+person_related_level: 4
+person_related_stars: "💎⭐"
+person_related_color: "#fce7f3"
 born: "1927"
 died: "1998"
 lifespan: "1927–1998"
@@ -41,6 +41,9 @@ related_concepts:
   - "[[Social Science as Legitimation Alibi]]"
   - "[[Visible Learning]]"
   - "[[Evidence-Based Education]]"
+  - "[[Deficit Framing]]"
+  - "[[Professional Judgment]]"
+  - "[[Lifeworld]]"
   - "[[Technical Rationality]]"
   - "[[Reflexivity]]"
 related_theories:
@@ -59,17 +62,20 @@ related_persons:
   - "[[Jurgen Schriewer]]"
   - "[[John Hattie]]"
   - "[[Steen Nepper Larsen]]"
+  - "[[Frankfurt School]]"
 related_facts:
+  - "[[Ford Foundation]]"
   - "[[PISA]]"
 related_arguments:
   - "[[Argument_Steiner-Khamsi_2024_CE]]"
   - "[[Argument_Xie_Li_Huang_2021_GEO]]"
   - "[[Argument_Larsen_2019_EducSci]]"
   - "[[Argument_Grek_2009_JEdPolicy]]"
+  - "[[Argument_Qvortrup_2019_NordSTEP]]"
 confidence: high
 status: completed
 created: 2026-05-04
-updated: 2026-12-08
+updated: 2026-12-29
 ---
 
 ---
@@ -89,7 +95,7 @@ updated: 2026-12-08
 > [!timeline] 生平与职涯
 > - **1927** 出生于德国下萨克森州吕讷堡。
 > - **1946–1949** 在弗赖堡大学修读法学，毕业后进入吕讷堡高级行政法院与下萨克森州议会从事公共行政法务工作。
-> - **1960–1961** 获得福特基金会资助赴哈佛大学公共行政学院深造，师从社会学泰斗[[Talcott Parsons|帕森斯]]（Talcott Parsons）研习[[Structural Functionalism|结构功能主义]]与现代系统论。
+> - **1960–1961** 获得[[Ford Foundation|福特基金会]]资助赴哈佛大学公共行政学院深造，师从社会学泰斗[[Talcott Parsons|帕森斯]]（Talcott Parsons）研习[[Structural Functionalism|结构功能主义]]与现代系统论。
 > - **1966** 在斯佩尔高级行政学院短暂进修后，于明斯特大学以单日破纪录完成博士答辩与教授任职资格（Habilitation）。
 > - **1968–1993** 获聘为新建的比勒费尔德大学社会学首任讲席教授。自入职起即宣称其毕生研究计划是“社会理论，耗时 30 年，成本零”，在随后的三十年间创立了规模宏大、概念精密的[[Autopoiesis|自创生]]系统理论大厦。
 > - **1971** 与[[Jürgen Habermas|哈贝马斯]]（Jürgen Habermas）开展世纪学术大论辩，出版论辩集《社会理论还是社会工程》（*Theorie der Gesellschaft oder Sozialtechnologie*）。
@@ -145,7 +151,7 @@ updated: 2026-12-08
 > - [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] — 结合卢曼与肖尔（1979）的[[Technology Deficit of Education|教育技术赤字]]论，揭示教育因果逃逸当下检验如何制造制度焦虑并促成政策中介的繁荣；并依托卢曼（1995）的外化命题，阐释跨国比较数据如何被国内执政者转译为准外部合法化权威。
 > - [[Argument_Grek_2009_JEdPolicy|Grek (2009, pp. 34–35)]] — 运用卢曼与肖尔（1979）的外在化理论，实证剖析德国等欧洲国家在面临 [[PISA]] 测评排位震荡时，如何将跨国数据建构为外部科学权威与准外部参照点，以平息国内改革争议并为既定政策议程辩护。
 > - [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] — 结合卢曼（Luhmann, 1990）的自我参照系统理论，阐释主权国家公共政策系统在面临国内财政紧缩与合法性困境时，如何通过外部化（Externalization）战略将 PISA 转化为打破政治僵局的借用工具（pp. 382–383, 474）。
-> - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 运用卢曼的真理沟通媒介观、[[Structural Coupling|结构耦合]]与教育技术赤字理论，论证[[Visible Learning|可见的学习]]通过教师专业判断与反馈发挥概率支撑作用。
+> - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 运用卢曼的真理沟通媒介观、[[Structural Coupling|结构耦合]]与教育技术[[Deficit Framing|赤字理论]]，论证[[Visible Learning|可见的学习]]通过教师[[Professional Judgment|专业判断]]与反馈发挥概率支撑作用。
 
 ---
 
@@ -159,7 +165,7 @@ updated: 2026-12-08
 > [!person-network] 关系网络
 > - **师承与合作同道** [[Talcott Parsons|帕森斯]]（Talcott Parsons）— 现代结构功能主义系统论创始人，卢曼的学术领路人；卡尔-埃伯哈德·肖尔（Karl-Eberhard Schorr）— 共同出版《教育系统的反思问题》，提出教育技术赤字论。
 > - **学生／继承者** [[Jurgen Schriewer|于尔根·施瑞尔]]（Jürgen Schriewer）— 国际比较教育学系统论学派开创者，将卢曼的外化命题与自我参照系统论运用于全球教育政策借用研究；[[Steen Nepper Larsen|斯滕·内珀·拉森]]（Steen Nepper Larsen）— 动用卢曼盲点理论批判实证主义可见学习范式。
-> - **批评者／论敌** [[Jürgen Habermas|哈贝马斯]]（Jürgen Habermas）— [[Critical Theory|批判理论]]法兰克福学派第二代领袖，展开关于系统与生活世界的战后宏大范式论辩；[[John Hattie|约翰·哈蒂]]（John Hattie）— 追求[[Technical Rationality|技术理性]]的可见性控制论典型。
+> - **批评者／论敌** [[Jürgen Habermas|哈贝马斯]]（Jürgen Habermas）— [[Critical Theory|批判理论]][[Frankfurt School|法兰克福学派]]第二代领袖，展开关于系统与[[Lifeworld|生活世界]]的战后宏大范式论辩；[[John Hattie|约翰·哈蒂]]（John Hattie）— 追求[[Technical Rationality|技术理性]]的可见性控制论典型。
 
 ---
 

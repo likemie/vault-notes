@@ -6564,6 +6564,15 @@
     ]
   },
   {
+    "title": "Ecological Aesthetics",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Ecological Aesthetics.md",
+    "aliases": [
+      "生态美学",
+      "Aesthetics of Ecology"
+    ]
+  },
+  {
     "title": "Ecological Fallacy",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Ecological Fallacy.md",
@@ -6674,6 +6683,16 @@
     ]
   },
   {
+    "title": "Engaged Literature",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Engaged Literature.md",
+    "aliases": [
+      "介入文学",
+      "littérature engagée",
+      "Committed Literature"
+    ]
+  },
+  {
     "title": "Engagierte Hermeneutik",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Engagierte Hermeneutik.md",
@@ -6682,6 +6701,17 @@
       "Engaged Hermeneutics",
       "参与的能动的解释学",
       "参与式反思"
+    ]
+  },
+  {
+    "title": "Enigmatic Character",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Enigmatic Character.md",
+    "aliases": [
+      "谜语特质",
+      "艺术之谜",
+      "Rätselcharakter",
+      "Rätsel der Kunst"
     ]
   },
   {
@@ -8554,6 +8584,16 @@
     ]
   },
   {
+    "title": "Total Society",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Total Society.md",
+    "aliases": [
+      "总体社会",
+      "受管理的世界",
+      "Verwaltete Welt"
+    ]
+  },
+  {
     "title": "Transformative Paradigm",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Transformative Paradigm.md",
@@ -9877,6 +9917,16 @@
       "政策媒介化",
       "Mediatisation",
       "Mediatization of Education Policy"
+    ]
+  },
+  {
+    "title": "Meso-Scale Regional Governance",
+    "type": "concept",
+    "path": "wiki/concepts/educational-policy-reform/Meso-Scale Regional Governance.md",
+    "aliases": [
+      "中观尺度治理",
+      "中观尺度区域治理",
+      "省域制度创新场"
     ]
   },
   {
@@ -22675,6 +22725,16 @@
       "制度博弈",
       "Institutional Competitions",
       "新旧制度博弈"
+    ]
+  },
+  {
+    "title": "Institutional Coupling",
+    "type": "concept",
+    "path": "wiki/concepts/science-policy/Institutional Coupling.md",
+    "aliases": [
+      "制度耦合",
+      "制度耦合机制",
+      "跨系统制度耦合"
     ]
   },
   {
@@ -38447,6 +38507,16 @@
     ]
   },
   {
+    "title": "Michel Foucault",
+    "type": "person",
+    "path": "wiki/persons/france/Michel Foucault.md",
+    "aliases": [
+      "米歇尔·福柯",
+      "福柯",
+      "Foucault, M."
+    ]
+  },
+  {
     "title": "Pierre Bourdieu",
     "type": "person",
     "path": "wiki/persons/france/Pierre Bourdieu.md",
@@ -38659,6 +38729,18 @@
       "克里斯托夫·韦克尔",
       "韦克尔",
       "Wecker, C."
+    ]
+  },
+  {
+    "title": "Christoph Menke",
+    "type": "person",
+    "path": "wiki/persons/germany/Christoph Menke.md",
+    "aliases": [
+      "Christoph Menke-Eggers",
+      "克里斯托夫·门克",
+      "克里斯托夫·门克-埃格斯",
+      "Menke, C.",
+      "Menke-Eggers, C."
     ]
   },
   {
@@ -40620,6 +40702,16 @@
       "李森科",
       "Lysenko, T.",
       "Lysenko, T. D."
+    ]
+  },
+  {
+    "title": "Frankfurt School",
+    "type": "person",
+    "path": "wiki/persons/schools/Frankfurt School.md",
+    "aliases": [
+      "法兰克福学派",
+      "法兰克福社会研究所",
+      "Institut für Sozialforschung"
     ]
   },
   {
@@ -50462,6 +50554,17 @@
       "纳粹解聘德国大学教授事件",
       "1933年德国大学犹太学者解聘事件",
       "Dismissal of Scientists in Nazi Germany"
+    ],
+    "subtype": "event"
+  },
+  {
+    "title": "Negative Dialectics",
+    "type": "fact",
+    "path": "wiki/facts/germany/Negative Dialectics.md",
+    "aliases": [
+      "否定的辩证法",
+      "Negative Dialektik",
+      "否定辩证法"
     ],
     "subtype": "event"
   },
@@ -64148,6 +64251,11 @@
     "path": "wiki/arguments/books/Ryan(Ed.)_2010_HKUP/Argument_Slethaug_2010_InternationalEducation.md"
   },
   {
+    "title": "Argument_Sandel_2009_AllenLane",
+    "type": "argument",
+    "path": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane.md"
+  },
+  {
     "title": "Argument_Beywl_Zierer_2014_TranslationAndRevision",
     "type": "argument",
     "path": "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md"
@@ -65306,6 +65414,11 @@
     "title": "Argument_Benner_2024_JECNUES",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+  },
+  {
+    "title": "Argument_Lin_2026_JECNUES",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Lin_2026_JECNUES.md"
   },
   {
     "title": "Argument_Liu_Qiu_2026_JECNUES",

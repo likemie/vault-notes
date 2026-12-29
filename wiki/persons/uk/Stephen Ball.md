@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 66
+person_related_count: 67
 person_related_level: 6
 person_related_stars: "💎💎"
 person_related_color: "#fef3c7"
@@ -78,6 +78,7 @@ related_methods:
   - "[[External Auditor]]"
   - "[[Critical Policy Analysis]]"
 related_persons:
+  - "[[Michel Foucault]]"
   - "[[Basil Bernstein]]"
   - "[[Liliana Esther Olmos]]"
   - "[[John Hattie]]"
@@ -100,7 +101,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-05'
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 ---
@@ -155,7 +156,7 @@ updated: 2026-12-21
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 将福柯的[[Governmentality|治理术]]与[[Basil Bernstein|伯恩斯坦]]的符号[[Societies of Control|控制社会]]学引入政策分析，开辟批判性教育政策社会学研究传统；提出[[Performativity|表演性]]规训范式以及[[Endogenous Privatisation|内生私有化]]与[[Exogenous Privatisation|外生私有化]]双轨框架，成为当代解构新自由主义教育改革的基础词汇。
+> - **理论路径** 将[[Michel Foucault|福柯]]的[[Governmentality|治理术]]与[[Basil Bernstein|伯恩斯坦]]的符号[[Societies of Control|控制社会]]学引入政策分析，开辟批判性教育政策社会学研究传统；提出[[Performativity|表演性]]规训范式以及[[Endogenous Privatisation|内生私有化]]与[[Exogenous Privatisation|外生私有化]]双轨框架，成为当代解构新自由主义教育改革的基础词汇。
 > - **方法路径** 倡导政策文本（Text）与政策执行（Enactment）的批判张力分析；确立政策驱动力（Drivers）、推进工具（Instruments）与政治价值取向（Values）的三维分析视角；推广[[Policy Network|政策网络]]拓扑学与社会网络地图绘制方法，为解构跨国教育商业化与[[Policy Entrepreneur|政策企业家]]提供分析工具。
 > - **政策路径** 深度影响全球教师专业组织（如教育国际）抵制新自由主义私有化改革；揭示大众媒介如何放大统计量化以制造教育危机并加剧教育决策的部长化与政治化（Ball, 2012; [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等, 2021, p. 404]]）；为反思[[Evidence-Based Education|循证教育]]中以数字治理替代[[Professional Judgment|专业判断]]提供理论支撑。
 > - **跨国／跨领域传播** 其内生与外生私有化分析范式被广泛引申至欧美、大洋洲（[[Argument_ONeill_2016_Report|O'Neill et al., 2016]] 对新西兰公私网络的实证）及拉美[[Conditioned State Theory|受限国家]]（[[Argument_Olmos_Torres_2009_StateTheories|Olmos & Torres, 2009]]）；政策简约性诱惑与执行张力启发了[[Global Educational Discourse|全球教育话语]]流通模型（[[Argument_Beech_2009_GlobalGarden|Beech, 2009b]]）；驱动力—工具—价值三维框架被应用于跨国[[Geopolitics of Higher Education|高等教育地缘政治]]分析（[[Argument_Woo_2023_HEP|Woo, 2023]]）。

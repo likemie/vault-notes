@@ -3,7 +3,7 @@ title: Vannevar Bush
 aliases:
   - 万尼瓦尔·布什
   - V. Bush
-summary: "美国电机工程师、科技管理者与战后科技政策奠基人，二战期间主导美国科学研究与开发署（OSRD）统筹曼哈顿工程与雷达研发，战后起草《科学——无尽的前沿》（1945），确立联邦财政资助大学基础科学研究的合法性与国家科学基金会（NSF）体制构想；其预设的“政府资助基础研究、企业自发商业转化”二分法在后工业时期因大企业实验室衰落与死亡之谷凸显而瓦解，倒逼美国演进出发展型网络国家（DNS）；在当代面对大构想饥荒与智能化大国竞争背景下被深刻重构与反思。"
+summary: "美国电机工程师、科技管理者与战后科技政策主要设计者，二战期间主导美国科学研究与开发署（OSRD）统筹曼哈顿工程与雷达研发，战后起草《科学——无尽的前沿》（1945），确立联邦财政资助大学基础科学研究的合法性与国家科学基金会（NSF）体制构想；其预设的“政府资助基础研究、企业自发商业转化”二分法在后工业时期因大企业实验室衰落与死亡之谷凸显而瓦解，促使美国演进出发展型网络国家（DNS）；在当代面对大构想饥荒与智能化大国竞争背景下被深刻重构与反思。"
 type: person
 cssclasses:
   - person-page
@@ -16,7 +16,7 @@ person_related_color: "#fef3c7"
 born: "1890"
 died: "1974"
 lifespan: "1890–1974"
-updated: 2026-11-15
+updated: 2026-12-29
 tags:
   - person/engineer
   - person/policy-architect
@@ -114,8 +114,8 @@ created: 2026-10-02
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美国电机工程师、发明家、科学管理者与战后国家科技政策奠基人；麻省理工学院（MIT）副校长兼工学院院长（1932–1938）、卡内基科学研究所所长（1939–1955）；二战期间出任美国科学研究与开发署（[[Office of Scientific Research and Development|OSRD]]）署长，直接向[[Michael Fullan|富兰]]克林·[[Franklin D. Roosevelt|罗斯福总统]]汇报。
-> - **核心角色** 战后美国国家科研资助契约的总缔造者与[[Technological Republic|技术共和国]]的制度原型奠基人；在 1945 年具有里程碑意义的国情咨询报告《科学——[[Science, The Endless Frontier 1945|无尽的前沿]]》中，成功确立了联邦政府全额资助大学自由学术探索的合法性，推动了国家科学基金会（[[National Science Foundation|NSF]]）的创立；其报告制度化了[[Basic-Applied Research Dichotomy|基础/应用研究二分法]]与单向[[Linear Model of Innovation|线性创新模型]]。[[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, pp. 31–32)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|(Karp & Zamiska, 2025, pp. 4–5)]]
+> - **身份位置** 美国电机工程师、发明家、科学管理者与战后国家科技政策主要设计者；麻省理工学院（MIT）副校长兼工学院院长（1932–1938）、卡内基科学研究所所长（1939–1955）；二战期间出任美国科学研究与开发署（[[Office of Scientific Research and Development|OSRD]]）署长，直接向[[Franklin D. Roosevelt|富兰克林·罗斯福总统]]汇报。
+> - **核心角色** 战后美国国家科研资助契约的总缔造者与[[Technological Republic|技术共和国]]制度原型的开创者；在 1945 年具有里程碑意义的国情咨询报告《科学——[[Science, The Endless Frontier 1945|无尽的前沿]]》中，成功确立了联邦政府全额资助大学自由学术探索的合法性，推动了国家科学基金会（[[National Science Foundation|NSF]]）的创立；其报告制度化了[[Basic-Applied Research Dichotomy|基础/应用研究二分法]]与单向[[Linear Model of Innovation|线性创新模型]]。[[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, pp. 31–32)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|(Karp & Zamiska, 2025, pp. 4–5)]]
 > - **代表贡献** 提出并起草《科学——无尽的前沿》；战时统筹动员全美科研资源推进微波雷达、近炸引信与原子弹（[[Manhattan Project|曼哈顿工程]]）攻关；发明机械式连续微分分析仪（早期模拟计算机原型）；在 1945 年发表的《诚如所思》（*As We May Think*）中构想了微缩胶片信息检索系统 Memex（超文本与现代互联网概念先驱）。
 
 > [!citation-card] 布什的战后科学契约定位与当代对照
@@ -129,7 +129,7 @@ created: 2026-10-02
 > *In 1942... an article in Collier's introduced Vannevar Bush... describing Bush as 'the man who may win the war.' In November 1944... Roosevelt sent a letter to Vannevar Bush... The challenge was to ensure that the engineers and researchers who had directed their attention to the industry of war—and particularly the physicists, who as Bush noted had 'been thrown most violently off stride'—could shift their efforts back to civilian advances.*
 
 > [!citation-card] 布什-[[J. Robert Oppenheimer|奥本海默]]国家使命[[Paradigm|范式]]与反文化个人主义范式的历史对立
-> 卡普与扎米斯卡指出：万尼瓦尔·布什与罗伯特·奥本海默终其一生将科学技术视为服务、赋能并拓展国家大战略使命（American project）的核心工具；这一[[Big Science|大科学]]与国家安全深度结盟的动员范式，在 1970 年代被硅谷发轫的个人计算与反文化革命彻底颠覆，后者将技术重构为个体反抗国家与官僚体制集权的解放中介，并最终导向了[[Consumer Internet|消费互联网]]的浅层物质追求。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch08|(Karp & Zamiska, 2025, pp. 98–99)]]
+> 卡普与扎米斯卡指出：万尼瓦尔·布什与罗伯特·奥本海默终其一生将科学技术视为服务、支撑并拓展国家大战略使命（American project）的核心工具；这一[[Big Science|大科学]]与国家安全深度结盟的动员范式，在 1970 年代被硅谷发轫的个人计算与反文化革命彻底颠覆，后者将技术重构为个体反抗国家与官僚体制集权的解放中介，并最终导向了[[Consumer Internet|消费互联网]]的浅层物质追求。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch08|(Karp & Zamiska, 2025, pp. 98–99)]]
 >
 > *This was not the technological revolution of Vannevar Bush or J. Robert Oppenheimer, who through much of their lives saw the purpose of technology as extending and enabling the American project. The individual, and later the consumer more specifically, would emerge as the principal object of this new industry’s desire and attention.*
 
@@ -153,11 +153,11 @@ created: 2026-10-02
 > - **1940–1945 — 战时国防科研动员与跨界协同期** 在 [[Office of Scientific Research and Development|OSRD]] 架构下紧密联合大学学者与工业研发网络，实现理论物理与装备工程的跨界大协同。1942 年《科利尔》杂志向全美近三百万读者介绍布什为可能赢得战争的人，树立了科学家在国家生存中的[[The Sublime|崇高]]地位。
 >   - **代表著作** *As We May Think* (Atlantic Monthly, 1945)。
 >   - **关键机制** 战时合同外包制、Memex 超文本概念原型、军工产学大协同、[[Technological Republic|技术共和国]]雏形。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|(Karp & Zamiska, 2025, pp. 4, 7)]]
-> - **1945–1950s — 战后和平时期国家科学契约奠基期** 为摆脱战时军方严格管制、确保高校科学家[[Academic Freedom|学术自由]]与长期财政保障，建构基础研究神圣性叙事。
+> - **1945–1950s — 战后和平时期国家科学契约确立期** 为摆脱战时军方严格管制、确保高校科学家[[Academic Freedom|学术自由]]与长期财政保障，建构基础研究神圣性叙事。
 >   - **代表著作** *[[Science, The Endless Frontier 1945|Science, The Endless Frontier]]* (1945)。[[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, pp. 31–32)]]
 >   - **关键概念** 基础研究（Basic Research）、应用研究（Applied Research）、科技蓄水池假说、国家科学基金会。
 >   - **历史局限** 在政治游说中策略性地将纯求知的基础研究与商业化应用开发做严格切割，奠定了基础/应用二分法与单向线性模型的制度教条。[[Chris Freeman|克里斯·弗里曼]]（Chris Freeman）指出，这种单向线性假设系统性忽视了生产现场的“[[Learning by Doing|干中学]]”（Learning by Doing）与产业对科学的反向驱动。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 8–11)]]
-> - **1970s — 反文化个人计算对布什国家使命[[Paradigm|范式]]的颠覆** 越战与民权运动引发美国社会与文化大撕裂，硅谷新一代黑客与工程师将技术发明定位为个体从国家与企业机器中获得解放的工具，彻底背离了布什与[[J. Robert Oppenheimer|奥本海默]]将科技定位于赋能与拓展国家战略使命（American project）的传统，开启了长达数十年的反体制个人主义与[[Consumer Internet|消费互联网]]演进轨道。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch08|(Karp & Zamiska, 2025, pp. 98–99)]]
+> - **1970s — 反文化个人计算对布什国家使命[[Paradigm|范式]]的颠覆** 越战与民权运动引发美国社会与文化大撕裂，硅谷新一代黑客与工程师将技术发明定位为个体从国家与企业机器中获得解放的工具，彻底背离了布什与[[J. Robert Oppenheimer|奥本海默]]将科技定位于支撑与拓展国家战略使命（American project）的传统，开启了长达数十年的反体制个人主义与[[Consumer Internet|消费互联网]]演进轨道。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch08|(Karp & Zamiska, 2025, pp. 98–99)]]
 > - **1980s–2000s — 布什二分法在大企业实验室解体中的失效与[[Developmental Network State|发展型网络国家]]崛起** [[Fred Block|弗雷德·布洛克]]指出，布什战后体制的有效运转依赖一个关键历史前提：通用电气、杜邦和[[Bell Labs|贝尔实验室]]等巨型垂直整合企业愿意出资将大学基础发现转化为商业产品；随着国际竞争加剧与大企业实验室收缩，布什关于“政府仅资助基础研究、企业自发商业转化”的教条催生了严重的[[Valley of Death|死亡之谷]]，迫使美国在《[[Bayh-Dole Act of 1980|拜杜法案]]》、[[SBIR and STTR Programs|SBIR]] 与 [[Sematech]] 等制度实践中打破布什禁条，演进出高度去中心化但实质深度的[[Developmental Network State|发展型网络国家]]（DNS）。[[Argument_Block_2008_PS|(Block, 2008, pp. 170–178)]]
 > - **2025–2026 — 战后契约的退出与历史性重构** 
 >   - [[Argument_Fan_2026_BCAS|樊春良 (2026)]] 揭示美国科技政策启动对布什战后[[Social Contract of Science|科学社会契约]]的实践退出；2026 年 7 月[[Michael Kratsios|迈克尔·克拉齐奥斯]]呈交《[[Science A New Golden Age 2026|科学：新的黄金时代]]》，在全面对照布什报告的基础上，正式宣告单向管道终结，转向以[[Pasteur's Quadrant|巴斯德象限]]、组合资助与本土制造为核心的新[[Paradigm|范式]]。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1063–1064)]]; [[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 5–7)]]
@@ -165,18 +165,21 @@ created: 2026-10-02
 
 ---
 
-> [!claim] 核心思想
+> [!person-thesis] 主张一｜基础研究是技术进步与经济繁荣的源头蓄水池，应由联邦稳定资助并交由市场自发转化
 > 基础科学研究是国家技术进步与经济繁荣的源头蓄水池；基础研究的本质特征在于完全不追求任何具体实际目标与商业应用，必须赋予科研人员绝对的学术探索自由；联邦政府的核心职责是提供稳定且无干预的财政经费保障高校纯基础研究，而应用转化与工业开发则应当完全交由私营市场自发完成。[[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, pp. 31–32)]]
 >
-> [[Argument_Fan_2026_BCAS|樊春良 (2026)]]将[[Science, The Endless Frontier 1945|布什报告]]提炼为支撑战后美国科研体制运行的三大制度性承诺：
-> 1. **国家对基础研究长期战略价值的默认信任（Default Trust in Long-Term Strategic Value）**；
-> 2. **对科研探索不确定性与失败的时间容忍（Temporal Tolerance for Uncertainty and Failure）**；
-> 3. **对科学无需持续证明即时用途的制度自治保障（Institutional Autonomy Guaranteeing Freedom from Immediate Justification）**。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1063)]]
+> > [!thesis-quote] 《科学——无尽的前沿》（1945）
+> > 基础研究是在完全不考虑实际用途的情况下开展的。它产生的是一般性的知识以及对自然及其规律的深刻理解。这种普遍性知识提供了解答大量重要实用问题的方法，尽管它本身可能无法为其中任何一个问题给出完整的最终答案。基础研究就是科技资本的源泉，是所有技术进步的起搏器。
+> >
+> > *Basic Research is performed without thought of practical ends. It results in general knowledge and an understanding of nature and its laws... Basic research is the pacemaker of technological progress.*
 
-> [!citation-card] 布什论基础科学作为国家创新的活水之源
-> 基础研究是在完全不考虑实际用途的情况下开展的。它产生的是一般性的知识以及对自然及其规律的深刻理解。这种普遍性知识提供了解答大量重要实用问题的方法，尽管它本身可能无法为其中任何一个问题给出完整的最终答案。基础研究就是科技资本的源泉，是所有技术进步的起搏器。
+> [!person-thesis] 主张二｜战后美国科研体制建立在默认信任、时间容忍与制度自治三大承诺之上
+> [[Argument_Fan_2026_BCAS|樊春良 (2026)]]将[[Science, The Endless Frontier 1945|布什报告]]提炼为支撑战后美国科研体制运行的三大制度性承诺：国家对基础研究长期战略价值的默认信任、对科研探索不确定性与失败的时间容忍，以及对科学无需持续证明即时用途的制度自治保障。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1063)]]
 >
-> *Basic Research is performed without thought of practical ends. It results in general knowledge and an understanding of nature and its laws... Basic research is the pacemaker of technological progress.*
+> > [!thesis-quote] 樊春良概括战后科学社会契约三大承诺（2026）
+> > 1. **国家对基础研究长期战略价值的默认信任（Default Trust in Long-Term Strategic Value）**；
+> > 2. **对科研探索不确定性与失败的时间容忍（Temporal Tolerance for Uncertainty and Failure）**；
+> > 3. **对科学无需持续证明即时用途的制度自治保障（Institutional Autonomy Guaranteeing Freedom from Immediate Justification）**。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1063)]]
 
 ---
 
@@ -184,12 +187,12 @@ created: 2026-10-02
 > - **政策与机构路径** 直接促成了国家科学基金会（[[National Science Foundation|NSF]]）的建立，确立了同行评议与大学同行自主管理的资助体制；为战后国立卫生研究院（[[National Institutes of Health|NIH]]）、能源部（[[Department of Energy|DOE]]）及[[DARPA|国防高级研究计划局]]（DARPA）的多机构竞争性格局奠定了母体框架。
 > - **高等教育路径** 使美国顶尖[[Research Universities|研究型大学]]由战前的教学本位彻底转变为依托联邦科研经费的研究本位体系，开创了战后美国大学在全球前沿学科的长期领先地位。
 > - **国家战略与[[Technological Republic|技术共和国]]路径** 创立了联邦政府通过科研合同动员私营大学与企业攻克国家战略难题的制度[[Paradigm|范式]]，成为当代地缘科技博弈与重大工程组织的历史源头。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|(Karp & Zamiska, 2025, pp. 4–5)]]
-> - **理论范式路径** 其倡导的“基础研究 $\rightarrow$ 应用研究 $\rightarrow$ 开发制造”单向序列被[[OECD|经合组织]]（OECD）《[[Frascati Manual|弗拉斯卡蒂手册]]》采纳为全球研发统计标准，成为战后主导半个多世纪科技政策的“线性模型”。[[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, p. 31)]]; [[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 8–10)]]
+> - **理论范式路径** 其倡导的“基础研究 → 应用研究 → 开发制造”单向序列被[[OECD|经合组织]]（OECD）《[[Frascati Manual|弗拉斯卡蒂手册]]》采纳为全球研发统计标准，成为战后主导半个多世纪科技政策的“线性模型”。[[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, p. 31)]]; [[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 8–10)]]
 
 ---
 
 > [!person-network] 关系网络
-> - **政治委托人** [[Benjamin Franklin|富兰克林]]·罗斯福、哈里·杜鲁门（Harry S. Truman） — 报告的委托总统与接收总统。
+> - **政治委托人** [[Franklin D. Roosevelt|富兰克林·罗斯福]]、[[Harry S. Truman|哈里·杜鲁门]]（Harry S. Truman） — 报告的委托总统与接收总统。
 > - **战时科学指挥协同者** [[J. Robert Oppenheimer]] — 布什支持并委任奥本海默领导洛斯阿拉莫斯实验室，二人共同开创了[[Manhattan Project|曼哈顿工程]][[Big Science|大科学]]攻坚[[Paradigm|范式]]。
 > - **当代历史对话者与改革者** [[Michael Kratsios|迈克尔·克拉齐奥斯]]（Michael Kratsios） — 2026 年主持起草《[[Science A New Golden Age 2026|科学：新的黄金时代]]》，在全面对照[[Science, The Endless Frontier 1945|布什报告]]的基础上重构战后科技资助与制造承接体系。
 > - **地缘战略与技术动员反思者** [[Alexander Karp|亚历山大·卡普]]、[[Nicholas Zamiska|尼古拉斯·扎米斯卡]] — 2025 年在《[[Technological Republic|技术共和国]]》中回顾布什主导 [[Office of Scientific Research and Development|OSRD]] 时期科学界与国家安全机构的高度互信与战略结盟，呼唤在新一代人工智能竞争与破除[[Big Idea Famine|大构想饥荒]]中重振这一动员传统。
@@ -237,6 +240,7 @@ created: 2026-10-02
 ---
 
 > [!evidence-grid-a] 相关研究索引
+> - [[Argument_Lin_2026_JECNUES|林炊利 (2026)]] — 将布什《科学：无尽的前沿》（1945）确立的“基础研究→应用开发→商业化”单向流水线作为历史参照基线，对比当代循环创新范式，剖析线性分工想象与教育、科技、人才一体推进实践之间的结构性张力。
 > - [[Argument_Block_2008_PS|Block (2008)]] — 在《游泳逆流：[[Developmental Network State|发展型网络国家]]在美国的崛起》中深度解构布什 1945 年报告的战后体制假定，揭示其依赖大企业封闭实验室吸收基础发现的历史局限；论证随着大企业实验室收缩与[[Valley of Death|死亡之谷]]凸显，美国被迫通过 1980 年代科技立法转向由发展型网络国家暗中主导的早期研发撮合机制。
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic|Karp and Zamiska (2025)]] — 专著《[[Technological Republic|技术共和国]]》系统探讨二战 [[Office of Scientific Research and Development|OSRD]] 与国家安全深度结盟的动员体制（[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|Ch. 1]]）、对比布什深层物理突破与当代[[Big Idea Famine|大构想饥荒]]（[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch04|Ch. 4]]），以及剖析 1970 年代反文化运动与[[Consumer Internet|消费互联网]]对布什国家大战略使命的偏离（[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch08|Ch. 8]]）。
 > - [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]] — 2026 年白宫战略报告，全面对照 1945 年[[Science, The Endless Frontier 1945|布什报告]]，肯定其公共资助核心，同时宣告单向管道终结，提出四大支柱与 2028 财年研发预算优先序。
@@ -258,7 +262,7 @@ created: 2026-10-02
 > | [[Consumer Internet]] | Concept | 反文化计算运动演化形成的消费网络形态，背离了布什时期的深层国家使命。 |
 > | [[Technological Agnosticism]] | Concept | 硅谷与国家战略利益脱节的技术不可知论，与布什将科技服务于国家大战略的信念形成对立。 |
 > | [[Hacker Ethic]] | Concept | 硅谷黑客伦理对集中官僚体制的批判，直接构成了对布什[[Big Science\|大科学]]管理[[Paradigm\|范式]]的反叛。 |
-> | [[Science, The Endless Frontier 1945]] | Fact ([[Document]]) | 布什起草的战后美国国家科技政策奠基性国情咨询报告。 |
+> | [[Science, The Endless Frontier 1945]] | Fact ([[Document]]) | 布什起草的战后美国国家科技政策纲领性国情咨询报告。 |
 > | [[Office of Scientific Research and Development]] | Fact (Organization) | 布什在二战期间统筹全美科研动员与装备攻坚的核心行政机构。 |
 > | [[National Science Foundation]] | Fact (Organization) | 布什报告直接推动设立的联邦同行评议基础研究资助机构。 |
 > | [[Manhattan Project]] | Fact (Project) | 布什在国家战略顶层统筹推进的标志性战时[[Big Science\|大科学]]攻坚工程。 |

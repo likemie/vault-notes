@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 31
+person_related_count: 33
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Audit Cultures]]"
   - "[[Value Neutrality]]"
   - "[[Christian Conservatism]]"
+  - "[[Aesthetic Semblance]]"
   - "[[Politicity of Education]]"
   - "[[Causal Over-determination]]"
   - "[[Technical Rationality]]"
@@ -52,6 +53,7 @@ related_methods:
 related_persons:
   - "[[James Madison]]"
   - "[[Liliana Esther Olmos]]"
+  - "[[Frankfurt School]]"
   - "[[Carlos Alberto Torres]]"
   - "[[Pierre Bourdieu]]"
   - "[[Mark Bray]]"
@@ -66,7 +68,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-28
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 ---
@@ -85,7 +87,7 @@ updated: 2026-12-21
 
 > [!timeline] 生平与职涯
 > - **1942** 出生于美国新泽西州帕特森一个贫困的工人阶级家庭，早年担任公立小学与初中教师，深受基层劳工抗争与民权运动浸润。
-> - **1970** 于哥伦比亚大学教育学院（Teachers College, Columbia University）获得博士学位，受存在主义[[Phenomenology|现象学]]、法兰克福学派与葛兰西统识理论影响，致力于开创教育批判社会学。
+> - **1970** 于哥伦比亚大学教育学院（Teachers College, Columbia University）获得博士学位，受存在主义[[Phenomenology|现象学]]、[[Frankfurt School|法兰克福学派]]与葛兰西统识理论影响，致力于开创教育批判社会学。
 > - **1970–至今** 任教于威斯康星大学[[James Madison|麦迪逊]]分校，长达半个世纪执掌[[Critical Pedagogy|批判教育学]]与课程研究讲席，培养了来自全球南方与东亚的几代批判教育学者。
 > - **1979** 出版《意识形态与课程》（*Ideology and Curriculum*），系统论证学校不仅再生产经济资本，更通过“[[Hidden Curriculum|隐性课程]]”（Hidden Curriculum）合法化资产阶级[[Cultural Capital|文化资本]]，该书入选国际比较教育学会“20世纪最重要的教育学著作”。
 > - **1982** 发表《课程形态与技术控制的逻辑：建构占有性个人》（*Curricular form and the logic of technical control*），深入揭示资本主义生产方式从福特制流水线向[[Post-Fordism|后福特制]]转型中，课程与教师劳动如何被技术官僚[[Cognitive Deskilling|去技能化]]。
@@ -110,7 +112,7 @@ updated: 2026-12-21
 ---
 
 > [!person-thesis] 主张一｜[[Official Knowledge|官方知识]]受制于[[Post-Fordism|后福特制]]劳动过程与课程技术控制逻辑，具有鲜明的政治属性
-> 阿普尔解构了[[Official Knowledge|官方知识]]的中立假象，揭示课程不仅是权力的分配装置，更是资本积累与国家统识博弈的政治产物。在福特制向[[Post-Fordism|后福特制]]的[[Paradigm|范式]]转型中，资本主义国家为了培养顺应弹性资本积累的劳动力，引入课程形态的技术控制逻辑——将知识原子化、模块化和技能包化，通过标准测试与责任追究制剥夺教师与学生的批判空间；教育研究者与行动者的任务在于联合工会与基层民众夺回课程民主权，将学校转化为捍卫人类尊严的抵抗阵地。[[Argument_Olmos_Torres_2009_StateTheories|(Apple, 1982; Olmos & Torres, 2009, p. 79)]]
+> 阿普尔解构了[[Official Knowledge|官方知识]]的中立[[Aesthetic Semblance|假象]]，揭示课程不仅是权力的分配装置，更是资本积累与国家统识博弈的政治产物。在福特制向[[Post-Fordism|后福特制]]的[[Paradigm|范式]]转型中，资本主义国家为了培养顺应弹性资本积累的劳动力，引入课程形态的技术控制逻辑——将知识原子化、模块化和技能包化，通过标准测试与责任追究制剥夺教师与学生的批判空间；教育研究者与行动者的任务在于联合工会与基层民众夺回课程民主权，将学校转化为捍卫人类尊严的抵抗阵地。[[Argument_Olmos_Torres_2009_StateTheories|(Apple, 1982; Olmos & Torres, 2009, p. 79)]]
 >
 > > [!thesis-quote] 奥尔[[Marcel Mauss|莫斯]]与托雷斯转述阿普尔论后福特制与课程技术控制
 > > 伴随资本主义生产方式向后福特制模型的范式转型，学校课程形态越来越屈从于工业生产中的技术控制逻辑。通过推行高度预先编制、按步考核的模块化技能单元，资本主义国家一方面对劳动力进行灵活的[[Cognitive Deskilling|去技能化]]与再技能化改造，另一方面将受教育者塑造为追求功利竞争、沉溺于消费选择的“占有性个人”。[[Argument_Olmos_Torres_2009_StateTheories|(Apple, 1982; Olmos & Torres, 2009, p. 79)]]

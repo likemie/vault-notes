@@ -10,9 +10,9 @@ alias_reviewed:
 summary: "通过情境化文本、谈话与制度实践建构知识、主体性与权力关系的意义体系；在微观层面指向文本性七标准与课堂互动中微观秩序与权力的协商，在宏观层面指向跨国流动空间中去情境化的普遍主义政策话语、过度简化转译与外围本土的再情境化形变。"
 type: concept
 domain: "research-methodology"
-related_count: 89
-related_level: 8
-related_stars: "💎💎⭐⭐"
+related_count: 94
+related_level: 9
+related_stars: "💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - research-methodology
@@ -45,11 +45,14 @@ related_concepts:
   - "[[Cosmopolitanism]]"
   - "[[Smart Buys]]"
   - "[[Soft Power]]"
+  - "[[Knowledge-Based Economy]]"
+  - "[[Bildung]]"
   - "[[Reflexivity]]"
   - "[[Policy Mobility]]"
   - "[[Knowledge Framework]]"
   - "[[Champ]]"
   - "[[Ideational Power]]"
+  - "[[Institutional Competition]]"
   - "[[Geopolitics]]"
   - "[[Politics of Knowledge]]"
   - "[[Neoliberalism]]"
@@ -59,7 +62,6 @@ related_concepts:
   - "[[Order of Discourse]]"
   - "[[Paradigm]]"
   - "[[Space of Places]]"
-  - "[[Knowledge-Based Economy]]"
   - "[[Social Imaginary]]"
   - "[[Performance Indicators]]"
   - "[[International Education]]"
@@ -86,6 +88,7 @@ related_persons:
   - "[[Louis Cohen]]"
   - "[[Jason Beech]]"
   - "[[Basil Bernstein]]"
+  - "[[Michel Foucault]]"
   - "[[Carol Bacchi]]"
 related_facts:
   - "[[Belt and Road Initiative]]"
@@ -97,6 +100,7 @@ related_facts:
   - "[[Forum on China-Africa Cooperation]]"
   - "[[Belt and Road Education Action Plan]]"
   - "[[EU]]"
+  - "[[European Education]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch31]]"
   - "[[Argument_Beech_2009_GlobalGarden]]"
@@ -116,10 +120,11 @@ related_arguments:
   - "[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon]]"
   - "[[Argument_Kuortti_2025_JEdPolicy]]"
   - "[[Argument_Gopinathan_2007_GSE]]"
+  - "[[Argument_Hardy_2023_CE]]"
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-12-11
+updated: 2026-12-29
 ---
 
 ---
@@ -182,7 +187,7 @@ updated: 2026-12-11
 > - **地缘[[Knowledge Power|知识权力]]中的规范性话语建构（Discursive Power in Transnational Knowledge Governance）** 新兴大国在重构[[Transnational Education|跨国教育]]与科研合作网络时，依托多边大学联盟、智库对话与联合平台输出以“[[South-South Cooperation|南南合作]]”、“[[Community of Shared Future for Mankind|命运共同体]]”与“非对齐互惠”为核心的规范性话语，对冲西方[[Cosmopolitanism|普世主义]]叙事，为新型多边知识秩序确立正当性基础与议程主导权。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1700–1701, 1703–1705)]]
 > - **修辞隐喻的话语规训与认知层级建构（Rhetorical Metaphors & Discursive Framing）** 国际多边机构借助“爵士乐队”、“[[Smart Buys|智能购买]]”等修辞隐喻建构政策话语网络，将跨国量化综合证据确立为优先认知层级，并通过责任个体化叙事将政策执行受阻归咎于公职人员个人素养短板，完成[[Governing at a Distance|远处治理]]与话语规训。[[Argument_Campbell_2026_JPCC|(Campbell et al., 2026, pp. 341, 346–348)]]
 > - **官方大战略话语的策略性借用与资源置换（Strategic Discourse Appropriation）** 微观机构行动者（如大学境外分校管理层）敏锐地借用服务国家[[Soft Power|软实力]]辐射与配合[[Belt and Road Initiative|一带一路]]建设等官方宏大话语符号，将自身的市场扩张与创收诉求包装为国家战略实体工程，借此撬动国内教育主管部门的行政办学许可与专项财政经费扶持，实现微观利益同宏观话语的工具性契合。[[Argument_He_2018_HEP|(He & Wilkins, 2018, pp. 330, 334–335)]]
-> - **区位竞争话语与符号权力垄断（Location Competition & Discursive Monopoly）** [[Argument_Munch_2014_TCR|Münch (2014)]] 揭示跨国认知与经济精英如何将“国家区位竞争”（Standortwettbewerb）与“知识经济”构筑为主导话语，将心理测量数据包装为不可挑战的科学证据神话，借此垄断优质教育合法性定义权，并在话语层面上将本土人文教养（Bildung）与专业深度的坚守边缘化为保守阻力（pp. 2–4）。
+> - **区位竞争话语与符号权力垄断（Location Competition & Discursive Monopoly）** [[Argument_Munch_2014_TCR|Münch (2014)]] 揭示跨国认知与经济精英如何将“国家区位竞争”（Standortwettbewerb）与“[[Knowledge-Based Economy|知识经济]]”构筑为主导话语，将心理测量数据包装为不可挑战的科学证据神话，借此垄断优质教育合法性定义权，并在话语层面上将本土人文教养（[[Bildung]]）与专业深度的坚守边缘化为保守阻力（pp. 2–4）。
 
 > [!logic-map]- 要素关系
 > ```mermaid
@@ -231,7 +236,7 @@ updated: 2026-12-11
 > **[[Discursive Institutionalism|话语制度主义]]与[[Ideational Power|理念权力]]** 探讨政策行动者如何在制度约束下通过协调性话语开展闭门妥协，以及话语竞争如何反映行政科层间的权威与资源博弈。
 
 > [!claim] [[Argument_Alexiadou_Rambla_2023_EERJ|Alexiadou and Rambla (2023)]]
-> **协调性话语在闭门制度博弈中的妥协机制** 奈夫卡·亚历克夏杜与哈维尔·兰布拉运用话语制度主义框架分析[[European Education Area|欧洲教育区]]（EEA 2030）议程建构指出，政策话语分化为闭门审议中的协调性话语与面向公众的交流性话语两个不同维度。在议程设定中，[[European Commission|欧盟委员会]]起草精英试图通过交流性话语构建以“包容”为核心的全新政策体系；但在理事会协调性话语的闭门博弈中，成员国与部门行动者动用历史制度传统与条约权威对这套话语施加了强力约束。同时，教育文化总司与就业总司在话语权上的悬殊差距，表明政策话语的流通与胜出直接取决于行动者背后的法定义务与资源支撑。[[Argument_Alexiadou_Rambla_2023_EERJ|(Alexiadou & Rambla, 2023, pp. 852–854, 866–867)]]
+> **协调性话语在闭门[[Institutional Competition|制度博弈]]中的妥协机制** 奈夫卡·亚历克夏杜与哈维尔·兰布拉运用话语制度主义框架分析[[European Education Area|欧洲教育区]]（EEA 2030）议程建构指出，政策话语分化为闭门审议中的协调性话语与面向公众的交流性话语两个不同维度。在议程设定中，[[European Commission|欧盟委员会]]起草精英试图通过交流性话语构建以“包容”为核心的全新政策体系；但在理事会协调性话语的闭门博弈中，成员国与部门行动者动用历史制度传统与条约权威对这套话语施加了强力约束。同时，教育文化总司与就业总司在话语权上的悬殊差距，表明政策话语的流通与胜出直接取决于行动者背后的法定义务与资源支撑。[[Argument_Alexiadou_Rambla_2023_EERJ|(Alexiadou & Rambla, 2023, pp. 852–854, 866–867)]]
 
 ---
 
@@ -248,7 +253,7 @@ updated: 2026-12-11
 
 > [!dev-timeline] 概念演变
 > - **1970s–1980s — 语言学与[[Conversation Analysis|会话分析]]交际转向** 从纯粹句法分析转向交际功能，确立表层衔接、深层连贯、[[Intentionality|意向性]]与互文性等文本性七大标准，聚焦面对面微观言语互动秩序。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch31|(Cohen et al., 2011, §§31.1–31.2)]]
-> - **1990s — 社会学与批判话语转向** [[Basil Bernstein|伯恩斯坦]]提出话语的[[Recontextualization|再情境化]][[Champ|场域]]，福柯[[Post-structuralism|后结构主义]]深刻揭示话语作为知识与权力共谋机制如何规训主体，话语被确立为制度性实践。
+> - **1990s — 社会学与批判话语转向** [[Basil Bernstein|伯恩斯坦]]提出话语的[[Recontextualization|再情境化]][[Champ|场域]]，[[Michel Foucault|福柯]][[Post-structuralism|后结构主义]]深刻揭示话语作为知识与权力共谋机制如何规训主体，话语被确立为制度性实践。
 > - **2000s–2010s — 全球化与空间社会学拓殖** 比较教育学引入[[Space of Flows|流动空间]]理论，追踪教育政策话语作为[[Floating Signifier|漂浮能指]]在超国家组织、主权国家与微观学校间的五位置流转、过度简化与本土异化。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 348–353)]]
 > - **2020s 至今 — [[Geopolitics|地缘政治]]竞争与跨国规范话语博弈** [[Discourse Analysis|话语分析]]进一步拓展至全球南方与地缘[[Politics of Knowledge|知识政治]]，剖析新兴大国如何依托多边高教联盟构建区别于西方[[Neoliberalism|新自由主义]]规范的替代性话语体系（如“[[South-South Cooperation|南南合作]]”与“互惠共赢”），以生产性/话语性[[Knowledge Power|知识权力]]争夺跨国[[Epistemic Governance|知识治理]]规则的制定权。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1700–1705)]]
 > - **2023 年 — 话语制度主义与超国家政策话语博弈** [[Argument_Alexiadou_Rambla_2023_EERJ|Alexiadou and Rambla (2023)]] 将施密特话语制度主义应用于欧洲教育区 2030 议程分析，揭示闭门协调性话语如何依托历史制度传统修正委员会交流性话语中的激进认知转向。[[Argument_Alexiadou_Rambla_2023_EERJ|(Alexiadou & Rambla, 2023, pp. 852–854)]]
@@ -308,7 +313,7 @@ updated: 2026-12-11
 > - [[Argument_King_2020_ECNUROE|King (2020)]] — 运用政策话语分析方法比对[[Forum on China-Africa Cooperation|中非合作论坛]]与[[Belt and Road Education Action Plan|“一带一路”教育行动]]政策文本，揭示南南教育合作政策话语如何通过对等互惠修辞确立伙伴国主权能动性，并剖析双向话语承诺与单向资源供给之间的结构性张力（pp. 221–228）。
 > - [[Argument_Campbell_2026_JPCC|Campbell et al. (2026)]] — 运用解释性政策分析（IPA）剖析经合组织、联合国教科文组织与世界银行官方文本中的超国家话语，揭示修辞隐喻如何建构认知等级与掩饰制度性障碍。
 > - [[Argument_King_2007_CE|King (2007)]] — 考证多边援助机构建构全球教育议程的历程，揭示“国家拥有”修辞如何掩盖北方技术官僚对南方受援国的指标规训与政策控制（pp. 377–389）。
-> - [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] — 运用福柯话语-权力理论批判解构 1992–2007 年[[EU|欧盟]]教育政策话语，揭示危机修辞与市场化话语如何将教育工具化，并依托软法话语构筑欧洲教育[[Panopticism|全景敞视]]式治理（pp. 479–494）。
+> - [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] — 运用福柯话语-权力理论批判解构 1992–2007 年[[EU|欧盟]]教育政策话语，揭示危机修辞与市场化话语如何将教育工具化，并依托软法话语构筑[[European Education|欧洲教育]][[Panopticism|全景敞视]]式治理（pp. 479–494）。
 > - [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] — 运用巴奇（[[Carol Bacchi|Bacchi]]）“问题被表征为何”（[[Bacchi's WPR Approach|WPR]]）后结构主义分析框架，解构芬兰高中[[Education Export|教育出口]]政策话语，揭示危机叙事如何将公立教育赤字建构为本体性问题并合法化商业外包。
 > - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 剖析新加坡执政精英如何策略性动用全球化与知识经济生存话语，制造关于教育市场化改革的政治共识并合法化强[[Developmental State|发展型国家]]的持续主导权。
 > - [[Argument_Munch_2014_TCR|Münch (2014)]] — 揭示经合组织专家网络与跨国经济界如何依托“国家区位竞争”话语与心理测量科学证据神话垄断教育合法性，剖析其对主权国家本土人文传统的符号权力剥夺（pp. 2–4）。

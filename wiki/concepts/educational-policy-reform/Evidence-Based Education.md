@@ -9,9 +9,9 @@ aliases:
 summary: "主张教育实践与政策决策应建立在严格的因果识别研究证据之上的政策与实践运动，核心争议在于实验因果识别、知识可迁移性、专业判断与地方语境之间如何平衡"
 type: concept
 domain: "educational-policy-reform"
-related_count: 189
-related_level: 18
-related_stars: "💎💎💎💎💎💎"
+related_count: 197
+related_level: 19
+related_stars: "💎💎💎💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - evidence-based-education
@@ -24,6 +24,7 @@ tags:
 related_concepts:
   - "[[Evidence-Based Medicine]]"
   - "[[Professional Judgment]]"
+  - "[[Knowledge Legitimacy]]"
   - "[[Epistemology]]"
   - "[[Hypothesis]]"
   - "[[Evidence-Informed Practice]]"
@@ -38,8 +39,10 @@ related_concepts:
   - "[[Ontology]]"
   - "[[External Validity]]"
   - "[[Side Effects]]"
-  - "[[Boundary Spanner]]"
   - "[[Scientifically Based Research]]"
+  - "[[Policy Borrowing]]"
+  - "[[Individual Variability]]"
+  - "[[Boundary Spanner]]"
   - "[[Document]]"
   - "[[Evidence Standards]]"
   - "[[Variable]]"
@@ -142,11 +145,15 @@ related_persons:
   - "[[Nicholas Hans]]"
   - "[[David Hargreaves]]"
   - "[[Bronwyn Davies]]"
+  - "[[Michel Foucault]]"
   - "[[Christof Wecker]]"
   - "[[Gordon Tullock]]"
   - "[[David Berliner]]"
 related_facts:
   - "[[Dimensions]]"
+  - "[[No Child Left Behind Act 2001]]"
+  - "[[Thalidomide Tragedy]]"
+  - "[[Reading First]]"
   - "[[Research Schools Network]]"
   - "[[Every Student Succeeds Act]]"
   - "[[Education Endowment Foundation]]"
@@ -159,7 +166,6 @@ related_facts:
   - "[[United States Congress]]"
   - "[[EPPI-Centre]]"
   - "[[Campbell Collaboration]]"
-  - "[[No Child Left Behind Act 2001]]"
   - "[[United States Department of Education]]"
   - "[[American Educational Research Association]]"
   - "[[PISA]]"
@@ -197,6 +203,8 @@ related_arguments:
   - "[[Argument_Nelson_2017_EducRes]]"
   - "[[Argument_Manitius_vanHolt_2019_BzS]]"
   - "[[Argument_Zhao_2017_JEC]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch01]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch02]]"
   - "[[Argument_Bainbridge_2022_ROE]]"
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17]]"
@@ -219,13 +227,13 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-01'
-updated: 2026-12-18
+updated: 2026-12-29
 ---
 
 ---
 
 > [!def] Evidence-Based Education
-> 证据本位教育（Evidence-Based Education, EBE，亦称循证教育）主张教育专业实践与公共政策制定必须以严格实证研究（尤其是[[Randomised Controlled Trials|随机对照试验]]与[[Systematic Review|系统综述]]）确立的因果有效性证据为核心基础。该运动受[[Evidence-Based Medicine|循证医学]]（Evidence-Based Medicine, EBM）启发而兴起，核心关注什么有效（what works）的经验识别；然而这一取向关于实验因果外推、知识去情境化、[[Professional Judgment|专业判断]]自主性以及教育价值正当性的基本假定，在国际学术界激发了持续而深刻的理论争鸣。[[Argument_Slavin_2002_ER|Slavin, 2002, p. 15]]; [[Argument_Biesta_2010_SPE|Biesta, 2010, p. 491]]; [[Argument_Terhart_2011_JCS|Terhart, 2011, p. 426]]
+> 证据本位教育（Evidence-Based Education, EBE，亦称循证教育）主张教育专业实践与公共政策制定必须以严格实证研究（尤其是[[Randomised Controlled Trials|随机对照试验]]与[[Systematic Review|系统综述]]）确立的因果有效性证据为核心基础。该运动受[[Evidence-Based Medicine|循证医学]]（Evidence-Based Medicine, EBM）启发而兴起，核心关注什么有效（what works）的经验识别；然而这一取向关于实验因果外推、知识去情境化、[[Professional Judgment|专业判断]]自主性以及教育[[Knowledge Legitimacy|价值正当性]]的基本假定，在国际学术界激发了持续而深刻的理论争鸣。[[Argument_Slavin_2002_ER|Slavin, 2002, p. 15]]; [[Argument_Biesta_2010_SPE|Biesta, 2010, p. 491]]; [[Argument_Terhart_2011_JCS|Terhart, 2011, p. 426]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 专业决策与日常教学应优先依托经过实验控制（如 [[Randomised Controlled Trials|RCT]]）确立的因果有效性证据，以此替代单纯依靠传统经验或主观直觉的决策模式。[[Argument_Slavin_2002_ER|Slavin, 2002, pp. 15–16]]
@@ -265,7 +273,7 @@ updated: 2026-12-18
 > - **与[[Evidence-Informed Practice|证据知情实践]]（EIP）** 属于最紧密的邻近概念。EBE 将证据作为行动决策的指令性核心；EIP 则将证据定位为多种互补信息之一，通过教师专业反思与地方情境深度融通。[[Argument_Nelson_2017_EducRes|Nelson and Campbell (2017)]]
 > - **与循证医学（EBM）的[[Ontology|本体论]]错位** 循证医学是 EBE 的历史母本与核心修辞来源。然而医学试验建立在成熟的生理病理因果机制理论之上，教育 RCT 往往跳过发生机制而沦为黑箱测量；更关键的是，医学研究对象（人体生理机制）具有较高的[[External Validity|可推广性]]，而教育科学面对的是高度情境化、多层嵌套且充满主体反思的教育实践（Bildungspraxis），这一本体论差异限制了机械套用医学模式的合法性。[[Argument_Wrigley_2018_BERJ|Wrigley (2018, p. 11)]]; [[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt (2019, p. 11)]]
 > - **与[[Local Knowledge in Evidence-Based Policy|地方知识]]（Local Knowledge）的互补** 地方知识源于实践者长期扎根具体时空的默会经验，是 EBE 顶层设计中常被排斥却决定干预生死成败的必要认知维度。
-> - **与干预[[Side Effects|副作用]]（[[Side Effects]]）的反思** EBE 片面借鉴了医学对主要疗效的度量，却系统性忽视了对副作用的检验与风险警示披露；NCLB 全文逾百次提及科学本位研究并推动教育借用随机对照试验，却遗漏了现代医学历经磺胺酏剂与沙利度胺灾难才确立的全周期安全监测传统。任何教育干预在提升特定指标的同时均可能因时间恒定、资源有限、目标冲突与个体差异引发未预期的负向代价，阅读优先忠实实施却无显著阅读理解收益便是典型例证。[[Argument_Zhao_2017_JEC|Zhao (2017)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, pp. 15, 17–18)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao (2018, pp. 49–58)]]
+> - **与干预[[Side Effects|副作用]]（[[Side Effects]]）的反思** EBE 片面借鉴了医学对主要疗效的度量，却系统性忽视了对副作用的检验与风险警示披露；[[No Child Left Behind Act 2001|NCLB]] 全文逾百次提及[[Scientifically Based Research|科学本位研究]]并推动[[Policy Borrowing|教育借用]]随机对照试验，却遗漏了现代医学历经磺胺酏剂与[[Thalidomide Tragedy|沙利度胺灾难]]才确立的全周期安全监测传统。任何教育干预在提升特定指标的同时均可能因时间恒定、资源有限、目标冲突与[[Individual Variability|个体差异]]引发未预期的负向代价，[[Reading First|阅读优先]]忠实实施却无显著阅读理解收益便是典型例证。[[Argument_Zhao_2017_JEC|Zhao (2017)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, pp. 15, 17–18)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao (2018, pp. 49–58)]]
 
 ---
 
@@ -411,7 +419,7 @@ updated: 2026-12-18
 > - **2007年 — OECD 强化什么有效议程与 Biesta 哲学批判发轫** OECD 发布《教育中的证据》力推以 RCT 作为最佳因果识别工具；比斯塔（[[Gert Biesta]]）发表文章《为什么什么有效行不通》，首次提出 EBE 的民主缺陷概念。
 > - **2009年 — 德意志各州教育行政纳入循证监测** 德国在 [[PISA]] 震荡后逐步将外部督导、全州统一测试（[[Vergleichsarbeiten|VERA]]）与循证监测纳入日常行政常规（[[Argument_Dedering_2009_EERJ|Dedering, 2009]]）；[[EU|欧盟]] [[Education and Training 2020|ET 2020]] 将进展监测确立为政策基础。
 > - **2010年 — Biesta 三重缺陷理论确立与 WWC 纳入 [[Single-Case Design|SCD]] 标准** 比斯塔在 *Studies in Philosophy and Education* 发表专题研究，正式确立知识、效力与应用三重[[Deficit Framing|缺陷框架]]并提出[[Value-Based Education|价值本位教育]]替代方案（[[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 491–503]]）；WWC 发布单一个案设计（SCD）试点标准，将其确立为 RCT 之外的第二类实验因果证据。
-> - **2011年 — 宏大二阶综合崛起、Terhart [[Epistemology|认识论]]解构与英国 [[Education Endowment Foundation|EEF]] 建立** [[John Hattie|约翰·哈蒂]]（John Hattie）出版《[[Visible Learning|可见的学习]]》掀起全球[[Meta-meta-analysis|二阶元分析]]热潮；[[Ewald Terhart|特哈特]]（[[Argument_Terhart_2011_JCS|Terhart, 2011]]）发表长篇书评，从[[Didaktik|欧陆教学论]]、福柯权力论与科学哲学认识论诊断 EBE 陷入[[Stability vs. Variability Dilemma|稳定性与变异性假说]]双重困境；英国设立教育捐赠基金会（EEF），推出 [[Pupil Premium]] 与《[[EEF Teaching and Learning Toolkit|教学与学习工具包]]》。
+> - **2011年 — 宏大二阶综合崛起、Terhart [[Epistemology|认识论]]解构与英国 [[Education Endowment Foundation|EEF]] 建立** [[John Hattie|约翰·哈蒂]]（John Hattie）出版《[[Visible Learning|可见的学习]]》掀起全球[[Meta-meta-analysis|二阶元分析]]热潮；[[Ewald Terhart|特哈特]]（[[Argument_Terhart_2011_JCS|Terhart, 2011]]）发表长篇书评，从[[Didaktik|欧陆教学论]]、[[Michel Foucault|福柯]]权力论与科学哲学认识论诊断 EBE 陷入[[Stability vs. Variability Dilemma|稳定性与变异性假说]]双重困境；英国设立教育捐赠基金会（EEF），推出 [[Pupil Premium]] 与《[[EEF Teaching and Learning Toolkit|教学与学习工具包]]》。
 > - **2013年 — 英国 [[What Works Network]] 建立与草根运动收编** 英国建立跨部门 What Works Network；[[ResearchED]] 草根教师循证交流运动兴起并迅速被官方政策[[Discourse|话语]]收编背书。
 > - **2014年 — 循证医学三维模型反思与个案试金石界定** 汉斯·布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014]]）指出教育循证窄化了循证医学经典三维平衡模型，强调宏观统计均值因巨大方差无法替代微观临床专长与个体价值，论证一线教师在本土课堂开展的累积性个案检验与反思性实验才是检验宏观推论的最终试金石。
 > - **2015年 — 美国 [[Every Student Succeeds Act|ESSA]] 确立四级[[Evidence Standards|证据标准]]法定门槛** 美国颁布《每个学生都成功法案》（ESSA），正式确立强、中、有希望、基于原理四级证据标准法定门槛；卡特赖特等学者通过基层访谈揭示学校无法开箱即用套用证据方案的实施困境。

@@ -9,9 +9,9 @@ aliases:
 summary: "以经验观察、受控检验与假设证伪为基础的系统性探究程序；传统实证主义将其预设为贯通自然与社会的普适法则，当代科学哲学与科学教育将其重构为多元情境化的社会认识论实践，而在跨国治理中其亦被超国家机构包装为客观中立的科学决策品牌以推行去政治化协调。"
 type: concept
 domain: "educational-philosophy"
-related_count: 121
-related_level: 12
-related_stars: "💎💎💎💎"
+related_count: 130
+related_level: 13
+related_stars: "💎💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - theme/research-methodology
@@ -48,6 +48,7 @@ related_concepts:
   - "[[Ontology]]"
   - "[[Technical Rationality]]"
   - "[[Communicative Rationality]]"
+  - "[[Lifeworld]]"
   - "[[Instrumental Rationality]]"
   - "[[Evidence-Based Education]]"
   - "[[Deprofessionalisation]]"
@@ -64,6 +65,9 @@ related_concepts:
   - "[[Theory of Knowledge]]"
   - "[[Performance Indicators]]"
   - "[[Governing by Numbers]]"
+  - "[[Philosophical Aesthetics]]"
+  - "[[Aesthetic Truth]]"
+  - "[[Philosophical Hermeneutics]]"
   - "[[Value Neutrality]]"
   - "[[Metascience]]"
   - "[[Epistemological Beliefs]]"
@@ -121,13 +125,17 @@ related_persons:
   - "[[Michael Kratsios]]"
   - "[[Francis Bacon]]"
   - "[[Karl Popper]]"
+  - "[[Hans-Georg Gadamer]]"
+  - "[[Immanuel Kant]]"
   - "[[Dashun Wang]]"
   - "[[Albert-László Barabási]]"
   - "[[Christof Wecker]]"
   - "[[John Hattie]]"
+  - "[[Frankfurt School]]"
 related_facts:
   - "[[OECD]]"
   - "[[PISA]]"
+  - "[[Truth and Method]]"
   - "[[Office of Science and Technology Policy]]"
   - "[[No Child Left Behind Act 2001]]"
 related_arguments:
@@ -143,6 +151,7 @@ related_arguments:
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit11]]"
   - "[[Argument_Liu_2023_NHB]]"
   - "[[Argument_Peterson_1987_OpenCourt]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch09]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
   - "[[Argument_Wrigley_2019_ERE]]"
   - "[[Argument_Wrigley_2018_BERJ]]"
@@ -150,7 +159,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-13
-updated: 2026-12-24
+updated: 2026-12-29
 ---
 
 ---
@@ -255,7 +264,7 @@ updated: 2026-12-24
 > **[[Scientism|科学主义]]批判与教育[[Ontology|本体论]]遮蔽** 该维度聚焦现代性[[Technical Rationality|技术理性]]膨胀对人类主体能动性、复杂[[Communicative Rationality|交往理性]]与教育本质属性的消解。
 
 > [!claim] [[Jürgen Habermas|Habermas, J.]]
-> **实证主义科学主义对生活世界的[[Instrumental Rationality|工具理性]]殖民** 当实证主义将科学方法垄断为人类真理的唯一标准时，它便异化为一种霸权性的[[Scientism|科学主义]]意识形态；这种思维将所有人类知识窄化为追求技术控制的工具理性，不仅抹杀了人文审美、道德反思与批判解放的知识形式，更是将活生生的人类行动者贬低为受机械规律摆布的被动物体。[[Argument_Cohen_Manion_Morrison_2011_Routledge|(Cohen et al., 2011, pp. 437–440)]]
+> **实证主义科学主义对[[Lifeworld|生活世界]]的[[Instrumental Rationality|工具理性]]殖民** 当实证主义将科学方法垄断为人类真理的唯一标准时，它便异化为一种霸权性的[[Scientism|科学主义]]意识形态；这种思维将所有人类知识窄化为追求技术控制的工具理性，不仅抹杀了人文审美、道德反思与批判解放的知识形式，更是将活生生的人类行动者贬低为受机械规律摆布的被动物体。[[Argument_Cohen_Manion_Morrison_2011_Routledge|(Cohen et al., 2011, pp. 437–440)]]
 
 > [!claim] Skourdoumbis, N. & Rowe, E.
 > **[[Evidence-Based Education|循证教育]]对科学方法的教条化与教学本体论抽空** 当代循证教育改革狂热标榜所谓“科学方法”，将教学有效性简化为[[Meta-analysis|元分析]][[Effect Size|效应量]]与[[Statistical Significance|统计显著性]]；这种做法在本体论上抹杀了课堂教学作为师生人际交往与情境生成的复杂生态，使教育研究退化为[[Deprofessionalisation|去专业化]]的技术测量拜物教。[[Argument_Skourdoumbis_2024_AER|(Skourdoumbis & Rowe, 2024, pp. 320–327)]]
@@ -306,7 +315,7 @@ updated: 2026-12-24
 > - **1810–1830 年代 — 启蒙现代性与跨国社会科学改良构想** 朱利安与孔德将科学方法外推至人类社会事务，主张通过分析式[[Questionnaire|问卷]]与系统观察表采集经验事实服务于全人教化。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|(Kaloyannaki & Kazamias, 2009)]]
 > - **19 世纪中后期 — [[Positivism|实证主义]]法典化与社会学独立学科确立** 孔德与密尔系统确立实证[[Epistemology|认识论]]阶梯与经验因果归纳法则，奠定了现代统计与[[Survey Research|调查研究]]的实证根基。[[Argument_Cohen_Manion_Morrison_2011_Routledge|(Cohen et al., 2011)]]
 > - **20 世纪前半叶 — 逻辑实证主义鼎盛与波普尔[[Falsification|证伪主义]]确立** 维也纳学派追求完全经验证实，波普尔（[[Karl Popper]]）提出证伪主义标准，确立检验与潜在反驳的核心标尺。
-> - **1960 — 伽达默尔《真理与方法》批判人文学科效仿自然科学方法论** [[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）指出，康德主观化美学贬损了自然科学之外的一切认知观念，迫使人文学科效仿自然科学方法论操作，反而导致艺术等对象的真理迷失；他论证世上并无现成方法论足以敞开艺术真理，须以[[Philosophical Hermeneutics|哲学诠释学]]重建艺术的认知地位。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 189–190)]]
+> - **1960 — [[Hans-Georg Gadamer|伽达默尔]]《[[Truth and Method|真理与方法]]》批判人文学科效仿自然科学方法论** [[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）指出，[[Immanuel Kant|康德]]主观化[[Philosophical Aesthetics|美学]]贬损了自然科学之外的一切认知观念，迫使人文学科效仿自然科学方法论操作，反而导致艺术等对象的真理迷失；他论证世上并无现成方法论足以敞开[[Aesthetic Truth|艺术真理]]，须以[[Philosophical Hermeneutics|哲学诠释学]]重建艺术的认知地位。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 189–190)]]
 > - **20 世纪 60–80 年代 — 库恩[[Paradigm|范式]]革命与[[Interpretive Paradigm|反实证主义]]哲学高涨** 库恩揭示常规科学与范式转换的历史社会嵌入性，科学方法纯粹客观中立的神话被打破；诠释学派与[[Critical Theory|批判理论]]崛起。
 > - **2000s — [[Nature of Science|科学本质]]与[[Practical Epistemology|实践认识论]]转向** [[William A. Sandoval|桑多瓦尔]]（[[Argument_Sandoval_2005_SE|Sandoval, 2005]]）提出区分形式与实践认识论，揭示中小学将科学方法教条化为单一实验步骤对学生认识论发展的损害。
 > - **2007–2009 — 跨国政策决策中的科学方法品牌化** Martens (2007) 与 [[Argument_Grek_2009_JEdPolicy|Grek (2009, p. 25)]] 揭示经合组织如何将比较转向建构为政治决策的科学方法，依靠客观中立声誉将价值争议置换为技术性指标治理。
@@ -387,7 +396,7 @@ updated: 2026-12-24
 > - [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]] — 系统论述现代科学学（[[Metascience]]）如何将科学方法的因果实验与实证检验反身应用于评估和改革联邦科研资助机制本身（如抽签资助、非共识金券评审），并确立金标准科学评价原则。
 > - [[Argument_Kelly_Licona_2018_EpistemicPractices|Kelly and Licona (2018)]] — 批判学校教育中将科学方法简化为五步线性程序的教条神话，依据维特根斯坦家族相似性与微观[[Discourse|话语]][[Practical Epistemology|实践认识论]]，系统构建涵盖探究科学、工程设计与社会议题的跨领域实践矩阵。
 > - [[Argument_Sandoval_2005_SE|Sandoval (2005)]] — 提出实践[[Epistemology|认识论]]与[[Formal Epistemology|形式认识论]]的[[Analytic Framework|分析框架]]，揭示学生探究活动与所持形式[[Epistemological Beliefs|认识论信念]]的脱节，批判中小学科学教育将科学方法教条化为单一线性规程的神话。
-> - [[Argument_Cohen_Manion_Morrison_2011_Routledge|Cohen et al. (2011)]] — 系统梳理西方教育探究方法论从[[Positivism|实证主义]]向后实证与批判[[Paradigm|范式]]的演化历程，复原传统科学方法八阶段与五步经验进程，并从存在主义、法兰克福学派与吉登斯社会学维度清算其忽视主体能动性的缺陷。
+> - [[Argument_Cohen_Manion_Morrison_2011_Routledge|Cohen et al. (2011)]] — 系统梳理西方教育探究方法论从[[Positivism|实证主义]]向后实证与批判[[Paradigm|范式]]的演化历程，复原传统科学方法八阶段与五步经验进程，并从存在主义、[[Frankfurt School|法兰克福学派]]与吉登斯社会学维度清算其忽视主体能动性的缺陷。
 > - [[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009)]] — 阐明 19 世纪比较教育发轫期将科学方法运用于社会治理与道德改良的现代性源流，剖析朱利安借用分类、制表与事实收集为全人教化与和平治理服务的准实证构想。
 > - [[Argument_Skourdoumbis_2024_AER|Skourdoumbis and Rowe (2024)]] — 批判当代[[Evidence-Based Education|循证教育]]对科学方法的教条化应用，揭示将教学质量简化为[[Meta-analysis|元分析]][[Effect Size|效应量]]与[[Variable|变量]]控制，剥离了教学实践作为人际交往的生成性[[Ontology|本体论]]。
 > - [[Argument_Peterson_1987_OpenCourt|Peterson (1987)]] — 从[[Theory of Knowledge|知识论]]视角界定科学方法的有效性限度与认识论边界，强调[[General Education|通识教育]]的核心在于理解科学方法能够支持哪些结论，以及哪些伦理与价值判断落在其解释范围之外。

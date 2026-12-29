@@ -9,7 +9,7 @@ summary: "基于福柯权力/知识与治理术视角及后结构主义认识论
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 36
+method_related_count: 37
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dbeafe"
@@ -58,6 +58,7 @@ related_methods:
   - "[[Representation Analysis]]"
 related_instruments: []
 related_persons:
+  - "[[Michel Foucault]]"
   - "[[Carol Bacchi]]"
   - "[[Karl Marx]]"
 related_facts:
@@ -67,13 +68,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-08
-updated: 2026-12-18
+updated: 2026-12-29
 ---
 
 ---
 
 > [!def] Post-structural Policy Analysis
-> **[[Post-structuralism|后结构主义]]政策分析（Post-structural Policy Analysis, PSPA）** 是植根于后结构主义[[Epistemology|认识论]]与福柯（Michel Foucault）思想脉络的质性政策研究方法。该方法将政策文本界定为积极生产特定知识、[[Regimes of Truth|真理政制]]与治理边界的实践文本（practical texts），批判将政策视为对客观预存社会问题之技术性中立回应的[[Positivism|实证主义]]立场。核心分析路径在于运用巴奇（[[Carol Bacchi]]）提出的[[Problematisation|问题表征]]分析法（[[Bacchi's WPR Approach|What's the Problem Represented to be]]?, WPR）等[[Operationalization|操作化]]工具，由政策提出的具体解决方案逆向推导其背后的问题表征，并解构其底层假设、历史演变、被沉默议题与主体化效应（[[Argument_Kuortti_2025_JEdPolicy|Kuortti, 2025, pp. 379–381]]）。
+> **[[Post-structuralism|后结构主义]]政策分析（Post-structural Policy Analysis, PSPA）** 是植根于后结构主义[[Epistemology|认识论]]与[[Michel Foucault|福柯]]（Michel Foucault）思想脉络的质性政策研究方法。该方法将政策文本界定为积极生产特定知识、[[Regimes of Truth|真理政制]]与治理边界的实践文本（practical texts），批判将政策视为对客观预存社会问题之技术性中立回应的[[Positivism|实证主义]]立场。核心分析路径在于运用巴奇（[[Carol Bacchi]]）提出的[[Problematisation|问题表征]]分析法（[[Bacchi's WPR Approach|What's the Problem Represented to be]]?, WPR）等[[Operationalization|操作化]]工具，由政策提出的具体解决方案逆向推导其背后的问题表征，并解构其底层假设、历史演变、被沉默议题与主体化效应（[[Argument_Kuortti_2025_JEdPolicy|Kuortti, 2025, pp. 379–381]]）。
 
 > [!method-scope] 方法范围
 > - **研究对象** 法律法规、白皮书、战略路线图、政府间评估报告、部委咨询建议书等官方与非官方政策实践文本。

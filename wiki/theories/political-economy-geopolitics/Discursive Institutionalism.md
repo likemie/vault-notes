@@ -6,10 +6,10 @@ aliases:
 summary: "由薇薇安·施密特（Vivien A. Schmidt）系统确立的制度主义分析范式，将理念与话语置于制度解释的核心，区分实质内容（认知性理念与规范性理念）与互动语境（协调性话语与交流性话语），结合理念权力（通过、支配与内置理念之权力），阐明行动者如何在既有制度结构中协商、重塑或维系制度权威与政策议程。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 28
-theory_related_level: 2
-theory_related_stars: "⭐⭐"
-theory_related_color: "#e0e7ff"
+theory_related_count: 30
+theory_related_level: 3
+theory_related_stars: "💎"
+theory_related_color: "#ede9fe"
 tags:
   - theory/political-economy-geopolitics
   - theme/institutional-analysis
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Global Regionalisms]]"
   - "[[Lifelong Learning]]"
+  - "[[Knowledge Legitimacy]]"
   - "[[Champ]]"
   - "[[Research Question]]"
   - "[[Institutional Maintenance]]"
@@ -44,6 +45,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Jürgen Habermas]]"
+  - "[[Michel Foucault]]"
 related_facts:
   - "[[EU]]"
   - "[[European Education Area]]"
@@ -54,7 +56,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-28
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 ---
@@ -73,7 +75,7 @@ updated: 2026-12-21
 > [!theory-origin] 提出者如何形成理论
 > - **提出者与原始文本** 政治学者薇薇安·施密特（Vivien A. Schmidt）于 2008 年发表《话语制度主义：新制度主义中的第四流派》（*Discursive Institutionalism: The Fourth 'New Institutionalism'?*），并在[[Cumulative Innovation|后续研究]]中与马丁·卡斯滕森（Martin B. Carstensen）联合拓展理念权力分类学（Carstensen & Schmidt, 2016）。[[Argument_Alexiadou_Rambla_2023_EERJ|(Alexiadou & Rambla, 2023, pp. 856–857)]]
 > - **原初问题** 欧洲一体化进程与各国福利国家改革中频繁出现制度形式未改而实质政策重点剧烈变动的经验事实，既有理性主义或结构主义模型难以解释这种“无制度剧变的观念演变”。
-> - **理论资源与材料** 吸收[[Jürgen Habermas|尤尔根·哈贝马斯]]（Jürgen Habermas）的[[Communicative Rationality|交往理性]]与沟通行动理论、米歇尔·福柯（Michel Foucault）的话语权力洞见，以及比较政治经济学中关于政策[[Paradigm|范式]]转移的实证案例。
+> - **理论资源与材料** 吸收[[Jürgen Habermas|尤尔根·哈贝马斯]]（Jürgen Habermas）的[[Communicative Rationality|交往理性]]与沟通行动理论、[[Michel Foucault|米歇尔·福柯]]（Michel Foucault）的话语权力洞见，以及比较政治经济学中关于政策[[Paradigm|范式]]转移的实证案例。
 > - **形成路径** 将理念按功能划分为认知维度与规范维度，将话语按互动场景划分为协调性与交流性维度，进而在 2016 年整合结构与能动视角，提出涵盖三个权力向度的理念权力模型。
 
 > [!dev-timeline] 理论版本与贡献
@@ -97,7 +99,7 @@ updated: 2026-12-21
 ---
 
 > [!theory-proposition] 命题一｜理念具有界定政策因果与确立行动规范的双重功能
-> 政策理念包含多重功能维度。认知性理念为政策制定者提供认识现实的图式，明确何为问题、何为可行方案，使政策行动者能够在特定认知框架内协调行动；规范性理念发挥强烈的合法化功能，依托社会长期形成的默认假设为政治行动赋予价值正当性，决定哪些方案符合共同体价值观。两者在政策文本中相互交织，共同决定政策项目的行动边界。[[Argument_Alexiadou_Rambla_2023_EERJ|(Alexiadou & Rambla, 2023, p. 856)]]
+> 政策理念包含多重功能维度。认知性理念为政策制定者提供认识现实的图式，明确何为问题、何为可行方案，使政策行动者能够在特定认知框架内协调行动；规范性理念发挥强烈的合法化功能，依托社会长期形成的默认假设为政治行动赋予[[Knowledge Legitimacy|价值正当性]]，决定哪些方案符合共同体价值观。两者在政策文本中相互交织，共同决定政策项目的行动边界。[[Argument_Alexiadou_Rambla_2023_EERJ|(Alexiadou & Rambla, 2023, p. 856)]]
 
 > [!example|notitle]
 > 在欧盟制定面向 2030 年的教育战略时，终身学习既作为连接基础教育、职教与成人技能提升的认知因果方案，又承载着保障公民全生命周期学习权利的规范价值。

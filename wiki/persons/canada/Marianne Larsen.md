@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: canada
 person_region: "canada"
-person_related_count: 34
+person_related_count: 36
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -49,6 +49,7 @@ related_theories:
   - "[[Post-structuralism]]"
   - "[[Spatial-Temporalities]]"
   - "[[Critical Theory]]"
+  - "[[Foucault's Disciplinary Power]]"
   - "[[Beyond-Human Spatialities]]"
 related_methods:
   - "[[Discourse Analysis]]"
@@ -57,6 +58,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Jason Beech]]"
+  - "[[Michel Foucault]]"
   - "[[Andreas Kazamias]]"
 related_facts:
   - "[[Comparative and International Education Society]]"
@@ -67,7 +69,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-01
-updated: 2026-12-16
+updated: 2026-12-29
 ---
 
 ---
@@ -75,7 +77,7 @@ updated: 2026-12-16
 > [!person-profile] 人物档案
 > - **身份位置** 加拿大比较教育学家与教育史学家，西安大略大学（Western University）教育学院荣休教授，现任加拿大安大略省民选公立学区理事（public school board trustee），曾任[[Comparative and International Education Society|比较与国际教育学会]]（CIES）会长（2016–2017）；获伦敦大学教育学院（IOE）哲学博士学位。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 199)]]
 > - **核心角色** 比较教育学史学反思、批判性[[Discourse Analysis|话语分析]]与空间理论转向的代表学者。她通过对三大国际旗舰期刊 40 年文章的[[Content Analysis|内容分析]]，实证揭示了二战后比较教育边缘化历史维度的趋势并提出“[[Historical Amnesia|历史健忘症]]”（Historical Amnesia）[[Construct|构念]]；同时长期与[[Jason Beech|杰森·比奇]]合作推动比较[[Educational Space|教育空间]]思维革新，研究涵盖[[Internationalization of Higher Education|高等教育国际化]]、教师教育、国际研究合作与[[Scientific Mobility|学术流动]]的方法论及伦理重构。
-> - **代表贡献** 1. 统计 1955–1994 年三大国际期刊近两千篇文章的研究策略，以历史研究占比跌破 5% 的数据确立“历史健忘症”诊断；2. 推进福柯历史谱系学与[[Post-structuralism|后结构主义]]在比较教育史学中的应用[[Paradigm|范式]]；3. 与比奇共同倡导超越全球/地方与空间/场所二元对立的[[Relational Space|关系性空间]]框架，并将其延伸至[[Topological Spatialisation|拓扑空间化]]、[[Spatial-Temporalities|时空性]]与超越人类空间性。
+> - **代表贡献** 1. 统计 1955–1994 年三大国际期刊近两千篇文章的研究策略，以历史研究占比跌破 5% 的数据确立“历史健忘症”诊断；2. 推进[[Michel Foucault|福柯]]历史谱系学与[[Post-structuralism|后结构主义]]在比较教育史学中的应用[[Paradigm|范式]]；3. 与比奇共同倡导超越全球/地方与空间/场所二元对立的[[Relational Space|关系性空间]]框架，并将其延伸至[[Topological Spatialisation|拓扑空间化]]、[[Spatial-Temporalities|时空性]]与超越人类空间性。
 
 ---
 
@@ -96,7 +98,7 @@ updated: 2026-12-16
 >   - **关键概念／方法** [[Historical Amnesia\|历史健忘症]]、福柯谱系学、[[Content Analysis\|内容分析]]。
 >   - **阶段转向** 奠定在比较教育方法论反思与史学编纂学领域的学术声誉。
 > - **2010s — 教师身份跨国比较史与[[Post-structuralism|后结构主义]]转向**
->   将历史微观档案、规训权力机制与跨国比较相结合，考据维多利亚时代英加两国教师职业身份的建构轨迹。
+>   将历史微观档案、[[Foucault's Disciplinary Power|规训权力]]机制与跨国比较相结合，考据维多利亚时代英加两国教师职业身份的建构轨迹。
 >   - **代表著作** *The Making and Shaping of the Victorian Teacher: A Comparative New Cultural History* (2010)。
 >   - **关键概念／方法** 新文化史、规训权力、主体化机制。
 >   - **阶段转向** 将后结构主义比较史学推进到具体的微观教师史与档案经验研究。

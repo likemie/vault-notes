@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: austria
 person_region: "austria"
-person_related_count: 21
+person_related_count: 24
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -29,17 +29,20 @@ related_concepts:
   - "[[The Sublime]]"
   - "[[Theoretical Perspective]]"
   - "[[Self-control]]"
+  - "[[Philosophical Aesthetics]]"
   - "[[Falsification]]"
   - "[[Hard Belief]]"
   - "[[Epoché]]"
   - "[[Engineering Mindset]]"
 related_theories:
   - "[[Critical Theory]]"
+  - "[[Schiller's Theory of Drives]]"
   - "[[Phenomenology]]"
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Lucian Freud]]"
+  - "[[Frankfurt School]]"
   - "[[Herbert Marcuse]]"
   - "[[Karl Popper]]"
 related_facts:
@@ -53,7 +56,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-12-24
+updated: 2026-12-29
 ---
 
 ---
@@ -118,7 +121,7 @@ updated: 2026-12-24
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 开创精神分析学派，确立潜意识动力学、本能冲动与人格三元结构学说，深刻重塑了 20 世纪西方哲学、心理学、文学批评与批判理论；法兰克福学派学者[[Herbert Marcuse|马尔库塞]]（Herbert Marcuse）即尝试将其冲动学说（快乐原则、现实原则以及爱欲与死亡本能）与古典艺术总体性结合，并质疑其预设冲动具有超历史恒常本性的观点（[[Argument_Hammermeister_2002_Cambridge_Ch08|Hammermeister, 2002, pp. 169–172]]）。
+> - **理论路径** 开创精神分析学派，确立潜意识动力学、本能冲动与人格三元结构学说，深刻重塑了 20 世纪西方哲学、心理学、文学批评与批判理论；[[Frankfurt School|法兰克福学派]]学者[[Herbert Marcuse|马尔库塞]]（Herbert Marcuse）即尝试将其[[Schiller's Theory of Drives|冲动学说]]（快乐原则、现实原则以及爱欲与死亡本能）与古典艺术总体性结合，并质疑其预设冲动具有超历史恒常本性的观点（[[Argument_Hammermeister_2002_Cambridge_Ch08|Hammermeister, 2002, pp. 169–172]]）。
 > - **文化批判路径** 将超验宗教经验与神圣戒律解释为神经症式的本能压抑与父权依恋幻觉，深刻塑造了现代世俗精英阶层的不信文化与怀疑主义倾向。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|(Karp & Zamiska, 2025, p. 72)]]
 > - **社会化与教育哲学路径** 弗洛伊德在《文明及其缺憾》（1930）中阐发的个体本能冲动与文明秩序张力，被教育政策学者（[[Argument_Sahlgren_2015_CPS|Sahlgren, 2015, pp. 64–66]]）用于论证课堂维持教师权威与显性规则的必要性，说明未成年人秩序感与认知规范的养成必须依赖对外部权威的内化。
 
@@ -132,7 +135,7 @@ updated: 2026-12-24
 > [!person-network] 关系网络
 > - **医学先导** 让-马丁·沙可（Jean-Martin Charcot）— 巴黎萨尔佩特里哀医院导师，催眠术与早期歇斯底里症探究引路人。
 > - **家族后裔与艺术共鸣** [[Lucian Freud]] — 弗洛伊德之孙，继承向内穿透性审视并转化为具象肖像艺术。
-> - **理论转化者** [[Herbert Marcuse]] — 吸收其快乐/现实原则与爱欲、死亡本能框架重构批判美学，同时突破其超历史恒常冲动预设。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 170–172)]]
+> - **理论转化者** [[Herbert Marcuse]] — 吸收其快乐/现实原则与爱欲、死亡本能框架重构批判[[Philosophical Aesthetics|美学]]，同时突破其超历史恒常冲动预设。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 170–172)]]
 > - **科学哲学批评者** [[Karl Popper|卡尔·波普尔]]（[[Karl Popper]]）— 批评精神分析不具备[[Falsification|可证伪性]]的科学哲学家。
 
 ---

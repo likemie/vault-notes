@@ -6,7 +6,7 @@ aliases:
 summary: "批判话语分析的核心宏观概念，由诺曼·费尔克拉夫在继承福柯思想基础上系统化。指特定社会领域或制度机构中所有话语实践（包括体裁、话语类型与风格）的总和及其结构化配置方式；表征了特定历史时期权力关系在语言符号领域的相对稳定化分布，其内部边界的松动、渗透与重组是透视制度变迁与意识形态霸权消长的重要依据。"
 type: concept
 domain: "research-methodology"
-related_count: 24
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -41,6 +41,7 @@ related_methods:
   - "[[Critical Discourse Analysis]]"
 related_instruments: []
 related_persons:
+  - "[[Michel Foucault]]"
   - "[[Norman Fairclough]]"
 related_facts:
   - "[[Skills Toward Employment and Productivity]]"
@@ -50,13 +51,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-19
-updated: 2026-12-14
+updated: 2026-12-29
 ---
 
 ---
 
 > [!def] Order of Discourse
-> **[[Discourse|话语]]秩序（Order of Discourse，亦称话语规序）** 是批判性[[Discourse Analysis|话语分析]]（Critical [[Discourse]] Analysis, [[Critical Discourse Analysis|CDA]]）的核心宏观理论范畴，源自法国哲学家米歇尔·福柯（Michel Foucault, 1970）的就职演讲《话语的秩序》（*L'ordre du discours*），并由英国语言学家[[Norman Fairclough|诺曼·费尔克拉夫]]（Norman Fairclough, 1989, 1995, 2003）在三维话语模型中推进为系统的社会学分析工具。话语秩序特指特定社会机构、领域或整个社会网络中，各类话语实践（Discursive Practices）的总和及其结构化的相互关联模式。它涵盖了体裁（Genres）、话语类型（Discourses）与语态风格（Styles）在社会空间中的相对稳定配置；当外部权力结构发生转变时，不同领域间话语秩序的边界松动、重组与相互殖民，构成了观察制度变迁与霸权争夺的结构性指针。[[Argument_Woo_2023_HEP|(Woo, 2023, p. 684)]]
+> **[[Discourse|话语]]秩序（Order of Discourse，亦称话语规序）** 是批判性[[Discourse Analysis|话语分析]]（Critical [[Discourse]] Analysis, [[Critical Discourse Analysis|CDA]]）的核心宏观理论范畴，源自法国哲学家[[Michel Foucault|米歇尔·福柯]]（Michel Foucault, 1970）的就职演讲《话语的秩序》（*L'ordre du discours*），并由英国语言学家[[Norman Fairclough|诺曼·费尔克拉夫]]（Norman Fairclough, 1989, 1995, 2003）在三维话语模型中推进为系统的社会学分析工具。话语秩序特指特定社会机构、领域或整个社会网络中，各类话语实践（Discursive Practices）的总和及其结构化的相互关联模式。它涵盖了体裁（Genres）、话语类型（Discourses）与语态风格（Styles）在社会空间中的相对稳定配置；当外部权力结构发生转变时，不同领域间话语秩序的边界松动、重组与相互殖民，构成了观察制度变迁与霸权争夺的结构性指针。[[Argument_Woo_2023_HEP|(Woo, 2023, p. 684)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指特定制度领域内部各种语言体裁、专业话语与主体风格的总体结构性配置格局。

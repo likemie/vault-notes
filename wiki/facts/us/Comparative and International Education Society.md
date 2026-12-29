@@ -11,7 +11,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 54
+fact_related_count: 55
 fact_related_level: 5
 fact_related_stars: "💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -67,6 +67,7 @@ related_persons:
   - "[[Max Eckstein]]"
   - "[[Gita Steiner-Khamsi]]"
   - "[[Iveta Silova]]"
+  - "[[Frankfurt School]]"
   - "[[Val D. Rust]]"
   - "[[Robert Cowen]]"
 related_facts:
@@ -89,7 +90,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-08
-updated: 2026-12-16
+updated: 2026-12-29
 ---
 
 > [!claim] 核心定位
@@ -179,7 +180,7 @@ updated: 2026-12-16
 > > - **学会主流历史辩护者** 强调 CIES 是吸纳不同学术流派的开放对话平台，正是学会包容性的机制为后殖民学者批判西方霸权提供了最关键的学术讲坛。
 
 > [!citation-card] 元认识论预设与词汇骤变
-> 我们必须更充分地理解各国不同比较教育学派的元认识论假设：例如二战后美国[[Structural Functionalism|结构功能主义]]社会学对美国比较教育的深刻影响，以及法兰克福学派影响的相对匮乏；还有词汇上的骤然突变，它将国际作为比较的修饰语或并列语植入其中。[[Argument_Cowen_2009_HistoryCreation|(Cowen, 2009a, p. 9)]]
+> 我们必须更充分地理解各国不同比较教育学派的元认识论假设：例如二战后美国[[Structural Functionalism|结构功能主义]]社会学对美国比较教育的深刻影响，以及[[Frankfurt School|法兰克福学派]]影响的相对匮乏；还有词汇上的骤然突变，它将国际作为比较的修饰语或并列语植入其中。[[Argument_Cowen_2009_HistoryCreation|(Cowen, 2009a, p. 9)]]
 >
 > *I suspect it will also be necessary to make fuller sense of the meta-epistemic assumptions of a range of [[Comparative Educations]] in a range of countries: for example the effect of structural-functionalist sociology in the USA on American comparative education but the relative lack of effect by the Frankfurt School... the sudden lurch in vocabulary which inserts 'international' as a qualifier of, or as a juxtaposition to, 'comparative'.*
 

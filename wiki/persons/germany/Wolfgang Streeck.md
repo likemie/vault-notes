@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: "germany"
 person_region: "germany"
-person_related_count: 30
+person_related_count: 32
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Institutional Complementarity]]"
   - "[[Neoliberalism]]"
   - "[[Rule Enactment]]"
+  - "[[Aesthetic Semblance]]"
 related_theories:
   - "[[Theory of Gradual Institutional Change]]"
   - "[[Historical Institutionalism]]"
@@ -50,6 +51,7 @@ related_instruments: []
 related_persons:
   - "[[Max Planck]]"
   - "[[Kathleen Thelen]]"
+  - "[[Frankfurt School]]"
   - "[[James Madison]]"
   - "[[James Mahoney]]"
   - "[[Peter A. Hall]]"
@@ -62,7 +64,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-11
-updated: 2026-11-19
+updated: 2026-12-29
 ---
 
 ---
@@ -81,7 +83,7 @@ updated: 2026-11-19
 
 > [!timeline] 生平与职涯
 > - **1946** 出生于德国兰斯巴赫（Lollar）。
-> - **1972** 于法兰克福大学获社会学学位，深受法兰克福学派批判社会理论熏陶。
+> - **1972** 于法兰克福大学获社会学学位，深受[[Frankfurt School|法兰克福学派]]批判社会理论熏陶。
 > - **1980** 于比勒费尔德大学获社会学博士学位。
 > - **1980–1988** 任职于柏林社会科学研究中心（WZB），专注于德国工会、产业民主与[[Apprenticeship|学徒培训]]制度实证研究。
 > - **1988–1995** 任教于美国威斯康星大学[[James Madison|麦迪逊]]分校（University of Wisconsin-Madison），出任社会学与工业关系讲席教授，深度融入英美比较政治经济学学术共同体。
@@ -96,7 +98,7 @@ updated: 2026-11-19
 > - **1980年代–1990年代初 — 产业民主与多元协调资本主义** 探究战后德国社会市场经济为何能够兼顾经济效率与社会公平。
 >   - **代表著作** *Social Institutions and Economic Performance* (1992); *Works Councils* (1995, with J. Rogers)。
 >   - **关键概念／方法** 共同决定制（Codetermination）、有益的约束（Beneficial Constraints）、社会嵌入。
->   - **阶段转向** 论证高工资、强工会与刚性规制并非经济发展的绊脚石，反而是倒逼企业走高质量、高技能“多元优质生产”（Diversified Quality Production）的制度性激励。
+>   - **阶段转向** 论证高工资、强工会与刚性规制并非经济发展的绊脚石，反而是促使企业走高质量、高技能“多元优质生产”（Diversified Quality Production）的制度性激励。
 > - **1990年代中–2000年代末 — 渐进制度演化形态学与德国体制[[Liberalization|自由化]]** 直面资本全球化冲击，批判传统[[Path Dependence|路径依赖理论]]将协调市场体制视为不可变稳态的教条。
 >   - **代表著作** *Beyond Continuity* (2005, with K. Thelen); *Re-Forming Capitalism* (2009)。[[Argument_Streeck_Thelen_2005_OUP|(Streeck & Thelen, 2005, pp. 1–39)]]
 >   - **关键概念／方法** [[Institutional Displacement|制度置换]]、[[Institutional Layering|制度层叠]]、[[Institutional Drift|制度漂移]]、[[Institutional Conversion|制度转换]]、[[Institutional Exhaustion|制度耗竭]]、去组织化（Disorganization）。
@@ -104,12 +106,12 @@ updated: 2026-11-19
 > - **2010年代至今 — 民主资本主义的结构危机与晚期政治批判** 转向宏观历史社会学批判，反思全球金融化与欧洲一体化对民主主权的侵蚀。
 >   - **代表著作** *Buying Time: The Delayed Crisis of Democratic Capitalism* (2014); *How Will Capitalism End?* (2016)。
 >   - **关键概念／方法** 债务国家、巩固国家（Consolidation State）、资本主义终结、民主与市场脱节。
->   - **阶段转向** 从中观制度协调分析跃升至宏观政经矛盾批判，指出战后西方国家通过通胀、国债与私人债务“购买时间”的妥协模式已达极限。
+>   - **阶段转向** 从中观制度协调分析转向宏观政经矛盾批判，指出战后西方国家通过通胀、国债与私人债务“购买时间”的妥协模式已达极限。
 
 ---
 
 > [!claim] 核心思想
-> 制度绝非自我维系的和谐平衡或技术最优设计，而是蕴含深刻阶级张力与权力冲突的暂时政治停火协议；由于任何形式规则在践行中都面临认知不完备与利益抵触，制度设计与[[Rule Enactment|制度践行]]之间永远存在不闭合的缝隙。在长时段常规历史博弈中，行动者通过向外围叠加新规则、利用解释缝隙转用既有资源、策略性放任旧规则效能漂移或过度支取体制前提，完全能够在保持体制外壳连续性的假象下，累积完成颠覆性质的制度重塑。
+> 制度绝非自我维系的和谐平衡或技术最优设计，而是蕴含深刻阶级张力与权力冲突的暂时政治停火协议；由于任何形式规则在践行中都面临认知不完备与利益抵触，制度设计与[[Rule Enactment|制度践行]]之间永远存在不闭合的缝隙。在长时段常规历史博弈中，行动者通过向外围叠加新规则、利用解释缝隙转用既有资源、策略性放任旧规则效能漂移或过度支取体制前提，完全能够在保持体制外壳连续性的[[Aesthetic Semblance|假象]]下，累积完成颠覆性质的制度重塑。
 
 > [!citation-card] 规则设计与践行脱节作为内生演化根源
 > 现实中的制度规则永远不可能将未来的所有情境规定无遗。正因为设计与践行之间必然存在缺口，行动者对规则的遵循才绝非机械的执行，而是一场永不停歇的解释与博弈过程。行动者在规则边界处所做的微小调整、变通与回避，正是驱使制度在看似连续的外壳下发生渐进质变的内生引擎。[[Argument_Streeck_Thelen_2005_OUP|(Streeck & Thelen, 2005, pp. 14–16)]]

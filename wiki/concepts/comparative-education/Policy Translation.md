@@ -7,7 +7,7 @@ aliases:
 summary: "外来政策模型、跨国评估指标或国际经验在进入本土语境时，被本土决策行动者依据自身政治合法化需要进行战略性语义重构与修辞再造的话语机制。"
 type: concept
 domain: "comparative-education"
-related_count: 38
+related_count: 39
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -26,10 +26,10 @@ related_concepts:
   - "[[Problem Solving]]"
   - "[[Geopolitics]]"
   - "[[Neoliberalism]]"
-  - "[[Transnational Education]]"
   - "[[Document]]"
   - "[[Language-of-State]]"
   - "[[Problematisation]]"
+  - "[[Transnational Education]]"
   - "[[Country Ownership]]"
   - "[[Competitiveness]]"
   - "[[Bilingual Education Policy]]"
@@ -45,6 +45,7 @@ related_methods:
   - "[[Discourse Analysis]]"
 related_persons:
   - "[[Gita Steiner-Khamsi]]"
+  - "[[Michel Foucault]]"
   - "[[David P. Phillips]]"
   - "[[David Phillips]]"
   - "[[Kimberly Ochs]]"
@@ -63,13 +64,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-10
-updated: 2026-12-14
+updated: 2026-12-29
 ---
 
 ---
 
 > [!def] Policy Translation
-> 政策转译（Policy Translation）是指外来政策理念、跨国治理指标（如[[PISA|国际学生评估项目]] [[PISA]] 成绩）或国际参照经验在移入本土制度语境时，由本土政策行动者依据自身政治议程与合法化诉求，实施主动编码、语义改写与意义重构的[[Discourse|话语]]运作机制。比较教育学者[[Gita Steiner-Khamsi|吉塔·斯泰纳-哈姆西]]（Gita Steiner-Khamsi, 2014, 2016）系统确立了该范畴，用以超越传统比较教育学将[[Policy Borrowing|政策借用]]与贷出视为客观技术移植的实体主义倾向。金莫·库尔蒂（Kimmo Kuortti, 2025）将政策转译整合进福柯[[Post-structural Policy Analysis|后结构政策分析]]框架，揭示本土决策层如何将国际关注战略性偷换为市场需求，进而为激进的商业化改革确立制度正当性。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 378, 387–388)]]; [[Argument_Chua_2011_CILP|(Chua, 2011, pp. 142–144)]]
+> 政策转译（Policy Translation）是指外来政策理念、跨国治理指标（如[[PISA|国际学生评估项目]] [[PISA]] 成绩）或国际参照经验在移入本土制度语境时，由本土政策行动者依据自身政治议程与合法化诉求，实施主动编码、语义改写与意义重构的[[Discourse|话语]]运作机制。比较教育学者[[Gita Steiner-Khamsi|吉塔·斯泰纳-哈姆西]]（Gita Steiner-Khamsi, 2014, 2016）系统确立了该范畴，用以超越传统比较教育学将[[Policy Borrowing|政策借用]]与贷出视为客观技术移植的实体主义倾向。金莫·库尔蒂（Kimmo Kuortti, 2025）将政策转译整合进[[Michel Foucault|福柯]][[Post-structural Policy Analysis|后结构政策分析]]框架，揭示本土决策层如何将国际关注战略性偷换为市场需求，进而为激进的商业化改革确立制度正当性。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 378, 387–388)]]; [[Argument_Chua_2011_CILP|(Chua, 2011, pp. 142–144)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向本土决策者将外部跨国话语、国际排行榜或外来模式，按本国利益诉求进行修辞再造与话语重塑的能动过程。
@@ -159,8 +160,8 @@ updated: 2026-12-14
 
 > [!debates|notitle] 学术争议
 >
-> > [!axis] 全球制度同质化趋同论 vs 本土能动转译论
-> > 争论跨国教育改革究竟受全球文化趋同压力主导，还是由本土行动者的策略性转译塑造。
+> > [!axis] 全球制度同质化[[Convergence Theory in Comparative Education|趋同论]] vs 本土能动转译论
+> > 争论[[Transnational Education|跨国教育]]改革究竟受全球文化趋同压力主导，还是由本土行动者的策略性转译塑造。
 > >
 > > - **世界文化趋同论（[[Convergence Theory in Comparative Education|Convergence Theory]]，如 [[John W. Meyer|John Meyer]] et al.）** 强调跨国组织（如 [[OECD]]、[[World Bank|世界银行]]）通过全球标准、评估指标与趋同压力，强力塑造同质化的世界教育文化，民族[[Country Ownership|国家自主性]]趋于消解。
 > > - **本土能动转译论（Steiner-Khamsi, 2016）** 主张主权国家具有积极能动性以改造外来模式；即便表面采纳完全相同的国际政策[[Discourse|话语]]标签，本土决策层在具体转译时也赋予其服务于本国特殊政治利益的异质功能。

@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 53
+person_related_count: 54
 person_related_level: 5
 person_related_stars: "💎⭐⭐"
 person_related_color: "#ffedd5"
@@ -77,6 +77,7 @@ related_methods:
 related_persons:
   - "[[Émile Durkheim]]"
   - "[[Robert Cowen]]"
+  - "[[Michel Foucault]]"
   - "[[Pierre Bourdieu]]"
   - "[[Stephen Ball]]"
   - "[[Michael Young]]"
@@ -86,7 +87,7 @@ related_facts:
 confidence: high
 status: completed
 created: '2026-06-06'
-updated: 2026-12-17
+updated: 2026-12-29
 ---
 
 > [!person-profile] 人物档案
@@ -168,7 +169,7 @@ updated: 2026-12-17
 ---
 
 > [!person-network] 关系网络
-> - **师承与思想渊源** 埃米尔·涂尔干（提供有机团结、集体意识与分类控制的社会学基石）、米歇尔·福柯（话语规则与微观权力运作）。
+> - **师承与思想渊源** 埃米尔·涂尔干（提供有机团结、集体意识与分类控制的社会学基石）、[[Michel Foucault|米歇尔·福柯]]（话语规则与微观权力运作）。
 > - **学术盟友与理论互鉴** 迈克尔·扬（1970 年代共同开辟知识社会学转向，晚年共同促成社会实在论复兴）、[[Pierre Bourdieu|皮埃尔·布迪厄]]（布迪厄偏重外部[[Cultural Capital|文化资本]]与[[Champ|场域]][[Habitus|惯习]]，伯恩斯坦剖析教育知识内部传递的代码与分类语法）、[[Stephen Ball|斯蒂芬·鲍尔]]（运用伯恩斯坦横向知识结构重构英国教育社会学史）。
 > - **论敌与方法论对立** 微观现象学派、常人方法学派与主观互动论者；保守派语言赤字论者。
 

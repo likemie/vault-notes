@@ -7,7 +7,7 @@ aliases:
 summary: "欧盟在 20 世纪 90 年代中后期确立的超国家宏观政策话语与治理图式，将教育、科研与培训深度绑定于全球经济竞争与就业增长，把知识界定为可度量与可消费的商品，依托欧洲教育区建设与全景敞视式软法规训驱动成员国体制趋同"
 type: concept
 domain: "comparative-education"
-related_count: 35
+related_count: 39
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Social Economy]]"
   - "[[Paradigm]]"
   - "[[European Education Space]]"
+  - "[[Educational Space]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Competitiveness]]"
   - "[[Evidence-Based Policy-Making]]"
@@ -36,14 +37,17 @@ related_concepts:
   - "[[Technologies of Surveillance]]"
   - "[[Peer Pressure]]"
   - "[[Policy Network]]"
+  - "[[Organizational Legitimacy]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Panopticism]]"
+  - "[[Foucault's Disciplinary Power]]"
   - "[[Comparative Regionalism]]"
 related_methods:
   - "[[Discourse Analysis]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Michel Foucault]]"
 related_facts:
   - "[[EU]]"
   - "[[European Commission]]"
@@ -62,7 +66,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-27
-updated: 2026-12-03
+updated: 2026-12-29
 ---
 
 ---
@@ -81,7 +85,7 @@ updated: 2026-12-03
 > *As an approach to education, 'Europe of Knowledge' is sometimes considered as a signifier of a certain socio-economic, political, cultural and educational 'paradigm', identified with a certain construction of the European educational reality. In this sense, the way 'Europe of Knowledge' is presented by the EU actually serves as a 'roadmap' or a 'diagram' of 'power-knowledge' relations in the European Union, exemplifying the close nexus of discourses and practices that aim at the formation of a European Area of Education.*
 
 > [!boundary]- 概念边界
-> - 不等于 [[European Education Space]]：欧洲教育空间是指涵盖跨国流动、数据治理与制度互认的制度性空间与实践载体；知识欧洲则是主导和规范该空间运作的核心意识形态话语、战略纲领与权力与知识图式。
+> - 不等于 [[European Education Space]]：欧洲[[Educational Space|教育空间]]是指涵盖跨国流动、数据治理与制度互认的制度性空间与实践载体；知识欧洲则是主导和规范该空间运作的核心意识形态话语、战略纲领与权力与知识图式。
 > - 不等于 [[Knowledge-Based Economy]]：知识经济是宏观经济学与社会学对生产方式演进的总体指称；知识欧洲是欧盟为应对知识经济挑战、维护地缘[[Competitiveness|竞争力]]而专门建构的政治与教育治理话语体系。
 
 ---
@@ -119,7 +123,7 @@ updated: 2026-12-03
 > **软法规训与全景监视机制** 考察[[EU|欧盟]]如何在缺乏强制性立法权威的宪制约束下，依托技术官僚精英与数字监控技术建立对成员国教育主权的隐性规训。
 
 > [!claim] [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]]
-> **[[Technologies of Surveillance|规训监视技术]]与欧洲教育[[Panopticism|全景敞视]]的建立** 帕西亚斯与鲁萨基斯指出，知识欧洲不仅是一套政策修辞，更是一套成熟的规训权力技术体系。面对《马斯特里赫特条约》[[Subsidiarity Principle|辅助性原则]]严禁推进立法一体化的宪制限制，欧盟在[[Lisbon Strategy|里斯本战略]]中确立[[Open Method of Coordination|开放协调法]]，由非民选的技术专家官僚主导，推行由结果掌舵（steering by results）的治理模式。该机制综合运用了三种监视技术：以量化指标和统计图表为载体的凝视技术（technologies of theasis），将成员国体制置于透明强光之下；以基准线、最佳实践与同行评审为载体的绩效技术（technologies of performance），施加持续的声誉与[[Peer Pressure|同侪压力]]；以及以常设工作组与专业网络为载体的治理技术（technologies of governance）。成员国在签署共同目标的同时，自愿将外部规训机制嵌入国内政策规划，最终在[[European Education Area|欧洲教育区]]上空确立了高度隐蔽却严密运转的现代全景敞视建筑。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 486–487, 490–493)]]
+> **[[Technologies of Surveillance|规训监视技术]]与欧洲教育[[Panopticism|全景敞视]]的建立** 帕西亚斯与鲁萨基斯指出，知识欧洲不仅是一套政策修辞，更是一套成熟的[[Foucault's Disciplinary Power|规训权力]]技术体系。面对《马斯特里赫特条约》[[Subsidiarity Principle|辅助性原则]]严禁推进立法一体化的宪制限制，欧盟在[[Lisbon Strategy|里斯本战略]]中确立[[Open Method of Coordination|开放协调法]]，由非民选的技术专家官僚主导，推行由结果掌舵（steering by results）的治理模式。该机制综合运用了三种监视技术：以量化指标和统计图表为载体的凝视技术（technologies of theasis），将成员国体制置于透明强光之下；以基准线、最佳实践与同行评审为载体的绩效技术（technologies of performance），施加持续的声誉与[[Peer Pressure|同侪压力]]；以及以常设工作组与专业网络为载体的治理技术（technologies of governance）。成员国在签署共同目标的同时，自愿将外部规训机制嵌入国内政策规划，最终在[[European Education Area|欧洲教育区]]上空确立了高度隐蔽却严密运转的现代全景敞视建筑。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 486–487, 490–493)]]
 
 ---
 
@@ -135,7 +139,7 @@ updated: 2026-12-03
 > - **1997 — 话语确立阶段** 欧盟委员会发布《2000年议程》与《迈向知识欧洲》政策公报，正式确立“知识欧洲”政策纲领，将教育、科研与培训绑定于欧洲地缘竞争力与就业战略。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 480, 486–487)]]
 > - **1999–2000 — 制度化落地阶段** 《索邦宣言》签署与[[Lisbon Strategy|里斯本战略]]启动，确立建设全球最具竞争力的知识经济体战略目标，开放协调法被确立为核心治理工具。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 480, 486)]]
 > - **2002–2010 — 规训监视深化阶段** “[[Education and Training 2010|教育与培训 2010]]”工作规划全面展开，量化基准指标、同行评审与指标仪表板系统化嵌入成员国政策周期，形成常态化全景式治理。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 487–492)]]
-> - **2009 — 全景敞视批判解构** 帕西亚斯与鲁萨基斯运用福柯规训理论，系统解构知识欧洲[[Policy Network|政策网络]]，揭示其依托软法监控构筑现代教育全景敞视建筑的技术官僚本质。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 479–494)]]
+> - **2009 — 全景敞视批判解构** 帕西亚斯与鲁萨基斯运用[[Michel Foucault|福柯]]规训理论，系统解构知识欧洲[[Policy Network|政策网络]]，揭示其依托软法监控构筑现代教育全景敞视建筑的技术官僚本质。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 479–494)]]
 > - **2017 — 区域主义比较视阈下的战略定位解析** [[Argument_Chou_2017_PolSoc|Chou and Ravinet (2017)]] 系统梳理欧洲高教区域演进，阐明“知识欧洲”战略定位如何驱动高等教育从条约边缘上升为欧盟核心议程，并为超国家机构创设深层政策工具提供合法化依托。
 
 ---
@@ -146,5 +150,5 @@ updated: 2026-12-03
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Chou_2017_PolSoc|Chou and Ravinet (2017)]] — 从[[Comparative Regionalism|比较区域主义]]视角论述里斯本战略确立“知识欧洲”对高等教育政策地位的深层重塑，揭示知识经济话语如何将大学定位为区域创新与市场竞争的核心引擎，并为欧盟委员会拓展深层政策协调工具赋予制度合法性（pp. 147–148）。
+> - [[Argument_Chou_2017_PolSoc|Chou and Ravinet (2017)]] — 从[[Comparative Regionalism|比较区域主义]]视角论述里斯本战略确立“知识欧洲”对高等教育政策地位的深层重塑，揭示知识经济话语如何将大学定位为区域创新与市场竞争的核心引擎，并为欧盟委员会拓展深层政策协调工具赋予[[Organizational Legitimacy|制度合法性]]（pp. 147–148）。
 > - [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] — 结合福柯权力-知识理论批判解构 1992–2007 年欧盟教育话语演进，揭示知识欧洲如何通过市场化、软法协调与开放协调法构筑欧洲教育全景敞视建筑。

@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 29
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 30
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1949"
 died: ""
 lifespan: "1949–至今"
@@ -46,6 +46,7 @@ related_theories:
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Frankfurt School]]"
   - "[[Jürgen Habermas]]"
   - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Karl Marx]]"
@@ -61,7 +62,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-17
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 （阿克塞尔·霍耐特）
@@ -69,7 +70,7 @@ updated: 2026-12-21
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 德国当代著名社会哲学家、[[Critical Theory|批判理论]]思想家，法兰克福学派第三代核心领军人物，法兰克福大学社会哲学讲座教授、哥伦比亚大学哲学系教授，曾长期担任法兰克福大学社会研究所（Institut für Sozialforschung, IfS）所长（2001–2018）。
+> - **身份位置** 德国当代著名社会哲学家、[[Critical Theory|批判理论]]思想家，[[Frankfurt School|法兰克福学派]]第三代核心领军人物，法兰克福大学社会哲学讲座教授、哥伦比亚大学哲学系教授，曾长期担任法兰克福大学社会研究所（Institut für Sozialforschung, IfS）所长（2001–2018）。
 > - **核心角色** 师承[[Jürgen Habermas|尤尔根·哈贝马斯]]（[[Jürgen Habermas]]），开创以[[Georg Wilhelm Friedrich Hegel|黑格尔]]耶拿时期承认哲学与米德社会心理学为基底的“主体间[[Recognition Theory|相互承认理论]]”，将批判理论从第二代的纯粹言说商谈程序推进至关涉情感、权利与尊严的微观道德体验；其理论构成了当代[[Critical Pedagogy|批判教育学]]者反思[[Neo-Taylorism|新泰勒主义]]量化问责与[[Technical Rationality|技术理性]]的核心规范武器。
 > - **代表贡献** 创立包含“爱—权利—社会尊严”的三位一体相互承认理论体系（[[Recognition Theory]]）；重新阐释[[Karl Marx|马克思]]主义经典“物化”（Verdinglichung）概念，界定物化本质上是对原初主体间承认的系统性遗忘；为尼尔森与克利特默勒（[[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a]]）解构《[[Visible Learning|可见的学习]]》抽离师生[[Intentionality|主体意向性]]提供了核心批判框架。
 

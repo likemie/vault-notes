@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 31
+person_related_count: 36
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -28,12 +28,14 @@ tags:
   - region/us
 related_concepts:
   - "[[Epistemology]]"
+  - "[[Inclusive Education]]"
   - "[[Cosmopolitanism]]"
   - "[[Paradigm]]"
   - "[[Positivism]]"
   - "[[Discourse]]"
   - "[[Scientific Method]]"
   - "[[Knowledge Questions]]"
+  - "[[Methexis]]"
   - "[[Lifelong Learning]]"
   - "[[Technical Rationality]]"
   - "[[Knowledge Framework]]"
@@ -46,6 +48,7 @@ related_theories:
   - "[[Post-structuralism]]"
   - "[[Educational Governance Framework]]"
   - "[[Two Problematics of Educational Inclusion and Exclusion]]"
+  - "[[Foucault's Disciplinary Power]]"
   - "[[World Society Theory]]"
   - "[[Conditioned State Theory]]"
 related_methods:
@@ -53,9 +56,11 @@ related_methods:
   - "[[Analytic Framework]]"
 related_persons:
   - "[[James Madison]]"
+  - "[[Michel Foucault]]"
   - "[[Liliana Esther Olmos]]"
   - "[[Michael W. Apple]]"
   - "[[Carlos Alberto Torres]]"
+  - "[[Karl Marx]]"
 related_facts:
   - "[[OECD]]"
   - "[[EU]]"
@@ -66,15 +71,15 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-28
-updated: 2026-11-02
+updated: 2026-12-29
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 美国当代著名比较教育学者、课程历史学家与社会[[Epistemology|认识论]]泰斗，威斯康星大学[[James Madison|麦迪逊]]分校（University of Wisconsin-Madison）课程与教学系教授。
-> - **核心角色** 率先将米歇尔·福柯（Michel Foucault）的[[Discourse Analysis|话语分析]]、微观权力物理学与现代“[[Governmentality|治理术]]”（Governmentality）系统引入教育研究；开创了教育研究的“社会认识论”（Social Epistemology）传统；深度揭示了[[OECD|经合组织]]等国际组织如何通过教师教育跨国标准重构社会规训网络。
-> - **代表贡献** 提出教育改革中的“救赎叙事与排斥系统”（Inclusion and Exclusion System）[[Analytic Framework|分析框架]]；主持并出版 8 国教师教育改革跨国比较研究（1993）；出版代表作《争夺灵魂：学校教育政治学与教师的建构》（1998）与《[[Cosmopolitanism|世界主义]]与学校改革时代》（2008）。
+> - **核心角色** 率先将[[Michel Foucault|米歇尔·福柯]]（Michel Foucault）的[[Discourse Analysis|话语分析]]、微观权力物理学与现代“[[Governmentality|治理术]]”（Governmentality）系统引入教育研究；开创了教育研究的“社会认识论”（Social Epistemology）传统；深度揭示了[[OECD|经合组织]]等国际组织如何通过教师教育跨国标准重构社会规训网络。
+> - **代表贡献** 提出教育改革中的“救赎叙事与排斥系统”（[[Inclusive Education|Inclusion]] and Exclusion System）[[Analytic Framework|分析框架]]；主持并出版 8 国教师教育改革跨国比较研究（1993）；出版代表作《争夺灵魂：学校教育政治学与教师的建构》（1998）与《[[Cosmopolitanism|世界主义]]与学校改革时代》（2008）。
 
 > [!citation-card] [[Liliana Esther Olmos|奥尔莫斯]]与托雷斯论波普科维茨的国际组织教师教育规训研究
 > 在一项针对八个国家教师教育改革实践的研究中，波普科维茨与佩雷拉（Popkewitz & Pereyra, 1993）指出，诸如经济合作与发展组织（OECD）和[[EU|欧洲共同体]]等国际跨国组织，正在推进规训教师教育的法规政策演变中扮演着至关重要的枢纽角色。[[Argument_Olmos_Torres_2009_StateTheories|(Popkewitz & Pereyra, 1993; Olmos & Torres, 2009, p. 80)]]
@@ -104,7 +109,7 @@ updated: 2026-11-02
 >   - **阶段转向** 突破传统国家中心论视角，实证证明[[OECD|经合组织]]（[[OECD]]）与[[EU|欧盟]]等跨国多边组织正通过推行统一的教师胜任力模型与专业标准，自上而下重塑民族国家教师的职业认同与社会调控机制。
 > - **2000s–至今 — 社会[[Epistemology|认识论]]与[[Cosmopolitanism|世界主义]]排斥逻辑** 此阶段建构起深邃的历史认识论与世界主义批判。
 >   - **代表著作** *[[Educational Governance Framework|Educational Governance]] and Social Inclusion and Exclusion* (2000, with S. Lindblad); *Cosmopolitanism and the Age of School Reform* (2008)。
->   - **关键概念／理论** 社会认识论、理性系统（Systems of Reason）、双重姿态（Double Gesture of Inclusion/Exclusion）、教育治理[[Two Problematics of Educational Inclusion and Exclusion|双重问题式]]（[[Knowledge Questions|知识问题]]式与公平-参与问题式）。
+>   - **关键概念／理论** 社会认识论、理性系统（Systems of Reason）、双重姿态（Double Gesture of Inclusion/Exclusion）、教育治理[[Two Problematics of Educational Inclusion and Exclusion|双重问题式]]（[[Knowledge Questions|知识问题]]式与公平-[[Methexis|参与问题]]式）。
 >   - **阶段转向** 揭露现代学校教育口头上倡导普惠全纳与“世界主义[[Lifelong Learning|终身学习]]者”，但在实际认识论分类系统中，却通过将达不到标准的孩子定义为“有风险的”、“落后的”，制造了精巧的二次排斥与边缘化。该框架关于知识资格系统与结构性参与的区分，被后续学者深度整合进学校空间治理与流动人口排斥分析中。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, pp. 367–368)]]
 
 ---
@@ -113,7 +118,7 @@ updated: 2026-11-02
 > 波普科维茨的核心思想在于**开创了教育研究的“社会[[Epistemology|认识论]]”，揭示现代教育改革所标榜的科学进步与全纳理念，实质上是一套制造规训与分类排斥的权力理性系统**。他指出，权力不仅体现为国家法律的硬性强制，更体现为关于“什么是合格教师”、“什么是[[Lifelong Learning|终身学习]]者”的[[Discourse|话语]]分类标准。像[[OECD|经合组织]]这样的跨国机构，正是通过制定去情境化的教师能力指标与评价框架，行使着无形的跨国[[Governmentality|治理术]]；这种所谓的改革话语看似旨在包容所有人，却在分类体系底层系统性地把弱势群体打上“不合格”烙印。
 
 > [!citation-card] 跨国组织在教师教育法规中的社会规训角色
-> 教师教育改革绝非单纯的师资培训技术改良，而是一种深刻的社会规训实践。经合组织（OECD）与[[EU|欧洲共同体]]等国际跨国组织，正在通过倡导能力本位与专业胜任力标准，强力重构民族国家关于教师选拔、认证与履职的法规网络，使跨国[[Technical Rationality|技术官僚理性]]格局深度嵌入民族国家教育肌理。[[Argument_Olmos_Torres_2009_StateTheories|(Popkewitz & Pereyra, 1993; Olmos & Torres, 2009, p. 80)]]
+> 教师教育改革绝非单纯的师资培训技术改良，而是一种深刻的社会[[Foucault's Disciplinary Power|规训实践]]。经合组织（OECD）与[[EU|欧洲共同体]]等国际跨国组织，正在通过倡导能力本位与专业胜任力标准，强力重构民族国家关于教师选拔、认证与履职的法规网络，使跨国[[Technical Rationality|技术官僚理性]]格局深度嵌入民族国家教育肌理。[[Argument_Olmos_Torres_2009_StateTheories|(Popkewitz & Pereyra, 1993; Olmos & Torres, 2009, p. 80)]]
 >
 > *In an eight-country study of reforms of teacher education, Popkewitz and Pereyra (1993) argued that international organizations, such as the Organization for Economic Cooperation and Development (OECD); and the European community are playing crucial roles in promoting changes in regulations governing teacher education.*
 
@@ -137,7 +142,7 @@ updated: 2026-11-02
 > > [!axis] 福柯[[Discourse|话语]][[Determinism|决定论]] vs 政治经济学物质结构基础
 > > 围绕后结构社会[[Epistemology|认识论]]是否过度强调“话语”而忽视了资本积累与阶级物质基础的争鸣。
 > >
-> > - **新马克思主义政治经济学者** 批评其分析过度聚焦于语言分类、理性系统与微观[[Governmentality|治理术]]，可能在一定程度上淡化了跨国资本、主权债务以及阶级剥削等硬性物质力量的决定性作用。
+> > - **新[[Karl Marx|马克思]]主义政治经济学者** 批评其分析过度聚焦于语言分类、理性系统与微观[[Governmentality|治理术]]，可能在一定程度上淡化了跨国资本、主权债务以及阶级剥削等硬性物质力量的决定性作用。
 > > - **Popkewitz（1991, 2008）** 辩护指出，话语绝非空洞的语言修辞，话语本身就是物质性的制度实践与社会规训的肉身具象；只有解构其认识论分类，才能触及权力运作的最深层机制。
 
 ---

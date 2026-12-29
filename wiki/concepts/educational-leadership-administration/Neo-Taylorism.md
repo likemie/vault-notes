@@ -7,7 +7,7 @@ aliases:
 summary: "Taylor 科学管理原理在教育行政与学校治理中的当代复兴，指运用唯一最佳方法预设、效应量排名、碎片化操作单元与全景监控规训教学与专业劳动的管理思潮。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 72
+related_count: 73
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -71,6 +71,7 @@ related_methods:
   - "[[Discourse Analysis]]"
 related_persons:
   - "[[John Hattie]]"
+  - "[[Michel Foucault]]"
   - "[[Scott Eacott]]"
   - "[[Klaus Nielsen]]"
 related_facts:
@@ -98,7 +99,7 @@ related_instruments:
 confidence: high
 status: draft
 created: 2026-05-03
-updated: 2026-12-17
+updated: 2026-12-29
 ---
 
 > [!def] Neo-Taylorism
@@ -138,7 +139,7 @@ updated: 2026-12-17
 > - **唯一最佳方法的普适性假设（The "One Best Way" Pretense）** 预设教育世界存在超越历史背景、阶级结构与文化情境的通用最佳教学干预法；只要依据[[Effect Size|效应量]]排行榜依样画葫芦，任何学校皆能达致卓越（[[Argument_Eacott_2017_SLM|Eacott, 2017]]; [[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a]]）。
 > - **教学实践的机械拆解与原子化（Atomization into Discrete Units）** 将复杂的教育活动解构为离散、可孤立控制的微小技术[[Variable|变量]]（如设定目标、提问频次、提供矫正），以碎片化操作替代有机的师生交往生态与整体育人（[[Argument_Eacott_2017_SLM|Eacott, 2017, p. 422]]）。
 > - **[[Return on Investment|投资回报率]]与效应量至上逻辑（Return on Investment Metricism）** 将经济学[[Costs Benefits Ratio in Research Ethics|成本收益比]]移植于课堂，以 0.40 支点效应量作为资源投放判决依据，诱导学校追求速成量化增益，压制难以快速量化的深层批判思维与情感素养（[[Argument_Eacott_2019_IJLE|Eacott, 2019, p. 778]]）。
-> - **数字化全景监控与持续数据生产（[[Panopticism|panoptic surveillance]] & Data Production）** 借助 [[Assessment Tools for Teaching and Learning|asTTle]] 等测验系统与自适应平台，建立福柯（Foucault, 1977）意义上的全景敞视机制，迫使学校疲于应付源源不断的迎检报表流（[[Argument_Golovchin_2019_ESC|Golovchin, 2019]]; [[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）。
+> - **数字化全景监控与持续数据生产（[[Panopticism|panoptic surveillance]] & Data Production）** 借助 [[Assessment Tools for Teaching and Learning|asTTle]] 等测验系统与自适应平台，建立[[Michel Foucault|福柯]]（Foucault, 1977）意义上的全景敞视机制，迫使学校疲于应付源源不断的迎检报表流（[[Argument_Golovchin_2019_ESC|Golovchin, 2019]]; [[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）。
 > - **教师专业贬抑与[[Cognitive Deskilling|去技能化]]（Teacher Deskilling & [[Deprofessionalisation|Deprofessionalization]]）** 官方修辞将教师传统经验贬斥为“未成熟职业”的道听途说，以客观证据之名剥夺一线教师的自由裁量权，促使专业劳动退化为机械履职（Hattie, 2009; [[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, p. 29]]）。
 > - **政商学三位一体推广网络（Tripartite Promotion Cartel）** 依靠学术权威、跨国商业出版集团（如 [[Corwin Press|Corwin]]）与国家官方认证机构（如 [[Australian Institute for Teaching and School Leadership|AITSL]]）构建利益同盟，形成从理论制造、商业培训到强制标准认证的扩张网络（[[Argument_Eacott_2017_SLM|Eacott, 2017, pp. 415–416]]; [[Argument_ONeill_2016_Report|O'Neill et al., 2016]]）。
 

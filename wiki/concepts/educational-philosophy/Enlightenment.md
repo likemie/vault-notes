@@ -10,7 +10,7 @@ aliases:
 summary: "18世纪欧洲以理性批判、经验科学、世俗化与普遍人权为核心的现代性开创运动，主张摆脱未成熟状态，将公共教育确立为培育自主公民、重构公共领域与推进立宪法权的本体机制；同时通过消解神权王权合法性催生世俗主权想象，当代延伸至科学实践的理性证据协商与实质伦理重构。"
 type: concept
 domain: "educational-philosophy"
-related_count: 88
+related_count: 89
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -82,6 +82,7 @@ related_persons:
   - "[[Stanford School]]"
   - "[[Immanuel Wallerstein]]"
   - "[[Robert Arnove]]"
+  - "[[Frankfurt School]]"
   - "[[John W. Meyer]]"
   - "[[Alexander Karp]]"
   - "[[Wilhelm Dilthey]]"
@@ -118,7 +119,7 @@ related_facts:
 confidence: high
 status: completed
 created: 2026-09-06
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 ---
@@ -274,7 +275,7 @@ updated: 2026-12-21
 >
 > > [!axis] 理性解放潜能 vs 工具理性统治与启蒙辩证异化
 > > - **启蒙捍卫派（Kant; Habermas）** 坚定理性是人类克服专制压迫与摆脱蒙昧的唯一可靠工具，主张通过健全的公共领域交往商谈修复现代性缺陷。
-> > - **[[Critical Theory|批判理论]]与法兰克福学派（Horkheimer & Adorno）** 深刻警示启蒙理性极易退化为纯粹手段-目的的工具理性，沦为官僚统治、资本宰制与[[Technopole|科技极]]权操纵人性的冷酷机器。
+> > - **[[Critical Theory|批判理论]]与[[Frankfurt School|法兰克福学派]]（Horkheimer & Adorno）** 深刻警示启蒙理性极易退化为纯粹手段-目的的工具理性，沦为官僚统治、资本宰制与[[Technopole|科技极]]权操纵人性的冷酷机器。
 >
 > > [!axis] 启蒙理性共识神话 vs 资本主义世界体系依附与分层剥削
 > > 争论全球教育的大规模扩张是启蒙理性主义与人权文化的普世胜利，还是跨国资本积累在全球边缘地带维系统治与阶级再生产的道义掩护。

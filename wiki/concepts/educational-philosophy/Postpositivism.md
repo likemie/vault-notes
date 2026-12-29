@@ -9,7 +9,7 @@ aliases:
 summary: "一种挑战经典实证主义绝对确定性与机械决定论的研究哲学立场，主张知识具有本质上的推测性、理论负荷性与可错性；在承认客观实在持续存在的同时包容多元实在与情境阐释，倡导以非普适探索性假说推进科学反思与广义人文探究。"
 type: concept
 domain: "educational-philosophy"
-related_count: 65
+related_count: 67
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Champ]]"
   - "[[Discourse]]"
+  - "[[Regression to the Mean]]"
   - "[[Disciplina and Doctrina]]"
   - "[[Scientific Method]]"
   - "[[Hypothesis]]"
@@ -84,6 +85,7 @@ related_persons:
   - "[[Keith Morrison]]"
   - "[[John W. Creswell]]"
   - "[[J. David Creswell]]"
+  - "[[Frankfurt School]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
@@ -93,7 +95,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-06-13
-updated: 2026-11-03
+updated: 2026-12-29
 ---
 
 ## 定义
@@ -144,7 +146,7 @@ updated: 2026-11-03
 > | **认识论关系** | 主客绝对二元分离，研究者如同冷峻客观的中立镜像 | 观察带有理论与价值负荷，研究者通过严格反思与误差控制逼近真理 | 主客交往共生，研究者与参与者共同建构理解 | 话语权力建构，知识是特定权力[[Champ\|场域]]中被生产和特权化的产物 |
 > | **真理与知识性质** | 普遍不变法则，知识具有累积性与终极证实性 | 知识具有推测性、[[Falsification\|可证伪性]]与可错性，经由猜测与反驳持续修正 | 地方性、语境化与多元阐释，关注经验复杂性而非普遍化简 | 相对主义与地方性视角，拒斥任何普遍真理宣称与宏大叙事 |
 > | **事实与价值关系** | 严格的事实与价值分离（[[Value Neutrality\|价值中立]]） | 事实与价值不可分离，研究由价值观与范式共同体驱动，需严格程序反思 | 价值是理解的内在构成部分，研究者主动公开自身前设与立场 | 价值与权力纠缠共生，不存在超然于权力[[Discourse\|话语]]之外的中立事实 |
-> | **方法论与逻辑路径** | 假设演绎法、大样本调查、受控实验与统计回归 | 修正的假设演绎法、准实验、[[Mixed Methods Research\|混合方法]]多重理据、非普适的中程探索性假说 | 质性归纳法、[[In-depth Interview\|深度访谈]]、[[Participant Observation\|参与观察]]、[[Narrative Research\|叙事研究]]与[[Phenomenology\|现象学]]分析 | 文本解构、[[Discourse Analysis\|话语分析]]、谱系学考掘与反讽叙事 |
+> | **方法论与逻辑路径** | 假设演绎法、大样本调查、受控实验与[[Regression to the Mean\|统计回归]] | 修正的假设演绎法、准实验、[[Mixed Methods Research\|混合方法]]多重理据、非普适的中程探索性假说 | 质性归纳法、[[In-depth Interview\|深度访谈]]、[[Participant Observation\|参与观察]]、[[Narrative Research\|叙事研究]]与[[Phenomenology\|现象学]]分析 | 文本解构、[[Discourse Analysis\|话语分析]]、谱系学考掘与反讽叙事 |
 > | **主要论敌与批评** | 形而上学思辨与主观体验 | 经典实证主义的教条确定性与绝对因果律；后现代的无边界相对主义 | 实证主义的去情境化与主体客体化 | 启蒙现代性的宏大叙事、理性极权与普遍[[Disciplina and Doctrina\|规训]]体系 |
 
 ---
@@ -270,7 +272,7 @@ updated: 2026-11-03
 > > - **复杂性理论学者（Morrison, 2001; Capra, 1996）** 批评保持变量恒常在流动的开放情境中是误导性的，将现象原子化会错失多个部分的动态交互与整体涌现特征。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|(Cohen et al., 2011, pp. 800–808)]]
 
 > [!critique] 外部批评
-> - **[[Critical Theory\|批判理论]]关于意识形态盲区的批评** 法兰克福学派与[[Transformative Paradigm\|变革主义范式]]（[[Transformative Paradigm]]）学者指出，后实证主义虽然承认观察带有价值负荷，但在研究实践中往往将反思局限于技术性误差控制，缺乏对政治权力、阶级压迫与体制不公的激进意识形态解构，容易沦为“开明[[Educational Meliorism\|改良主义]]”的技术修补匠。
+> - **[[Critical Theory\|批判理论]]关于意识形态盲区的批评** [[Frankfurt School|法兰克福学派]]与[[Transformative Paradigm\|变革主义范式]]（[[Transformative Paradigm]]）学者指出，后实证主义虽然承认观察带有价值负荷，但在研究实践中往往将反思局限于技术性误差控制，缺乏对政治权力、阶级压迫与体制不公的激进意识形态解构，容易沦为“开明[[Educational Meliorism\|改良主义]]”的技术修补匠。
 > - **[[Qualitative Research\|质性研究]]阵营关于“换汤不换药”的质疑** 激进质性研究者批评许多自称后实证主义的研究在实际操作中依然高度崇拜 $p$ 值、[[Effect Size\|效应量]]与标准化测量，仅仅用概率统计辞令包裹经典的机械实证核心，并未真正落实其宣称的多元多维实在论。
 
 > [!warning] 适用局限

@@ -6,7 +6,7 @@ aliases:
 summary: "高等教育排名随时间累积产生的规训与趋同效应：高校与国家管理者为追求榜单声望主动集中科研、收紧生源筛选并开展营销，外部评估由此转化为自我规训并推动全球高校向英美研究型大学模板趋同。"
 type: concept
 domain: "higher-education"
-related_count: 0
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -15,17 +15,24 @@ tags:
   - higher-education
   - theme/power
   - theme/governance
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Research Universities]]"
+  - "[[Global Universities Rankings]]"
+  - "[[Mobilization of Bias]]"
+related_theories:
+  - "[[Foucault's Disciplinary Power]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Michel Foucault]]"
+  - "[[Simon Marginson]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Pusser_Marginson_2013_JHE]]"
 confidence: medium
 status: draft
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-29
 ---
 
 ---
@@ -46,7 +53,7 @@ updated: 2026-12-22
 
 > [!feature] 核心要素
 > - **追求排名最大化的行为转向** 管理者围绕集中高水平科研、收紧生源选择性（常与社会准入产生冲突）以及人为抬升声誉的营销活动重塑治理优先级。[[Argument_Pusser_Marginson_2013_JHE|(Pusser & Marginson, 2013, p. 558)]]
-> - **外部评估向自我规训的转化** 援引福柯（Foucault, 1977）及索德尔与埃斯佩兰（Sauder & Espeland, 2009），国家体系与高校既被评估体系规训，又主动把外部指标内化为内部院系、项目和教师个体的年度核算规则。
+> - **外部评估向自我规训的转化** 援引[[Michel Foucault|福柯]]（Foucault, 1977）及索德尔与埃斯佩兰（Sauder & Espeland, 2009），国家体系与高校既被评估体系规训，又主动把外部指标内化为内部院系、项目和教师个体的年度核算规则。
 > - **对非美高教体系的强规训压力** 由于主流榜单规范高度契合美国顶尖[[Research Universities|研究型大学]]特征，资源、历史、传统与语言各异的非美高校被迫淡化国家建设与社会准入等原有使命，向以科学技术和精英专业学院为核心的模板靠拢。[[Argument_Pusser_Marginson_2013_JHE|(Pusser & Marginson, 2013, pp. 558–559)]]
 
 ---
@@ -54,7 +61,7 @@ updated: 2026-12-22
 > [!concept-proposition] 命题一｜排名效应推动全球高等教育发生具新帝国特征的战略趋同
 > **自我规训与本土使命侵蚀** 排名效应将分散的国家高教体系卷入以英美研究型大学为单一模板的竞赛，削弱了各国原有的多元政策议程。
 
-> [!claim] Pusser, B., & Marginson, S.
+> [!claim] Pusser, B., & [[Simon Marginson|Marginson, S.]]
 > **规训趋同巩固传统强势国家的支配地位** 尽管各国高教系统在发展阶段、文化与历史使命上高度异质，排名效应仍把科学科研产出推上压倒性优先地位，导致全球高等教育战略趋同并削弱本土社会准入与国家建设议程；这种国家项目因此带有新帝国特征，最贴合以美英为首的英语强国利益。[[Argument_Pusser_Marginson_2013_JHE|(Pusser & Marginson, 2013, pp. 558–559)]]
 
 ---

@@ -5,9 +5,9 @@ aliases:
 summary: "对科学方法和科学权威的过度美化与神化，将其排他性外推至原本不适用的人类精神与社会探究领域的认识论倾向。科学主义将实证科学视为唯一合法的求真法则，以工具理性和概念数学化扼杀价值伦理辩论，在当代教育治理中表现为量化霸权与对多元认知方式的系统规训。"
 type: concept
 domain: "educational-philosophy"
-related_count: 75
-related_level: 7
-related_stars: "💎💎⭐"
+related_count: 90
+related_level: 9
+related_stars: "💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - scientism
@@ -20,48 +20,55 @@ related_concepts:
   - "[[Ways of Knowing]]"
   - "[[Scientific Method]]"
   - "[[Epistemology]]"
+  - "[[Instrumental Rationality]]"
   - "[[Positivism]]"
-  - "[[Ecological Validity]]"
+  - "[[Philosophical Aesthetics]]"
+  - "[[Creativity]]"
   - "[[Cargo Cult Science]]"
+  - "[[Visible Learning]]"
+  - "[[Ecological Validity]]"
+  - "[[Variable]]"
   - "[[Evidence-Based Education]]"
   - "[[Technical Rationality]]"
   - "[[Mimesis]]"
   - "[[Falsification]]"
   - "[[Professional Judgment]]"
-  - "[[Variable]]"
-  - "[[Creativity]]"
+  - "[[Aesthetic Experience]]"
   - "[[Determinism]]"
   - "[[Neoliberalism]]"
   - "[[Dissimilar Units]]"
   - "[[Commensuration]]"
   - "[[Epistemic Inequality]]"
-  - "[[Visible Learning]]"
   - "[[Scientific Reasoning]]"
   - "[[Paradigm]]"
   - "[[Critical Thinking]]"
   - "[[Theory of Knowledge]]"
   - "[[International Baccalaureate]]"
   - "[[Areas of Knowledge]]"
-  - "[[Instrumental Rationality]]"
   - "[[Alienation]]"
   - "[[Heterogeneity]]"
   - "[[Postpositivism]]"
+  - "[[Aesthetic Semblance]]"
   - "[[Barometer of Achievement]]"
   - "[[Scientific Paradigm]]"
   - "[[Disciplinary Institutionalization]]"
   - "[[Critique of Evidence-Based Education]]"
+  - "[[Natural Beauty]]"
+  - "[[Lifeworld]]"
+  - "[[Empiricism]]"
+  - "[[Technopole]]"
   - "[[Document]]"
   - "[[Anthropocene Educational Space]]"
+  - "[[Ontology]]"
   - "[[Scientific Explanation]]"
   - "[[Cognitive Authority]]"
-  - "[[Empiricism]]"
-  - "[[Philosophical Aesthetics]]"
-  - "[[Knowledge Production]]"
   - "[[Discourse]]"
+  - "[[Knowledge Production]]"
 related_theories:
   - "[[Behaviorism]]"
   - "[[Pluralism]]"
   - "[[Critical Theory]]"
+  - "[[Nietzsche's Aesthetics]]"
   - "[[Structural Functionalism]]"
 related_methods:
   - "[[Effect Size]]"
@@ -73,33 +80,41 @@ related_persons:
   - "[[Max Horkheimer]]"
   - "[[Jürgen Habermas]]"
   - "[[John Hattie]]"
+  - "[[Frankfurt School]]"
   - "[[Martin Luther]]"
   - "[[Harold Noah]]"
   - "[[Max Eckstein]]"
   - "[[George Bereday]]"
+  - "[[Friedrich Nietzsche]]"
+  - "[[Martin Heidegger]]"
   - "[[Ursula Springer]]"
   - "[[Terri Seddon]]"
   - "[[Hu Shi]]"
   - "[[John Dewey]]"
-  - "[[Ernst Cassirer]]"
   - "[[Karl Popper]]"
+  - "[[Ernst Cassirer]]"
 related_facts:
   - "[[European Education]]"
+  - "[[The Origin of the Work of Art]]"
   - "[[New Culture Movement]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
   - "[[Argument_Johnson_2023_CritEduc]]"
+  - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
   - "[[Argument_Rust_2009_Reflections]]"
   - "[[Argument_Zemplen_2007_SciEduc]]"
-  - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
   - "[[Argument_Silova_2009_EE]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch09]]"
   - "[[Argument_Seddon_2023_CE]]"
+  - "[[Argument_Peng_Zhang_2026_EDR]]"
   - "[[Argument_Schulte_2009_EncuentrosEducacion]]"
+  - "[[Argument_Hammermeister_2002_Cambridge]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
 confidence: high
 status: completed
 created: 2026-06-14
-updated: 2026-12-24
+updated: 2026-12-29
 ---
 
 ---
@@ -112,7 +127,7 @@ updated: 2026-12-24
 > - **用途** 帮助研究者识别教育政策制定、学校绩效问责与课程评估中以科学之名推行的还原主义与量化霸权，厘清“运用[[Scientific Method|科学方法]]”与“陷入科学主义迷思”的[[Epistemology|认识论]]界限。
 > - **边界** 科学主义不等于科学本身，亦非所有实证研究的对立面。反对科学主义是反对将具体方法层级越界上升为普遍价值层级，有别于否定实证研究的局部效用。在教育探究中，运用[[Randomised Controlled Trials|随机对照试验]]（RCT）或[[Meta-analysis|元分析]]本身并不构成科学主义；唯有当这些方法被赋予绝对认识论特权、粗暴排斥其他认知方式时，才构成科学主义。
 
-> [!citation-card] 霍克海默与[[Jürgen Habermas|哈贝马斯]]论科学主义的自我神化与工具理性危机
+> [!citation-card] 霍克海默与[[Jürgen Habermas|哈贝马斯]]论科学主义的自我神化与[[Instrumental Rationality|工具理性]]危机
 > [[Positivism|实证主义]]是对自然概念的数学化，而科学主义则是科学对自身的盲目崇拜，深信科学是开展研究与解释现象的唯一方式。科学心态已被提升至几乎不容置疑的霸权地位，近乎成为当代西方社会的新宗教（科学主义），成为唯一合法的[[Epistemology|认识论]]。在此视角下，一切知识皆被等同于实证科学知识，粗暴剥离了诠释学、[[Philosophical Aesthetics|美学]]、批判、道德与[[Creativity|创造性]]认知形式，使人类行为退化为纯粹的技术操控。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Horkheimer, 1972; Habermas, 1972, cited in Cohen et al., 2011, p. 115)]]
 >
 > *Positivism is the mathematization of concepts about nature, and scientism is science's belief in itself as the only way of conducting research and explaining phenomena... The scientific mentality has been elevated to an almost unassailable position – almost to the level of a religion (scientism) – as being the only epistemology of the west. In this view all knowledge becomes equated with scientific knowledge. This neglects hermeneutic, aesthetic, critical, moral, creative and other forms of knowledge. It reduces behaviour to technicism.*
@@ -145,7 +160,7 @@ updated: 2026-12-24
 
 > [!feature] 核心要素
 > - **还原主义（Reductionism）** 将复杂立体的人类教育现象简化为可测量的少数[[Variable|变量]]，忽视无法量化的精神、意向与生命经验（Hayek, 1942; Sergiovanni, 1989）。
-> - **过度重视经验数据** 将实证量化数据视为唯一或最高形态的知识，排斥诠释学、审美体验、批判自省、道德伦理和[[Creativity|创造性]]等其他[[Ways of Knowing|认知方式]]（O'Mahony, 2017）。
+> - **过度重视经验数据** 将实证量化数据视为唯一或最高形态的知识，排斥诠释学、[[Aesthetic Experience|审美体验]]、批判自省、道德伦理和[[Creativity|创造性]]等其他[[Ways of Knowing|认知方式]]（O'Mahony, 2017）。
 > - **企业研发管理主义的历史源流** 源于二战后科学与工程技术结合催生的工业研发（R&D）体制；技术官僚与工程师将技术[[Determinism|决定论]]、社会工程与自由市场计量理念输入公共治理，成为[[Neoliberalism|新自由主义]]教育改革的意识形态基石（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, p. 34]]）。
 > - **催生[[Cargo Cult Science|草包族科学]]（Cargo Cult Science）** 科学主义往往滑向费曼所指出的草包族科学：表面上拥有严整的统计公式、[[Effect Size|效应量]]排行榜与可视化气压计仪表盘，却完全丧失了竭尽全力暴露自身错误、接受严格检验的科学良知（Feynman, 1974; [[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, pp. 34–35]]）。
 > - **自然情境与[[Dissimilar Units|非同质单位]]约束** 比较探究与社会科学无法像自然科学那样在无菌实验室对社会体系实施隔离操纵，探究必须完全依托真实社会历史自然情境中的变异；强行[[Commensuration|通约]]异质文化属于典型的科学主义降维谬误（[[Argument_Rust_2009_Reflections|Rust et al., 2009, pp. 128–129]]）。
@@ -194,7 +209,7 @@ updated: 2026-12-24
 ---
 
 > [!concept-proposition] 命题三｜科学主义以[[Instrumental Rationality|工具理性]]与计算崇拜扼杀伦理价值辩论并诱发去人化危机
-> **工具理性与生命价值维度的遮蔽** 法兰克福学派与批判人本主义学者揭示了科学主义更为致命的社会学后果：当经验测量与技术操控篡夺了全部人类理性时，关于善恶、公平与教育目的的公共反思遭到系统性放逐。
+> **工具理性与生命价值维度的遮蔽** [[Frankfurt School|法兰克福学派]]与批判人本主义学者揭示了科学主义更为致命的社会学后果：当经验测量与技术操控篡夺了全部人类理性时，关于善恶、公平与教育目的的公共反思遭到系统性放逐。
 
 > [!claim] Habermas and Horkheimer (1972)
 > **工具理性极权化与无良知社会的造就** 霍克海默与[[Jürgen Habermas|哈贝马斯]]深刻揭露，[[Positivism|实证主义]]与科学主义对因果预测和有效控制的执念，与[[Behaviorism|行为主义]]的机械刺激-反应操纵一脉相承，构成了狭隘工具理性的极权统治。科学主义彻底扼杀了关于社会伦理、价值取向与人道信念的公共理性辩论；当实证科学被奉为解释人类行为的唯一途径时，人身上最具尊严的自我反思、自由意志与伦理责任被彻底抽空，最终将人类社会推向丧失道德良知的冷酷机器。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, p. 115)]]
@@ -203,7 +218,7 @@ updated: 2026-12-24
 > **量化盲从与学术探究的去个性化[[Alienation|异化]]** 特里·扬斯指出，当代社会科学对定量计算与高级统计模型的狂热迷信，实质上构成了抹杀个体[[Heterogeneity|异质性]]的集体主义控制。量化技术本身固然能为经验观察提供辅助工具，但当其反客为主升格为研究终极目的时，社会科学便沦为冷漠数学的一个应用分支，彻底背弃了其深入探索与阐明人类艰难生存困境的人道天职，带来了普遍的去个性化（depersonalization）危机。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, p. 115)]]
 
 > [!claim] Wittgenstein (1974)
-> **科学疆界与生命根本问题的永恒未及** 路德维希·维特根斯坦的哲学箴言揭示了科学主义狂妄全能幻觉的[[Epistemology|认识论]]局限：即便自然科学解答了所有能够被经验陈述的科学问题，人类存在的核心困惑、生命意义与伦理抉择却依然丝毫未被触及。科学主义企图用测量数据终结关于教育价值与生命追求的探索，属于根本性的范畴错置。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, p. 115)]]
+> **科学疆界与生命根本问题的永恒未及** [[Martin Luther|路德]]维希·维特根斯坦的哲学箴言揭示了科学主义狂妄全能幻觉的[[Epistemology|认识论]]局限：即便自然科学解答了所有能够被经验陈述的科学问题，人类存在的核心困惑、生命意义与伦理抉择却依然丝毫未被触及。科学主义企图用测量数据终结关于教育价值与生命追求的探索，属于根本性的范畴错置。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, p. 115)]]
 
 ---
 
@@ -218,7 +233,7 @@ updated: 2026-12-24
 
 ---
 
-> [!concept-proposition] 命题五｜企业研发管理主义将教育窄化为[[Cargo Cult Science|草包族科学]]并以物理学实验假象摧毁课堂生态效度
+> [!concept-proposition] 命题五｜企业研发管理主义将教育窄化为[[Cargo Cult Science|草包族科学]]并以物理学实验[[Aesthetic Semblance|假象]]摧毁课堂生态效度
 > **企业研发模式与[[Cargo Cult Science|草包族科学]]批判** 深入剖析二战后工业研发（R&D）体制与企业管理主义如何将自然科学受控实验形式外推至教育，催生缺乏科学诚实性的草包族科学。
 
 > [!claim] [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]]
@@ -238,16 +253,16 @@ updated: 2026-12-24
 ---
 
 > [!dev-timeline] 概念演变
-> - **19 世纪末 — 支配自然的科学主义与尼采美学的隐秘合流** [[Friedrich Nietzsche|弗里德里希·尼采]]（Friedrich Nietzsche）虽在晚期抨击 19 世纪科学主义，但其以人为中心、以权力感为依归的美感定义彻底排斥了[[Natural Beauty|自然美]]，反而暴露出与沉醉于征服自然的 19 世纪科学主义共享同一种支配逻辑。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, p. 149)]]
-> - **1935–1950 — 海德格尔对科学正确性的反科学主义划界** [[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）在《艺术作品的本源》中视科学为量化对象化生活世界的工具理性显现，主张科学仅能在业已敞开的真理领域内追求派生的命题正确性（*Richtigkeit*），且往往忘记自身对审美无蔽状态的依赖；汉默迈斯特同时指出，这一科学观贴近 19 世纪实证主义自我界定，已由库恩“范式”理论与费耶阿本德等后经验主义科学哲学作出修正。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 186–187)]]
+> - **19 世纪末 — 支配自然的科学主义与[[Nietzsche's Aesthetics|尼采美学]]的隐秘合流** [[Friedrich Nietzsche|弗里德里希·尼采]]（Friedrich Nietzsche）虽在晚期抨击 19 世纪科学主义，但其以人为中心、以权力感为依归的美感定义彻底排斥了[[Natural Beauty|自然美]]，反而暴露出与沉醉于征服自然的 19 世纪科学主义共享同一种支配逻辑。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, p. 149)]]
+> - **1935–1950 — [[Martin Heidegger|海德格尔]]对科学正确性的反科学主义划界** [[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）在《[[The Origin of the Work of Art|艺术作品的本源]]》中视科学为量化对象化[[Lifeworld|生活世界]]的工具理性显现，主张科学仅能在业已敞开的真理领域内追求派生的命题正确性（*Richtigkeit*），且往往忘记自身对审美无蔽状态的依赖；汉默迈斯特同时指出，这一科学观贴近 19 世纪实证主义自我界定，已由库恩“范式”理论与费耶阿本德等后[[Empiricism|经验主义]]科学哲学作出修正。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 186–187)]]
 > - **1940s — 自由主义早期系统清算** 弗里德里希·哈耶克（Hayek, 1942–1944）系统反思科学主义倾向，论证人类行动的自由意志无法被机械还原为自然物理铁律。
 > - **1960s — 比较学科实证科学化狂热与跨学科反思** 诺亚与埃克斯坦（Noah & Eckstein, 1969）出版《迈向比较教育科学》，试图通过跨国假设检验建立实证科学主义垄断；贝雷迪（Bereday, 1964）与[[Ursula Springer|施普林格]]则倡导综合人文与社会科学视角，抵制量化科学主义对历史制度文脉的抽离与降维。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 22–25)]]
-> - **1970s — 法兰克福学派与人本主义批判** [[Jürgen Habermas|哈贝马斯]]（Habermas, 1972）与霍克海默（Horkheimer, 1972）确立社会[[Critical Theory|批判理论]]框架，揭示科学主义作为西方新宗教的技术极权危险；费曼（Feynman, 1974）提出[[Cargo Cult Science|草包族科学]]以警示缺乏[[Epistemology|认识论]]诚实性的伪科学。
+> - **1970s — 法兰克福学派与人本主义批判** [[Jürgen Habermas|哈贝马斯]]（Habermas, 1972）与霍克海默（Horkheimer, 1972）确立社会[[Critical Theory|批判理论]]框架，揭示科学主义作为西方新宗教的[[Technopole|技术极]]权危险；费曼（Feynman, 1974）提出[[Cargo Cult Science|草包族科学]]以警示缺乏[[Epistemology|认识论]]诚实性的伪科学。
 > - **2000s — 实证单一垄断瓦解与[[Pluralism|健康多元主义]]的确立** 拉斯特等学者（[[Argument_Rust_2009_Reflections|Rust et al., 2009]]）依托[[Document|文献]]计量实证揭示战后单一[[Positivism|实证主义]]垄断解体，学科演化出涵盖 26 种理论传统的健康多元主义格局。
 > - **2007 — 课程评估层面的隐性规训揭示** 赞普伦（[[Argument_Zemplen_2007_SciEduc|Zemplén, 2007]]）揭示科学主义已从粗放的量化指标下沉至[[Critical Thinking|批判性思维]]与认识论课程的细部评估规程中。
 > - **2023 — 企业研发模式与草包族循证清算** 约翰逊与詹岑（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）追溯二战后企业 R&D 管理主义对教育的侵蚀，结合费曼草包族科学与菲利普斯物理实验局限，对《[[Visible Learning|可见的学习]]》等循证商业产品的科学主义伪装展开全面批判。
 > - **2023 — 人类世危机与科学独占地位的松动** [[Terri Seddon|塞登]]（[[Argument_Seddon_2023_CE|Seddon, 2023]]）在[[Anthropocene Educational Space|人类世教育空间]]讨论中指出，自然气候紧急状况正打破科学在“我们如何认识”上的独占地位，促使[[Epistemology|认识论]]向气候学、地球物理科学与文化知识协同演进（p. 452）。
-> - **2026 — 科学自足论批判与哲学的本体论立宪** [[Argument_Peng_Zhang_2026_EDR|彭道林和张雨瑶 (2026)]] 剖析斯宾塞（Spencer, 1867）“科学自足论”这一典型科学主义立场，指出科学无法自我证明自然齐一性与因果律等前提，科学自足论本身即是未经检视的哲学立场。
+> - **2026 — 科学自足论批判与哲学的[[Ontology|本体论]]立宪** [[Argument_Peng_Zhang_2026_EDR|彭道林和张雨瑶 (2026)]] 剖析斯宾塞（Spencer, 1867）“科学自足论”这一典型科学主义立场，指出科学无法自我证明自然齐一性与因果律等前提，科学自足论本身即是未经检视的哲学立场。
 
 ---
 

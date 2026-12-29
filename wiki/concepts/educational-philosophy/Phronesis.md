@@ -9,7 +9,7 @@ aliases:
 summary: "源自亚里士多德实践哲学的核心认识论概念；指在特定道德、教育与工程情境中，个体超越机械规则与算法推演，权衡复杂变量并做出适切行动决断的实践智慧，涵盖课程审议、教师临床判断与产线实验排障手感。"
 type: concept
 domain: "educational-philosophy"
-related_count: 43
+related_count: 44
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -62,6 +62,7 @@ related_persons:
   - "[[Bob Darwish]]"
   - "[[Stephen Kemmis]]"
   - "[[Michael Kratsios]]"
+  - "[[Frankfurt School]]"
 related_facts:
   - "[[Laser Interferometer Gravitational-Wave Observatory]]"
 related_arguments:
@@ -72,7 +73,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-03
-updated: 2026-12-12
+updated: 2026-12-29
 ---
 
 ---
@@ -173,13 +174,14 @@ updated: 2026-12-12
 > - **2000s — 教师专业临床判断与实践探究** [[Stephen Kemmis|凯米斯]]（Stephen Kemmis）等倡导[[Practitioner Enquiry|实践者探究]]（Practitioner Enquiry），强调教师作为具备实践明智的专业实践者而非教条执行者。
 > - **2020s 至今 — 智能时代手艺传承与反纯算力迷思** 面对大语言模型与自动化系统的普及，科学哲学与科技政策学者重新发现 *Phronesis* 在实体工程排障、复杂实验仪器研制与人机共创中的独特价值，强调机器算法无法替代具身实践智慧。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 51, 56)]]
 > - **2026 年 — [[Output-Oriented Governance|循证治理]]中实践智慧的边缘化与认识论正义** [[Argument_Campbell_2026_JPCC\|Campbell et al. (2026)]] 批判超国家证据机构将因果量化实验特权化为唯一科学标准、将教师课堂实践智慧贬低为非正规经验的认识霸权，倡导承认实践智慧合法性的认识论正义（pp. 347–350）。
+> - **2026 年 — 教育科技人才一体推进中的创新人才养成** [[Argument_Lin_2026_JECNUES|林炊利 (2026)]] 借助亚里士多德的实践智慧（引自洪汉鼎，1998）与[[John Dewey|杜威]]经验智慧观，论证面对未知问题的判断力与创造力无法单靠课堂讲授获得，须通过“科研资源—人才培养”嵌合机制让本科生与研究生深度参与真实科研攻关与工程实践。
 
 ---
 
 > [!debates] 核心争议
 >
 > > [!axis] 情境实践智慧 vs 批判解放理性的张力
-> > 法兰克福学派[[Critical Theory|批判理论]]学者指出，过分强调在既定社会与制度传统内的“适切审议”，容易诱导实践者顺从既有权力结构，缺乏打破体制压迫的解放反思力量。[[Argument_Darwish_2009_Queens|(Grundy, 1987, p. 64, 引自 Darwish, 2009)]]
+> > [[Frankfurt School|法兰克福学派]][[Critical Theory|批判理论]]学者指出，过分强调在既定社会与制度传统内的“适切审议”，容易诱导实践者顺从既有权力结构，缺乏打破体制压迫的解放反思力量。[[Argument_Darwish_2009_Queens|(Grundy, 1987, p. 64, 引自 Darwish, 2009)]]
 >
 > > [!axis] 默会直觉的不可编码性 vs 现代科学标准化管理的冲突
 > > 强调实践智慧的不可编码性常被标准化管理主义者批评为“主观黑箱”，容易沦为缺乏客观度量指标与问责凭据的借口；而实践论者则反驳过度量化与算法控制必然扼杀真正的专业[[Creativity|创造力]]。
@@ -191,6 +193,7 @@ updated: 2026-12-12
 > - [[Argument_Darwish_2009_Queens|Darwish (2009)]] — 系统考证了[[Aristotle|亚里士多德]]实践明智（Phronesis）在斯滕豪斯过程模式与 [[Theory of Knowledge|TOK]] 课程对话审议中的[[Epistemology|认识论]]功能。
 > - [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]] — 白宫科技政策办公室战略报告，将熟练技师与工程师在现场排障与实验装置建造中的实践智慧，确立为国家创新公地与[[Engineering Education|工程教育]]不可分割的基石。
 > - [[Argument_Green_2016_IJRME|Green et al. (2016)]] — 主张将[[Systematic Review|系统综述]]的严谨程序与实践智慧的灵活性和[[Reflexivity|反思性]]相结合，提出[[Beyond Synthesis Impact Chain|超越综合影响链]]以弥合研究与实践落差。
+> - [[Argument_Lin_2026_JECNUES|林炊利 (2026)]] — 以实践智慧解释创新能力在真实科研攻关与产业实践中的生成机制，支撑教育科技人才一体推进中的“科研资源—人才培养”嵌合设计。
 
 ---
 

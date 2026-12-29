@@ -66,7 +66,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-09
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 ---
@@ -123,7 +123,7 @@ updated: 2026-12-21
 ---
 
 > [!concept-proposition] 命题二｜线性模型的政策转化在[[National Innovation System|国家创新体系]]中诱导了严重的系统性扭曲
-> **政策治理与资源配置[[Alienation|异化]]** 探讨依据线性模型制定的科技政策如何对大学、国家实验室与公共资助产生反噬效应。
+> **政策治理与资源配置[[Alienation|异化]]** 探讨依据线性模型制定的科技政策如何对大学、国家实验室与公共资助产生负面影响。
 
 > [!claim] Caraça, J. et al.
 > **大学使命异化与欧洲悖论** 线性模型诱导政策制定者将大学狭隘地改造为专利生产流水线与商业孵化器，削弱了大学培养高素质批判性人才这一更为根本的知识扩散功能；在[[Total Factor Productivity|全要素生产率]]未达预期时又盲目指责大学转化不力，陷入政策逻辑反馈回路陷阱。[[Argument_Caraca_2009_TFSC|(Caraça et al., 2009, pp. 862, 866–867)]]
@@ -159,6 +159,7 @@ updated: 2026-12-21
 > - **2000s — 政策惯性与反思** [[EU|欧盟]][[Lisbon Strategy|里斯本议程]]设立研发占比 3% 的巴塞罗那目标；然而欧洲悖论的蔓延促使若昂·卡拉萨等人（2009）提出[[Multi-channel Interactive Learning Model|多通道互动学习模型]]，警惕大学专利化扭曲。[[Argument_Caraca_2009_TFSC|(Caraça et al., 2009, pp. 861–865)]]
 > - **2013 — 宣告二分法与线性论终结** 纳拉亚纳穆尔提等人以半个世纪 ICT 领域的物理学诺奖谱系为证，证明关键发明直接作为科学发现的实验物理载体，提出[[Discovery-Invention Cycle|发现-发明循环]]理论以彻底更替线性创新模型。[[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, pp. 31–36)]]
 > - **2026 — 联邦政策文本宣布管道彻底失真** 《[[Science A New Golden Age 2026|科学：新的黄金时代]]》保留布什报告关于公共资助不可替代性的核心论点，但判定基础研究到开发的单向分工已无法解释当代发现机制；主张以[[Pasteur's Quadrant|巴斯德象限]]重组资助架构，并将科学发现重新锚定于本土先进制造、试验基础设施与工程手艺。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 5–7, 34–46)]]
+> - **2026 — 反思线性分工对教育科技人才关系的制度切分** [[Argument_Lin_2026_JECNUES|林炊利 (2026)]] 参照《[[Science A New Golden Age 2026|科学：一个新的黄金时代]]》指出，布什范式的线性分工想象将教育、科技与产业固化为阶段式流水线，在当代循环创新条件下引致时间、治理、组织与功能四重制度张力，主张以[[Institutional Coupling|制度耦合]]机制替代阶段分割。
 
 ---
 
@@ -200,3 +201,4 @@ updated: 2026-12-21
 > - [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]] — 以私人基础研究崛起、诺贝尔奖级用启发性工作（蛋白质折叠与超导量子）以及高校单 PI 模式滞后为据，系统论证线性管道作为预算假设已经失真，提出重组联邦资助并锚定本土制造。
 > - [[Argument_Caraca_2009_TFSC|Caraça et al., 2009]] — 梳理科学在创新过程中角色的历史演进，批判线性模型引发的大学商业化偏向，提出[[Multi-channel Interactive Learning Model|多通道互动学习模型]]。
 > - [[Argument_Narayanamurti_2013_IST|Narayanamurti et al., 2013]] — 深入批判线性模型深层的文化偏见，以六届诺贝尔物理学奖演进谱系证明工程发明对基础科学的反向催生，宣告线性创新模型的终结。
+> - [[Argument_Lin_2026_JECNUES|林炊利 (2026)]] — 以美国对线性模型的系统反思为参照，剖析线性分工在教育、科技、人才与产业跨系统流动中引发的四重制度张力及耦合机制。

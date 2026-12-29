@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 14
+person_related_count: 15
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -37,6 +37,7 @@ related_theories:
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Michel Foucault]]"
   - "[[Steen Nepper Larsen]]"
   - "[[John Hattie]]"
   - "[[Friedrich Nietzsche]]"
@@ -47,7 +48,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-18
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 ---
@@ -94,7 +95,7 @@ updated: 2026-12-21
 ---
 
 > [!influence-path] 影响路径
-> - **权力与监控哲学** 推进了福柯《规训与惩罚》[[Panopticism|全景敞视]]（[[Panopticism]]）理论的思想史考古，将监控技术的起源从现代监狱进一步上溯至教父神学内省。
+> - **权力与监控哲学** 推进了[[Michel Foucault|福柯]]《规训与惩罚》[[Panopticism|全景敞视]]（[[Panopticism]]）理论的思想史考古，将监控技术的起源从现代监狱进一步上溯至教父神学内省。
 > - **教育批判与教化哲学** 斯蒂恩·内佩尔·拉森（[[Steen Nepper Larsen]]）等学者将斯洛特戴克的批判引入教育研究，深度解构[[John Hattie|哈蒂]]“使学习可见”[[Paradigm|范式]]背后的神学凝视世俗化霸权。
 > - **人类技术学与练习理论** 其关于自我形成是“练习、练习、练习”的思想，为欧陆教化传统抵抗功利效能主义提供了极富生命力的身体实践维度。
 

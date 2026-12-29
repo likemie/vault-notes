@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 12
+person_related_count: 13
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -32,6 +32,7 @@ related_theories:
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Frankfurt School]]"
   - "[[Karl Marx]]"
   - "[[Martin Heidegger]]"
   - "[[Herbert Marcuse]]"
@@ -42,13 +43,13 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 当代技术哲学与[[Critical Theory of Technology|技术批判理论]]代表学者，承接法兰克福学派批判传统并推动技术批判走向经验研究与社会建构分析。
+> - **身份位置** 当代技术哲学与[[Critical Theory of Technology|技术批判理论]]代表学者，承接[[Frankfurt School|法兰克福学派]]批判传统并推动技术批判走向经验研究与社会建构分析。
 > - **核心角色** 在技术哲学与教育技术批判网络中承担关键理论枢纽节点，将抽象的技术支配批判转化为可检验的技术设计规则分析。[[Argument_Zhao_2026_EDR|(赵磊磊, 2026, p. 150)]]
 > - **代表贡献** 提出[[Technical Code|技术代码]]概念，阐明[[Critical Theory of Technology|技术批判理论]]的微观权力剖析路径与技术民主化转型方向。[[Argument_Zhao_2026_EDR|(赵磊磊, 2026, pp. 150, 152)]]
 

@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 31
+person_related_count: 33
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Social Class]]"
   - "[[Philosophical Hermeneutics]]"
   - "[[Class Consciousness]]"
+  - "[[Total Society]]"
   - "[[Culture Industry]]"
   - "[[Kunstformen]]"
   - "[[Sensual Cognition]]"
@@ -49,9 +50,10 @@ related_persons:
   - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Georg Lukács]]"
   - "[[Theodor Adorno]]"
-  - "[[Friedrich Schiller]]"
-  - "[[Hans-Georg Gadamer]]"
+  - "[[Frankfurt School]]"
   - "[[Max Horkheimer]]"
+  - "[[Hans-Georg Gadamer]]"
+  - "[[Gottfried Wilhelm Leibniz]]"
 related_facts:
   - "[[University of Berlin]]"
   - "[[Aesthetic Theory]]"
@@ -63,7 +65,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-12-25
+updated: 2026-12-29
 ---
 
 ---
@@ -111,17 +113,17 @@ updated: 2026-12-25
 > [!influence-path] 影响路径
 > - **理论路径** 开创历史唯物主义传统，深刻重塑了20世纪西方马克思主义（[[Georg Lukács|卢卡奇]]、布洛赫、本雅明、[[Theodor Adorno|阿多诺]]等）对物化、异化与审美解放的探索。
 > - **美学与文艺学路径** 其关于艺术与物质生产不平衡关系的论断，成为马克思主义文艺理论、艺术社会学与文化唯物主义的核心源流。
-> - **社会哲学与[[Critical Pedagogy|批判教育学]]路径** 异化劳动批判与[[Ideology Critique|意识形态批判]]构成法兰克福学派[[Critical Theory|批判理论]]、批判教育学与现代课程批判的基石。
+> - **社会哲学与[[Critical Pedagogy|批判教育学]]路径** 异化劳动批判与[[Ideology Critique|意识形态批判]]构成[[Frankfurt School|法兰克福学派]][[Critical Theory|批判理论]]、批判教育学与现代课程批判的基石。
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 前言析美学史入选边界（pp. xiii–xiv）；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8]]、[[Argument_Hammermeister_2002_Cambridge_Ch10|10 章]]论卢卡奇、霍克海默与阿多诺对唯物主义遗产的重构（pp. 158–160, 196, 201）。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 前言析美学史入选边界（pp. xiii–xiv）；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8]]、[[Argument_Hammermeister_2002_Cambridge_Ch10|10 章]]论卢卡奇、[[Max Horkheimer|霍克海默]]与阿多诺对唯物主义遗产的重构（pp. 158–160, 196, 201）。
 
 ---
 
 > [!person-network] 关系网络
 > - **哲学师承与对质** [[Georg Wilhelm Friedrich Hegel|黑格尔]] — 颠倒黑格尔唯心主义辩证法，将辩证运动确立在物质生产与[[Social Class|社会阶级]]关系的坚实基础上。
 > - **理论呼应** [[Hans-Georg Gadamer|伽达默尔]] — 马克思关于希腊艺术持久魅力的观察，与伽达默尔[[Philosophical Hermeneutics|哲学解释学]]关于“一切艺术的本质共时性”形成深刻共鸣。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 89)]]
-> - **学派发展与后继** [[Georg Lukács|格奥尔格·卢卡奇]]、[[Theodor Adorno|西奥多·W·阿多诺]]与[[Max Horkheimer|马克斯·霍克海默]] — 卢卡奇在《历史与[[Class Consciousness|阶级意识]]》中重振马克思物化理论；霍克海默与阿多诺呼应马克思关于唯心主义核心深处潜藏未获承认之唯物主义的诊断，直面无产阶级被整合后的总体社会难题与[[Culture Industry|文化工业]]批判，阿多诺同时拒绝经济基础决定上层建筑的简化模式，转而借[[Gottfried Wilhelm Leibniz|莱布尼茨]]单子论阐释艺术的“社会事实”品格。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 158–160)]]; [[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 196, 201)]]
+> - **学派发展与后继** [[Georg Lukács|格奥尔格·卢卡奇]]、[[Theodor Adorno|西奥多·W·阿多诺]]与[[Max Horkheimer|马克斯·霍克海默]] — 卢卡奇在《历史与[[Class Consciousness|阶级意识]]》中重振马克思物化理论；霍克海默与阿多诺呼应马克思关于唯心主义核心深处潜藏未获承认之唯物主义的诊断，直面无产阶级被整合后的[[Total Society|总体社会]]难题与[[Culture Industry|文化工业]]批判，阿多诺同时拒绝经济基础决定上层建筑的简化模式，转而借[[Gottfried Wilhelm Leibniz|莱布尼茨]]单子论阐释艺术的“社会事实”品格。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 158–160)]]; [[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 196, 201)]]
 
 ---
 

@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 51
-person_related_level: 5
-person_related_stars: "💎⭐⭐"
-person_related_color: "#ffedd5"
+person_related_count: 66
+person_related_level: 6
+person_related_stars: "💎💎"
+person_related_color: "#fef3c7"
 born: "1724"
 died: "1804"
 lifespan: "1724–1804"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Phronesis]]"
   - "[[Perpetual Peace]]"
   - "[[Emergence]]"
+  - "[[Thing-in-Itself]]"
   - "[[Judgment of Taste]]"
   - "[[Purposiveness without Purpose]]"
   - "[[Aesthetic Idea]]"
@@ -46,9 +47,14 @@ related_concepts:
   - "[[Free Play]]"
   - "[[Aesthetic Autonomy]]"
   - "[[Disinterested Pleasure]]"
-  - "[[Aesthetic Truth]]"
-  - "[[Epoché]]"
   - "[[Subjectivism]]"
+  - "[[World and Earth]]"
+  - "[[Scientific Method]]"
+  - "[[The Nonidentical]]"
+  - "[[Enigmatic Character]]"
+  - "[[Natural Beauty]]"
+  - "[[Culture Industry]]"
+  - "[[Aesthetic Intuition]]"
   - "[[Typicality]]"
   - "[[Self-Cultivation]]"
   - "[[Moral Dualism]]"
@@ -61,6 +67,7 @@ related_concepts:
 related_theories:
   - "[[Cognitive Constructivism]]"
   - "[[Adorno's Aesthetics]]"
+  - "[[Critical Theory]]"
   - "[[Hegel's Aesthetics]]"
   - "[[Wight's Three Traditions of International Theory]]"
 related_methods: []
@@ -71,12 +78,17 @@ related_persons:
   - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Martin Heidegger]]"
   - "[[Hans-Georg Gadamer]]"
+  - "[[Ernst Cassirer]]"
+  - "[[Georg Lukács]]"
+  - "[[Theodor Adorno]]"
   - "[[Friedrich Nietzsche]]"
   - "[[Jean-Jacques Rousseau]]"
   - "[[Plato]]"
   - "[[René Descartes]]"
+  - "[[Albrecht Wellmer]]"
   - "[[Marc-Antoine Jullien]]"
 related_facts:
+  - "[[Critique of Judgment]]"
   - "[[Protestant Pietism]]"
 related_arguments:
   - "[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings]]"
@@ -84,12 +96,15 @@ related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
   - "[[Argument_Li_2012_Cambridge]]"
   - "[[Argument_Klerides_2023_CE]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch09]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch10]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
 confidence: high
 status: active
 created: 2026-05-22
-updated: 2026-12-25
+updated: 2026-12-29
 ---
 
 ---
@@ -97,12 +112,12 @@ updated: 2026-12-25
 > [!person-profile] 人物档案
 > - **身份位置** 德国哲学家（1724–1804），[[Enlightenment|启蒙运动]]集大成者与德国古典哲学开创者，终身执教于柯尼斯堡大学。
 > - **核心角色** 在西方哲学史上发动[[Epistemology|认识论]]的“哥白尼式革命”，提出先天范畴论终结先天论与[[Empiricism|经验论]]的千年论争；确立理性自律伦理学；在[[Philosophical Aesthetics|哲学美学]]中开启[[Paradigm|范式]]时代；在国际政治理论中开创[[Revolutionism|革命主义]]传统；在教育哲学中确立启蒙自主性与理性成人命题。
-> - **代表贡献** 创立三大批判体系（《纯粹理性批判》《实践理性批判》《判断力批判》）；发表《答复这个问题：什么是启蒙？》（1784）与《论[[Perpetual Peace|永久和平]]》（1795）；其思想深刻启迪了现代比较教育学始祖朱利安。
+> - **代表贡献** 创立三大批判体系（《纯粹理性批判》《[[Phronesis|实践理性]]批判》《[[Critique of Judgment|判断力批判]]》）；发表《答复这个问题：什么是启蒙？》（1784）与《论[[Perpetual Peace|永久和平]]》（1795）；其思想深刻启迪了现代比较教育学始祖朱利安。
 
 > [!citation-card] Kaloyannaki 与 Kazamias 论启蒙即公开运用理性的自由
 > 康德指出，启蒙就是人从自我招致的未成熟状态中走出来。公众实现自我启蒙的可能性极高，只要赋予其自由，即在所有事务中公开运用自己理性的自由。在启蒙哲学中，教育学、政治学与国家建构自始至终紧密交织。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009, p. 20)]]；引自 Kant (1784)
 >
-> *According to Kant, 'Enlightenment is man's emergence from his self-incurred immaturity. There is more chance of an entire public enlightening itself ... if only the public concerned is left in freedom ... freedom to make public use of one's reason in all matters.' ... in the philosophy of the Enlightenment, education, pedagogy, 'politics' and 'nation-building' were closely related.*
+> *According to Kant, 'Enlightenment is man's [[Emergence|emergence]] from his self-incurred immaturity. There is more chance of an entire public enlightening itself ... if only the public concerned is left in freedom ... freedom to make public use of one's reason in all matters.' ... in the philosophy of the Enlightenment, education, pedagogy, 'politics' and 'nation-building' were closely related.*
 
 ---
 
@@ -128,7 +143,7 @@ updated: 2026-12-25
 >   - **阶段转向** 受到休谟经验怀疑论的启发，深感经验论无法提供确定性知识基石，决心重构理性心智的合法权利界限。
 > - **1781–1790 — 批判哲学确立时期（三大批判体系建构）** 集中回应知、行、望三大哲学终极问题。
 >   - **代表著作** 《纯粹理性批判》（1781/1787）、《道德形而上学奠基》（1785）、《实践理性批判》（1788）、《判断力批判》（1790）。
->   - **关键概念／方法** 哥白尼式革命、先天综合判断、先验感性形式、知性范畴、物自体、定言律令、意志自律、[[Judgment of Taste|鉴赏判断]]、无利害的快感、[[Purposiveness without Purpose|无目的的合目的性]]、[[Aesthetic Idea|审美理念]]、[[The Sublime|崇高]]、天才。[[Argument_Li_2012_Cambridge|Li (2012, pp. 25–26, 30)]]；[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 27–39)]]
+>   - **关键概念／方法** 哥白尼式革命、先天综合判断、先验感性形式、知性范畴、[[Thing-in-Itself|物自体]]、定言律令、意志自律、[[Judgment of Taste|鉴赏判断]]、无利害的快感、[[Purposiveness without Purpose|无目的的合目的性]]、[[Aesthetic Idea|审美理念]]、[[The Sublime|崇高]]、天才。[[Argument_Li_2012_Cambridge|Li (2012, pp. 25–26, 30)]]；[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 27–39)]]
 >   - **阶段转向** 在现象界与本体界之间建立严格划分，将人类心智确立为能动立法的主体。
 > - **1784–1803 — 历史哲学、政治[[Cosmopolitanism|世界主义]]与教育实践应用时期** 将理性自律原则外推至人类历史进程、国际政治秩序与代际教育培养之中。
 >   - **代表著作** 《答复这个问题：“什么是启蒙？”》（1784）、《论永久和平》（1795）、《论教育学》（1803）。
@@ -165,12 +180,12 @@ updated: 2026-12-25
 
 > [!influence-path] 影响路径
 > - **认识论与学习科学路径** 康德的哥白尼式革命击碎了心灵被动接受印记的白板说，提出心智主动加工经验的架构，构成了现代[[Cognitive Constructivism|认知建构主义]]与概念认知科学的思想先声。[[Argument_Li_2012_Cambridge|Li (2012, pp. 25–26, 30)]]
-> - **哲学美学范式确立路径** 在《判断力批判》中确立美学作为独立学科的首个强范式，提出[[Judgment of Taste|鉴赏判断]]、[[Disinterested Pleasure|无功利愉悦]]与[[Aesthetic Idea|审美理念]]，成为[[Georg Wilhelm Friedrich Hegel|黑格尔]]、[[Martin Heidegger|海德格尔]]、[[Hans-Georg Gadamer|伽达默尔]]与[[Adorno's Aesthetics|阿多诺美学]]的共同理论起点；20 世纪[[Ernst Cassirer|卡西尔]]以符号哲学复兴康德艺术自律范式，[[Georg Lukács|卢卡奇]]拒斥其无利害预设与无限阐释空间，海德格尔表面决裂于其主观主义美学却暗中将其主观往复嬉游移入作品内部世界与大地争执、以大地延续审美意象并继承社会团结旨趣，伽达默尔视康德主观化美学为割裂艺术与认识论、迫使人文学科效仿自然科学方法论的关键转折点；[[Theodor Adorno|阿多诺]]虽站在[[Friedrich Wilhelm Joseph Schelling|谢林]]一边抨击[[Disinterested Pleasure|无利害的愉悦]]折辱精神，却以[[The Nonidentical|非同一物]]复活物自体、以谜语特质复活[[Aesthetic Idea|审美意象]]、重估[[Natural Beauty|自然美]]，并将动态美学移置作品内部，同时呼应康德关于心智成熟之启蒙个体（*in Mündigen*）的界定批判[[Culture Industry|文化工业]]；当代推崇彻底[[Aesthetic Autonomy|审美自律]]的思潮则引发哲学美学是否仅剩阐发康德主观美学并终归无言赞叹的深层困局。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. ix–x, 17–20)]]；[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 21–24, 39–41)]]；[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 153–158, 166, 168–169)]]；[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 187–190)]]；[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194–195, 200–201, 205–206, 214–215)]]
+> - **哲学美学范式确立路径** 在《判断力批判》中确立美学作为独立学科的首个强范式，提出[[Judgment of Taste|鉴赏判断]]、[[Disinterested Pleasure|无功利愉悦]]与[[Aesthetic Idea|审美理念]]，成为[[Georg Wilhelm Friedrich Hegel|黑格尔]]、[[Martin Heidegger|海德格尔]]、[[Hans-Georg Gadamer|伽达默尔]]与[[Adorno's Aesthetics|阿多诺美学]]的共同理论起点；20 世纪[[Ernst Cassirer|卡西尔]]以符号哲学复兴康德艺术自律范式，[[Georg Lukács|卢卡奇]]拒斥其无利害预设与无限阐释空间，海德格尔表面决裂于其[[Subjectivism|主观主义]]美学却暗中将其主观往复嬉游移入作品内部[[World and Earth|世界与大地]]争执、以大地延续审美意象并继承社会团结旨趣，伽达默尔视康德主观化美学为割裂艺术与认识论、迫使人文学科效仿自然[[Scientific Method|科学方法]]论的关键转折点；[[Theodor Adorno|阿多诺]]虽站在谢林一边抨击[[Disinterested Pleasure|无利害的愉悦]]折辱精神，却以[[The Nonidentical|非同一物]]复活物自体、以[[Enigmatic Character|谜语特质]]复活[[Aesthetic Idea|审美意象]]、重估[[Natural Beauty|自然美]]，并将动态美学移置作品内部，同时呼应康德关于心智成熟之启蒙个体（*in Mündigen*）的界定批判[[Culture Industry|文化工业]]；当代推崇彻底[[Aesthetic Autonomy|审美自律]]的思潮则引发哲学美学是否仅剩阐发康德主观美学并终归无言赞叹的深层困局。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. ix–x, 17–20)]]；[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 21–24, 39–41)]]；[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 153–158, 166, 168–169)]]；[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 187–190)]]；[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194–195, 200–201, 205–206, 214–215)]]
 > - **国际关系英国学派与革命主义传统** 马丁·怀特将康德确立为革命主义传统的始祖，确立普遍人类共同体与永久和平蓝图。[[Argument_Klerides_2023_CE|Klerides (2023, p. 418)]]
 > - **比较教育学启蒙纽带** 其启蒙自主性与永久和平论断启发了学科始祖朱利安，推动比较教育学走向和平治理范式。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009, pp. 20, 22–24)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 第 1–[[Argument_Hammermeister_2002_Cambridge_Ch02|2]]、[[Argument_Hammermeister_2002_Cambridge_Ch07|7]]、[[Argument_Hammermeister_2002_Cambridge_Ch08|8]]、[[Argument_Hammermeister_2002_Cambridge_Ch09|9]]、[[Argument_Hammermeister_2002_Cambridge_Ch10|10 章]]析康德美学范式及尼采、卡西尔、卢卡奇、海德格尔、伽达默尔与阿多诺的承继与批判。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 第 1–[[Argument_Hammermeister_2002_Cambridge_Ch02|2]]、[[Argument_Hammermeister_2002_Cambridge_Ch07|7]]、[[Argument_Hammermeister_2002_Cambridge_Ch08|8]]、[[Argument_Hammermeister_2002_Cambridge_Ch09|9]]、[[Argument_Hammermeister_2002_Cambridge_Ch10|10 章]]析康德美学范式及[[Friedrich Nietzsche|尼采]]、卡西尔、卢卡奇、海德格尔、伽达默尔与阿多诺的承继与批判。
 > - [[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009)]] — 考证康德启蒙哲学如何直接催生朱利安比较教育的永久和平蓝图。
 
 ---
@@ -181,14 +196,14 @@ updated: 2026-12-25
 > - **唯理与经验论对话** [[Plato|柏拉图]]、[[René Descartes|笛卡尔]]、洛克 — 综合了理性先验与经验归纳，确立批判哲学范式。[[Argument_Li_2012_Cambridge|Li (2012, pp. 25, 30)]]
 > - **辩证法继承与批判** [[Georg Wilhelm Friedrich Hegel|黑格尔]] — 肯定康德指出审美接受须摒弃欲望且艺术不可纳入科学公式，但批判其将美学建基于感性与想象力的[[Subjectivism|主观主义]]局限。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 88–89, 93–94)]]
 > - **20 世纪存在论与诠释学对话** [[Martin Heidegger|海德格尔]]与[[Hans-Georg Gadamer|伽达默尔]] — 海德格尔决裂于审美判断主观主义，却将康德的运动要素移入世界与大地争执、以大地延续审美意象；伽达默尔则批判康德使“体验取代作品”、割裂艺术与认识论。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 187–190)]]
-> - **批判理论重估与复活** [[Theodor Adorno|西奥多·W·阿多诺]] — 站在谢林一边批评康德无利害愉悦折辱精神，却以非同一物复活物自体、以谜语特质复活审美意象、在黑格尔之后重估[[Natural Beauty|自然美]]，并呼应康德启蒙成熟个体（*in Mündigen*）界定揭露文化工业对民主根基的侵蚀；[[Albrecht Wellmer|阿尔布雷希特·韦尔默]]亦化用康德官能互补名言评述阿多诺[[Aesthetic Intuition|审美直观]]与哲学阐释的张力。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194–195, 200–201, 205–206)]]
+> - **[[Critical Theory|批判理论]]重估与复活** [[Theodor Adorno|西奥多·W·阿多诺]] — 站在谢林一边批评康德无利害愉悦折辱精神，却以非同一物复活物自体、以谜语特质复活审美意象、在黑格尔之后重估[[Natural Beauty|自然美]]，并呼应康德启蒙成熟个体（*in Mündigen*）界定揭露文化工业对民主根基的侵蚀；[[Albrecht Wellmer|阿尔布雷希特·韦尔默]]亦化用康德官能互补名言评述阿多诺[[Aesthetic Intuition|审美直观]]与哲学阐释的张力。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194–195, 200–201, 205–206)]]
 > - **比较教育思想受惠** [[Marc-Antoine Jullien|马克-安托万·朱利安]] — 朱利安深受康德启蒙理性与永久和平思想触动，将比较教育观察表设计为消除偏狭、构建和平共同体的实践载体。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009, pp. 20–22)]]
 
 ---
 
 > [!debates] 学术争议
 >
-> > [!axis] 心智范畴的跨文化普遍性 vs 文化具身特殊性
+> > [!axis] 心智范畴的跨文化普遍性 vs 文化具身[[Typicality|特殊性]]
 > > 争论 12 先验范畴是全人类不变的认识论硬件，抑或深受古希腊印欧语言与西方求真探究传统的历史塑造。
 > >
 > > - **普遍先验论立场** 主张人类理性具有跨越时空的统一结构，为科学规律与普遍道德提供本体立足点。

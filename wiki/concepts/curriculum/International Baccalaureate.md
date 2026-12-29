@@ -9,9 +9,9 @@ aliases:
 summary: "从国际学校共同资格发展而来的跨国课程与质量保障体系，通过课程核心、考试评价、区域支持和公共治理协调共同标准与地方实施。"
 type: concept
 domain: "curriculum"
-related_count: 108
-related_level: 10
-related_stars: "💎💎💎⭐"
+related_count: 113
+related_level: 11
+related_stars: "💎💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - subject/curriculum
@@ -66,7 +66,9 @@ related_concepts:
   - "[[International-mindedness]]"
   - "[[Internationalism]]"
   - "[[Teacher Quality]]"
+  - "[[Global Competence]]"
   - "[[Third Culture Kids]]"
+  - "[[Candidate Capital]]"
 related_theories:
   - "[[Theory of Mind]]"
   - "[[Knowledge Building Theory]]"
@@ -81,6 +83,7 @@ related_instruments:
   - "[[California Critical Thinking Disposition Inventory]]"
 related_persons:
   - "[[Alec Peterson]]"
+  - "[[Michel Foucault]]"
   - "[[Fazal Rizvi]]"
   - "[[Jerome Bruner]]"
   - "[[Howard Gardner]]"
@@ -108,6 +111,7 @@ related_facts:
   - "[[Education Resources Information Center]]"
   - "[[International Baccalaureate Applied Chemistry Course]]"
   - "[[International Baccalaureate Nutritional Science Course]]"
+  - "[[PISA]]"
 related_arguments:
   - "[[Argument_Peterson_1987_OpenCourt_Ch07]]"
   - "[[Argument_Slethaug_2010_InternationalEducation]]"
@@ -131,10 +135,11 @@ related_arguments:
   - "[[Argument_Bunnell_2019_Emerald_Ch05]]"
   - "[[Argument_Poonoosamy_2018_JRIE]]"
   - "[[Argument_Windle_2019_Discourse]]"
+  - "[[Argument_Steiner-Khamsi_2018_JCS]]"
 confidence: high
 status: active
 created: 2026-05-17
-updated: 2026-12-15
+updated: 2026-12-29
 ---
 
 ---
@@ -330,7 +335,7 @@ updated: 2026-12-15
 >
 > - **1994–2021 年　全学段项目矩阵、全球中心布局与[[Governmentality|治理术]]品牌化**
 >
->   IBO 陆续推出中学项目（MYP，1994 年）、小学项目（PYP，1997 年）与职业相关课程（CP，2012 年），并在 2008 年设立海牙、新加坡、华盛顿特区三大全球中心及卡迪夫课程与评估中心；同时借助学习者培养目标、学习方式框架与出版物等福柯式治理术构建全球认同，推动跨国 K-12 教育品牌成型。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
+>   IBO 陆续推出中学项目（MYP，1994 年）、小学项目（PYP，1997 年）与职业相关课程（CP，2012 年），并在 2008 年设立海牙、新加坡、华盛顿特区三大全球中心及卡迪夫课程与评估中心；同时借助学习者培养目标、学习方式框架与出版物等[[Michel Foucault|福柯]]式治理术构建全球认同，推动跨国 K-12 教育品牌成型。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 
 > [!entry-map] 延伸条目
 > | 类型 | 条目 | 对理解 IB 的贡献 |
@@ -433,7 +438,7 @@ updated: 2026-12-15
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 剖析 IB 从[[Internationalism|国际主义]]理想走向实用主义与市场化的两难，以及非国家机构中隐蔽的西方化与民族主义渗透。
 > - [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] — 分析美国中产焦虑与[[Paleoconservatism|古典保守主义]]对 IB 的四重抵制，指出批判性思维、国际情怀与多元文化特质构成核心张力。
 > - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 考察美国四项联邦教育政策议程如何推动 IB 在公立学校由精英走向大众，并综合升学、公平、国际化与[[Teacher Quality|教师质量]]数据评估其影响与争议。
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 揭示商业校去 IB 化，记录 IB 在高端生源、PISA 全球胜任力下的示范价值及 2018 年五十周年之际与非高端部门的割裂（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]–[[Argument_Bunnell_2019_Emerald_Ch05|Ch. 5, p. 132]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 揭示商业校去 IB 化，记录 IB 在高端生源、[[PISA]] [[Global Competence|全球胜任力]]下的示范价值及 2018 年五十周年之际与非高端部门的割裂（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]–[[Argument_Bunnell_2019_Emerald_Ch05|Ch. 5, p. 132]]）。
 > - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 对比澳大利亚与印度洋岛国两所 IB 学校的[[Third Culture Kids|第三文化孩子]]个案，揭示西方中心课程与东道国后殖民文化对国际情怀的制约。
 > - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 对比墨尔本与巴西的 IB 学校生源及考生国籍统计，论证 IBDP 在澳大利亚主要服务本地高社经非流动白人私校，在巴西则边缘化。
-> - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 追踪 2012–2017 年 IB 四大项目增长、十国政府公私合作及考生资本分化，揭示公立体系引入 IB 的高成本与脚本化局限（pp. 596–600）。
+> - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 追踪 2012–2017 年 IB 四大项目增长、十国政府公私合作及[[Candidate Capital|考生资本]]分化，揭示公立体系引入 IB 的高成本与脚本化局限（pp. 596–600）。

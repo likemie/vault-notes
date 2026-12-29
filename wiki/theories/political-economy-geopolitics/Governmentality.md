@@ -9,7 +9,7 @@ aliases:
 summary: "米歇尔·福柯提出的权力分析核心理论，指一种以人口为对象、以安全配置为技术、通过塑造主体的自我理解来引导个体行为的治理理性；该理论指出自由与主体化是现代治理的运作条件而非对立面，并通过远距治理与空间化规训将学校和制度环境建构为可计算、可干预的治理单元。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 74
+theory_related_count: 76
 theory_related_level: 7
 theory_related_stars: "💎💎⭐"
 theory_related_color: "#fef3c7"
@@ -66,6 +66,7 @@ related_concepts:
   - "[[Migrant Education]]"
 related_theories:
   - "[[Post-structuralism]]"
+  - "[[Foucault's Disciplinary Power]]"
   - "[[Spatial Governmentality]]"
   - "[[Governing at a Distance]]"
   - "[[Lefebvre's Spatial Triad]]"
@@ -78,6 +79,7 @@ related_methods:
   - "[[Post-structural Policy Analysis]]"
 related_instruments: []
 related_persons:
+  - "[[Michel Foucault]]"
   - "[[Nikolas Rose]]"
   - "[[Stephen Ball]]"
   - "[[Noah Sobe]]"
@@ -104,14 +106,14 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-20
-updated: 2026-12-10
+updated: 2026-12-29
 ---
 
 > [!theory-position] 理论定位
 > - **解释对象** 现代国家与非国家机制如何超越单纯的法律禁止与肉体强制，通过制度理性、专家知识与分类标准，将“人口”（Population）组织为可计算、可干预的对象，并引导个体实现自愿的“自我调节”（[[Self-control|self-regulation]]）。
 > - **理论问题** 传统法学与政治哲学将权力狭隘地等同于主权者的专制压迫或国家机器的垄断暴力，将自由视为治理的对立面；该理论旨在破解现代自由主义与[[Neoliberalism|新自由主义]]体制如何在“保障自由、尊重选择”的表象下，实现更为严密、深层的全景式社会控制。
 > - **理论类型** 元理论（Meta-theory）、权力分析学批判视角、[[Post-structuralism|后结构主义]]政治社会学[[Paradigm|范式]]。
-> - **知识位置** 由米歇尔·福柯（Michel Foucault）在法兰西学院后期讲座中正式确立，构成了现代权力分析谱系中整合规训权力（Discipline）与生命政治（Biopolitics）的**上位理论框架**；后经[[Nikolas Rose|尼古拉斯·罗斯]]（Nikolas Rose）等学者拓展至[[Spatial Governmentality|空间化治理]]与[[Governing at a Distance|远距治理]]，并广泛辐射至教育社会学、高等教育与比较教育学研究。
+> - **知识位置** 由[[Michel Foucault|米歇尔·福柯]]（Michel Foucault）在法兰西学院后期讲座中正式确立，构成了现代权力分析谱系中整合[[Foucault's Disciplinary Power|规训权力]]（Discipline）与生命政治（Biopolitics）的**上位理论框架**；后经[[Nikolas Rose|尼古拉斯·罗斯]]（Nikolas Rose）等学者拓展至[[Spatial Governmentality|空间化治理]]与[[Governing at a Distance|远距治理]]，并广泛辐射至教育社会学、高等教育与比较教育学研究。
 
 > [!claim] 核心判断
 > 治理术的核心本质是“行为的引导”（Conduct of Conduct）。现代权力通过提供分类框架、竞争准则、评价标准与理想人格，积极塑造主体的自我理解与欲望结构，超越了单纯依靠暴力压制主体意志的传统统治模式；治理不以抹杀自由为代价，反而将个体的“自由选择”与“自我管理”作为权力高效运转的前提机制。[[Argument_Thompson_2022_Promising_Student|(Thompson et al., 2022, p. 226)]]; [[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, p. 360)]]

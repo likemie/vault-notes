@@ -29,6 +29,7 @@ related_concepts:
   - "[[Man-Computer Symbiosis]]"
   - "[[Emergence]]"
   - "[[Alienation]]"
+  - "[[Aesthetic Semblance]]"
   - "[[Academic Achievement]]"
   - "[[Critical Thinking]]"
   - "[[Professional Judgment]]"
@@ -39,6 +40,7 @@ related_concepts:
   - "[[Problem Solving]]"
   - "[[Disruptive Innovation]]"
   - "[[Tacit Knowledge]]"
+  - "[[Lifeworld]]"
   - "[[Cultural Capital]]"
   - "[[Transfer Strategies]]"
   - "[[Causality]]"
@@ -56,6 +58,7 @@ related_instruments: []
 related_persons:
   - "[[Karl Marx]]"
   - "[[Martin Heidegger]]"
+  - "[[Frankfurt School]]"
   - "[[Jürgen Habermas]]"
   - "[[Andrew Feenberg]]"
   - "[[Max Horkheimer]]"
@@ -72,14 +75,14 @@ sources:
 part_of:
 status: active
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-29
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Zhao_2026_EDR"
 argument_key: "Argument_Zhao_2026_EDR"
 argument_display_title: "人工智能时代拔尖创新人才选拔的技术批判与审思"
 argument_kind: "journal-article"
-argument_related_count: 42
+argument_related_count: 45
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -101,14 +104,14 @@ issuing_organization: ""
 > [!concept-lens] 阅读透镜
 > - **对象** 人工智能赋能下的拔尖创新人才资格审查、潜能识别、素质测评与培养轨迹调整全链条选拔体系。
 > - **张力** 算法系统追求标准化、可控性与效率最大化，与拔尖创新人才成长的非线性、默会性及立德树人价值协商要求之间的深层冲突。
-> - **贡献** 整合[[Karl Marx|马克思]]、[[Martin Heidegger|海德格尔]]、法兰克福学派、[[Jürgen Habermas|哈贝马斯]]与[[Andrew Feenberg|芬伯格]]的技术哲学资源，构建面向智能时代拔尖创新人才选拔的双向度四要素技术批判逻辑框架，使正向赋能机制、现实[[Alienation|异化]]隐忧与四维治理策略形成严格的理论同构。
+> - **贡献** 整合[[Karl Marx|马克思]]、[[Martin Heidegger|海德格尔]]、[[Frankfurt School|法兰克福学派]]、[[Jürgen Habermas|哈贝马斯]]与[[Andrew Feenberg|芬伯格]]的技术哲学资源，构建面向智能时代拔尖创新人才选拔的双向度四要素技术批判逻辑框架，使正向赋能机制、现实[[Alienation|异化]]隐忧与四维治理策略形成严格的理论同构。
 
 ---
 
 > [!framework-table] 理论工具箱
 > | 理论工具 | 解释功能 |
 > |----------|----------|
-> | **技术批判理论**<br>[[Critical Theory of Technology]] | 涵盖社会权力批判与社会理性批判两大向度，打破技术工具中立假象，为审视智能选拔中的权力编码、框架约束与理性扭曲提供元理论透镜。 |
+> | **技术批判理论**<br>[[Critical Theory of Technology]] | 涵盖社会权力批判与社会理性批判两大向度，打破技术工具中立[[Aesthetic Semblance\|假象]]，为审视智能选拔中的权力编码、框架约束与理性扭曲提供元理论透镜。 |
 > | **技术代码**<br>[[Technical Code]] | 由[[Andrew Feenberg\|安德鲁·芬伯格]]（Andrew Feenberg）提出，揭示算法规则中嵌入的社会权力关系、文化价值偏好与利益结构，剖析资格审查中的算法精英主义准入壁垒。 |
 > | **集置 / 数字集置**<br>[[Enframing]] | 源于[[Martin Heidegger\|马丁·海德格尔]]（Martin Heidegger）的存在论技术批判，剖析智能算法与平台座架将人的潜能框定为可计算“持存物”的整体机制及数据治理异化。 |
 > | **技术理性 / 工具理性**<br>[[Technical Rationality]] | 依托[[Max Horkheimer\|霍克海默]]与[[Herbert Marcuse\|马尔库塞]]批判传统，解释效率至上原则如何诱发历史路径依赖、评价指标窄化与同质化反馈锁定。 |
@@ -221,7 +224,7 @@ issuing_organization: ""
 
 > [!sub-claim] 4. 标准化界面剥离现场互动与[[Tacit Knowledge|默会知识]]，考官退化为数据确认者而考生忙于数据表演
 
-> [!tension] 技术合理性扩张侵蚀选拔决策生活世界的双重机制
+> [!tension] 技术合理性扩张侵蚀选拔决策[[Lifeworld|生活世界]]的双重机制
 > - **情境性抽离（角色异化与对话扭曲）** 真正的选拔共识源于专家与候选人在具体情境中的问答与即时互动；机器构建的去身体、去语境结构化界面过滤了默会知识、失败经历与非常规表达中的创新信号，迫使考官从情境考察者异化为标准操作员、风险规避者或被动确认技术预判的数据依赖者（Law & Liang, 2019）。
 > - **符号化支配（价值窄化与共识断裂）** 探索中的困惑、对失败的体悟与合作中的心理变化难以置入可计算模板；符号化支配背后是[[Cultural Capital|文化资本]]代际传递与资源投入的不平等，处境优势群体更易积累稀缺符号，且当学生与家长洞悉系统偏好后，会规避高风险探索而追逐标准化成就，诱发以可计算符号为中心的功利性数据表演。
 

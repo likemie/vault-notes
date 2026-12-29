@@ -9,7 +9,7 @@ aliases:
 summary: "卡罗尔·巴奇提出的批判政策分析框架，主张政策通过特定问题表征主动建构治理对象而非中立解决既定客观问题；依托六个递进问题解构政策底层假设、历史谱系、话语沉默、主体化效果与抗争可能。"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 31
+theory_related_count: 32
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -55,6 +55,7 @@ related_methods:
   - "[[Discourse Analysis]]"
 related_instruments: []
 related_persons:
+  - "[[Michel Foucault]]"
   - "[[Carol Bacchi]]"
 related_facts: []
 related_arguments:
@@ -63,7 +64,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-06
-updated: 2026-12-12
+updated: 2026-12-29
 ---
 
 ---
@@ -72,7 +73,7 @@ updated: 2026-12-12
 > - **解释对象** 政策文本与治理实践中“问题”的建构机制，以及官方[[Problematisation|问题表征]]如何规范社会成员的认知与行动边界。
 > - **理论问题** 传统主流[[Policy Science in Comparative Education|政策科学]]将政策预设为对客观外在问题的理性中立回应，掩盖了政策制定本身作为行使权力、界定问题和塑造主体的政治过程。
 > - **理论类型** [[Post-structuralism|后结构主义]]批判政策[[Analytic Framework|分析框架]]（[[Post-structural Policy Analysis]] Framework）。
-> - **知识位置** 植根于后结构主义[[Discourse|话语]]理论与福柯[[Governmentality|治理术]]传统，批判并超越传统[[Positivism|实证主义]]与[[Technical Rationality|技术理性]]的[[Policy Science in Comparative Education|政策科学]][[Paradigm|范式]]。
+> - **知识位置** 植根于后结构主义[[Discourse|话语]]理论与[[Michel Foucault|福柯]][[Governmentality|治理术]]传统，批判并超越传统[[Positivism|实证主义]]与[[Technical Rationality|技术理性]]的[[Policy Science in Comparative Education|政策科学]][[Paradigm|范式]]。
 
 > [!claim] 核心判断
 > 政策通过特定的“问题表征”（Problem Representation）主动建构了它宣称要解决的问题，而非对预先存在的客观问题提供中立技术方案。任何政策提议都在暗中界定何种状况属于“缺陷”或“危机”，从而通过合法化特定的话语真理与制度干预来行使治理权力。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 383–384)]]; [[Argument_Skourdoumbis_2024_AER|(Skourdoumbis & Rowe, 2024, pp. 3–4)]]

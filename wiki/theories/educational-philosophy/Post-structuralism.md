@@ -4,10 +4,10 @@ aliases: [后结构主义, post-structuralist, poststructuralism]
 summary: "对结构功能主义决定论的反驳，强调个体能动性与内在矛盾主体，将数据与人工制品视为表演性话语与文本，主张通过解构揭示多重意义层次与意义特权化机制。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 39
-theory_related_level: 3
-theory_related_stars: "💎"
-theory_related_color: "#ede9fe"
+theory_related_count: 43
+theory_related_level: 4
+theory_related_stars: "💎⭐"
+theory_related_color: "#fce7f3"
 domain: "research-methodology"
 related_count: 29
 related_level: 2
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Performativity]]"
   - "[[Communicative Rationality]]"
   - "[[Operationalization]]"
+  - "[[Philosophical Aesthetics]]"
   - "[[Reflective Thinking]]"
   - "[[Scale of Measurement]]"
   - "[[Ethics of Care]]"
@@ -39,6 +40,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Grand Theory]]"
   - "[[Interpretive Paradigm]]"
+  - "[[Aesthetic Semblance]]"
   - "[[Emergence]]"
 related_theories:
   - "[[Structural Functionalism]]"
@@ -49,9 +51,11 @@ related_theories:
   - "[[Beyond-Human Spatialities]]"
 related_persons:
   - "[[Friedrich Nietzsche]]"
+  - "[[Michel Foucault]]"
   - "[[Jürgen Habermas]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch10]]"
   - "[[Argument_Beech_2025_CE]]"
 related_methods:
   - "[[Discourse Analysis]]"
@@ -61,7 +65,7 @@ related_methods:
 confidence: high
 status: active
 created: 2026-06-14
-updated: 2026-12-25
+updated: 2026-12-29
 ---
 
 ---
@@ -78,7 +82,7 @@ updated: 2026-12-25
 ---
 
 > [!theory-origin] 提出者如何形成理论
-> - **提出者与原始文本** 20 世纪 60 年代至 70 年代，雅克·德里达（Jacques Derrida）在《文字学》（*Of Grammatology*, 1967）中确立解构方法，米歇尔·福柯（Michel Foucault）在《知识考古学》（*The Archaeology of Knowledge*, 1969）中系统推进话语谱系学分析，确立了去中心化与反本质主义传统。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, Ch. 1, pp. 28–29)]]
+> - **提出者与原始文本** 20 世纪 60 年代至 70 年代，雅克·德里达（Jacques Derrida）在《文字学》（*Of Grammatology*, 1967）中确立解构方法，[[Michel Foucault|米歇尔·福柯]]（Michel Foucault）在《知识考古学》（*The Archaeology of Knowledge*, 1969）中系统推进话语谱系学分析，确立了去中心化与反本质主义传统。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, Ch. 1, pp. 28–29)]]
 > - **原初问题** 传统结构主义假定深层、恒定且决定表象的普遍语言系统或社会规则，遮蔽了历史断裂、微观权力运作与个体主体的差异实践。
 > - **理论资源与材料** 汲取索绪尔符号学差异理论并颠覆其固定所指假设，结合尼采对真理意志的批判，运用历史档案、制度规训文本与哲学经典细读展开概念建构。
 > - **形成路径** 从符号学“能指与所指固定对应”的破绽出发，论证意义的无限延异与不稳定性，进而将社会现实重构为由权力渗透的话语网络，确立个体在矛盾话语中持续生成的主体性。
@@ -87,7 +91,7 @@ updated: 2026-12-25
 > - **1960s–1970s — 哲学确立** 德里达提出延异与解构，福柯确立话语机制与微观权力学说，标志着反本质主义与文本转向的形成。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, Ch. 1, pp. 28–29)]]
 > - **1987 — 理性论辩** 于尔根·[[Jürgen Habermas|哈贝马斯]]（Jürgen Habermas）在《现代性的哲学话语》中指责后结构主义陷入总体化怀疑与表演性自相矛盾，捍卫[[Communicative Rationality|交往理性]]规范性。
 > - **1990s — 教育研究质性转向** 伯曼与帕克（Burman & Parker, 1993）推进[[Discourse Analysis|话语分析]][[Operationalization|操作化]]，教育社会学广泛运用后结构视角分析学校规训、性别表演与政策文本。
-> - **2002 — 当代美学中的尼采反唯心主义复兴** 凯·汉默迈斯特（Kai Hammermeister）在《德国美学传统》结语中将后结构主义列为当代五股美学复兴潮流之一，指出米歇尔·福柯及其德美追随者复兴了[[Friedrich Nietzsche|尼采]]的反唯心主义，再度拓宽美学疆域以解答自我意识、认知以及政体本质等传统哲学谜题。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 213–214)]]
+> - **2002 — 当代[[Philosophical Aesthetics|美学]]中的尼采反唯心主义复兴** 凯·汉默迈斯特（Kai Hammermeister）在《德国美学传统》结语中将后结构主义列为当代五股美学复兴潮流之一，指出米歇尔·福柯及其德美追随者复兴了[[Friedrich Nietzsche|尼采]]的反唯心主义，再度拓宽美学疆域以解答自我意识、认知以及政体本质等传统哲学谜题。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 213–214)]]
 > - **2010s — 多重视角网络与方法论整合** 弗朗西斯（Francis, 2010）与 [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|Cohen et al. (2011)]] 将后结构主义系统阐释为连接参与者、研究者、受众与读者的[[Reflective Thinking|反思性探究]]框架。
 
 ---
@@ -177,7 +181,7 @@ updated: 2026-12-25
 > | [[Interpretive Paradigm\|诠释范式]] | 概念 | 共同致力于理解行动者的主观意义，后结构主义进一步将其推进至意义层次的解构与去特权化。 |
 > | [[Artefact\|人工制品]] | 概念 | 后结构主义将物质文化制品、教育测量工具等重新定义为承载意识形态与表演性话语的多义文本。 |
 > | [[Dialogue in Education\|教育对话]] | 概念 | 课堂师生对话被视作话语建构与主体权力表演的核心现场，成为解构意义生产的关键数据来源。 |
-> | [[Reflexivity\|反思性]] | 概念 | 要求研究者破除中立客观假象，在多重视角网络中严密审视自身的权力涉入与阐释特权。 |
+> | [[Reflexivity\|反思性]] | 概念 | 要求研究者破除中立客观[[Aesthetic Semblance\|假象]]，在多重视角网络中严密审视自身的权力涉入与阐释特权。 |
 > | [[Critical Theory\|批判理论]] | 理论 | 通过知识–权力共谋与解放旨趣相连接，但在普遍理性与解放规范性基底上存在哈贝马斯论辩。 |
 > | [[Complexity Theory\|复杂性理论]] | 理论 | 共享非线性因果与开放[[Emergence\|涌现]]特征，共同主张放弃对简单决定论因果律的寻求。 |
 > | [[Beyond-Human Spatialities\|超越人类的空间性]] | 理论 | 针对部分后结构主义将物质还原为话语的倾向提出新物质主义批判，强调自然物质的独立能动性（[[Argument_Beech_2025_CE\|Beech et al., 2025]]）。 |

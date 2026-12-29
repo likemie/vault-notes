@@ -12,7 +12,7 @@ title: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch31"
 argument_key: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch31"
 argument_display_title: "Research Methods in Education · Ch31"
 argument_kind: "book-chapter"
-argument_related_count: 24
+argument_related_count: 26
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#fef3c7"
@@ -54,12 +54,14 @@ related_methods:
   - "[[Transcription in Qualitative Research]]"
   - "[[Field Notes]]"
 related_persons:
+  - "[[Michel Foucault]]"
   - "[[Erving Goffman]]"
+  - "[[Jerome Bruner]]"
 sources:
   - "[[books/Cohen_Manion_Morrison_2011_Routledge/Cohen_Manion_Morrison_2011_Routledge|Cohen_Manion_Morrison_2011_Routledge]]"
 status: draft
 created: 2026-10-07
-updated: 2026-12-14
+updated: 2026-12-29
 ---
 完整文本保留谈话的先后顺序、故事的情境与个人经历的变化，为分段编码之外的质性分析提供路径。[[Discourse Analysis|话语分析]]依据具体语言证据解释社会行动与权力关系，同时要求审视文本选择与解释者自身的影响。（§§31.1–31.5）
 
@@ -92,7 +94,7 @@ updated: 2026-12-14
 
 ##### 31.1　话语的意义由社会情境和共同体塑造
 
-[[Discourse|话语]]（Discourse）指文本与谈话中塑造知识和行为的意义与思考方式。拥有共同价值和世界理解方式的话语共同体（Discourse Community）赋予这些方式正当性，文化与制度条件影响这种认可。米歇尔·福柯（Michel Foucault）的判断是，话语既可成为权力的工具，也可成为权力的效果（Foucault, 1998, p. 101）。因此，语言如何运作与权力如何得到合法化或挑战具有内在联系。（§31.1）
+[[Discourse|话语]]（Discourse）指文本与谈话中塑造知识和行为的意义与思考方式。拥有共同价值和世界理解方式的话语共同体（Discourse Community）赋予这些方式正当性，文化与制度条件影响这种认可。[[Michel Foucault|米歇尔·福柯]]（Michel Foucault）的判断是，话语既可成为权力的工具，也可成为权力的效果（Foucault, 1998, p. 101）。因此，语言如何运作与权力如何得到合法化或挑战具有内在联系。（§31.1）
 
 > [!index-table] 话语构成的七项标准
 > | 标准 | 文本或谈话需要满足的条件 |
@@ -497,7 +499,7 @@ updated: 2026-12-14
 
 ##### 31.4　事件选择和语言评价影响自传如何解释经历
 
-[[Autobiographical Analysis|自传分析]]（Autobiographical Analysis）考察叙述者兼为中心人物的第一人称故事。杰罗姆·布鲁纳（Jerome Bruner）强调，关于已生活时间的故事赋予生活意义并影响后续行动；自传兼具主观与客观、回顾与反身的性质，可在个人、文化、人际、意识形态和语言层面被解读（Bruner, 2004, pp. 692–694, 708）。（§31.4）
+[[Autobiographical Analysis|自传分析]]（Autobiographical Analysis）考察叙述者兼为中心人物的第一人称故事。[[Jerome Bruner|杰罗姆·布鲁纳]]（Jerome Bruner）强调，关于已生活时间的故事赋予生活意义并影响后续行动；自传兼具主观与客观、回顾与反身的性质，可在个人、文化、人际、意识形态和语言层面被解读（Bruner, 2004, pp. 692–694, 708）。（§31.4）
 
 故事兼具告知、揭示和教导的作用（Eisner, 1997, p. 6）。生活也可能依照自己的故事和他人的故事获得理解与组织（Sartre, 1964, p. 39；Plummer, 1995, 2001）。因此，自传的研究价值既在于发生了什么，也在于叙述者选择哪些事件、把事件组织成什么故事，以及这些意义怎样指向未来行动。（§31.4）
 
@@ -548,7 +550,7 @@ updated: 2026-12-14
 > [!voice] 离职后仍希望在自主安排的条件下教音乐
 > 叙述者仍认为自己有可提供的教学价值，但打算返回商业工作，并考虑晚间私人音乐或钢琴教学。他期待面对有动机的学生，在自己能够控制的情境中教会音乐，而非继续处理课堂行为。这段结尾既能被读为从受挫处境中退出，也能支持对控制与自我实现持续需要的解释。（§31.4，意译）
 
-辞职、培训、求助和转校都是主动选择，却先后受到课堂与学校条件的限制，最终以离开教学工作收束。事件顺序支持职业期待不断受挫的解释，但仅凭先后关系无法确定每次挫折的全部原因。（§31.4）
+辞职、培训、求助和转校都是主动选择，却先后受到课堂与学校条件的限制，最终以离开教学工作告终。事件顺序支持职业期待不断受挫的解释，但仅凭先后关系无法确定每次挫折的全部原因。（§31.4）
 
 ---
 

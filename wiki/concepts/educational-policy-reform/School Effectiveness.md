@@ -8,7 +8,7 @@ aliases:
 summary: "以学校内部组织与教学差异解释学业成就的研究取向，在政策治理中将学校重塑为可量化干预的技术对象，并在全球教育转移中被学术重商主义包装为跨国咨询商品。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 65
+related_count: 67
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Professional Judgment]]"
   - "[[Social Economy]]"
   - "[[Socioeconomic Status]]"
+  - "[[Achievement Gap]]"
   - "[[Social Class]]"
   - "[[Neoliberalism]]"
   - "[[Naming and Shaming in Education Governance]]"
@@ -72,6 +73,7 @@ related_methods:
   - "[[Meta-analysis]]"
 related_persons:
   - "[[Stephen Ball]]"
+  - "[[Michel Foucault]]"
   - "[[Jason Beech]]"
   - "[[Jean-François Lyotard]]"
   - "[[Robert Cowen]]"
@@ -95,7 +97,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-23
-updated: 2026-12-18
+updated: 2026-12-29
 ---
 
 ---
@@ -148,7 +150,7 @@ updated: 2026-12-18
 
 ---
 
-> [!concept-proposition] 命题一｜学校效能研究通过变量控制将学业差距的归因从宏观社会结构内卷化至学校内部管理
+> [!concept-proposition] 命题一｜学校效能研究通过变量控制将[[Achievement Gap|学业差距]]的归因从宏观社会结构内卷化至学校内部管理
 > **解释重心的内卷化位移** 学校效能研究通过方法论上的[[Variable|变量]]控制，将学业成败的根本原因从宏观阶级结构内卷化至学校内部管理。
 
 > [!claim] [[Stephen Ball|Ball, S.]]
@@ -165,7 +167,7 @@ updated: 2026-12-18
 > **治理对象化与常模监控** 学校效能语言构成了现代[[Neoliberalism|新自由主义]]国家将学校塑造为可检查、可比较、可干预之常模化治理对象的[[Governmentality|治理术]]。
 
 > [!claim] [[Stephen Ball|Ball, S.]]
-> **常模化技术与羞辱机制** 从福柯治理术（[[Governmentality]]）视角审视，学校效能将学校区分为“有效/无效”、“健康/病态”、“平庸/卓越”，构造出标准化的常模模型。通过英国教育标准局（[[Ofsted]]）视导检查、公立学校排行榜与“失败学校”公开[[Naming and Shaming in Education Governance|命名羞辱]]机制，教师与校长的[[Professional Judgment|专业判断]]被剥夺，退化为必须接受常态化风险防控的技术操作员。[[Argument_Ball_2008_SR|(Ball, 2008, pp. 663–665)]]
+> **常模化技术与羞辱机制** 从[[Michel Foucault|福柯]]治理术（[[Governmentality]]）视角审视，学校效能将学校区分为“有效/无效”、“健康/病态”、“平庸/卓越”，构造出标准化的常模模型。通过英国教育标准局（[[Ofsted]]）视导检查、公立学校排行榜与“失败学校”公开[[Naming and Shaming in Education Governance|命名羞辱]]机制，教师与校长的[[Professional Judgment|专业判断]]被剥夺，退化为必须接受常态化风险防控的技术操作员。[[Argument_Ball_2008_SR|(Ball, 2008, pp. 663–665)]]
 
 > [!citation-card] Ball论学校效能政策技术对学校客体的常模化塑造
 > [[Ofsted]] 检查、失败学校命名、测试体系和排行榜是学校效能研究被[[Policy Translation|政策转译]]后的治理技术。它们把学校构造成“一个知识分支的对象”，使学校能够被持续监控、引导和改造。在政策中作为一种正常化技术运作：它建构有效学校的规范模型，同时把无效学校异常化为需要治疗的学校。[[Argument_Ball_2008_SR|(Ball, 2008, pp. 663–665)]]

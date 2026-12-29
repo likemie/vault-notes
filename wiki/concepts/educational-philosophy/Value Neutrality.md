@@ -10,7 +10,7 @@ aliases:
 summary: "主张科学研究应排除研究者主观价值偏见并保持程序中立的认识论规范；在启蒙发轫期曾服从于道德改良，在韦伯与20世纪实证学派中被法典化为科学基石，在批判理论中被解构为维护统治的意识形态，并在当代公共与科技竞争中凸显为区分描述性经验事实与规范性道德评价的认知脱钩求真能力。"
 type: concept
 domain: "educational-philosophy"
-related_count: 106
+related_count: 108
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Alienation]]"
   - "[[Knowledge Production]]"
+  - "[[Aesthetic Semblance]]"
   - "[[Educational Privatisation]]"
   - "[[Discursive Field]]"
   - "[[Evidence-Based Education]]"
@@ -93,6 +94,7 @@ related_persons:
   - "[[C. Arnold Anderson]]"
   - "[[Brian Holmes]]"
   - "[[Gene Glass]]"
+  - "[[Frankfurt School]]"
   - "[[Jürgen Habermas]]"
   - "[[Louis Cohen]]"
   - "[[Lawrence Manion]]"
@@ -136,7 +138,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-17
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 ---
@@ -220,7 +222,7 @@ updated: 2026-12-21
 ---
 
 > [!concept-proposition] 命题三｜[[Critical Theory|批判理论]]揭示声称绝对中立的[[Knowledge Production|知识生产]]在政治实效上必然合谋于维系既有权力秩序
-> **知识旨趣与伪中立意识形态解构** 该维度聚焦法兰克福学派与[[Critical Pedagogy|批判教育学]]，揭露所谓“中立客观”背后隐藏的政治保守性与权力合谋。
+> **知识旨趣与伪中立意识形态解构** 该维度聚焦[[Frankfurt School|法兰克福学派]]与[[Critical Pedagogy|批判教育学]]，揭露所谓“中立客观”背后隐藏的政治保守性与权力合谋。
 
 > [!claim] [[Jürgen Habermas|Habermas, J.]]
 > **知识构成旨趣与假中立意识形态** 任何人类[[Knowledge Production|知识生产]]都受制于深层的“知识构成旨趣”（技术旨趣、实践交往旨趣与解放旨趣）；实证主义将追求控制的技术旨趣伪装为唯一的、中立的客观科学，实际上通过排斥批判反思，剥夺了被压迫者挑战不公正体制的[[Discourse|话语]]武器，在客观实效上沦为巩固统治阶级既得利益的意识形态仆从。[[Argument_Cohen_Manion_Morrison_2011_Routledge|Cohen et al. (2011, pp. 29, 113)]]
@@ -229,7 +231,7 @@ updated: 2026-12-21
 > **政治中立呼吁的意识形态饱和性** 在充满阶级压迫与不平等的社会中，呼吁“价值中立”的研究由于拒绝反思制度性压迫，本质上就是意识形态饱和的；这种研究通过假装天真与无偏见，起到了阻遏激进变革、维系现状（Status Quo）的保守政治功能。[[Argument_Cohen_Manion_Morrison_2011_Routledge|Cohen et al. (2011, p. 29)]]
 
 > [!claim] [[Liliana Esther Olmos|Olmos, L. E.]] & [[Carlos Alberto Torres|Torres, C. A.]]
-> **教育政策的技术中立假象与国家理论隐匿** 倡导技术官僚或技术主义取向的教育研究、课程设计与政策制定者，往往将自身方案包装为“价值中立”与客观科学的资源配置模型；然而，正如[[Paulo Freire|保罗·弗莱雷]]所揭示的，教育具有固有的政治性。任何对教育问题的界定与改革方案的提出，都不可避免地暗含着特定的国家理论假定；抽空政治与伦理审议的技术中立修辞，不仅掩盖了国家在资本积累与合法性维护之间的阶级妥协，更在客观上将新自由主义[[Educational Privatisation|教育私有化]]与紧缩政策包装为不可避免的客观规律，剥夺了被支配群体进行政治抵抗的[[Discursive Field|话语空间]]。[[Argument_Olmos_Torres_2009_StateTheories|Olmos and Torres (2009, pp. 73, 77–78)]]
+> **教育政策的技术中立[[Aesthetic Semblance|假象]]与国家理论隐匿** 倡导技术官僚或技术主义取向的教育研究、课程设计与政策制定者，往往将自身方案包装为“价值中立”与客观科学的资源配置模型；然而，正如[[Paulo Freire|保罗·弗莱雷]]所揭示的，教育具有固有的政治性。任何对教育问题的界定与改革方案的提出，都不可避免地暗含着特定的国家理论假定；抽空政治与伦理审议的技术中立修辞，不仅掩盖了国家在资本积累与合法性维护之间的阶级妥协，更在客观上将新自由主义[[Educational Privatisation|教育私有化]]与紧缩政策包装为不可避免的客观规律，剥夺了被支配群体进行政治抵抗的[[Discursive Field|话语空间]]。[[Argument_Olmos_Torres_2009_StateTheories|Olmos and Torres (2009, pp. 73, 77–78)]]
 
 > [!claim] [[Martin Carnoy|Carnoy, M.]] & Kazamias, A. M.
 > **实证“价值中立”作为资本主义阶级再生产的意识形态借口** 马丁·卡诺伊（Carnoy, 1983）从新[[Karl Marx|马克思]]主义批判视角指出，战后主流实证学者标榜的“价值中立”是一种极具欺骗性的政治拟态；实证派将教育研究窄化为个体理性选择、技术效率与社会均衡，自诩不偏不倚，却在根本上默认了资本主义生产关系与国家阶级统治的合理性；这种所谓中立的模型实质上充当了一种“意识形态借口”（ideological alibi），掩盖了教育体系在资本积累与劳动力阶级再生产中的内在制度性压迫。[[Argument_Kazamias_2009_HistoricalReflections|Kazamias (2009a, pp. 153–154)]]

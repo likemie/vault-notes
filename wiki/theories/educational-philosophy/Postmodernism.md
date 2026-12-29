@@ -7,7 +7,7 @@ aliases:
 summary: "反抗启蒙现代性与实证主义决定论的思想思潮；在教育研究中解构宏大元叙事，肯定断裂、差异与本土微观情境，揭示知识的社会建构性与权力纽带，并以变色龙般的亲和性连接诠释范式、复杂性理论与批判理论。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 56
+theory_related_count: 59
 theory_related_level: 5
 theory_related_stars: "💎⭐⭐"
 theory_related_color: "#ffedd5"
@@ -42,8 +42,10 @@ related_concepts:
   - "[[Pluriverse]]"
   - "[[International Education]]"
   - "[[Mimesis]]"
+  - "[[Lifeworld]]"
   - "[[Scientific Hegemony]]"
   - "[[Research Question]]"
+  - "[[Aesthetic Semblance]]"
   - "[[Policy Borrowing]]"
   - "[[Analytical Stance]]"
   - "[[Communicative Rationality]]"
@@ -67,6 +69,7 @@ related_methods:
 related_persons:
   - "[[Jean-François Lyotard]]"
   - "[[Friedrich Nietzsche]]"
+  - "[[Michel Foucault]]"
   - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Stephen Ball]]"
   - "[[Karl Marx]]"
@@ -81,7 +84,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-14
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 ---
@@ -110,7 +113,7 @@ updated: 2026-12-21
 > [!theory-origin] 提出者如何形成理论
 > - **提出者与原始文本** [[Jean-François Lyotard|利奥塔]]（Jean-François Lyotard）于 1979 年出版《后现代状况：关于知识的报告》（*The Postmodern Condition: A Report on Knowledge*），首次将后现代界定为“对[[Grand Theory|元叙事]]的怀疑”（incredulity toward metanarratives）；詹姆逊（Fredric Jameson）于 1991 年出版《晚期资本主义的文化逻辑》（*Postmodernism, or, the Cultural Logic of Late Capitalism*），系统提炼后现代的 11 项核心特征。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, pp. 27–28)]]
 > - **原初问题** 面对二战后[[Technical Rationality|技术理性]]狂潮、后工业社会转型以及电子信息技术的爆炸，人类发现[[Enlightenment|启蒙运动]]许诺的“通过客观科学普及必然带来人类道德与政治解放”的宏大叙事彻底破产；教育与学术演化为服务于国家与跨国资本竞争的绩效技术工具。
-> - **理论资源与材料** 吸收了[[Friedrich Nietzsche|尼采]]的[[Perspectivism|视角主义]]与权力意志哲学、维特根斯坦的“语言游戏”（language games）学说，以及德里达的解构主义和福柯的[[Discourse|话语]]权力谱系学。
+> - **理论资源与材料** 吸收了[[Friedrich Nietzsche|尼采]]的[[Perspectivism|视角主义]]与权力意志哲学、维特根斯坦的“语言游戏”（language games）学说，以及德里达的解构主义和[[Michel Foucault|福柯]]的[[Discourse|话语]]权力谱系学。
 > - **形成路径** 从解构现代科学的自我合法化神话切入，指出任何宏大理论（如[[Georg Wilhelm Friedrich Hegel|黑格尔]]精神辩证法、历史唯物论阶段论、[[Positivism|实证主义]]因果律）都依赖于未经证明的元叙事叙述；揭示科学知识不过是众多异质语言游戏中的一种，倡导走向微观叙事（petit récit）与地方性实践。
 
 > [!dev-timeline] 理论演变历程
@@ -151,7 +154,7 @@ updated: 2026-12-21
 > 在[[International Education|国际教育]]援助与发展研究中，战后“现代化理论”将西方发达国家学校形态树立为亚非拉国家必须依次[[Mimesis|模仿]]演进的普遍终点。后现代主义批判彻底摧毁了这一线性元叙事，推动当代比较教育学者转向深入非洲、拉美原住民社区探究其内生性的知识传承模式，确立了多元现代性与本土教育实践的正当性。
 
 > [!theory-proposition] 命题二｜地方微观情境与时间性构成教育意义的不可还原边界，去情境化的通则测量必然失效
-> 詹姆逊（1991）与科恩等人（2011）指出，教学与学习的真实意涵永远根植于即时的时间、微观物理空间与师生交往的特定历史文化脉络中。任何试图将教学事件剥离出具体生活世界、抽象为标准化量化[[Variable|变量]]的举措，不仅无法解释教育事实，反而会人为斩断事件的历史连续性与主体间意义，导致对经验复杂性的粗暴抹杀。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, pp. 20, 28)]]
+> 詹姆逊（1991）与科恩等人（2011）指出，教学与学习的真实意涵永远根植于即时的时间、微观物理空间与师生交往的特定历史文化脉络中。任何试图将教学事件剥离出具体[[Lifeworld|生活世界]]、抽象为标准化量化[[Variable|变量]]的举措，不仅无法解释教育事实，反而会人为斩断事件的历史连续性与主体间意义，导致对经验复杂性的粗暴抹杀。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, pp. 20, 28)]]
 
 > [!example|notitle]
 > 在课堂微观研究的“草莓事件”（Walker & Adelman, 1975）中，外来观察者仅凭行为编码系统无法理解全班学生为何在一声看似无关的打断后哄堂大笑；唯有置身于该班级数周以来师生共同演进的微观历史情境中，才能发现“草莓”是此前一次互动留下的共享象征密码。脱离情境的测量彻底失去了理解微观现实的能力。
@@ -182,7 +185,7 @@ updated: 2026-12-21
 ---
 
 > [!theory-boundary] 局限性与适用边界
-> - **适合分析** 解构官方教育政策的意识形态中立假象、分析学校微观政治与边缘亚文化、批判西方中心主义跨国[[Policy Borrowing|教育借用]]、揭示教育测量标准的权力涉入。
+> - **适合分析** 解构官方教育政策的意识形态中立[[Aesthetic Semblance|假象]]、分析学校微观政治与边缘亚文化、批判西方中心主义跨国[[Policy Borrowing|教育借用]]、揭示教育测量标准的权力涉入。
 > - **成立条件** 研究者需要摆脱对确定性因果定律的执念，具备开放包容多元矛盾视角的心智结构与敏锐的文本解构能力。
 > - **解释不足** 偏重解构与怀疑，缺乏建构系统性替代政策与良构制度秩序的操作性工具；过度关注碎片化可能导致宏观正义行动的统筹困难。
 > - **转化困难** 走向极端的相对主义易被公共政策决策者判定为“[[Epistemology|认识论]]瘫痪”或“怎么都行”（anything goes），难以作为实质性资源配置的依据。

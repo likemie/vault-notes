@@ -8,7 +8,7 @@ aliases:
 summary: "詹姆斯·C·斯科特在《像国家一样审视》中提出的核心政治学与治理概念；指现代国家官僚机构为实现自上而下的行政统领与远程控制，将极其复杂、异质且情境依赖的社会现实与地方性知识，强制裁剪并编码为标准化、可度量、可横向比较的分类矩阵；在当代教育治理中，国家督导机构以此将生动的教学实践与充满学术争议的科研成果压缩为单一评估指标，以行政可控性排斥科学多元主义。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 23
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Technical Rationality]]"
   - "[[Praxis]]"
   - "[[Epistemology]]"
+  - "[[Instrumental Rationality]]"
   - "[[Output-Oriented Governance]]"
   - "[[Effective Teaching]]"
   - "[[Horizontal Knowledge Structure]]"
@@ -45,6 +46,7 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[James C. Scott]]"
+  - "[[Michel Foucault]]"
 related_facts:
   - "[[Swedish Schools Inspectorate]]"
 related_arguments:
@@ -52,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-21
-updated: 2026-11-03
+updated: 2026-12-29
 ---
 
 ---
@@ -79,9 +81,9 @@ updated: 2026-11-03
 > [!contrast-table] 概念辨析
 > | 维度 | 国家简化（State Simplification） | [[Technical Rationality\|技术理性]]（Technical Rationality） | [[Governing at a Distance\|远程治理]]（Governing at a Distance） |
 > |:---|:---|:---|:---|
-> | **提出视角** | 政治人类学与国家理论（Scott, 1998） | [[Praxis\|实践哲学]]与[[Epistemology\|认识论]]批判（Schön, 1983） | 福柯主义政治社会学（Rose & Miller, 1992） |
+> | **提出视角** | 政治人类学与国家理论（Scott, 1998） | [[Praxis\|实践哲学]]与[[Epistemology\|认识论]]批判（Schön, 1983） | [[Michel Foucault\|福柯]]主义政治社会学（Rose & Miller, 1992） |
 > | **核心机制** | 将异质复杂的社会与学术现实裁切为可读性指标与行政常模 | 将复杂动态的实践还原为孤立因果变量与手段-目的工程 | 通过指标、评级与自我审计使行动者在无命令下自我规训 |
-> | **关注焦点** | 国家官僚机器的可统治性与地方性知识的消解 | 实践反思的被阻断与工具理性的霸权 | 权力在去中心化网络中的毛细流转与主体塑造 |
+> | **关注焦点** | 国家官僚机器的可统治性与地方性知识的消解 | 实践反思的被阻断与[[Instrumental Rationality\|工具理性]]的霸权 | 权力在去中心化网络中的毛细流转与主体塑造 |
 
 ---
 

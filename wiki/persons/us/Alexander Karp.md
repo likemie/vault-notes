@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 42
+person_related_count: 44
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Soft Belief]]"
   - "[[Epistemology]]"
   - "[[Alienation]]"
+  - "[[Lifeworld]]"
   - "[[Communicative Rationality]]"
   - "[[Edge Autonomy]]"
   - "[[Consumer Internet]]"
@@ -59,6 +60,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Johann Wolfgang von Goethe]]"
+  - "[[Frankfurt School]]"
   - "[[Jürgen Habermas]]"
   - "[[Peter Thiel]]"
   - "[[Nicholas Zamiska]]"
@@ -79,7 +81,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-07
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 ---
@@ -100,7 +102,7 @@ updated: 2026-12-21
 > - **1967** 出生于美国宾夕法尼亚州费城。
 > - **1989** 毕业于哈弗福德学院（Haverford College），获文学学士学位。
 > - **1992** 毕业于斯坦福法学院（Stanford Law School），获法律博士（Juris Doctor, J.D.）学位。
-> - **2002** 获得德国法兰克福歌德大学（Goethe University Frankfurt）社会理论博士学位，师从法兰克福学派第二代领军人物[[Jürgen Habermas|尤尔根·哈贝马斯]]（Jürgen Habermas）。
+> - **2002** 获得德国法兰克福歌德大学（Goethe University Frankfurt）社会理论博士学位，师从[[Frankfurt School|法兰克福学派]]第二代领军人物[[Jürgen Habermas|尤尔根·哈贝马斯]]（Jürgen Habermas）。
 > - **2003–2004** 与[[Peter Thiel|彼得·蒂尔]]（Peter Thiel）等人共同创立[[Palantir Technologies|帕兰提尔科技公司]]（Palantir Technologies），出任首席执行官。
 > - **2016** 主导帕兰提尔针对美国陆军提起里程碑式联邦诉讼，依据《[[Federal Acquisition Streamlining Act of 1994|1994年联邦采购精简法]]案》（FASA 1994）迫使[[Department of Defense|美国国防部]]向商用科技公司开放准入通道。
 > - **2020** 带领帕兰提尔在纽约证券交易所公开上市（NYSE: PLTR）。
@@ -110,7 +112,7 @@ updated: 2026-12-21
 
 > [!thought-timeline] 思想发展
 > - **1990s–2002 — 批判社会理论与法兰克福学派训练阶段** 深入研读社会学、政治哲学与[[Epistemology|认识论]]，在[[Jürgen Habermas|哈贝马斯]]指导下反思现代性、合理化与官僚[[Alienation|异化]]问题。
->   - **代表成果** 法兰克福大学博士研究（关于侵略性与社会理论中的生活世界）。
+>   - **代表成果** 法兰克福大学博士研究（关于侵略性与社会理论中的[[Lifeworld|生活世界]]）。
 >   - **关键概念／方法** [[Critical Theory|批判理论]]、现代性反思、[[Communicative Rationality|交往理性]]。
 >   - **阶段转向** 从纯粹欧陆哲学与社会批判转向具体的法律制度与高科技产业实践。
 > - **2003–2015 — 防务软件实战与反从众工程文化奠基阶段** 在阿富汗战场、反恐情报与复杂实体数据治理中锤炼企业架构。

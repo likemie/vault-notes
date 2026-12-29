@@ -7,7 +7,7 @@ title: "Argument_Pasias_Roussakis_2009_EuropeanPanopticon"
 argument_key: "Argument_Pasias_Roussakis_2009_EuropeanPanopticon"
 argument_display_title: "Towards the European panopticon: EU discourses and policies in education and training 1992–2007"
 argument_kind: "book-chapter"
-argument_related_count: 53
+argument_related_count: 59
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -54,8 +54,10 @@ related_concepts:
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Further Education]]"
   - "[[Geopolitics]]"
+  - "[[Educational Space]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Paradigm]]"
+  - "[[Student Attitude]]"
   - "[[Academic Attrition]]"
   - "[[Peer Pressure]]"
   - "[[Heterogeneity]]"
@@ -72,9 +74,11 @@ related_methods:
   - "[[Discourse Analysis]]"
 related_instruments: []
 related_persons:
+  - "[[Michel Foucault]]"
   - "[[Benedict Anderson]]"
 related_facts:
   - "[[EU]]"
+  - "[[European Education]]"
   - "[[European Commission]]"
   - "[[The Green Book]]"
   - "[[Growth, Competitiveness, Employment]]"
@@ -93,17 +97,19 @@ related_facts:
   - "[[Lisbon Strategy]]"
   - "[[Copenhagen Process]]"
   - "[[Bologna Process]]"
+  - "[[Council of Europe]]"
   - "[[Dimensions]]"
-related_arguments: []
+related_arguments:
+  - "[[Argument_Ertl_2006_ORE]]"
 sources:
   - "[[books/Cowen(Ed.)_2009_Springer/Ch30_Pasias_Roussakis_2009|Ch30_Pasias_Roussakis_2009]]"
 status: draft
 created: 2026-10-27
-updated: 2026-11-19
+updated: 2026-12-29
 ---
 
 > [!question]
-> 在《马斯特里赫特条约》确立的[[Subsidiarity Principle|辅助性原则]]严格禁止推行统一教育立法的宪制约束下，[[EU|欧洲联盟]]（European Union, EU）如何在 1992 至 2007 年间重构其教育与培训政策？超国家机构如何利用 [[Europe of Knowledge|知识欧洲]] 宏观[[Discourse|话语]]体系将教育深度绑定于全球经济竞争与资本积累，并通过[[Open Method of Coordination|开放协调法]]（Open Method of Coordination, OMC）、量化基准指标与多重[[Technologies of Surveillance|监视技术]]，建立起覆盖欧洲教育领域的超国家[[Panopticism|全景敞视]]规训机制？（pp. 479–481）
+> 在《马斯特里赫特条约》确立的[[Subsidiarity Principle|辅助性原则]]严格禁止推行统一教育立法的宪制约束下，[[EU|欧洲联盟]]（European Union, EU）如何在 1992 至 2007 年间重构其教育与培训政策？超国家机构如何利用 [[Europe of Knowledge|知识欧洲]] 宏观[[Discourse|话语]]体系将教育深度绑定于全球经济竞争与资本积累，并通过[[Open Method of Coordination|开放协调法]]（Open Method of Coordination, OMC）、量化基准指标与多重[[Technologies of Surveillance|监视技术]]，建立起覆盖[[European Education|欧洲教育]]领域的超国家[[Panopticism|全景敞视]]规训机制？（pp. 479–481）
 
 > [!claim] 核心主张
 > 自 1992 年《马斯特里赫特条约》以来，欧盟教育治理经历了政策确立、就业政策渗透到新千年开放协调的三阶段演化；[[European Commission|欧盟委员会]]通过动员全球化与科技竞争危机修辞，构筑了吸纳[[Neoliberalism|新自由主义]]信条的 [[Europe of Knowledge|知识欧洲]] 市场化话语，将知识降格为易耗且可替换的商业产品；在新千年进程中，各成员国放弃死守教育主权的消极防守，主动通过开放协调法参与设定共同指标并接受考核，欧盟依托凝视、绩效与治理等监视技术，最终在各国自愿合规的表象下建立起事实上的超国家欧洲教育全景敞视体系。（pp. 480–481, 486–487, 490–493）
@@ -111,7 +117,7 @@ updated: 2026-11-19
 > [!concept-lens] 阅读透镜
 > - **对象** 1992 年《马斯特里赫特条约》至 2007 年间欧盟官方发布的政策白皮书、咨询[[The Green Book|绿皮书]]、欧洲理事会主席国结论、理事会工作规划与教育行动计划。
 > - **张力** 条约对[[State Educational Sovereignty|国家教育主权]]的宪制保护（辅助性原则与不协调原则） vs 超国家机构通过软法治理、指标监控与经济话语对成员国政策规划实施的实质性全景规训。
-> - **贡献** 打破了将欧盟教育一体化视为平权自愿合作的制度主义叙事，引入福柯权力-知识理论与全景敞视[[Analytic Framework|分析框架]]，系统揭示了软治理背后由非民选技术专家主导的监视与控制机制。
+> - **贡献** 打破了将欧盟教育一体化视为平权自愿合作的制度主义叙事，引入[[Michel Foucault|福柯]]权力-知识理论与全景敞视[[Analytic Framework|分析框架]]，系统揭示了软治理背后由非民选技术专家主导的监视与控制机制。
 
 ---
 
@@ -219,7 +225,7 @@ updated: 2026-11-19
 > [!framework-table] 知识欧洲战略下的教育全景敞视分析框架
 > | 结构维度与分析层级 | 核心内容、政策要素与监管技术规程 |
 > |---|---|
-> | **欧洲教育空间** | **三大基础维度** 知识、公民、就业<br>**四大核心领域** 创新、研究、教育、培训 |
+> | **欧洲[[Educational Space\|教育空间]]** | **三大基础维度** 知识、公民、就业<br>**四大核心领域** 创新、研究、教育、培训 |
 > | **欧洲知识社会与[[Knowledge-Based Economy\|知识经济]]** | **五大核心主线** <br>1. 发展终身学习与继续培训<br>2. 维系欧盟社会模式<br>3. 维系欧洲认同<br>4. 缩小社会差距<br>5. 提高可就业性<br>**教育与就业关系关键词** <br>创新、竞争力、合规（compliance）；可就业性、灵活性、适应性；质量、评估、认证；绩效（performativity）、有效性、可耗费性（expendability）；工具理性、技术官僚话语；合法性重构、科学合法化；自愿参与、合作、凝聚性 |
 > | **[[Politics of Knowledge\|知识政治]]与[[Lisbon Strategy\|里斯本战略]]** | **未来战略目标** 质量、可及性、开放性，以终身学习进程为核心载体 |
 > | **全景敞视监控体系** | **知识技术** 参与、代表、磋商、凝视（theasis）、相互学习、治理、管理、监测、评价、问责、控制、操演（performativity）、监视（surveillance）<br>**持续评价与监视机制** [[Open Method of Coordination\|开放协调法]]（OMC）、基准化（benchmarking）、监护规程（custody rules）、标准、指标、准则、刚性时间表、监测、相互学习、最佳实践交流、同行评审（peer review） |
@@ -241,9 +247,9 @@ updated: 2026-11-19
 >
 > | 治理特征 | 1990 年代：防御型政府间主义 | 2000 年后：[[Aggressive Intergovernmentalism\|进攻性政府间主义]]与新功能主义 |
 > |---|---|---|
-> | **宪制主权态度** | 严守[[Subsidiarity Principle\|辅助性原则]]，奉行非协调化（non-harmonisation）教条，防范共同体越权。（pp. 490–491） | 成员国自愿签署共同目标，主动让渡宏观政策制定权，推动超国家集中化协调。（pp. 490–491） |
+> | **宪制主权[[Student Attitude\|态度]]** | 严守[[Subsidiarity Principle\|辅助性原则]]，奉行非协调化（non-harmonisation）教条，防范共同体越权。（pp. 490–491） | 成员国自愿签署共同目标，主动让渡宏观政策制定权，推动超国家集中化协调。（pp. 490–491） |
 > | **理论依托模型** | 消极联邦主义，将教育隔离在各自主权疆域之内。（pp. 490–491） | [[Aggressive Intergovernmentalism\|进攻性政府间主义]]叠加复兴的新功能主义，追求教育向经济增长与就业指标的制度性外溢。（p. 491） |
-> | **核心治理工具** | 欧洲委员会行动计划、分散的项目资助与共同决策法。（pp. 490–491） | 欧洲理事会领导下的[[Open Method of Coordination\|开放协调法]]（OMC），以共同指标与基准线为核心。（pp. 490–491） |
+> | **核心治理工具** | [[Council of Europe\|欧洲委员会]]行动计划、分散的项目资助与共同决策法。（pp. 490–491） | 欧洲理事会领导下的[[Open Method of Coordination\|开放协调法]]（OMC），以共同指标与基准线为核心。（pp. 490–491） |
 > | **评价机制导向** | 关注项目合规性、流动人数与资助款项执行率。（pp. 485, 490） | 实行以结果为导向的掌舵治理（steering by results），开展常态化量化评估与国际横向比对。（pp. 490–492） |
 
 > [!case] 《教育与培训 2010》（Education and Training 2010, ET 2010）与指标基准常设工作组的建立
@@ -259,7 +265,7 @@ updated: 2026-11-19
 > 3. **治理技术（Technologies of Governance）** 组建非民选的欧洲技术官僚（Eurocrats）专家精英网络，主导常设审查与政治对话，将新自由主义技术标准包装为中立专业知识，引导成员国决策者主动内化。（pp. 490, 492）
 
 > [!case] 里斯本战略中期评估暴露的执行赤字与全景敞视深化
-> 在里斯本战略推行六年后的进展报告中，欧委会与理事会坦承教育合作成效“修辞多于实质（more rhetoric than real）”（Ertl, 2006, p. 22）。老牌核心国（英、法、德）、南欧边缘地区（希腊、西班牙、葡萄牙）与 2004 年新入盟的中东欧成员国之间存在显著的达标鸿沟；各国历史文化传统的[[Heterogeneity|异质性]]导致共同指令被差[[Alienation|异化]]诠释。然而，这种执行赤字不仅未削弱监控，反而成为欧委会加密基准指标、收紧审查周期的[[Social Science as Legitimation Alibi|合法化借口]]，促成了规训监视网络的自我强化。（pp. 491–492）
+> 在里斯本战略推行六年后的进展报告中，欧委会与理事会坦承教育合作成效“修辞多于实质（more rhetoric than real）”（[[Argument_Ertl_2006_ORE|Ertl, 2006, p. 22]]）。老牌核心国（英、法、德）、南欧边缘地区（希腊、西班牙、葡萄牙）与 2004 年新入盟的中东欧成员国之间存在显著的达标鸿沟；各国历史文化传统的[[Heterogeneity|异质性]]导致共同指令被差[[Alienation|异化]]诠释。然而，这种执行赤字不仅未削弱监控，反而成为欧委会加密基准指标、收紧审查周期的[[Social Science as Legitimation Alibi|合法化借口]]，促成了规训监视网络的自我强化。（pp. 491–492）
 
 > [!chain-link] 超国家教育全景敞视的微观规训生成机制
 > - **起点：共同目标确立** 各成员国首脑在欧洲理事会共同批准抽象战略目标与指标框架，确立了自愿服从的政治合法性契约。（pp. 490–492）

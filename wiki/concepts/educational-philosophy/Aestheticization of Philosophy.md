@@ -11,10 +11,10 @@ aliases:
 summary: "把审美体验、艺术创造或趣味提升为涵盖自我塑造乃至全部哲学学科的最高原则，在尼采晚期表现为以美学取代形而上学的第一哲学转向，并因排斥非审美判准而引发理性批判矛盾与社会历史美学反击。"
 type: concept
 domain: "educational-philosophy"
-related_count: 35
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 42
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - field/philosophy
   - field/educational-philosophy
@@ -23,15 +23,19 @@ tags:
 related_concepts:
   - "[[Philosophical Aesthetics]]"
   - "[[Sensual Cognition]]"
+  - "[[Aesthetic Experience]]"
   - "[[Ontology]]"
   - "[[Epistemology]]"
   - "[[Paradigm]]"
   - "[[Aestheticism]]"
+  - "[[Aesthetics of Terror]]"
   - "[[Champ]]"
   - "[[Aesthetic Contemplation]]"
   - "[[The Sublime]]"
   - "[[Positivism]]"
   - "[[Creativity]]"
+  - "[[Aesthetic Semblance]]"
+  - "[[Physiological Aesthetics]]"
   - "[[Perspectivism]]"
   - "[[Natural Beauty]]"
   - "[[Aesthetic Truth]]"
@@ -55,9 +59,12 @@ related_persons:
   - "[[Immanuel Kant]]"
   - "[[Friedrich Schiller]]"
   - "[[Georg Wilhelm Friedrich Hegel]]"
+  - "[[Michel Foucault]]"
 related_facts:
   - "[[Philosophy of Art]]"
   - "[[System of Transcendental Idealism]]"
+  - "[[Either Or]]"
+  - "[[The Birth of Tragedy]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
@@ -65,13 +72,13 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-16"
-updated: 2026-12-20
+updated: 2026-12-29
 ---
 
 ---
 
 > [!def] Aestheticization of Philosophy
-> 哲学的审美化（Aestheticization of Philosophy）指打破[[Philosophical Aesthetics|美学]]作为[[Philosophy of Art|艺术哲学]]或[[Sensual Cognition|低级认识论]]的学科边界，把艺术创造、审美体验与趣味提升为重构[[Ontology|本体论]]、[[Epistemology|认识论]]、伦理学乃至自我生存方式的总括性原则；在[[Friedrich Nietzsche|弗里德里希·尼采]]（Friedrich Nietzsche）晚期哲学中，该转向表现为以美学取代形而上学成为哲学的“王者之道”（*via regia*）与第一哲学（*prima philosophia*），将一切存在、真理与道德现象重述为审美与生理学现象。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 137–138, 145–150)]]
+> 哲学的审美化（Aestheticization of Philosophy）指打破[[Philosophical Aesthetics|美学]]作为[[Philosophy of Art|艺术哲学]]或[[Sensual Cognition|低级认识论]]的学科边界，把艺术创造、[[Aesthetic Experience|审美体验]]与趣味提升为重构[[Ontology|本体论]]、[[Epistemology|认识论]]、伦理学乃至自我生存方式的总括性原则；在[[Friedrich Nietzsche|弗里德里希·尼采]]（Friedrich Nietzsche）晚期哲学中，该转向表现为以美学取代形而上学成为哲学的“王者之道”（*via regia*）与第一哲学（*prima philosophia*），将一切存在、真理与道德现象重述为审美与生理学现象。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 137–138, 145–150)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 美学突破鉴赏纯艺术或研究感性认识的学科边界，向外扩张为涵盖宇宙、知识、价值与个体生存的普遍哲学[[Paradigm|范式]]。
@@ -79,7 +86,7 @@ updated: 2026-12-20
 > - **边界** 区别于将艺术退回自律象牙塔的[[Aestheticism|唯美主义]]，哲学的审美化主张以审美原则接管并改造全部哲学问题。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 146–150)]]
 
 > [!citation-card|notitle] 凯·哈默迈斯特论尼采晚期哲学的审美化双重运动
-> 尼采一面将全部哲学追问收窄为审美问题，一面又将美学疆域无限扩张至存在论、道德、认识论、人类学与历史领域。起初看似美学的彻底解放，最终演变为拒绝承认自身之外任何视角的美学专制，即消除一切非审美尺度的“恐怖美学”。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, p. 150)]]
+> 尼采一面将全部哲学追问收窄为审美问题，一面又将美学疆域无限扩张至存在论、道德、认识论、人类学与历史领域。起初看似美学的彻底解放，最终演变为拒绝承认自身之外任何视角的[[Aesthetics of Terror|美学专制]]，即消除一切非审美尺度的“恐怖美学”。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, p. 150)]]
 >
 > *On the one hand, he narrows down all philosophical inquiries to aesthetic questions; on the other hand, he broadens the [[Champ|field]] of aesthetics so as to be able to cover ontic, moral, epistemological, anthropological, and historical ground. Hence, what originally might look like the final liberation of aesthetics turns out to be the despotism of aesthetics that refuses to acknowledge any perspective other than its own. Nietzsche ultimately champions an aesthetics of terror that eliminates all nonaesthetic criteria in the discussion of moral and social philosophy and the inquiries into truth, being, and the good life.*
 
@@ -100,8 +107,8 @@ updated: 2026-12-20
 
 > [!feature] 核心要素
 > - **自我与宇宙的全面审美化** 承接浪漫派“诗意地生活”号召与克尔凯郭尔的感官自我塑形，尼采援引古希腊词 *kosmos* 兼含“宇宙”与“装饰”的双重意涵，提出“成为自己生命的诗人”（《快乐的科学》§§107, 299），将宇宙与个体生存均视为审美现象。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 132, 146–147)]]
-> - **美学取代形而上学成为第一哲学** 经历中期[[Positivism|实证主义]]告别纯艺术之后，尼采于 19 世纪 80 年代重返古希腊广义“技艺”（*techne*）传统，将美学扩张为涵盖本体论、宇宙论、伦理学与人类学的哲学“王者之道”（*via regia*），作为富有[[Creativity|创造力]]且为人欣然接纳的虚构假象取代传统形而上学。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 137–138, 145–146)]]
-> - **应用生理学与[[Perspectivism|视角主义]]、趣味优先** 美学被归结为“应用生理学”（《尼采反[[Richard Wagner|瓦格纳]]》），真理被重述为由隐喻、换喻与拟人法构成的流动大军及私人视角产物，哲学前行则被归因于普遍趣味的流转，以此取代逻辑论证与真理符合论。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 147–148)]]
+> - **美学取代形而上学成为第一哲学** 经历中期[[Positivism|实证主义]]告别纯艺术之后，尼采于 19 世纪 80 年代重返古希腊广义“技艺”（*techne*）传统，将美学扩张为涵盖本体论、宇宙论、伦理学与人类学的哲学“王者之道”（*via regia*），作为富有[[Creativity|创造力]]且为人欣然接纳的虚构[[Aesthetic Semblance|假象]]取代传统形而上学。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 137–138, 145–146)]]
+> - **[[Physiological Aesthetics|应用生理学]]与[[Perspectivism|视角主义]]、趣味优先** 美学被归结为“应用生理学”（《尼采反[[Richard Wagner|瓦格纳]]》），真理被重述为由隐喻、换喻与拟人法构成的流动大军及私人视角产物，哲学前行则被归因于普遍趣味的流转，以此取代逻辑论证与真理符合论。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 147–148)]]
 > - **排斥非审美尺度与[[Natural Beauty|自然美]]** 美被界定为权力感与生命力的增长，唯有契合自身冲动所向往之理想的对象方显得美，从而以人为中心的美的观念排除了让人邂逅他者的自然美，并取消了一切独立道德与认识论尺度。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 146, 149–150)]]
 
 > [!logic-map]- 要素关系
@@ -149,8 +156,8 @@ updated: 2026-12-20
 > [!dev-timeline] 概念演变
 > - **1800 前后 — 谢林与早期浪漫派的“认识论审美化”先声** 谢林在《[[System of Transcendental Idealism|先验唯心论体系]]》中使艺术的认识论功能压倒本体论与实践功用，令[[Aesthetic Truth|艺术真理]]先于并奠定科学真理，堪称当代哲学抛弃形而上学、本体论与认识论而全面转向美学风潮的鼻祖；与此同时，认识论的审美化连同[[Romantic Irony|浪漫反讽]]的自我消解瓦解了建立共同体伦理标准所必需的概念根基，直接促使[[Georg Wilhelm Friedrich Hegel|黑格尔]]颠倒艺术与哲学的高低次序。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 85–86)]]
 > - **1800 前后 — 浪漫派“诗意地生活”冲动** 德国浪漫派呼吁“诗意地生活”，开启将生活视作艺术创作的早期审美化冲动。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, p. 132)]]
-> - **1843 — 克尔凯郭尔的感官自我塑形** 克尔凯郭尔在《非此即彼》中把浪漫派生活审美化推进为磨砺感官反应与情欲吸引力的自我创造，在浪漫派与尼采、福柯之间架起承前启后的桥梁，但主张审美阶段必须受伦理扬弃。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 131–134)]]
-> - **1880 年代 — 尼采的全面哲学审美化** 经历《悲剧的诞生》艺术哲学与《人性的，太人性的》实证主义告别纯艺术后，尼采将美学扩张为涵盖本体论、认识论、伦理与人类学的总括范式，归结为应用生理学与趣味流转。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 137–138, 145–149)]]
+> - **1843 — 克尔凯郭尔的感官自我塑形** 克尔凯郭尔在《[[Either Or|非此即彼]]》中把浪漫派生活审美化推进为磨砺感官反应与情欲吸引力的自我创造，在浪漫派与尼采、[[Michel Foucault|福柯]]之间架起承前启后的桥梁，但主张审美阶段必须受伦理扬弃。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 131–134)]]
+> - **1880 年代 — 尼采的全面哲学审美化** 经历《[[The Birth of Tragedy|悲剧的诞生]]》艺术哲学与《人性的，太人性的》实证主义告别纯艺术后，尼采将美学扩张为涵盖本体论、认识论、伦理与人类学的总括范式，归结为应用生理学与趣味流转。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 137–138, 145–149)]]
 > - **20 世纪 — [[Post-structuralism|后结构主义]]延续与双向反击** 米歇尔·福柯（Michel Foucault）与亚历山大·内哈马斯（Alexander Nehamas, 1985）延续或阐释“自我的审美化”传统；与此同时，新康德主义、哈贝马斯（1985）与卢卡奇分别从科学哲学收编、理性合法性批判与社会历史美学展开反击。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 132, 147–150)]]
 
 ---

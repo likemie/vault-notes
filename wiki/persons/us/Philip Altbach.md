@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 36
+person_related_count: 37
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -60,6 +60,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Karl Marx]]"
+  - "[[Frankfurt School]]"
   - "[[Immanuel Wallerstein]]"
   - "[[Andreas Kazamias]]"
   - "[[Robert Arnove]]"
@@ -70,7 +71,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-01
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 ---
@@ -101,7 +102,7 @@ updated: 2026-12-21
 > - **1970s–1980s — 学术出版依附与第三世界高等教育** 深入剖析后殖民国家大学面临的结构性学术依附困境，揭示国际出版巨头与中心国学术规范对边缘国家的文化控制。
 >   - **代表著作** *Publishing in India: An Analysis of the Impasse* (1975); *Comparative Higher Education* (1977); *The Knowledge Context* (1987)。
 >   - **关键概念／方法** [[Knowledge Production\|知识生产]]、中心-边缘依附模型、出版政治经济学。
->   - **阶段转向** 将法兰克福学派与[[Dependency Theory|依附理论]]具体化为可操作的高等教育知识传播机制分析。
+>   - **阶段转向** 将[[Frankfurt School|法兰克福学派]]与[[Dependency Theory|依附理论]]具体化为可操作的高等教育知识传播机制分析。
 > - **1990s — 比较教育学科反思与多元[[Paradigm|范式]]定性** 权威见证比较教育学走出芝加哥学派[[Structural Functionalism|结构功能主义]]的单一霸权，迈向多元范式并存时代。
 >   - **代表著作** *Trends in Comparative Education* (1991); *Comparative Higher Education: Knowledge, the University, and Development* (1998)。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, p. 155)]]
 >   - **关键概念／方法** 范式多元化、[[Epistemology|认识论]]重构、质性[[Ethnography|民族志]]。

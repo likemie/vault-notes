@@ -9,10 +9,10 @@ aliases:
 summary: "由法国公共行动社会学者拉斯库姆（Pierre Lascoumes）与勒加莱斯（Patrick Le Galès）等创立的政策分析理论，将政策工具界定为兼具技术与社会政治属性的制度性装置。该理论指出政策工具兼具技术与政治属性，内嵌特定价值假定与认知图景，具有自主结构化公共政策的能力，并借助制度分层、功能转换与新支持群体形成产生长期的锁定效应。"
 type: theory
 theory_field: "educational-policy-reform"
-theory_related_count: 39
-theory_related_level: 3
-theory_related_stars: "💎"
-theory_related_color: "#ede9fe"
+theory_related_count: 41
+theory_related_level: 4
+theory_related_stars: "💎⭐"
+theory_related_color: "#fce7f3"
 tags:
   - theory/educational-policy-reform
   - theme/governance
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Governing by Numbers]]"
   - "[[Knowledge Power]]"
 related_persons:
+  - "[[Michel Foucault]]"
   - "[[Pierre Bourdieu]]"
   - "[[Kathleen Thelen]]"
 related_arguments:
@@ -62,11 +63,12 @@ related_theories:
 related_methods:
   - "[[Analytic Framework]]"
 related_facts:
+  - "[[Pearson Inc]]"
   - "[[Opt-Out Movement]]"
 confidence: high
 status: active
 created: 2026-10-21
-updated: 2026-11-11
+updated: 2026-12-29
 ---
 
 ---
@@ -85,7 +87,7 @@ updated: 2026-11-11
 > [!theory-origin] 提出者如何形成理论
 > - **提出者与原始文本** 法国政治社会学者皮埃尔·拉斯库姆（Pierre Lascoumes）与帕特里克·勒加莱斯（Patrick Le Galès）在 2004 年的法文著作《公共行动的工具》（*Gouverner par les instruments*）及其 2007 年的标志性英文专文中正式确立了这一理论。
 > - **原初问题** 欧洲国家治理从传统的命令—控制型统治转向规制型[[Network Governance|网络治理]]的过程中，大量指标、标准、审计与评价规程被当作[[Value Neutrality|价值中立]]的现代化技术广泛推广，既有政策工具分类学无法解释为何技术工具的采纳会实质性架空民主政治议程。
-> - **理论资源与材料** 理论汲取了福柯（Michel Foucault）的[[Governmentality|治理术]]（governmentality）与治理装置概念、[[Pierre Bourdieu|布迪厄]]（Pierre Bourdieu）的[[Champ|场域]]与资本理论，以及胡德（Christopher Hood）对行政工具资源的分类体系，同时融入了科学技术论（[[Science and Technology Studies|STS]]）对度量与量化基础设施政治性的洞见。
+> - **理论资源与材料** 理论汲取了[[Michel Foucault|福柯]]（Michel Foucault）的[[Governmentality|治理术]]（governmentality）与治理装置概念、[[Pierre Bourdieu|布迪厄]]（Pierre Bourdieu）的[[Champ|场域]]与资本理论，以及胡德（Christopher Hood）对行政工具资源的分类体系，同时融入了科学技术论（[[Science and Technology Studies|STS]]）对度量与量化基础设施政治性的洞见。
 > - **形成路径** 提出者通过考察税收、环境指标、城市契约与绩效审计等实证案例，将政策工具化（policy instrumentation）界定为政权将治理意图物质化与[[Operationalization|操作化]]的制度化过程，确立了工具的技术性、社会性与政治性三重统一属性。
 
 > [!dev-timeline] 理论版本与贡献
@@ -130,7 +132,7 @@ updated: 2026-11-11
 > 一旦特定治理工具实现日常化运作，便会在制度外部催生出一批依赖该工具获取商业利润、研究资助或行政权力的衍生群体（如商业测评跨国集团、数据咨询中介、智库与专门评估机构）。这些主体与行政技术官僚形成共生同盟，促使工具在学术有效性证据遭遇广泛质疑时仍能保持制度粘性与自我维持（Lock-in）。[[Argument_Verger_2019_Discourse|Verger et al. (2019, pp. 252, 260)]]
 
 > [!example|notitle]
-> 商业跨国出版集团（如培生集团）在获得国家大规模统考命题、阅卷与数据分析合同后，持续通过游说和课程配套开发推动测评频次增加与学段下沉，巩固了即便遭到[[Opt-Out Movement|退考运动]]抵制也无法轻易撼动的测评经济体系。
+> 商业跨国出版集团（如[[Pearson Inc|培生集团]]）在获得国家大规模统考命题、阅卷与数据分析合同后，持续通过游说和课程配套开发推动测评频次增加与学段下沉，巩固了即便遭到[[Opt-Out Movement|退考运动]]抵制也无法轻易撼动的测评经济体系。
 
 ---
 

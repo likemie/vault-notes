@@ -30,8 +30,11 @@ related_concepts:
   - "[[Effective Teaching]]"
   - "[[Commensuration]]"
   - "[[Teacher Subject Matter Knowledge]]"
+  - "[[Teacher Expectations]]"
   - "[[Direct Instruction]]"
   - "[[Zone of Desired Effects]]"
+  - "[[Aesthetic Semblance]]"
+  - "[[Teacher as Activator]]"
   - "[[Microteaching]]"
   - "[[Teacher Clarity]]"
   - "[[Feedback]]"
@@ -62,6 +65,7 @@ related_instruments:
 related_persons:
   - "[[Ewald Terhart]]"
   - "[[John Hattie]]"
+  - "[[Michel Foucault]]"
   - "[[Karl Popper]]"
   - "[[Carl Bereiter]]"
   - "[[Jürgen Baumert]]"
@@ -75,14 +79,14 @@ sources:
 part_of: ''
 status: draft
 created: '2026-05-03'
-updated: 2026-11-21
+updated: 2026-12-29
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Terhart_2011_JCS"
 argument_key: "Argument_Terhart_2011_JCS"
 argument_display_title: "Has John Hattie really found the holy grail of research on teaching? An extended review of Visible Learning"
 argument_kind: "journal-article"
-argument_related_count: 45
+argument_related_count: 49
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -99,7 +103,7 @@ journal: "Journal of Curriculum Studies"
 > [!concept-lens] 阅读透镜
 > - **对象** 聚焦哈蒂（2009）专著《可见的学习》全书 816 项元分析、138 项影响因素及其建构的二阶元分析模型、教学理论体系与新西兰政策咨询实践。
 > - **张力** 揭示经验证据宏大综合的量化雄心与原始信息损耗之间的张力、表面学生中心修辞与隐性教师威权规训之间的张力、以及终极圣杯神话与稳定性/变异性双重困境之间的张力。
-> - **贡献** 开拓了国际学术界从欧陆教学论、福柯权力哲学与科学哲学[[Epistemology|认识论]]审视《可见的学习》的批评视角，打破了对证据本位超级综合的盲目崇拜，确立了二阶聚合不可避免的信息损耗与时效滞后边界。
+> - **贡献** 开拓了国际学术界从欧陆教学论、[[Michel Foucault|福柯]]权力哲学与科学哲学[[Epistemology|认识论]]审视《可见的学习》的批评视角，打破了对证据本位超级综合的盲目崇拜，确立了二阶聚合不可避免的信息损耗与时效滞后边界。
 
 ---
 
@@ -161,7 +165,7 @@ journal: "Journal of Curriculum Studies"
 > - **纳入质控标准缺位** 哈蒂未提供筛选一阶元分析的质量标准，似乎纳入了所有可获得的元分析，导致底层数据混杂了严格的[[Experimental Research|实验研究]]与缺乏严格控制的[[Survey Research|调查研究]]，整体质量极度异质。
 > - **底层数据时效严重滞后** 纳入的元分析大多发表于 1980 年代与 1990 年代，且初级研究通常比元分析发表早约 5 年，导致核心实证基底脱离教学实际，未能纳入关于[[Teacher Subject Matter Knowledge|教师学科知识]]（Content Knowledge, CK）与学科教学法知识（Pedagogical Content Knowledge, PCK）的最新前沿。
 
-哈蒂将所有 138 个因素归纳为六大来源，并以 $d = 0.40$ 作为期望效应门槛，构建了影响气压计。
+哈蒂将所有 138 个因素归纳为六大来源，并以 $d = 0.40$ 作为[[Teacher Expectations|期望效应]]门槛，构建了影响气压计。
 
 > [!effect-summary]- 六大贡献领域的二阶汇总效应量
 > | 贡献领域 | 元分析数 | 初级研究数 | 样本规模 | 效应量数 | 合并效应量 $d$ |
@@ -187,7 +191,7 @@ journal: "Journal of Curriculum Studies"
 > - **期望效应区（$d > 0.40$）** 越过 $d = 0.40$ 关节点门槛的优质教学促进区间
 
 > [!critique-method] 气压计单维度量化隐患
-> 气压计虽然直观，但这种视觉隐喻将涵盖极其异[[Qualitative Research|质的研究]]方法、测量工具与教学情境全部压缩为单一度量，制造了客观确定性的量化假象，抹杀了具体的经验参数与情境脉络。
+> 气压计虽然直观，但这种视觉隐喻将涵盖极其异[[Qualitative Research|质的研究]]方法、测量工具与教学情境全部压缩为单一度量，制造了客观确定性的量化[[Aesthetic Semblance|假象]]，抹杀了具体的经验参数与情境脉络。
 
 ---
 
@@ -203,7 +207,7 @@ journal: "Journal of Curriculum Studies"
 > - **教化实质维度的彻底忽视** 尽管哈蒂提及教育不仅是教人思考，也是教人值得学的东西，但并未沿此深入展开。欧陆教学论传统的教化（[[Bildung]]）包含形式教化与实质教化，哈蒂完全滑向形式教化，致使读者不禁质问其实质内容何在。
 > - **课程正当性反思的缺失** 在课程一章中，不仅未讨论各学科的教育学意义或课程选择的合法化辩护（为何纳入此内容而非彼内容），反而全部转化为分科具体教学法的效应量罗列。
 
-在探讨教师效能时，哈蒂汇总了教师贡献维度的关键因素，并划分激活者与促进者两类教学角色，用统计数据反驳[[Radical Constructivism|激进建构主义]]。
+在探讨教师效能时，哈蒂汇总了教师贡献维度的关键因素，并划分[[Teacher as Activator|激活者]]与促进者两类教学角色，用统计数据反驳[[Radical Constructivism|激进建构主义]]。
 
 > [!contrast-table] 教师核心影响因素与激活者 vs 促进者效应量对照（pp. 432–433, Tables 2 & 3）
 > | 对比维度 | 教师核心影响因素 | 教师作为激活者 | 教师作为促进者 |

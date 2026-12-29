@@ -5,7 +5,7 @@ aliases:
 summary: "建立在并超越女性主义与同性恋研究的批判理论视角；将身份界定为相对于主导规范的反对性位置性而非先验本质，通过解构正常与越轨的权力分类体系，直接质询制度化规范并关注阶级、族裔与残障交织的差异政治。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 20
+theory_related_count: 22
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Research Question]]"
   - "[[Unit of Analysis]]"
   - "[[School Bullying]]"
+  - "[[Family Structure and Achievement]]"
   - "[[Reflexivity]]"
   - "[[Operationalization]]"
   - "[[Variable]]"
@@ -42,14 +43,15 @@ related_theories:
 related_methods:
   - "[[Transcription in Qualitative Research]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Michel Foucault]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02]]"
 confidence: high
 status: completed
 created: 2026-06-17
-updated: 2026-12-14
+updated: 2026-12-29
 ---
 
 ---
@@ -68,7 +70,7 @@ updated: 2026-12-14
 > [!theory-origin] 提出者如何形成理论
 > - **提出者与原始文本** 20 世纪 90 年代初由特雷莎·德·劳雷蒂斯（Teresa de Lauretis）、朱迪斯·巴特勒（Judith Butler）、伊芙·科索夫斯基·塞奇威克（Eve Kosofsky Sedgwick, 1990）与戴维·霍尔珀林（David Halperin, 1997）等学者在批判女性主义与同性恋研究的本质主义倾向中系统奠基。
 > - **原初问题** 传统同性恋平权运动与部分早期女性主义倾向于将性少数群体作为某种既定的固定范畴进行合法化争取，这种策略不自觉地将异性恋二元规范确立为不可动摇的参照系。
-> - **理论资源与材料** 汲取福柯《性史》中关于权力、[[Discourse|话语]]与性规范建构的考古学批判，德里达的解构主义哲学，以及激进女性主义对父权制异性恋正统性的质疑。
+> - **理论资源与材料** 汲取[[Michel Foucault|福柯]]《性史》中关于权力、[[Discourse|话语]]与性规范建构的考古学批判，德里达的解构主义哲学，以及激进女性主义对父权制异性恋正统性的质疑。
 > - **形成路径** 从“追问个体拥有何种身份”转向“追问何种规范系统在制造正常与变态的界限”；霍尔珀林（Halperin, 1997）系统形式化了“酷儿即位置性”的核心定义，使该视角从具体的性政治拓展为审视一切正统规范的批判认知工具。
 
 > [!dev-timeline] 理论版本与贡献
@@ -115,7 +117,7 @@ updated: 2026-12-14
 >
 > | 理论依据 | 分析维度与提问 | 可观察线索与材料 | 判读规则与边界 |
 > |:---------|:---------------|:-----------------|:-----------------|
-> | 位置性与正常化质询（命题一；Halperin, 1997） | **规范预设与二元分类维度**<br>教材与制度如何预设“正常”？是否存在将多元表达强行纳入二元框架的修辞？ | 教材插图、阅读材料中对家庭结构与性别角色的预设，校规中对仪容仪表的二元规定。 | 出现将异性恋核心家庭作为唯一正统描写者支持存在隐性异性恋正统性；不能单独判定个别教师的主观偏见。 |
+> | 位置性与正常化质询（命题一；Halperin, 1997） | **规范预设与二元分类维度**<br>教材与制度如何预设“正常”？是否存在将多元表达强行纳入二元框架的修辞？ | 教材插图、阅读材料中对[[Family Structure and Achievement\|家庭结构]]与性别角色的预设，校规中对仪容仪表的二元规定。 | 出现将异性恋核心家庭作为唯一正统描写者支持存在隐性异性恋正统性；不能单独判定个别教师的主观偏见。 |
 > | 越轨分类与权力规训（命题一；Cohen et al., 2011, p. 414） | **异常标记与惩戒机制维度**<br>学校通过何种话语和制度手段将特定行为标记为“越轨”？ | 纪律惩戒记录、教师评语、同伴日常言语中的贬损性标签。 | 惩戒主要针对性别角色越界（而非学业违纪）时，支持存在规范性规训；需检查是否存在客观行为伤害。 |
 > | 交织性压迫分析（命题二；Cohen et al., 2011, p. 414） | **多维压迫交织中介维度**<br>性别规范的惩戒如何与学生的阶级、族裔和身体残障发生叠加？ | 违纪受罚学生的家庭背景、族裔构成与学业处境统计。 | 边陲阶层有色人种学生遭受更严苛的性别规范惩罚时，支持多维交织假说；需排除纯经济贫困因果。 |
 

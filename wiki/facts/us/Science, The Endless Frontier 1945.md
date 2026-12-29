@@ -8,7 +8,7 @@ aliases:
   - 布什报告
   - "科学：无尽的前沿"
   - "科学：无尽的边疆"
-summary: "1945 年万尼瓦尔·布什向美国总统提交的划时代科技政策报告，确立二战后联邦资助大学基础研究的科学社会契约原型与技术共和国制度基石，促成 NSF 成立与多元分布式资助网络奠基；其单向线性模型在主导西方科技治理八十年后，于2026年被白宫战略报告系统重构。"
+summary: "1945 年万尼瓦尔·布什向美国总统提交的划时代科技政策报告，确立二战后联邦资助大学基础研究的科学社会契约原型与技术共和国制度基石，促成 NSF 成立与多元分布式资助网络确立；其单向线性模型在主导西方科技治理八十年后，于 2026 年被白宫战略报告系统重构。"
 type: fact
 subtype: event
 region: us
@@ -89,7 +89,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-26
-updated: 2026-12-12
+updated: 2026-12-29
 ---
 
 ---
@@ -107,9 +107,9 @@ updated: 2026-12-12
 
 > [!dev-timeline] 报告编制与契约演变历程
 > - **1944–1945 — 战时动员与报告起草呈递** [[Vannevar Bush|万尼瓦尔·布什]]组织四个独立专门委员会（医学研究、自然科学资助、人才发现、战时知识解密）开展起草；1945 年 7 月将报告《科学——无止境的边疆》呈交继任总统杜鲁门，将战时研发合同经验升华为国家科学资助蓝图。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1057–1058)]]
-> - **1945–1950 — 五年立法博弈与多元分布式资助网络奠基** 布什主张设立由非政府科学家独立掌控的半自治基金会，而杜鲁门行政团队坚持总统任免权与公众民主监督问责，杜鲁门于 1947 年否决首版法案。在立法僵局期间，原子能委员会（[[ASEAN Economic Community|AEC]]）、[[Office of Naval Research|海军研究办公室]]（ONR）与国立卫生研究院（[[National Institutes of Health|NIH]]）先行启动大学科研资助，直至 1950 年双方妥协成立国家科学基金会（[[National Science Foundation|NSF]]），形成了多机构并行的分布式资助网络。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1058)]]
+> - **1945–1950 — 五年立法博弈与多元分布式资助网络确立** 布什主张设立由非政府科学家独立掌控的半自治基金会，而杜鲁门行政团队坚持总统任免权与公众民主监督问责，杜鲁门于 1947 年否决首版法案。在立法僵局期间，原子能委员会（Atomic Energy Commission）、[[Office of Naval Research|海军研究办公室]]（ONR）与国立卫生研究院（[[National Institutes of Health|NIH]]）先行启动大学科研资助，直至 1950 年双方妥协成立国家科学基金会（[[National Science Foundation|NSF]]），形成了多机构并行的分布式资助网络。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1058)]]
 > - **1950s–1980s — 冷战安全驱动下的契约黄金期与二分法[[Paradigm|范式]]固化** 美苏对抗将国家安全确立为资助科学的主导性合法性来源，科学家精英通过[[President's Science Advisory Committee|总统科学顾问委员会]]（PSAC）直接参与最高国策；1957 年苏联人造卫星危机后迎来经费高速增长，二分法与单向线性范式成为联邦预算编制的黄金法则，直接催生了[[ARPANET|阿帕网]]、早期人工智能与硅谷半导体微电子革命的底层硬件基础。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, pp. 35–37)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|(Karp & Zamiska, 2025, pp. 4, 7)]]
-> - **1990s–2000s — 冷战终结、赤字攀升与[[Pasteur's Quadrant|巴斯德象限]]的再签约妥协** 安全红利消退与财政紧缩迫使科学界回应经济回报与社会问责诉求；唐纳德·斯托克斯（1997）提出[[Pasteur's Quadrant|巴斯德象限]]，确立用启发性基础研究的合法性。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1059–1060)]]
+> - **1990s–2000s — 冷战终结、赤字攀升与[[Pasteur's Quadrant|巴斯德象限]]的再签约妥协** 安全红利消退与财政紧缩迫使科学界回应经济回报与社会问责诉求；唐纳德·斯托克斯（1997）提出[[Pasteur's Quadrant|巴斯德象限]]，确立应用启发的基础研究的合法性。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1059–1060)]]
 > - **2010–2024 — 刚性绩效问责与[[Research Security|科研安全]]壁垒** GPRAMA 法案出台与 NSF 强化“更广泛的影响”（[[NSF Broader Impacts Criterion|Broader Impacts]]）评审门槛，叠加生物医学[[Reproducibility Crisis|可重复性危机]]与《[[CHIPS and Science Act|芯片与科学法案]]》，终结了基础科学无需自证的免检地位。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1060–1061)]]
 > - **2026 — 八十年后的系统对照与体制重构** 2026 年 7 月 21 日，[[Office of Science and Technology Policy|白宫科学技术政策办公室]]（OSTP）主任[[Michael Kratsios|迈克尔·克拉齐奥斯]]呈交《[[Science A New Golden Age 2026|科学：新的黄金时代]]》，全面对照 1945 年布什报告；文本保留了公共资助基础科学的核心合法性，但宣告单向分工管道彻底失真，系统开启向组合资助、新型组织、本土制造转化与生成核验协同的新时代重构。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. v–ix, 5–7)]]
 
@@ -118,7 +118,7 @@ updated: 2026-12-12
 > [!contrast-table] 1945 年布什契约与 2026 年黄金时代战略核心维度对照
 > | 比较维度 | 1945 年布什报告（[[Science, The Endless Frontier 1945]]） | 2026 年克拉齐奥斯报告（[[Science A New Golden Age 2026]]） |
 > |:---|:---|:---|
-> | **资助哲学与模型** | 单向线性管道：基础 $\to$ 应用 $\to$ 开发 $\to$ 市场繁荣 | [[Pasteur's Quadrant\|巴斯德象限]]：基础理解与现实应用双向交汇 |
+> | **资助哲学与模型** | 单向线性管道：基础 → 应用 → 开发 → 市场繁荣 | [[Pasteur's Quadrant\|巴斯德象限]]：基础理解与现实应用双向交汇 |
 > | **研发出资与格局** | 联邦政府作为研发绝对主要资助者 | 私人研发超联邦与高校总和 3 倍，产业基础研究崛起（>35%） |
 > | **机构执行主体** | 依托传统[[Research Universities\|研究型大学]]单 PI 课题组 | 大学 + [[Focused Research Organization\|聚焦研究组织]]（FRO） + 开放联邦实验室 + 产业联合体 |
 > | **科学与制造关系** | 假定学术成果与专利自然转化，制造外流无碍创新 | 科学必须锚定本土制造与中试线，守护不可编码的[[Process Knowledge\|过程知识]] |
@@ -213,6 +213,7 @@ updated: 2026-12-12
 ---
 
 > [!evidence-grid-a] 相关研究索引
+> - [[Argument_Lin_2026_JECNUES|林炊利 (2026)]] — 将布什报告的“基础研究→应用开发→商业化”单向流水线作为中国教育、科技、人才一体推进研究的参照基线，对比当代循环创新范式。
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|Karp & Zamiska (2025)]] — 专著《[[Technological Republic|技术共和国]]》第一章，探讨 1944 年罗斯福致信布什的历史脉络、科学家在民主防卫中的[[The Sublime|崇高]]地位及战后技术共和国契约的建立。
 > - [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]] — 2026 年白宫战略报告，全面对照 1945 年布什报告，肯定其公共资助核心，同时宣告单向管道终结，提出四大支柱与 2028 财年研发预算优先序。
 > - [[Argument_Fan_2026_BCAS|樊春良 (2026)]] — 系统剖析布什《科学——无止境的边疆》所确立的三大制度性承诺，揭示 2025 年起美国科技政策实践启动对布什契约的退出与结构性转型。

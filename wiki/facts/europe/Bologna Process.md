@@ -12,7 +12,7 @@ subtype: policy
 region: europe
 fact_region: "europe"
 fact_kind: "policy"
-fact_related_count: 74
+fact_related_count: 76
 fact_related_level: 7
 fact_related_stars: "💎💎⭐"
 fact_related_color: "#fecdd3"
@@ -54,6 +54,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Mutual Learning]]"
   - "[[Commensuration]]"
+  - "[[Aesthetic Semblance]]"
   - "[[European Education Space]]"
   - "[[Geopolitics of Higher Education]]"
   - "[[Global Universities Rankings]]"
@@ -70,6 +71,7 @@ related_persons:
   - "[[António Nóvoa]]"
   - "[[Jason Beech]]"
   - "[[José Luis García Garrido]]"
+  - "[[Michel Foucault]]"
   - "[[Sotiria Grek]]"
 related_facts:
   - "[[University of Bologna]]"
@@ -108,7 +110,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-29
-updated: 2026-12-20
+updated: 2026-12-29
 ---
 
 ---
@@ -216,7 +218,7 @@ updated: 2026-12-20
 > > 博洛尼亚进程是建设欧洲文化智识共同体的[[The Sublime|崇高]]方案，还是[[Neoliberalism|新自由主义]]重塑高教市场的工具？
 > >
 > > - **官方文化主义修辞** 1999 年《索邦宣言》声称欧洲不仅属于欧元与银行，也必须成为以知识为基础的智识与文化共同体。
-> > - **福柯权力-知识理论批判** [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] 解构指出，“知识欧洲”构成了欧盟权力-知识的规训蓝图；欧盟委员会积极介入博洛尼亚进程，其实质是将高等教育学位与学分改造为适应全球劳动力流动、可消费且可替换的商业化无形资本，依托[[Open Method of Coordination|开放协调法]]（OMC）与资历框架将高校纳入[[Panopticism|全景敞视]]监控网络。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 480, 488–492)]]
+> > - **[[Michel Foucault|福柯]]权力-知识理论批判** [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] 解构指出，“知识欧洲”构成了欧盟权力-知识的规训蓝图；欧盟委员会积极介入博洛尼亚进程，其实质是将高等教育学位与学分改造为适应全球劳动力流动、可消费且可替换的商业化无形资本，依托[[Open Method of Coordination|开放协调法]]（OMC）与资历框架将高校纳入[[Panopticism|全景敞视]]监控网络。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 480, 488–492)]]
 >
 > > [!axis] [[Bologna Process Export Thesis|博洛尼亚进程输出假说]]与[[Global Regionalisms|全球区域主义]]的多元自主性
 > > 博洛尼亚进程是全球高等教育区域合作的普适模板，还是特定历史制度脉络的区域产物？
@@ -237,7 +239,7 @@ updated: 2026-12-20
 >
 > *Nóvoa (2002) has distinguished three mechanisms through which the European Union influences the educational policies of member states. The first is through promoting cooperation, an approach based on the presentation of 'best practices' and the development of a climate of dialogue. The second mechanism is through the establishment of indicators and benchmarks. The third mechanism that Nóvoa mentions is the creation of a 'European Higher Education Area' through the Bologna process.*
 
-> [!citation-card] 论大学近亲繁殖与博洛尼亚对标假象
+> [!citation-card] 论大学近亲繁殖与博洛尼亚对标[[Aesthetic Semblance|假象]]
 > 在大学层面，孤立主义甚至受到法律的鼓励。大学教职的近亲繁殖是一项被广泛批评的旧疾，但现行立法未能予以纠治，还在客观上提供了助长这种封闭的新土壤。目前尽管有许多政界人士和大学当局高调宣示欧洲主义，但人们一致确信：西班牙高校根本无法在 2010 年在所谓欧洲高等教育区内展开有效竞争，浪费了太多宝贵时间。国际排名中西班牙大学位次低迷，创造了极其不利的外部评价。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 332–333)]]
 >
 > *At the moment, despite the manifestation of Europeanism of many politicians and university authorities, the unanimous conviction exists that Spain will not be fit to adequately compete in 2010 within the so-called European space of higher education. Too much time is being lost. If we look at the international evaluations, the image of the Spanish university from without is quite poor.*

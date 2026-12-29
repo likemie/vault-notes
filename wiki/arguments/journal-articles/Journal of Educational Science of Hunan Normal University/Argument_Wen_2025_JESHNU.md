@@ -33,6 +33,7 @@ related_concepts:
   - "[[Empiricism]]"
   - "[[Pedagogical Relation]]"
   - "[[Causality]]"
+  - "[[Lifeworld]]"
   - "[[Erziehungsgemeinschaft]]"
   - "[[Value Neutrality]]"
   - "[[Critical Pedagogy]]"
@@ -67,7 +68,9 @@ related_persons:
   - "[[Karl Marx]]"
   - "[[Heinrich Roth]]"
   - "[[Wolfgang Klafki]]"
+  - "[[Frankfurt School]]"
 related_facts:
+  - "[[Either Or]]"
   - "[[German Movement]]"
 related_arguments:
   - "[[Argument_Peng_2024_JES]]"
@@ -76,14 +79,14 @@ sources:
 part_of:
 status: draft
 created: 2026-12-17
-updated: 2026-12-18
+updated: 2026-12-29
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Wen_2025_JESHNU"
 argument_key: "Argument_Wen_2025_JESHNU"
 argument_display_title: "德国现代教育学知识体系三种范式的论争与融合"
 argument_kind: "journal-article"
-argument_related_count: 44
+argument_related_count: 47
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -117,7 +120,7 @@ issuing_organization: ""
 > | **教育人类学视角**<br>[[Christoph Wulf\|克里斯托夫·武尔夫（Christoph Wulf）]] | 立足人类世时代的社会复杂性，论证当代教育学需要结合[[Critical Theory\|批判理论]]、解释学与经验研究三种范式，为全纳、公平、高质量和[[Lifelong Learning\|终身教育]]做出贡献（克里斯托夫·武尔夫, 2025）。 |
 
 > [!warrant]- 理论如何支撑论证
-> 哈贝马斯的认识兴趣理论把三大教育学范式从非此即彼的对立关系重构为认识功能互补的结构；德国普通教育学传统为这种互补提供了从分化走向整合的学科载体；武尔夫的教育人类学视角则把德国教育学史经验连接至人类世背景下中国教育学兼顾民族性与世界性的建构任务。
+> 哈贝马斯的认识兴趣理论把三大教育学范式从[[Either Or|非此即彼]]的对立关系重构为认识功能互补的结构；德国普通教育学传统为这种互补提供了从分化走向整合的学科载体；武尔夫的教育人类学视角则把德国教育学史经验连接至人类世背景下中国教育学兼顾民族性与世界性的建构任务。
 
 ---
 
@@ -164,7 +167,7 @@ issuing_organization: ""
 >
 > - **诺尔：以历史性与教育关系捍卫儿童视角和学科自主**
 >
->   诺尔（Herman Nohl）将历史性确立为教育科学理论建构的前提（彭正梅, 2011, p. 176），依托文本分析与社会文化背景解释的历史地理解方法，捍卫双重相对自主性：教育自主性意指教育者对儿童的责任，教育科学自主性则意味着只有教育科学才能把握儿童的教育现实与生活世界。面对弗里德里希·施莱尔马赫（Friedrich Schleiermacher）“老一代究竟想要年轻一代做什么”的根本追问（彭韬, 2022），诺尔主张从年轻一代出发建构教育学，将[[Pedagogical Relation|教育关系]]界定为“成人与处于自我塑造和自我实现的成长中的人之间的情感性关系”，把教育学定位为服务实践、实践高于理论的实用行动科学（克里斯托夫·武尔夫, 2025, pp. 22, 32）。
+>   诺尔（Herman Nohl）将历史性确立为教育科学理论建构的前提（彭正梅, 2011, p. 176），依托文本分析与社会文化背景解释的历史地理解方法，捍卫双重相对自主性：教育自主性意指教育者对儿童的责任，教育科学自主性则意味着只有教育科学才能把握儿童的教育现实与[[Lifeworld|生活世界]]。面对弗里德里希·施莱尔马赫（Friedrich Schleiermacher）“老一代究竟想要年轻一代做什么”的根本追问（彭韬, 2022），诺尔主张从年轻一代出发建构教育学，将[[Pedagogical Relation|教育关系]]界定为“成人与处于自我塑造和自我实现的成长中的人之间的情感性关系”，把教育学定位为服务实践、实践高于理论的实用行动科学（克里斯托夫·武尔夫, 2025, pp. 22, 32）。
 >
 > - **弗利特纳：在《普通教育学》中统一生命成长与文化传承**
 >
@@ -282,7 +285,7 @@ issuing_organization: ""
 > [!sub-claim] 5. 当代教育学越走向多元分化，越需要在碰撞中守住统一风格
 
 > [!conclusion] 人类世时代教育学的多元与统一辩证
-> 随着社会复杂性增长，人类世的教育学必然走向多元（李子腾和柳海民, 2020）。武尔夫指出，人类世时代需要新的自然、世界和人类形象，须从马克思主义发展而来的法兰克福学派批判理论中汲取启发，参照解释学和经验研究范式改进社会、文化与教育条件，从而服务[[Sustainability Education|可持续发展教育]]（克里斯托夫·武尔夫, 2025, 中文版序）。随着德国教育学继续分化，其认识兴趣甚至拓展出关于10种知识形式的教育学和教学论思考（彭正梅和苏娇, 2024），刚性范式边界虽已弱化，但本纳与莫伦豪尔的探索表明，多元与统一的辩证关系始终存在。
+> 随着社会复杂性增长，人类世的教育学必然走向多元（李子腾和柳海民, 2020）。武尔夫指出，人类世时代需要新的自然、世界和人类形象，须从马克思主义发展而来的[[Frankfurt School|法兰克福学派]]批判理论中汲取启发，参照解释学和经验研究范式改进社会、文化与教育条件，从而服务[[Sustainability Education|可持续发展教育]]（克里斯托夫·武尔夫, 2025, 中文版序）。随着德国教育学继续分化，其认识兴趣甚至拓展出关于10种知识形式的教育学和教学论思考（彭正梅和苏娇, 2024），刚性范式边界虽已弱化，但本纳与莫伦豪尔的探索表明，多元与统一的辩证关系始终存在。
 
 ---
 

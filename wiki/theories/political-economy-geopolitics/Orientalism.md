@@ -7,7 +7,7 @@ aliases:
 summary: "萨义德开创的后殖民批判理论，揭示西方通过知识生产与话语建构将东方表征为异域、落后与依附的文化他者以论证支配合法性，广泛用于解构跨文化教育刻板印象、高等教育知识依附及跨国测评的种族焦虑。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 50
+theory_related_count: 51
 theory_related_level: 5
 theory_related_stars: "💎⭐⭐"
 theory_related_color: "#ffedd5"
@@ -63,6 +63,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Edward Said]]"
+  - "[[Michel Foucault]]"
   - "[[Fazal Rizvi]]"
   - "[[Pankaj Mishra]]"
 related_facts:
@@ -78,7 +79,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-11
-updated: 2026-12-14
+updated: 2026-12-29
 ---
 
 ---
@@ -87,7 +88,7 @@ updated: 2026-12-14
 > - **解释对象** 西方通过学术研究、文学想象与制度知识将非西方（尤其是东方）表征为同质、异域、落后与被动管辖的文化他者，以此论证帝国支配与文化优越的知识-权力共生机制。
 > - **理论问题** 传统实在论与[[Positivism|实证主义]]将关于非西方的学术知识预设为客观中立的描述，无法解释殖民主义终结后跨文化研究、[[Internationalization of Higher Education|高等教育国际化]]与国际发展援助中持续存在的认知依附、种族焦虑与[[Cultural Hierarchy|文化等级]]秩序。
 > - **理论类型** [[Critical Theory|批判理论]]、后殖民知识社会学与[[Discourse Analysis|话语分析]]框架。
-> - **知识位置** 植根于[[Post-colonial Theory|后殖民理论]]（[[Post-colonial Theory|Post-colonial Theory]]）与[[Critical Geopolitics|批判地缘政治学]]（[[Critical Geopolitics|Critical Geopolitics]]），由[[Edward Said|爱德华·萨义德]]（Edward W. Said, 1978）奠基，继承福柯的[[Discourse|话语]]权力学与葛兰西的[[Hegemony|文化霸权]]理论；在当代教育研究中与去殖民[[Geopolitics of Knowledge|知识地缘政治]]（[[Decolonial Geopolitics of Knowledge|Decolonial Geopolitics of Knowledge]]）形成深度对话。[[Argument_Rizvi_2022_Springer|(Rizvi, 2022, pp. 91–92)]]
+> - **知识位置** 植根于[[Post-colonial Theory|后殖民理论]]（[[Post-colonial Theory|Post-colonial Theory]]）与[[Critical Geopolitics|批判地缘政治学]]（[[Critical Geopolitics|Critical Geopolitics]]），由[[Edward Said|爱德华·萨义德]]（Edward W. Said, 1978）奠基，继承[[Michel Foucault|福柯]]的[[Discourse|话语]]权力学与葛兰西的[[Hegemony|文化霸权]]理论；在当代教育研究中与去殖民[[Geopolitics of Knowledge|知识地缘政治]]（[[Decolonial Geopolitics of Knowledge|Decolonial Geopolitics of Knowledge]]）形成深度对话。[[Argument_Rizvi_2022_Springer|(Rizvi, 2022, pp. 91–92)]]
 
 > [!claim] 核心判断
 > 东方主义的核心判断是：西方关于“东方”的知识是一种深刻嵌入帝国[[Geopolitics|地缘政治]]与文化霸权的话语生产，通过将东方系统性构造为偏离西方理性常模的落后他者，维系西方在[[Epistemology|认识论]]与制度实践上的主导权。[[Argument_Rizvi_2022_Springer|(Rizvi, 2022, pp. 91–92)]]; [[Argument_Ryan_2010_ChineseLearner|(Ryan, 2010, p. 40)]]

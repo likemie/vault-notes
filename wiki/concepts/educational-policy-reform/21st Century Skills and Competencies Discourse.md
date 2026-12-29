@@ -12,7 +12,7 @@ aliases:
 summary: "由全球教育治理中的多边组织、国家政府和跨国智库共同推动的政策修辞与规范框架，旨在界定未来劳动力市场所需关键能力并塑造教育政策与自我企业家主体性；实证研究揭示其存在技能空心化、实践转译断裂以及高教宏观倡导与微观评价滞后的制度脱节，二阶元分析证实合作学习对21世纪综合高阶技能具有显著促进效应（ES = 0.76/0.84）。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 84
+related_count: 85
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -90,6 +90,7 @@ related_instruments: []
 related_persons:
   - "[[Jason Beech]]"
   - "[[Michael Kratsios]]"
+  - "[[Michel Foucault]]"
 related_facts:
   - "[[OECD]]"
   - "[[UNESCO]]"
@@ -119,7 +120,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-20
-updated: 2026-12-17
+updated: 2026-12-29
 ---
 
 ---
@@ -329,5 +330,5 @@ updated: 2026-12-17
 > - [[Argument_Wong_2022_HERD|Wong et al. (2022)]] — 探讨高等教育中 21 世纪技能话语与[[Graduate Attributes|毕业生特质]]的[[Operationalization|操作化]]对齐。
 > - [[Argument_Zhao_2020_JEC|Zhao (2020)]] — 批判新自由主义教育治理与技能测量对教育[[Public Value|公共价值]]的窄化。
 > - [[Argument_Gungor_2026_CP|Güngör et al. (2026)]] — [[Meta-meta-analysis|二阶元分析]]，量化证实[[Cooperative Learning|合作学习]]对 21 世纪技能等高阶认知产出的显著促进效能（$ES = 0.76$），并纳入 Solissa et al. (2023)（$ES = 0.84$）作为直接实证支撑。
-> - [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] — 结合福柯规训理论解构欧盟政策话语，揭示“灵活技能与素养”及商业企业家精神如何被工具化用于重塑自我雇佣与风险自负的现代劳动主体。
+> - [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] — 结合[[Michel Foucault|福柯]]规训理论解构欧盟政策话语，揭示“灵活技能与素养”及商业企业家精神如何被工具化用于重塑自我雇佣与风险自负的现代劳动主体。
 > - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 从[[Learning Strategies|学习策略]]模型出发批判脱离学科内容单独培育“21 世纪技能”的误区，论证技能与策略必须嵌入具体学科知识方能有效发展。

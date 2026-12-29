@@ -7,7 +7,7 @@ aliases:
 summary: "描述全球资本积累由流水线集中生产转向弹性灵活积累的生产组织范式，在教育系统体现为由标准化大众供给转向技能模块化、绩效问责、数字化全景监视与市场竞争性治理。"
 type: concept
 domain: "sociology-of-education"
-related_count: 45
+related_count: 46
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -62,6 +62,7 @@ related_persons:
   - "[[Tim Cain]]"
   - "[[Michael W. Apple]]"
   - "[[John Hattie]]"
+  - "[[Michel Foucault]]"
   - "[[Liliana Esther Olmos]]"
 related_facts:
   - "[[Inspired Group]]"
@@ -73,7 +74,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-28
-updated: 2026-12-18
+updated: 2026-12-29
 ---
 
 ---
@@ -162,7 +163,7 @@ updated: 2026-12-18
 > | **经济与劳动力维度** | 跨国弹性积累打破终身雇佣，迫使教育转向模块化技能与脆弱化劳动力供给 | 全球化产业链分工与职业教育变革 | Olmos & Torres; Brown & Lauder |
 > | **文化与课程维度** | 课程细分与标准化能力指标将技术官僚控制深度植入日常教学与评估 | 基础教育与高等教育课程改革 | Apple; Ball |
 > | **制度与治理维度** | 削减公共福利开支与推行使用者付费，使市场逻辑全面替代福利国家供给契约 | 发展中国家结构调整与西方福利收缩 | Samoff; Torres |
-> | **微观劳动与监视维度** | 数字化信息抓取与气压计仪表盘将福柯式全景监视嵌入课堂，诱发表演性危机 | 智慧校园治理、教师日常劳动过程考评、绩效问责研究 | Johnson & Janzen; Portnoi; Rosenblat et al. |
+> | **微观劳动与监视维度** | 数字化信息抓取与气压计仪表盘将[[Michel Foucault\|福柯]]式全景监视嵌入课堂，诱发表演性危机 | 智慧校园治理、教师日常劳动过程考评、绩效问责研究 | Johnson & Janzen; Portnoi; Rosenblat et al. |
 
 ---
 

@@ -7,7 +7,7 @@ aliases:
 summary: "批判话语分析与跨国教育治理核心概念。指国际组织、超国家机构与依附性专家把关人网络，通过将复杂的学术争鸣过度简化为单一去情境化的普遍政策模型（如全球教育话语五支柱），从而统一定义教育危机并垄断解方供给，从认识论源头上封锁受援国构想替代性教育政策的思考空间。"
 type: concept
 domain: "comparative-education"
-related_count: 36
+related_count: 37
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -50,6 +50,7 @@ related_theories:
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Michel Foucault]]"
   - "[[Jason Beech]]"
   - "[[Basil Bernstein]]"
 related_facts:
@@ -63,7 +64,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-16
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 ---
@@ -87,7 +88,7 @@ updated: 2026-12-21
 > *What happened in Argentina and in Brazil is that a class of gatekeepers is developed and discursive space is closed in these three positions ... it is very difficult for alternative ways of thinking about education to develop ([[Argument_Beech_2009_GlobalGarden|Beech, 2009b: 355]]).*
 
 > [!boundary]- 概念边界
-> - 不等于单纯的强制性行政禁令 — 话语封闭是一种福柯式的隐秘权力运作，它不以“禁止言说”为主要手段，是通过将特定命题包装为“不证自明的现代常识”，使替代性命题显得“不理性、不科学或不合时宜”。
+> - 不等于单纯的强制性行政禁令 — 话语封闭是一种[[Michel Foucault|福柯]]式的隐秘权力运作，它不以“禁止言说”为主要手段，是通过将特定命题包装为“不证自明的现代常识”，使替代性命题显得“不理性、不科学或不合时宜”。
 > - 不等于单一霸权实体的独角戏 — 话语封闭必须依托由多边机构、国家官僚与本土学术买办共同构成的复合把关网络才能实现。
 
 ---

@@ -7,7 +7,7 @@ aliases:
 summary: "指知识在主体、组织或地缘权力关系中流动、传递与挪用的多义概念，横跨知识地缘政治、产学合作与循证知识动员三大理论脉络。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 56
+related_count: 58
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -40,6 +40,7 @@ related_concepts:
   - "[[Research Universities]]"
   - "[[Professional Judgment]]"
   - "[[Evidence-Based Education]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Praxis]]"
   - "[[Epistemology]]"
   - "[[Mentorship]]"
@@ -61,6 +62,7 @@ related_theories:
   - "[[Cycle of Credit]]"
 related_methods:
   - "[[Qualitative Interview]]"
+  - "[[Effect Size]]"
   - "[[Analytic Framework]]"
 related_persons:
   - "[[Plato]]"
@@ -81,7 +83,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-10'
-updated: 2026-12-07
+updated: 2026-12-29
 ---
 
 ---
@@ -188,7 +190,7 @@ updated: 2026-12-07
 > **教育情境特异性与反机械转化** 批判将教育知识转移等同于临床医学转化的线性思维，确立教育情境对机械转移的技术阻抗。
 
 > [!claim] [[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt (2019)]]
-> **教育知识转移的非线性本质与反机械临床转化** 维罗妮卡·马尼蒂乌斯与诺伯特·范霍尔特（Veronika Manitius & Norbert van Holt, 2019）指出，伴随[[Evidence-Based Education|循证教育]]治理的兴起，知识转移常被预设为如同循证医学临床转化一般的线性应用过程，误以为只要将科学研究与测评数据打包推送至学校，便能自动实现教学改进。然而，实证研究证实，外部督导与全域统考的数据回传在单体学校普遍面临成效缺失（mangelnde Effekte）。教育实践高度依赖微观教学情境、教师专业判断与学校[[Organizational Culture|组织文化]]的复杂生态，具有显著不同于均质化临床实验室的开放特征。机械套用医学转化逻辑的单向知识转移，忽视了经典的理论-实践问题（Theorie-[[Praxis]]-Problem），无法逾越从研究证据到微观行动的深层[[Epistemology|认识论]]鸿沟。[[Argument_Manitius_vanHolt_2019_BzS|(Manitius & van Holt, 2019, pp. 9, 11)]]
+> **教育知识转移的非线性本质与反机械临床转化** 维罗妮卡·马尼蒂乌斯与诺伯特·范霍尔特（Veronika Manitius & Norbert van Holt, 2019）指出，伴随[[Evidence-Based Education|循证教育]]治理的兴起，知识转移常被预设为如同[[Evidence-Based Medicine|循证医学]]临床转化一般的线性应用过程，误以为只要将科学研究与测评数据打包推送至学校，便能自动实现教学改进。然而，实证研究证实，外部督导与全域统考的数据回传在单体学校普遍面临成效缺失（mangelnde Effekte）。教育实践高度依赖微观教学情境、教师专业判断与学校[[Organizational Culture|组织文化]]的复杂生态，具有显著不同于均质化临床实验室的开放特征。机械套用医学转化逻辑的单向知识转移，忽视了经典的理论-实践问题（Theorie-[[Praxis]]-Problem），无法逾越从研究证据到微观行动的深层[[Epistemology|认识论]]鸿沟。[[Argument_Manitius_vanHolt_2019_BzS|(Manitius & van Holt, 2019, pp. 9, 11)]]
 
 ---
 
@@ -248,7 +250,7 @@ updated: 2026-12-07
 
 > [!empirical-divider]
 
-> [!ref-table]- 其他实证结果（无效应量）
+> [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |

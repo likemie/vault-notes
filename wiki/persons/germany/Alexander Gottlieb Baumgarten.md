@@ -15,10 +15,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 24
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 31
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1714"
 died: "1762"
 lifespan: "1714–1762"
@@ -34,10 +34,13 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Ontology]]"
   - "[[Aesthetic Truth]]"
+  - "[[Aesthetic Contemplation]]"
   - "[[Petites Perceptions]]"
   - "[[Independent Knowing]]"
   - "[[Aesthetic Idea]]"
   - "[[Regelpoetik]]"
+  - "[[Ecological Aesthetics]]"
+  - "[[Aesthetic Autonomy]]"
   - "[[Scientific Method]]"
   - "[[Judgment of Taste]]"
   - "[[Paradigm]]"
@@ -49,6 +52,7 @@ related_persons:
   - "[[Christian Wolff]]"
   - "[[Immanuel Kant]]"
   - "[[Friedrich Schiller]]"
+  - "[[Herbert Marcuse]]"
   - "[[René Descartes]]"
   - "[[Moses Mendelssohn]]"
 related_facts:
@@ -58,11 +62,14 @@ related_facts:
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch10]]"
+  - "[[Argument_Hammermeister_2002_Cambridge]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
 confidence: high
 status: active
 created: "2026-11-14"
-updated: 2026-12-25
+updated: 2026-12-29
 ---
 
 ---
@@ -81,7 +88,7 @@ updated: 2026-12-25
 
 > [!timeline] 生平与职涯
 > - **1714** 出生于德国柏林。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. 3)]]
-> - **1735** 发表拉丁文论著《关于诗的若干哲学沉思》，首次将感性科学命名为美学并呼吁建立独立哲学学科。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. 4)]]
+> - **1735** 发表拉丁文论著《关于诗的若干哲学[[Aesthetic Contemplation|沉思]]》，首次将感性科学命名为美学并呼吁建立独立哲学学科。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. 4)]]
 > - **1739** 出版《形而上学》，专辟章节系统讨论感性认识与审美认识。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. 6)]]
 > - **1742** 成为哲学史上首位讲授美学课程的大学讲师。
 > - **1750–1758** 出版两卷本拉丁文著作《美学》，系统阐发感性认识科学与[[Philosophy of Art|艺术哲学]]。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 6–7)]]
@@ -118,7 +125,7 @@ updated: 2026-12-25
 > - **理论路径** 通过抬升清晰而混乱认识的丰富性，直接启发康德的[[Aesthetic Idea|审美意象]]学说；早期席勒在《哲学书简》与《艺术家》中亦直接承袭鲍姆加登传统，将感性视为通达真理的阶梯。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 11, 13)]]；[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 42–43)]]20 世纪[[Herbert Marcuse|赫伯特·马尔库塞]]（Herbert Marcuse）在《单向度的人》（1966）中越过康德回溯鲍姆加登，将审美感性界定为勾画“没有恐惧之生活的图景”与不受压抑社会的力比多力量。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 170)]]
 > - **修辞与诗学路径** 强调艺术遵循规则，曾一度强化 18 世纪德国[[Regelpoetik|规则诗学]]，直至[[Sturm und Drang|狂飙突进运动]]兴起天才诗学将其取代。
 > - **情感与记忆路径** 提出审美热情学说，重新连接情感与认知，触及非自愿记忆，在现代文学传统中得到呼应。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. 12)]]
-> - **当代感官知觉复兴路径** 当代生态美学与部分美学复兴思潮试图回归鲍姆加登将美学界定为感官知觉学说的原初主张，以取代狭义艺术哲学，并将自然万物与日常流行文化一并纳入分析视野；汉默迈斯特警示，实证心理学、人类学、社会学与文化研究随之涌入后，美学可能失去哲学学科品格并受当下文化风尚左右，而这种转向或许正源于[[Aesthetic Autonomy|艺术自律]]时代的终结。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 213–215)]]
+> - **当代感官知觉复兴路径** 当代[[Ecological Aesthetics|生态美学]]与部分美学复兴思潮试图回归鲍姆加登将美学界定为感官知觉学说的原初主张，以取代狭义艺术哲学，并将自然万物与日常流行文化一并纳入分析视野；汉默迈斯特警示，实证心理学、人类学、社会学与文化研究随之涌入后，美学可能失去哲学学科品格并受当下文化风尚左右，而这种转向或许正源于[[Aesthetic Autonomy|艺术自律]]时代的终结。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 213–215)]]
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch01|第 1]]、[[Argument_Hammermeister_2002_Cambridge_Ch03|3]]、[[Argument_Hammermeister_2002_Cambridge_Ch08|8 章]]述其创立感性认识科学及席勒、马尔库塞回响；[[Argument_Hammermeister_2002_Cambridge_Ch10|结语]]析当代回归其感官知觉论的复兴思潮与哲学失色风险（pp. 213–215）。

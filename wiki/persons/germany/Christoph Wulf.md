@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 16
+person_related_count: 17
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -41,13 +41,14 @@ related_instruments: []
 related_persons:
   - "[[Jürgen Habermas]]"
   - "[[Karl Marx]]"
+  - "[[Frankfurt School]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Wen_2025_JESHNU]]"
 confidence: medium
 status: active
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-29
 ---
 
 ---
@@ -58,7 +59,7 @@ updated: 2026-12-17
 > - **代表贡献** 系统阐释解释学、经验研究与[[Critical Theory|批判理论]]在教育科学中的功能分工；提出人类世背景下服务[[Sustainability Education|可持续发展教育]]与[[Lifelong Learning|终身学习]]的多范式参照路径。[[Argument_Wen_2025_JESHNU|(温辉等, 2025, pp. 112–113, 119–120)]]
 
 > [!citation-card] 武尔夫论人类世时代三种教育学范式的互补定位
-> 在人类世时代，我们需要新的自然、世界和人类形象，需要在从[[Karl Marx|马克思]]主义中产生的法兰克福学派的“批判理论”中获得启发，参照教育科学的解释学和经验研究范式，对人类世的社会、文化和教育条件加以考察和改进，从而为可持续发展的教育做出贡献。（克里斯托夫·武尔夫, 2025, 中文版序；引自 [[Argument_Wen_2025_JESHNU|温辉等, 2025, p. 119]]）
+> 在人类世时代，我们需要新的自然、世界和人类形象，需要在从[[Karl Marx|马克思]]主义中产生的[[Frankfurt School|法兰克福学派]]的“批判理论”中获得启发，参照教育科学的解释学和经验研究范式，对人类世的社会、文化和教育条件加以考察和改进，从而为可持续发展的教育做出贡献。（克里斯托夫·武尔夫, 2025, 中文版序；引自 [[Argument_Wen_2025_JESHNU|温辉等, 2025, p. 119]]）
 
 ---
 

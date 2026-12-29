@@ -5,7 +5,7 @@ aliases:
 summary: "审视殖民主义文化遗产及其在当代话语、知识生产与教育制度中延续的批判理论；通过剖析东方主义他者建构、文化纯洁性边界与亚属多元声音的抵抗，揭示西方价值如何在形式殖民结束后继续维持全球与地方等级秩序。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 24
+theory_related_count: 26
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[IB Diploma Programme]]"
   - "[[Research Question]]"
   - "[[Multiculturalism]]"
+  - "[[Knowledge Legitimacy]]"
   - "[[School Choice]]"
   - "[[Cultural Capital]]"
   - "[[Transnational Education]]"
@@ -40,6 +41,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Edward Said]]"
+  - "[[Michel Foucault]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02]]"
@@ -47,7 +49,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-06-17
-updated: 2026-12-15
+updated: 2026-12-29
 ---
 
 ---
@@ -66,7 +68,7 @@ updated: 2026-12-15
 > [!theory-origin] 提出者如何形成理论
 > - **提出者与原始文本** [[Edward Said|爱德华·萨义德]]（Edward Said）在《[[Orientalism|东方主义]]》（1978）中确立核心分析起点，霍米·巴巴（Homi Bhabha）进一步发展出混合性与亚属抵抗视角（Bhabha, 1994, 2015）。[[Argument_Windle_2019_Discourse|(Windle & Maire, 2019)]]
 > - **原初问题** 解释帝国主义在政治统治形式结束后，如何继续借助文学、电影、学术研究与教育课程维持西方价值观的支配地位，并将非西方价值观去合法化。
-> - **理论资源与材料** 依托福柯式话语与权力分析、比较文学文本、电影与文化研究档案，以及后殖民社会的教育与种族排斥史。
+> - **理论资源与材料** 依托[[Michel Foucault|福柯]]式话语与权力分析、比较文学文本、电影与文化研究档案，以及后殖民社会的教育与种族排斥史。
 > - **形成路径** 通过剖析西方学术与文化传统如何将东方系统性建构为神秘、落后的他者，证明客观知识宣称与帝国权力之间存在结构性共谋，并据此拓展至对日常物质经验与身份协商的分析。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02|(Cohen et al., 2011, pp. 412–413)]]
 
 ---
@@ -104,7 +106,7 @@ updated: 2026-12-15
 > [!theory-framework] 命题如何转化为分析维度
 > | 理论依据 | 分析维度与提问 | 可观察线索与材料 | 判读规则与边界 |
 > |:---------|:---------------|:-----------------|:-----------------|
-> | 命题一：他者建构与知识等级 [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02\|(Cohen et al., 2011)]] | **课程正典与知识合法性** 哪些知识被呈现为普适标准，哪些被边缘化为地方补充？ | 课程大纲、教材选目、考试评估语言与学科设置。 | 若西方经验被无条件设为中性基准且本土知识遭排斥，支持殖民话语延续判断。 |
+> | 命题一：他者建构与知识等级 [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02\|(Cohen et al., 2011)]] | **课程正典与[[Knowledge Legitimacy\|知识合法性]]** 哪些知识被呈现为普适标准，哪些被边缘化为地方补充？ | 课程大纲、教材选目、考试评估语言与学科设置。 | 若西方经验被无条件设为中性基准且本土知识遭排斥，支持殖民话语延续判断。 |
 > | 命题二：宗主国认同与亚属疏离 [[Argument_Windle_2019_Discourse\|(Windle & Maire, 2019)]] | **国际课程的社会与种族屏蔽效应** 国际化或双语教育究竟促进跨文化融合，还是强化本地排斥？ | 学校生源构成、学费门槛、语言符号展示及跨国流动家庭的实际[[School Choice\|择校]]流向。 | 若高声望国际选项主要服务本地优势群体并隔离弱势族群，说明世界主义被转化为排他性[[Cultural Capital\|文化资本]]。 |
 
 ---

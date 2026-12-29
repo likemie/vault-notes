@@ -11,9 +11,9 @@ aliases:
 summary: "驱动国家科技战略、大学治理变革与劳动力技能重塑的核心逻辑与地缘政治装置。在新自由主义社会想象下，国家经济竞争力被假定为直接取决于由国际标准衡量的教育质量；在宏观上体现为长程战略计算、先进制造、跨国多边监测与地缘威慑；在中观上体现为产学中心破除学科壁垒与排名审计重塑大学；在微观上体现为产线组织学习与学习分析；创始人长期主义与全员股权模式构成了抵御短期金融化的深层制度基石。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 109
-related_level: 10
-related_stars: "💎💎💎⭐"
+related_count: 112
+related_level: 11
+related_stars: "💎💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - concept/university-industry-collaboration
@@ -75,10 +75,12 @@ related_concepts:
   - "[[Variable]]"
   - "[[Patent Citation]]"
   - "[[National Innovation System]]"
+  - "[[New Whole-of-Nation System for Key Technology Research]]"
   - "[[Horizontal Coordination]]"
   - "[[International Education]]"
   - "[[Performance Indicators]]"
   - "[[Falsification]]"
+  - "[[Motivation Crowding-Out Effect]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Multi-Level Governance]]"
@@ -100,6 +102,7 @@ related_persons:
   - "[[Nicholas Zamiska]]"
   - "[[Fazal Rizvi]]"
   - "[[Bob Lingard]]"
+  - "[[Michel Foucault]]"
 related_facts:
   - "[[OECD]]"
   - "[[PISA]]"
@@ -143,7 +146,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-19
-updated: 2026-12-13
+updated: 2026-12-29
 ---
 
 ---
@@ -360,7 +363,7 @@ updated: 2026-12-13
 > - **1980s — 制造危机震荡与产学协同中心制度化** 日本先进制造崛起引发美国产业竞争力恐慌；1980 年《[[Bayh-Dole Act of 1980|拜杜法案]]》与 1984 年 [[Engineering Research Centers|NSF ERC]] 计划相继出台，国家竞争力被法定确立为大学工程科研与产学协同的核心支柱。[[Argument_Bozeman_2004_JTT|(Bozeman & Boardman, 2004, pp. 365, 367)]]
 > - **1990s — 产线组织学习与全员股权所有权创新** [[Competitive Semiconductor Manufacturing Program|CSM]] 项目实证确立一线组织学习对工程竞争力的核心作用（[[Argument_Macher_1998_CMR|Macher et al., 1998]]）；硅谷开创向全员授予股权的现代所有权模式；[[Sematech]] 与 [[EUV LLC]] 联合体探索前竞争共担机制。
 > - **1990s–2000s — [[Global Universities Rankings|全球大学排名]]基础设施化、跨国教育对标与欧洲流动性竞争** 英国开展 [[Research Excellence Framework|RAE]]/REF，德国推行卓越计划；[[EU|欧洲联盟]]启动[[Lisbon Strategy|里斯本战略]]，将提升欧洲整体竞争力与大学生的跨国流动能力绑定（Papatsiba, 2005; [[Argument_Sobe_Fischer_2009_MobilityMigration|Sobe & Fischer, 2009]]）；[[OECD|经合组织]]启动[[PISA]]，确立国家经济竞争力直接系于教育绩效跨国对标的新自由主义政策[[Paradigm|范式]]（Brown et al., 1997; [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi & Lingard, 2009]]）。
-> - **2009 — 超国家全景敞视式竞争力规训批判** 帕西亚斯与鲁萨基斯运用福柯权力-规训理论解构欧盟教育话语，揭示里斯本战略如何以成为全球最具竞争力的[[Knowledge-Based Economy|知识经济]]体为轴心，依托开放协调法与量化指标凝视构筑[[European Education|欧洲教育]]全景敞视建筑。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 480, 486–487, 492–493)]]
+> - **2009 — 超国家全景敞视式竞争力规训批判** 帕西亚斯与鲁萨基斯运用[[Michel Foucault|福柯]]权力-规训理论解构欧盟教育话语，揭示里斯本战略如何以成为全球最具竞争力的[[Knowledge-Based Economy|知识经济]]体为轴心，依托开放协调法与量化指标凝视构筑[[European Education|欧洲教育]]全景敞视建筑。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 480, 486–487, 492–493)]]
 > - **2020s — 国家长程战略、开源标准与深科技竞争力重塑** 《[[CHIPS and Science Act|芯片与科学法案]]》推动建立前竞争中试枢纽（[[Albany NanoTech Complex|Albany NanoTech]] / MIT.nano）与“教育即标准”开源生态锁定机制；卡普与扎米斯卡在《[[Technological Republic|技术共和国]]》中系统总结国家千年期战略意志、创始人溢价与所有权公社对抵御短期金融化的决定性意义；白宫 [[Office of Science and Technology Policy|OSTP]] 发布战略报告重塑硬科技试验场与本土制造竞争力。[[Argument_Zhuo_2026_ICE|(卓泽林, 2026, pp. 17–26)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, Ch. 17)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch18|(Ch. 18)]]; [[Argument_Kratsios_2026_OSTP|(Kratsios, 2026)]]
 > - **2025 — 北欧[[Education Export|教育出口]]话语与国家竞争力变现** [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] 揭示芬兰政策话语如何将公立教育质量等同于国际竞争力和财政回报，将 PISA 排名优势重塑为教育出口创收的无形资产，同时以国际竞争赤字为由推动公立系统私有化。
 
@@ -425,7 +428,7 @@ updated: 2026-12-13
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Zhuo_2026_ICE|卓泽林 (2026)]] — 系统剖析美国[[Research Universities|研究型大学]]在国家半导体体系中的角色重构，提出“教育即标准”、三级人才梯队与中试共置构成了国家深科技竞争力的微观与制度支撑。
-> - [[Argument_Fan_2026_BCAS|樊春良 (2026)]] — 分析新型举国体制与战略科技力量建设，揭示[[National Innovation System|国家创新体系]]中[[Horizontal Coordination|跨部门协同]]攻关与战略科技竞争力塑造机制。
+> - [[Argument_Fan_2026_BCAS|樊春良 (2026)]] — 分析[[New Whole-of-Nation System for Key Technology Research|新型举国体制]]与战略科技力量建设，揭示[[National Innovation System|国家创新体系]]中[[Horizontal Coordination|跨部门协同]]攻关与战略科技竞争力塑造机制。
 > - [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]] — 白宫科技政策办公室国家战略报告，系统重构国家硬科技竞争力体系，论证必须打破规制阻滞并锚定本土实体制造能力。
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic|Karp and Zamiska (2025)]] — 《[[Technological Republic|技术共和国]]》：[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|Ch. 17]] 论证国家千年期战略决断、[[Human Capital Theory|人力资本]]塑造与地缘威慑意志是竞争力的核心基石；[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch18|Ch. 18]] 结合法伦布拉赫与普渡大学实证，论证创始人长期主义与全员股权所有权模式对抵御季度短期主义的决定性价值。
 > - [[Argument_Bozeman_2004_JTT|Bozeman and Boardman (2004)]] — 论证 1980 年代国家经贸竞争力焦虑如何驱动 [[National Science Foundation|NSF]] 设立[[Engineering Research Centers|工程研究中心]]（ERC）并奠定多用途大学研究中心支柱地位。
@@ -438,5 +441,5 @@ updated: 2026-12-13
 > - [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] — 揭示芬兰教育出口政策如何将公共教育质量窄化为国际竞争力与财政创收指标，将全球声誉转化为商业变现资本。
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 批判以 OECD 与 PISA 国际测验为代表的经济主义治理取向，揭示将教育目标狭隘化为 21 世纪经济竞争力对国家认同与社会多元价值的排斥。
 > - [[Argument_Sjøberg_2015_EJMSTE|Sjøberg (2015)]] — 结合跨国经济检验与高科技雇主能力调查，[[Falsification|证伪]] PISA 排名预测国家经济竞争力的核心假设。
-> - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 剖析新加坡[[Developmental State|发展型国家]]如何将整个教育体系全方位嵌入全球经济竞争力诉求，并反思单纯追求经济竞争优势对公民与人文教育价值的挤出效应。
+> - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 剖析新加坡[[Developmental State|发展型国家]]如何将整个教育体系全方位嵌入全球经济竞争力诉求，并反思单纯追求经济竞争优势对公民与人文教育价值的[[Motivation Crowding-Out Effect|挤出效应]]。
 

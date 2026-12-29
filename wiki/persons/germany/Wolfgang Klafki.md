@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 39
-person_related_level: 3
-person_related_stars: "💎"
-person_related_color: "#ede9fe"
+person_related_count: 41
+person_related_level: 4
+person_related_stars: "💎⭐"
+person_related_color: "#fce7f3"
 born: "1927"
 died: "2016"
 lifespan: "1927–2016"
@@ -40,12 +40,14 @@ related_concepts:
   - "[[Integrated Curriculum Programs]]"
   - "[[Visible Learning]]"
   - "[[Epistemology]]"
+  - "[[Lifeworld]]"
   - "[[Discourse]]"
   - "[[Alienation]]"
   - "[[Neoliberalism]]"
 related_persons:
   - "[[Christian Wolff]]"
   - "[[Theodor Litt]]"
+  - "[[Frankfurt School]]"
   - "[[Hilbert Meyer]]"
   - "[[John Hattie]]"
   - "[[Edmund Husserl]]"
@@ -69,7 +71,7 @@ related_methods:
 confidence: high
 status: active
 created: '2026-05-06'
-updated: 2026-12-17
+updated: 2026-12-29
 ---
 
 ---
@@ -92,7 +94,7 @@ updated: 2026-12-17
 > - **1946–1948** 在汉诺威[[Normal School|师范学院]]接受国民学校教师（Volksschullehrer）培训。
 > - **1948–1952** 在林德霍斯特（Lindhorst）与吕德斯费尔德（Lüdersfeld）任教，践行民主教学风格，并通过第二阶段[[Teacher Qualifications|教师资格]]考试。
 > - **1952–1957** 在哥廷根大学师从韦尼格（Erich Weniger），在波恩大学师从利特（[[Theodor Litt]]）；哲学思考受普莱斯纳（Helmuth Plessner）与柯尼希（Josef König）启发。1957 年以《基本性教学论问题与范畴教育学理论》获博士学位，创立范畴教化论。
-> - **1963–1992** 担任马尔堡大学教育学正教授。引入法兰克福学派[[Critical Theory|批判理论]]，系统发展“批判建设性教学论”，自 1972 年起主持马尔堡小学实验项目。
+> - **1963–1992** 担任马尔堡大学教育学正教授。引入[[Frankfurt School|法兰克福学派]][[Critical Theory|批判理论]]，系统发展“批判建设性教学论”，自 1972 年起主持马尔堡小学实验项目。
 > - **1970s** 思想辐射至北欧，丹麦教育学界重读克拉夫基以反对威权灌输式教学，推进以学生为中心的[[Reform Pedagogy|改革教育学]]实验。[[Argument_Larsen_2019_EducSci|(Larsen, 2019, p. 8)]]
 > - **1990s** 时代关键问题课程理论深度影响北欧教育改革，被芬兰基础教育国家核心课程采纳为跨学科整合的重要依据。[[Argument_Schaffar_2024_CogentEdu|Schaffar & Wolff, 2024, pp. 7–8]]
 > - **1992** 从马尔堡大学退休，获颁一等联邦十字勋章；退休后继续指导学术研究，累计培养 73 名博士。
@@ -153,7 +155,7 @@ updated: 2026-12-17
 ---
 
 > [!person-network] 关系网络
-> - **师承／合作学者** 师从[[Geisteswissenschaften|精神科学]]教育学代表韦尼格（Erich Weniger）与哲学家利特（Theodor Litt）；思想与[[Phenomenology|现象学]]创始人胡塞尔（[[Edmund Husserl]]）的生活世界体验及具身反思传统相通。[[Argument_Schaffar_2024_CogentEdu|Schaffar & Wolff, 2024, pp. 3–4, 6]] 同门同侪包括[[Klaus Mollenhauer|莫伦豪尔]]（Klaus Mollenhauer）、克朗普（Wolfgang Kramp）、布兰克茨（Herwig Blankertz），共同塑造二战后德国教育学[[Discourse|话语]]转向。
+> - **师承／合作学者** 师从[[Geisteswissenschaften|精神科学]]教育学代表韦尼格（Erich Weniger）与哲学家利特（Theodor Litt）；思想与[[Phenomenology|现象学]]创始人胡塞尔（[[Edmund Husserl]]）的[[Lifeworld|生活世界]]体验及具身反思传统相通。[[Argument_Schaffar_2024_CogentEdu|Schaffar & Wolff, 2024, pp. 3–4, 6]] 同门同侪包括[[Klaus Mollenhauer|莫伦豪尔]]（Klaus Mollenhauer）、克朗普（Wolfgang Kramp）、布兰克茨（Herwig Blankertz），共同塑造二战后德国教育学[[Discourse|话语]]转向。
 > - **学生／继承者** 贝格（Hans Christoph Berg，教学艺术 Lehrkunst 倡导者）、凯撒（Astrid Kaiser，常识课教学论学者）等 70 余名博士门生，广泛分布于德语区各大学教育学系。
 > - **学术对话者** [[Ewald Terhart]]（教学论学者，共同反思英美实证效能主义与可见学习的形式化局限）。
 

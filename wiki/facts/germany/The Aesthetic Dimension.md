@@ -12,7 +12,7 @@ subtype: event
 region: germany
 fact_region: "germany"
 fact_kind: "event"
-fact_related_count: 24
+fact_related_count: 25
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
@@ -42,6 +42,7 @@ related_instruments: []
 related_persons:
   - "[[Karl Marx]]"
   - "[[Herbert Marcuse]]"
+  - "[[Frankfurt School]]"
   - "[[Georg Lukács]]"
   - "[[Alexander Gottlieb Baumgarten]]"
   - "[[Theodor Adorno]]"
@@ -56,7 +57,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-12-24"
-updated: 2026-12-24
+updated: 2026-12-29
 ---
 
 ---
@@ -66,7 +67,7 @@ updated: 2026-12-24
 
 > [!event-context] 事件背景
 > - **时间跨度与出版形态** 1977 年先以德文出版，题为《艺术的永恒性：反对一种特定的马克思主义美学》；1978 年由马尔库塞本人与其妻埃丽卡·谢罗弗（Erica Sherover）译为英文并加以修订，由波士顿灯塔出版社（Beacon Press）以《审美之维》为题刊行。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 236 n.22)]]
-> - **核心当事主体** 撰写者为法兰克福学派思想家[[Herbert Marcuse|马尔库塞]]；英文修订译者之一为埃丽卡·谢罗弗；全书主要理论对话与批判对象为以[[Georg Lukács|格奥尔格·卢卡奇]]（Georg Lukács）为代表的正统马克思主义现实主义美学。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 162–163, 171–172, 236 n.22)]]
+> - **核心当事主体** 撰写者为[[Frankfurt School|法兰克福学派]]思想家[[Herbert Marcuse|马尔库塞]]；英文修订译者之一为埃丽卡·谢罗弗；全书主要理论对话与批判对象为以[[Georg Lukács|格奥尔格·卢卡奇]]（Georg Lukács）为代表的正统马克思主义现实主义美学。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 162–163, 171–172, 236 n.22)]]
 > - **思想转折背景** 1960 年代末学生反叛运动退潮后，马尔库塞在《反革命与造反》（1972）与《审美之维》（1977/1978）中反思街头反艺术的失败，认识到试图填平艺术与现实鸿沟恰恰会丧失否定现存秩序的力量。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 170–171)]]
 > - **理论架构张力** 延续其毕生在“[[New Sensibility|新感性]]（力比多现实原则）”与“古典自律艺术作品总体”两极间的探索，并在晚年借由“艺术能够重塑本能构造”将两极重新整合。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 170–172)]]
 

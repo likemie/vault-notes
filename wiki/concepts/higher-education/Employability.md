@@ -6,7 +6,7 @@ aliases:
 summary: "劳动力市场中获取与维持就业的可雇用性构念；涵盖求职者的绝对专业能力与大众化文凭通胀下的相对排序竞争，并在超国家空间治理与技能话语中被重构为融合跨国流动弹性与自我企业家精神的个体化规训机制。"
 type: concept
 domain: "higher-education"
-related_count: 58
+related_count: 59
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -64,6 +64,7 @@ related_methods: []
 related_persons:
   - "[[Phillip Brown]]"
   - "[[Yajun Zheng]]"
+  - "[[Michel Foucault]]"
 related_facts:
   - "[[OECD]]"
   - "[[EU]]"
@@ -84,7 +85,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-08'
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 > [!def] Employability
@@ -144,7 +145,7 @@ updated: 2026-12-21
 > **外部期望内化与自我企业化规训** 探讨国际技能框架如何通过设定外在于个体的规范期望，将劳动者塑造成自发追逐资本效益与持续自我审计的规训主体。
 
 > [!claim] [[Argument_Zelinka_2022_SCD_subjectivity|Zelinka (2022)]] & Hampson and Junor (2009)
-> **自我企业家的生产与外部标准的内化** 泽林卡（Milos Zelinka, 2022, pp. 258–261）解构 21 世纪技能与素养框架（[[21st Century Skills and Competencies Discourse]]）指出，就业能力被制度化呈现为[[Self-Entrepreneur|自我企业家]]必须源源不断采购并整合的通用资产。素养（Competency）概念本身遵循高度雇主导向逻辑：其[[Success Criteria|成功标准]]完全由外部劳动力市场决定，迫使个体在日常学习中不断开展自我审计，使教育成为服务于劳动力可雇佣性的工具性规训，构成了典型的福柯式[[Governing at a Distance|远距治理]]。[[Argument_Zelinka_2022_SCD_subjectivity|(Zelinka, 2022, pp. 258–261)]]
+> **自我企业家的生产与外部标准的内化** 泽林卡（Milos Zelinka, 2022, pp. 258–261）解构 21 世纪技能与素养框架（[[21st Century Skills and Competencies Discourse]]）指出，就业能力被制度化呈现为[[Self-Entrepreneur|自我企业家]]必须源源不断采购并整合的通用资产。素养（Competency）概念本身遵循高度雇主导向逻辑：其[[Success Criteria|成功标准]]完全由外部劳动力市场决定，迫使个体在日常学习中不断开展自我审计，使教育成为服务于劳动力可雇佣性的工具性规训，构成了典型的[[Michel Foucault|福柯]]式[[Governing at a Distance|远距治理]]。[[Argument_Zelinka_2022_SCD_subjectivity|(Zelinka, 2022, pp. 258–261)]]
 
 ---
 

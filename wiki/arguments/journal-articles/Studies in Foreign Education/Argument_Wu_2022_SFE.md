@@ -41,11 +41,14 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Magnet Schools]]"
   - "[[School Choice]]"
+  - "[[Intercultural Understanding]]"
   - "[[Multiculturalism]]"
   - "[[Competitiveness]]"
+  - "[[Multilingualism]]"
   - "[[Global Citizenship]]"
   - "[[STEM Education]]"
   - "[[Intellectual Colonization]]"
+  - "[[Global Middle Class]]"
   - "[[Theory of Knowledge]]"
   - "[[Extended Essay]]"
   - "[[Critical Thinking]]"
@@ -68,6 +71,7 @@ related_methods:
   - "[[Cohort Study]]"
 related_instruments: []
 related_persons:
+  - "[[Michel Foucault]]"
   - "[[Basil Bernstein]]"
   - "[[Kwame Anthony Appiah]]"
   - "[[Alec Peterson]]"
@@ -79,6 +83,7 @@ related_facts:
   - "[[International School of Geneva]]"
   - "[[International Schools Association]]"
   - "[[International Schools Examination Syndicate]]"
+  - "[[Ford Foundation]]"
   - "[[UNESCO]]"
   - "[[International Baccalaureate North America]]"
   - "[[Chinese Academy of Sciences]]"
@@ -86,20 +91,21 @@ related_facts:
   - "[[IB Primary Years Programme]]"
   - "[[IB Career-related Programme]]"
   - "[[Title I of the Elementary and Secondary Education Act]]"
+  - "[[National Center for Education Statistics]]"
 related_arguments: []
 sources:
   - "[[sources/Wu_2022_SFE|Wu_2022_SFE]]"
 part_of:
 status: draft
 created: 2026-12-13
-updated: 2026-12-14
+updated: 2026-12-29
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Wu_2022_SFE"
 argument_key: "Argument_Wu_2022_SFE"
 argument_display_title: "IB如何成长为最著名国际教育品牌：一种历史的考察"
 argument_kind: "journal-article"
-argument_related_count: 62
+argument_related_count: 68
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -133,7 +139,7 @@ issuing_organization: ""
 > | **[[Cosmopolitanism\|有根的世界主义]]**<br>Rooted Cosmopolitanism | 解释全球流动家庭如何在秉持多元文化尊重的同时保持对家乡的地方认同，以及该理念在网络流行文化下演变为“[[Third Culture Kids\|全球游牧民]]”或“第三文化孩子”的漂流风险。 |
 
 > [!warrant]- 理论如何支撑论证
-> 三组社会与教育理论工具共同支撑对 IB 历史策略的批判性解读：福柯（Michel Foucault）的治理术解释了 IB 如何在不依赖强行政命令的条件下实现跨国标准的内化；[[Basil Bernstein|伯恩斯坦]]（Basil Bernstein）的双重秩序概念揭示了 IB 理念话语与精英阶层再生产之间的隐性关联；[[Kwame Anthony Appiah|阿皮亚]]（Kwame Anthony Appiah）的有根的世界主义则用于定位 21 世纪 IB 价值观从国家边界向文化与阶层边界的位移。
+> 三组社会与教育理论工具共同支撑对 IB 历史策略的批判性解读：[[Michel Foucault|福柯]]（Michel Foucault）的治理术解释了 IB 如何在不依赖强行政命令的条件下实现跨国标准的内化；[[Basil Bernstein|伯恩斯坦]]（Basil Bernstein）的双重秩序概念揭示了 IB 理念话语与精英阶层再生产之间的隐性关联；[[Kwame Anthony Appiah|阿皮亚]]（Kwame Anthony Appiah）的有根的世界主义则用于定位 21 世纪 IB 价值观从国家边界向文化与阶层边界的位移。
 
 ---
 
@@ -172,7 +178,7 @@ issuing_organization: ""
 
 > [!warrant] 为什么早期的战略模糊能帮 IB 站稳脚跟
 > - **制度源起** 成立于 1924 年的[[International School of Geneva|日内瓦国际学校]]最初在高中最后一年按各国大学入学考试分流，与其跨文化合作理念相冲突。20 世纪 60 年代初教师们开发国际视角课程大纲，1962 年[[International Schools Association|国际学校协会]]（[[International Schools]] Association，ISA）世界历史会议探讨联合社会科考试，1964 年设立国际学校考试联合会（[[International Schools Examination Syndicate]]，ISES），并于 1968 年正式更名为 IBO。
-> - **地缘政治约束** 尽管冷战时期西方阵营借美国 1966 年《国际教育法》、联合国 1968 年国际教育年与福特基金会资助支持[[Internationalism|国际主义]]，但国民教育仍是国家主权的核心（Heater, 2004, pp. 130–136；Tarc, 2009b, pp. 235–261）。首任总干事亚历克斯·皮特森（[[Alec Peterson]]）因此将 IB 定位为扎根现实的项目与实验，区分于[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization，UNESCO）的哲学式理想主义（Peterson, 1977, pp. 55–57）。
+> - **地缘政治约束** 尽管冷战时期西方阵营借美国 1966 年《国际教育法》、联合国 1968 年国际教育年与[[Ford Foundation|福特基金会]]资助支持[[Internationalism|国际主义]]，但国民教育仍是国家主权的核心（Heater, 2004, pp. 130–136；Tarc, 2009b, pp. 235–261）。首任总干事亚历克斯·皮特森（[[Alec Peterson]]）因此将 IB 定位为扎根现实的项目与实验，区分于[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization，UNESCO）的哲学式理想主义（Peterson, 1977, pp. 55–57）。
 > - **三条模糊策略** IBO 在年报中保持[[International Understanding|国际理解]]的抽象性，强调先提升民族认同再包容他者（Peterson, 2011, pp. 113–115）；对外宣传 IB 是为海外国民子女返国升学服务的国家系统补充；面对迈尔（A. P. Mayer）所指出的盎格鲁-撒克逊私立学校独立于国家、抵触政府监督的倾向，保持低调兼容（Mayer, 2008, pp. 202–235；Peterson, 2011, pp. 24–27, 67–69）。
 
 > [!sub-claim] 2. 七八十年代依靠北美公立校渡过财政危机，同时承认国际性始于国家认同
@@ -182,7 +188,7 @@ issuing_organization: ""
 > - **1982 年的话语反差** IBO 在 1982 年年报中仍宣称 IB 首要特征是传播国际理解（IBO, 1982），同年 IBNA 文件却直言 IB 项目在设计上不以国际理解为专门目标（Tarc, 2009a, pp. 43–45）。雷米拉德（J. R. Remillard）由此指出，IB 漂浮在一种具有极强适应性的教育哲学之上，立场可根据所在情境改变（Remillard, 1979, p. 124）。
 > - **官方立场的本土化转向** 此后总干事[[Roger Peel|罗杰·皮尔]]（Roger Peel）明确强调国际性始于与本国身份建立联系，国际主义与爱国主义并行成为直至 90 年代的官方话语（Peel, 1997, p. 5）。
 
-> [!sub-claim] 3. 九十年代冷战结束后，IB 顺势改谈培养世界公民与跨文化理解
+> [!sub-claim] 3. 九十年代冷战结束后，IB 顺势改谈培养世界公民与[[Intercultural Understanding|跨文化理解]]
 
 > [!factors] 九十年代话语转向的三个推手
 > - **国家边界消解与跨文化转向** 柏林墙倒塌与苏联解体后，跨国公司与贸易协议限制了国家自主性，国家内部差异凸显使文化取代国家成为主要边界，IB 更多使用跨文化理解代替国际理解（Cambridge & Thompson, 2004, pp. 161–175；Hill, 2003, pp. 12–24）。如安迪·格林（Andy Green）所言，[[Multiculturalism|多元文化]]社会中政府在教育上的野心降低，唯有国家经济目标维持核心地位（Green, 1997, pp. 130–186）。
@@ -192,8 +198,8 @@ issuing_organization: ""
 > [!sub-claim] 4. 二十一世纪改用国际情怀聚焦个人能力，却也服务于跨国精英阶层
 
 > [!tension] 国际情怀是培养全球能力还是再生产精英特权
-> - **去政治化建构（蓝方）** 9·11 事件后新保守主义抬头促使 IB 转向多元术语。2000 年[[Ian Hill|伊恩·希尔]]（Ian Hill）提出建设有国际情怀的学校（Hill, 2000, pp. 24–37），2006 年[[IB Learner Profile|学习者培养目标]]将[[International-mindedness|国际情怀]]与积极探究、知识渊博、勤于思考、善于交流、坚持原则、胸襟开阔、懂得关怀、勇于尝试、全面发展、及时反思十项学习者品质绑定。2013 年报告进一步将多语言学习、跨文化理解与参与全球事务确立为三大支柱（Singh & Qi, 2013, pp. 12–24），前任总干事[[George Walker|乔治·沃克]]（George Walker）则将[[Global Citizenship|全球公民]]划分为国际意识（关注食物、节日、服饰、名人和民俗）、全球意识与全球公民（基本人权与行动责任）三阶段，核心学科重心也从历史、外语转向科学、技术、工程和数学（Science, Technology, Engineering, and Mathematics，[[STEM Education|STEM]]）与商科。这种去政治化框架使美、英、日、澳等国将 IB 纳入国家教育竞争力工具。
-> - **[[Cultural Hierarchy|文化等级]]与阶层固着（红方）** 尽管有根的世界主义试图解释流动家庭的文化归属，但网络流行文化使年轻一代趋向全球游牧民（global nomads）与[[Third Culture Kids|第三文化孩子]]（third cultural kids）的漂流状态。达努·塔努（Danau Tanu）指出，教育国际化隐含将西方、白人与英语置于优越地位的文化等级，对非西方文化构成[[Intellectual Colonization|智识殖民]]（Tanu, 2017, pp. 1–3；Coetzee, 2000, pp. 109–111）。新[[Karl Marx|马克思]]主义研究则指出，国际情怀通过伯恩斯坦所言的表意性秩序规范道德举止，同时以工具性秩序赋予跨国统治阶层或全球中产阶级劳动力市场红利（Sklair, 2001, pp. 144–157；Bunnell et al., 2020a, pp. 712–728），主要惠及社会经济特权人群。
+> - **去政治化建构（蓝方）** 9·11 事件后新保守主义抬头促使 IB 转向多元术语。2000 年[[Ian Hill|伊恩·希尔]]（Ian Hill）提出建设有国际情怀的学校（Hill, 2000, pp. 24–37），2006 年[[IB Learner Profile|学习者培养目标]]将[[International-mindedness|国际情怀]]与积极探究、知识渊博、勤于思考、善于交流、坚持原则、胸襟开阔、懂得关怀、勇于尝试、全面发展、及时反思十项学习者品质绑定。2013 年报告进一步将[[Multilingualism|多语言学习]]、跨文化理解与参与全球事务确立为三大支柱（Singh & Qi, 2013, pp. 12–24），前任总干事[[George Walker|乔治·沃克]]（George Walker）则将[[Global Citizenship|全球公民]]划分为国际意识（关注食物、节日、服饰、名人和民俗）、全球意识与全球公民（基本人权与行动责任）三阶段，核心学科重心也从历史、外语转向科学、技术、工程和数学（Science, Technology, Engineering, and Mathematics，[[STEM Education|STEM]]）与商科。这种去政治化框架使美、英、日、澳等国将 IB 纳入国家教育竞争力工具。
+> - **[[Cultural Hierarchy|文化等级]]与阶层固着（红方）** 尽管有根的世界主义试图解释流动家庭的文化归属，但网络流行文化使年轻一代趋向全球游牧民（global nomads）与[[Third Culture Kids|第三文化孩子]]（third cultural kids）的漂流状态。达努·塔努（Danau Tanu）指出，教育国际化隐含将西方、白人与英语置于优越地位的文化等级，对非西方文化构成[[Intellectual Colonization|智识殖民]]（Tanu, 2017, pp. 1–3；Coetzee, 2000, pp. 109–111）。新[[Karl Marx|马克思]]主义研究则指出，国际情怀通过伯恩斯坦所言的表意性秩序规范道德举止，同时以工具性秩序赋予跨国统治阶层或[[Global Middle Class|全球中产阶级]]劳动力市场红利（Sklair, 2001, pp. 144–157；Bunnell et al., 2020a, pp. 712–728），主要惠及社会经济特权人群。
 
 ---
 
@@ -229,7 +235,7 @@ issuing_organization: ""
 
 > [!case] 美国 [[Title I of the Elementary and Secondary Education Act|Title I]] 公立校资助与厄瓜多尔全国推广的成效
 > - **早期的智识精英辩护与批判** 皮特森最初以培养智识精英回应只为富家子弟服务的批评（Peterson, 1977, pp. 55–57），但雷米拉德批判 IB 延续了资本主义社会分层与阶级筛选（Remillard, 1979, p. 232）。
-> - **美国公立校资助与弱势群体升学表现** 20 世纪 80 至 90 年代，美国和加拿大城区公立学校借助政府[[School Choice|择校]]经费引入 IB，至 1999 年美国政府年资助额已超过 1,200 万美元（IBO, 1999, pp. 5–7）。2001 年 IBO 成立发展基金，并在 2006 年将扩大教育机会设为优先战略目标，界定为增加学生人数、减少费用障碍及提升弱势群体相关性（IBO, 2001, p. 5；Walker, 2011b, pp. 1–17）。美国国家教育统计中心（National Center for Education Statistics，NCES）2012–2013 年数据显示，美国 88.8% 的 IB 学校为公立校，其中低收入学生占比 50%、少数族裔占 59%（西班牙裔 24%、非洲裔 25%）；低收入家庭 IB 学生大学入学率达 79%（高于全美平均 46%），非洲裔达 84%（高于全美平均 57%）（Gordon et al., 2015b）。
+> - **美国公立校资助与弱势群体升学表现** 20 世纪 80 至 90 年代，美国和加拿大城区公立学校借助政府[[School Choice|择校]]经费引入 IB，至 1999 年美国政府年资助额已超过 1,200 万美元（IBO, 1999, pp. 5–7）。2001 年 IBO 成立发展基金，并在 2006 年将扩大教育机会设为优先战略目标，界定为增加学生人数、减少费用障碍及提升弱势群体相关性（IBO, 2001, p. 5；Walker, 2011b, pp. 1–17）。[[National Center for Education Statistics|美国国家教育统计中心]]（National Center for Education Statistics，NCES）2012–2013 年数据显示，美国 88.8% 的 IB 学校为公立校，其中低收入学生占比 50%、少数族裔占 59%（西班牙裔 24%、非洲裔 25%）；低收入家庭 IB 学生大学入学率达 79%（高于全美平均 46%），非洲裔达 84%（高于全美平均 57%）（Gordon et al., 2015b）。
 > - **厄瓜多尔国家改革与全球普及边界** 在发展中国家，厄瓜多尔政府将 IB 嵌入国家教育改革，使大多数公立高中采用 DP，公立占比达 68.6%，每百万人口拥有 13.64 所 IB 学校（Barnett, 2013, pp. 5–6）。然而从全球范围看，该策略高度依赖政府财政，欠发达国家 IB 仍集中于私立领域。
 
 > [!ref-table] 主要国家或地区 IB 课程学校性质分布情况（截至 2021 年 6 月）

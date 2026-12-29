@@ -18,7 +18,7 @@ person_related_color: "#fce7f3"
 born: "1927"
 died: "1997"
 lifespan: "1927–1997"
-updated: 2026-12-15
+updated: 2026-12-29
 tags:
   - person/political-scientist
   - person/policy-scholar
@@ -86,7 +86,7 @@ created: 2026-10-02
 
 > [!person-profile] 人物档案
 > - **身份位置** 美国政治学家、公共政策学者、科学与技术政策理论家；普林斯顿大学伍德罗·威尔逊公共与国际事务学院（Woodrow Wilson School of Public and International Affairs）院长（1974–1992）；曾任密歇根大学政治学教授、社会研究所（ISR）资深研究员及英国纳菲尔德学院访问学者。
-> - **核心角色** 战后美国科学政策与研究分类学的重要革新者；在 1997 年出版的代表作《[[Pasteur's Quadrant|帕斯德象限]]：基础科学与技术创新》中，首次将[[Science, The Endless Frontier 1945|布什报告]]确立的一维线性滑动轴拓展为二维研究动机矩阵，确立了“由[[Use-Inspired Basic Research|应用启发的基础研究]]”（Use-[[Inspired Group|Inspired]] Basic Research）的正式合法地位，不仅成为 1990 年代冷战终结与赤字攀升背景下科学界与美国政府“重新签约”的核心认知蓝图，更在 2026 年白宫科技报告《[[Science A New Golden Age 2026|科学：新的黄金时代]]》中被确立为解构当代前沿科技突破与重组联邦研发资助体系的四大理论支柱之一。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1059–1060)]]; [[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, pp. 32–33)]]; [[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 7, 158)]]
+> - **核心角色** 战后美国科学政策与研究分类学的重要革新者；在 1997 年出版的代表作《[[Pasteur's Quadrant|帕斯德象限]]：基础科学与技术创新》中，首次将[[Science, The Endless Frontier 1945|布什报告]]确立的一维线性滑动轴拓展为二维研究动机矩阵，确立了“由[[Use-Inspired Basic Research|应用启发的基础研究]]”（Use-Inspired Basic Research）的正式合法地位，不仅成为 1990 年代冷战终结与赤字攀升背景下科学界与美国政府“重新签约”的核心认知蓝图，更在 2026 年白宫科技报告《[[Science A New Golden Age 2026|科学：新的黄金时代]]》中被确立为解构当代前沿科技突破与重组联邦研发资助体系的四大理论支柱之一。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1059–1060)]]; [[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, pp. 32–33)]]; [[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 7, 158)]]
 > - **代表贡献** 创立帕斯德象限理论（Pasteur's Quadrant Model）；早期与安格斯·坎贝尔（Angus Campbell）等人合著《美国选民》（*The American Voter*, 1960）奠定了当代政治行为学与选民投票理论基础；深刻重塑了西方关于[[Scientific Autarky|科学自主]]与社会责任之间关系的政策契约。
 
 > [!citation-card] 斯托克斯对战后科技政策的重塑定位
@@ -103,7 +103,7 @@ created: 2026-10-02
 
 > [!timeline] 生平与职涯
 > - **1927** 出生于美国宾夕法尼亚州费城；1951 年毕业于普林斯顿大学，1958 年获密歇根大学政治学博士学位。
-> - **1958–1974** 任职于密歇根大学政治学系与[[Survey Research|调查研究]]中心（Survey Research Center, [[Semiconductor Research Corporation|SRC]]），与坎贝尔等人开创实证选民调查研究，合著《美国选民》（1960）与《选民与政治体制》（1966），成为当代经验政治学与量化社会科学的奠基人物之一。
+> - **1958–1974** 任职于密歇根大学政治学系与[[Survey Research|调查研究]]中心（Survey Research Center），与坎贝尔等人开创实证选民调查研究，合著《美国选民》（1960）与《选民与政治体制》（1966），成为当代经验政治学与量化社会科学的早期代表人物之一。
 > - **1974–1992** 出任普林斯顿大学伍德罗·威尔逊公共与国际事务学院院长，主导该学院全面拓展公共政策分析、科学技术政策与国际安全战略研究，树立了跨学科公共治理教育的新典范。
 > - **1990s** 将学术重心转向科学政策与战后研发体制历史演进；在冷战终结与美国联邦财政赤字高企的双重冲击下，受[[Brookings Institution|布鲁金斯学会]]（Brookings Institution）资助深入考察战后美国国家科研资助契约的[[Epistemology|认识论]]基础与制度危机。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1059–1060)]]
 > - **1997** 因病逝世于美国新泽西州普林斯顿，享年 69 岁；同年其遗作《[[Pasteur's Quadrant|帕斯德象限]]：基础科学与技术创新》（*Pasteur's Quadrant: Basic Science and Technological Innovation*, Brookings Institution Press）正式出版，在西方科技界与政策制定界引发深远反响。
@@ -111,7 +111,7 @@ created: 2026-10-02
 ---
 
 > [!thought-timeline] 思想发展
-> - **1950s–1960s — 经验政治学与选民行为实证研究奠基期** 运用大规模调查抽样与统计方法分析公众政治心理与投票行为。
+> - **1950s–1960s — 经验政治学与选民行为实证研究开创期** 运用大规模调查抽样与统计方法分析公众政治心理与投票行为。
 >   - **代表著作** *The American Voter* (1960); *Elections and the Political Order* (1966)。
 >   - **关键概念／方法** 密歇根选民模型、党派认同（Party Identification）、长期与短期政治[[Student Attitude|态度]]维度。
 > - **1970s–1980s — 公共政策治理与跨学科领导力转型期** 执掌普林斯顿公共政策学院，关注国家重大公共问题分析与行政决策优化。
@@ -119,22 +119,25 @@ created: 2026-10-02
 > - **1990s — 战后科技政策契约反思与[[Pasteur's Quadrant|帕斯德象限]]确立期** 直面冷战终结、安全红利消退与联邦预算赤字攀升的重压，针对 1993—1994 年美国围绕基础研究合法性展开的“重新签约”大辩论，系统反思《科学——[[Science, The Endless Frontier 1945|无尽的前沿]]》一维模型的[[Epistemology|认识论]]缺陷，呼应克林顿政府《[[Science in the National Interest 1994|科学与国家利益]]》（1994）的战略转型。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1059–1060)]]
 >   - **代表著作** *Pasteur's Quadrant: Basic Science and Technological Innovation* (1997)。
 >   - **关键概念／方法** [[Pasteur's Quadrant|帕斯德象限]]、由[[Use-Inspired Basic Research|应用启发的基础研究]]（Use-Inspired Basic Research）、玻尔象限（纯求知）、爱迪生象限（纯应用）。
-> - **2020s — 智能时代与国家科技战略的制度化落地期** 在 2026 年白宫科技报告中，斯托克斯的二维框架被全面确立为国家科技战略的底层逻辑，直接指导了 [[National Science Foundation|NSF TIP]] 理事会、[[NSF X-Labs|X-Labs]]、[[Focused Research Organization|聚焦研究组织]]（FRO）与[[Genesis Mission|创世纪计划]]等一系列跨越基础与应用二分法的新型科研体制设计。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 7, 21–26, 61–63)]]
+> - **2020s — 智能时代与国家科技战略的制度化落地期** 在 2026 年白宫科技报告中，斯托克斯的二维框架被全面确立为国家科技战略的核心框架，直接指导了 [[National Science Foundation|NSF TIP]] 理事会、[[NSF X-Labs|X-Labs]]、[[Focused Research Organization|聚焦研究组织]]（FRO）与[[Genesis Mission|创世纪计划]]等一系列跨越基础与应用二分法的新型科研体制设计。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 7, 21–26, 61–63)]]
 
 ---
 
-> [!claim] 核心思想
+> [!person-thesis] 主张一｜科学研究应依据求知与应用两个独立维度划分，帕斯德象限构成现代创新的核心策源地
 > [[Vannevar Bush|万尼瓦尔·布什]] 1945 年报告所确立的“基础研究与应用研究相互排斥”的一维模型与科学史经验严重脱节；科学研究应依据“是否追求根本性理解”与“是否考虑实际应用”两个独立维度，划分为玻尔象限（纯基础研究）、爱迪生象限（纯应用研究）与[[Pasteur's Quadrant|帕斯德象限]]（由[[Use-Inspired Basic Research|应用启发的基础研究]]）；兼具理论深度与重大应用价值的帕斯德象限研究，才是现代国家科技[[Competitiveness|竞争力]]与产业创新的核心策源地。[[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, pp. 31–32)]]; [[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 7)]]
-
-> [!citation-card] 樊春良论斯托克斯与冷战后科学契约的再协商
-> 面对冷战终结与赤字攀升带来的合法性危机，斯托克斯于 1997 年提出巴斯德象限理论，确立了“应用启发的基础研究”概念。该[[Paradigm|范式]]打破了纯基础与纯应用的机械二分，为既追求根本性理解又受实际应用问题启发的科研活动提供了坚实的[[Epistemology|认识论]]合法性，成为克林顿政府《[[Science in the National Interest 1994|科学与国家利益]]》（1994）之后维系科学界与国家新契约的核心认知支柱。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1059–1060)]]
 >
-> *面对合法性危机，斯托克斯提出巴斯德象限确立应用启发的基础研究概念，打破机械二分，为兼顾理论认知与现实应用的科研活动赋予了合法性，促成新的制度妥协。*
+> > [!thesis-quote] 樊春良论斯托克斯与冷战后科学契约的再协商（2026）
+> > 面对冷战终结与赤字攀升带来的合法性危机，斯托克斯于 1997 年提出巴斯德象限理论，确立了“应用启发的基础研究”概念。该[[Paradigm|范式]]打破了纯基础与纯应用的机械二分，为既追求根本性理解又受实际应用问题启发的科研活动提供了坚实的[[Epistemology|认识论]]合法性，成为克林顿政府《[[Science in the National Interest 1994|科学与国家利益]]》（1994）之后维系科学界与国家新契约的核心认知支柱。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1059–1060)]]
+> >
+> > *面对合法性危机，斯托克斯提出巴斯德象限确立应用启发的基础研究概念，打破机械二分，为兼顾理论认知与现实应用的科研活动赋予了合法性，促成新的制度妥协。*
 
-> [!citation-card] 斯托克斯对技术反哺科学的观察
-> 斯托克斯指出，技术往往是科学的灵感源泉，而非相反；在科学史上，技术的重大工程突破经常充当物理学家探索前沿[[Natural Order|自然法则]]的向导与动力。[[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, p. 32)]]
+> [!person-thesis] 主张二｜技术突破往往反过来启发科学探索，而非单向受基础科学驱动
+> 斯托克斯拒绝将工程技术贬低为纯科学知识的下游衍生物，强调技术挑战与工程发明在科学史上常常充当理论发现的灵感来源与探索向导。这一判断与主张一共同支撑了二维象限模型：既然应用实践能反向激发根本性机理追问，科技政策便不应继续沿用单向线性管道来切割基础研究与技术开发。[[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, p. 32)]]
 >
-> *"Stokes notes how 'often technology is the inspiration of science rather than the other way around'..."*
+> > [!thesis-quote] 纳拉亚纳穆尔提等转述《帕斯德象限》（1997）
+> > 斯托克斯指出，技术往往是科学的灵感源泉，而非相反；在科学史上，技术的重大工程突破经常充当物理学家探索前沿[[Natural Order|自然法则]]的向导与动力。[[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, p. 32)]]
+> >
+> > *"Stokes notes how 'often technology is the inspiration of science rather than the other way around'..."*
 
 ---
 
@@ -172,9 +175,10 @@ created: 2026-10-02
 
 ---
 
-> [!evidence-grid-a] 相关[[Document|文献]]索引
-> - [[Argument_Block_2008_PS|Block (2008)]] — 在《游泳逆流：[[Developmental Network State|发展型网络国家]]在美国的崛起》中吸收斯托克斯[[Stokes' Quadrant Model of Scientific Research|巴斯德象限模型]]，从后工业政治经济学视角论证现代重大突破均发生在[[Use-Inspired Basic Research|应用启发的基础研究]]象限，为联邦跨部门公共研发网络主动介入[[Valley of Death|死亡之谷]]、开展概念验证与网络撮合确立了技术[[Epistemology|认识论]]基石。
-> - [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]] — 将斯托克斯[[Pasteur's Quadrant|巴斯德象限]]确立为白宫 2026 年科技体制重构报告的核心理论支柱，论证晶体管、信息论、AlphaFold 及量子器件的双重驱动特征，并以此为依据提出重组联邦资助机构、设立中等规模工程科学组织与反馈回路自主实验室（Closed-Loop Autonomous Labs）的系统方案。
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Lin_2026_JECNUES|林炊利 (2026)]] — 在讨论教育、科技与人才一体推进的三维分析框架中，援引斯托克斯的巴斯德象限作为核心认识论依据，拆解基础认识与应用目的互斥的二元划分，论证三者在循环创新网络中构成相互嵌入的多重维度。
+> - [[Argument_Block_2008_PS|Block (2008)]] — 在《游泳逆流》中吸收斯托克斯[[Stokes' Quadrant Model of Scientific Research|巴斯德象限模型]]，论证现代重大突破多发生在[[Use-Inspired Basic Research|应用启发的基础研究]]象限，为联邦公共研发网络介入[[Valley of Death|死亡之谷]]提供[[Epistemology|认识论]]支撑。
+> - [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]] — 白宫科技体制改革报告以[[Pasteur's Quadrant|巴斯德象限]]说明从晶体管、信息论到 AlphaFold 和量子器件的研究如何兼顾基础探索与实际应用，并据此建议重组联邦资助机构，设立中等规模工程科学组织和反馈回路自主实验室（Closed-Loop Autonomous Labs）。
 > - [[Argument_Fan_2026_BCAS|樊春良 (2026)]] — 从[[Social Contract of Science|科学社会契约]]演化视角，论述斯托克斯[[Pasteur's Quadrant|巴斯德象限]]如何成为 1990 年代美国应对冷战终结与赤字攀升、推动科学与社会“重新签约”并构建复合型契约的核心[[Epistemology|认识论]]支柱。
 > - [[Argument_Narayanamurti_2013_IST|Narayanamurti et al., 2013]] — 评述斯托克斯[[Pasteur's Quadrant|帕斯德象限]]在打破一维线性模型上的里程碑贡献，同时指明其由于继续沿用二分法旧词汇且局限于静态主观动机，未能充分揭示科学发现与工程发明跨越数十年的动态网络互动机制。
 
@@ -184,4 +188,6 @@ created: 2026-10-02
 >
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
-> | [[Bell Labs\|贝尔实验室]] | 组织 | 常被视作[[Pasteur's Quadrant\|用启发性基础研究]]的典型组织典范。 |
+> | [[Pasteur's Quadrant\|巴斯德象限]] | 理论 | 提出二维研究动机矩阵，确立由应用启发的基础研究的合法地位。 |
+> | [[Use-Inspired Basic Research\|应用启发的基础研究]] | 概念 | 界定兼顾根本理解与实际应用双重动机的研究类型。 |
+> | [[Bell Labs\|贝尔实验室]] | 组织 | 常被视作[[Pasteur's Quadrant\|应用启发的基础研究]]的典型组织典范。 |

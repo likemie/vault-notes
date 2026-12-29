@@ -7,9 +7,9 @@ title: "Argument_Cowen_2009_HistoryCreation"
 argument_key: "Argument_Cowen_2009_HistoryCreation"
 argument_display_title: "On history and on the creation of comparative education"
 argument_kind: "book-chapter"
-argument_related_count: 39
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 42
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
 authors:
   - "[[Robert Cowen|Cowen, R.]]"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Enlightenment]]"
   - "[[Areas of Knowledge]]"
   - "[[Early-Career Researchers]]"
+  - "[[Aesthetic Contemplation]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Nomothetic]]"
   - "[[National Character]]"
@@ -51,7 +52,8 @@ related_concepts:
 related_theories:
   - "[[Critical Theory]]"
   - "[[Structural Functionalism]]"
-related_methods: []
+related_methods:
+  - "[[Inference to the Best Explanation]]"
 related_instruments: []
 related_persons:
   - "[[Michael Sadler]]"
@@ -64,6 +66,7 @@ related_persons:
   - "[[Andreas Kazamias]]"
   - "[[Gita Steiner-Khamsi]]"
   - "[[Wolfgang Mitter]]"
+  - "[[Frankfurt School]]"
   - "[[John Dewey]]"
   - "[[Val D. Rust]]"
   - "[[Jean Piaget]]"
@@ -80,7 +83,7 @@ sources:
 part_of: "[[Argument_Cowen(Ed.)_2009_Springer]]"
 status: draft
 created: 2026-09-05
-updated: 2026-11-19
+updated: 2026-12-29
 ---
 ---
 
@@ -160,7 +163,7 @@ updated: 2026-11-19
 > - Noah & Eckstein 以示范性的清晰逻辑和繁密的学术注释界定了学科谱系；
 > - Bereday 则生动勾勒了各国比较教育学者、院系及大学建制。
 >
-> 尽管当时社会学拥有多得多的工作岗位，但这些历史叙事让年轻学者感到比较教育学拥有清晰的过去与正当的职业前景。然而考恩尖锐指出，这种建立在起源神话上的合法化在数十年后反噬了学科：当学者们沉浸于体制合法性的安逸中时，对于自身在何种意义上作为历史对象而存在的根本问题却长期失语。（p.7）
+> 尽管当时社会学拥有多得多的工作岗位，但这些历史叙事让年轻学者感到比较教育学拥有清晰的过去与正当的职业前景。然而考恩尖锐指出，这种建立在起源神话上的合法化在数十年后反过来削弱了学科：当学者们沉浸于体制合法性的安逸中时，对于自身在何种意义上作为历史对象而存在的根本问题却长期失语。（p.7）
 
 > [!warrant]- 职业合法化诉求对历史求索的抑制机制
 > 学科初期的紧迫诉求是确立学术合法性与建章立制，因此对起源历史采取了工具主义与功能主义的接受方式；这种以确证自身合法性为目的的历史书写，天生倾向于抹平矛盾、简化谱系，从而从一开始就推迟了对真实历史复杂性与空白处的严肃求索。（p.7）
@@ -191,11 +194,11 @@ updated: 2026-11-19
 > 2. **WCCES 历史编纂的艰辛** Masemann, Bray and Manzon (2007) 出版的《共同利益，不同目标》（*Common Interests, Uncommon Goals*）系统记录了世界比较教育学会联合会（WCCES）及其成员的历史。该书开篇的鸣谢词极其坦率地指出了组织严肃史学研究所面临的庞大阻力，从跨国档案协调、口述采访到史料考证，每一步都耗费了难以想象的组织心力，进一步印证了缺乏体制化支持时推进宏大学科史工程的艰难。（p.7）
 
 > [!warrant]- 史学劳动投入与文献密度的决定机制
-> 优质史学研究绝非凭空构建的理论沉思，它高度依附于密集的原始材料与代际累积的劳动投入；在学术晋升激励缺失、跨国差旅资金匮乏的双重挤压下，比较教育学必然面临[[Primary and Secondary Documents\|原始文献]]密度过低与实证底座不稳的客观瓶颈。（p.8）
+> 优质史学研究绝非凭空构建的理论[[Aesthetic Contemplation|沉思]]，它高度依附于密集的原始材料与代际累积的劳动投入；在学术晋升激励缺失、跨国差旅资金匮乏的双重挤压下，比较教育学必然面临原始文献密度过低与实证基础不稳的客观瓶颈。（p.8）
 
 ---
 
-### 论证步骤三　从单一学科史向比较教育学比较史的范式跃迁
+### 论证步骤三　从单一学科史向比较教育学比较史的范式转变
 
 > [!claim] 比较教育学的历史必须演进为多中心、包容性的[[Comparative History of Comparative Education\|比较教育学比较史]]
 > 必须彻底告别将英美经验等同于世界学科史的狭隘格局，将拉美等边缘地区的历史经验、被遗漏的女性学者以及国别元[[Epistemology\|认识论假设]]置于比较透镜之下。（pp.8–9）
@@ -212,7 +215,7 @@ updated: 2026-11-19
 > [!evidence-grid] 边缘经验、隐形主体与认识论分化的事实支撑
 > - **非核心地区经验的严重缺位** 尽管阿根廷的 Sarmiento 展现了惊人的比较教育实践，巴西的 Teixeira 拥有深厚的国际学术联结，但至今在印刷物中仍看不到两国的系统性比较教育史；欧洲内部（法、德、意）的独立学科史亦从未被真正以比较的方式整合。（pp.8–9）
 > - **女性学者的长期隐形** 女性在学科发展历史上切实存在，但在现存的历史编纂中却集体缺席（如 Ann Dryland 与 Madame Hattinguais 等人从未进入正统史学叙事）。
-> - **元认识论预设的深层差异** 亟需解构不同国家比较教育背后的认识论底色，例如美国比较教育受[[Structural Functionalism|结构功能主义]]社会学的深刻塑造，而法兰克福学派影响微弱；伦敦学派文化主义传统（如伦敦大学教育学院 [IOE] 与国王学院）在 1950–1960 年代对社会学抱有警惕；以及学科在引入国际标签、语言转向、后现代转向和空间转向背后的思想机制。（p.9）
+> - **元认识论预设的深层差异** 亟需解构不同国家比较教育背后的认识论底色，例如美国比较教育受[[Structural Functionalism|结构功能主义]]社会学的深刻塑造，而[[Frankfurt School|法兰克福学派]]影响微弱；伦敦学派文化主义传统（如伦敦大学教育学院 [IOE] 与国王学院）在 1950–1960 年代对社会学抱有警惕；以及学科在引入国际标签、语言转向、后现代转向和空间转向背后的思想机制。（p.9）
 
 > [!exegesis]- 拉美教育先驱与被遮蔽女性学者的历史考察
 > 考恩强调，一部名副其实的比较教育学比较史必须正视两类触目惊心的结构性空白：
@@ -245,7 +248,7 @@ updated: 2026-11-19
 
 > [!evidence-grid] 肖像化建构与历史[[Philosophical Hermeneutics|哲学诠释学]]命题的文本依据
 > - **对萨德勒符号化崇拜的解构** [[Michael Sadler]] 虽为杰出公职人员与教育领袖，但学科赋予其近乎神圣的[[The Sublime|崇高]]地位。他在 1900 年关于外国教育制度研究的著名演讲在学理上造成的困惑远多于澄清，其被永久固定在正统史学叙事之中，本身就是传统的发明与学科肖像学的典型产物。（p.9）
-> - **关键跨国行动者深层史学研究的匮乏** [[George Bereday]] 与[[Joseph Lauwerys]] 跨越洲际联结了众多思想与人物（如 Lauwerys 与[[UNESCO\|联合国教科文组织]] [United Nations Educational, Scientific and Cultural Organization, UNESCO]、[[Jean Piaget\|让·皮亚杰]]（Jean Piaget）、[[International Education\|国际教育]]局 [International Bureau of Education, IBE]、Teixeira 与平冢益德（Masunori Hiratsuka）的联结），但学界对其熟知主要停留于演讲魅力与机构声望，缺乏严肃史家视角的深层评传。
+> - **关键跨国行动者深层史学研究的匮乏** [[George Bereday]] 与[[Joseph Lauwerys]] 跨越洲际联结了众多思想与人物（如 Lauwerys 与[[UNESCO\|联合国教科文组织]] [United Nations Educational, Scientific and Cultural Organization, UNESCO]、[[Jean Piaget\|让·皮亚杰]]（Jean Piaget）、[[International Education\|国际教育]]局 [International Bureau of Education, [[Inference to the Best Explanation|IBE]]]、Teixeira 与平冢益德（Masunori Hiratsuka）的联结），但学界对其熟知主要停留于演讲魅力与机构声望，缺乏严肃史家视角的深层评传。
 > - **世代重写的历史哲学悖论** [[Andreas Kazamias]] 援引 T. S. Eliot 的名言指出，每一代人必须重写其历史。档案材料与证据可以通过学术劳动被稳固并预先准备，但提出问题的意识却无法预设，在认识论上呈现出未来决定过去的反向机制。（pp.9–10）
 
 > [!exegesis]- 萨德勒图腾解构与劳韦里斯跨洲网络

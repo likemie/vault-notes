@@ -8,10 +8,10 @@ aliases:
 summary: "在循证教育改革与量化政策评估中，指依据高斯正态分布假说，将平均效应量与集中趋势作为衡量干预有效性最高标尺的认识论与治理机制；该机制在方法学上将正态分布两端的异质性个体与极端弱势群体视为可忽略的离群值（Outliers），在治理上迎合追求高性价比（Value for Money）的政治多数派修辞，从而在制度层面造成对边缘学童的系统性忽视并剥夺教师的情境化专业判断权。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 32
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - concept/educational-policy-reform
   - theme/evidence-based-education
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Professional Judgment]]"
   - "[[Phronesis]]"
+  - "[[Student Attitude]]"
   - "[[Interaction Effect]]"
   - "[[Cognitive Deskilling]]"
   - "[[Return on Investment]]"
@@ -39,7 +40,8 @@ related_concepts:
   - "[[Epoché]]"
   - "[[Visible Learning]]"
   - "[[The Sublime]]"
-related_theories: []
+related_theories:
+  - "[[Foucault's Disciplinary Power]]"
 related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Effect Size]]"
@@ -49,6 +51,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Dirk Van Damme]]"
+  - "[[Michel Foucault]]"
 related_facts:
   - "[[What Works Clearinghouse]]"
   - "[[OECD]]"
@@ -57,7 +60,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-14
-updated: 2026-11-19
+updated: 2026-12-29
 ---
 
 ---
@@ -85,7 +88,7 @@ updated: 2026-11-19
 > | 维度 | 统计正态化（Statistical Normalisation） | 亚组[[Heterogeneity\|异质性]]分析（Heterogeneity Analysis） | 情境化临床[[Professional Judgment\|专业判断]]（Clinical [[Phronesis]]） |
 > |---|---|---|---|
 > | **核心追求** | 全样本平均[[Effect Size\|效应量]]最大化与钟形曲线集中趋势。 | 剖析干预效应在不同社会人口与背景亚组中的分化。 | 扎根具体个案与微观互动，关照无法被通则涵盖的独特生命。 |
-> | **对待离群值态度** | 视为测量误差、极端噪音或可剔除的不合格样本。 | 视为揭示干预边界条件与反向[[Interaction Effect\|调节效应]]的关键线索。 | 视为教育伦理最应倾注照护与定制化资源的核心对象。 |
+> | **对待离群值[[Student Attitude\|态度]]** | 视为测量误差、极端噪音或可剔除的不合格样本。 | 视为揭示干预边界条件与反向[[Interaction Effect\|调节效应]]的关键线索。 | 视为教育伦理最应倾注照护与定制化资源的核心对象。 |
 > | **政策服务对象** | 迎合公共财政性价比诉求的政治主流多数派。 | 为针对性精准扶持与分类政策设计提供科学证据。 | 坚守面向每一个具体学生的教育受托责任与育人初心。 |
 > | **制度后果** | 导致两极弱势群体制度性隐形化，教师[[Cognitive Deskilling\|去技能化]]。 | 揭示方案局限，促进干预构件与情境生态的高级匹配。 | 激活教师实践智慧，保障教学因材施教与教育公平。 |
 
@@ -154,7 +157,7 @@ updated: 2026-11-19
 
 > [!dev-timeline] 概念演变
 > - **19 世纪中叶 — 社会物理学起源** 阿道夫·凯特勒（Adolphe Quetelet）将源自天文学的高斯误差曲线引入社会学，提出“平均人”（l’homme moyen）假说，开启了用钟形曲线衡量社会现象的标准。
-> - **1970–1980 年代 — 规训权力与生物政治批判** 米歇尔·福柯（Michel Foucault）在《规训与惩罚》中批判“正态化规训”（Normalising Judgment），揭示标准化曲线如何成为现代权力区分健康与异常、合规与越轨的治理技术；斯蒂芬·杰·古尔德（Stephen Jay Gould）在《错误度量人类》中系统批判智力测验正态化对弱势族裔的伪科学歧视。
+> - **1970–1980 年代 — [[Foucault's Disciplinary Power|规训权力]]与生物政治批判** [[Michel Foucault|米歇尔·福柯]]（Michel Foucault）在《规训与惩罚》中批判“正态化规训”（Normalising Judgment），揭示标准化曲线如何成为现代权力区分健康与异常、合规与越轨的治理技术；斯蒂芬·杰·古尔德（Stephen Jay Gould）在《错误度量人类》中系统批判智力测验正态化对弱势族裔的伪科学歧视。
 > - **2000 年代至今 — [[Evidence-Based Education\|循证教育]]改革中的均值霸权成型** 随着证据清除所（[[What Works Clearinghouse\|WWC]]）、可见学习（[[Visible Learning]]）等以 $d \ge 0.40$ 为标尺的实证运动兴起，平均[[Effect Size\|效应量]]被奉为政策圭臬。
 > - **2022 年 — 批判性教育证据治理反思** 日本学者牧人友利田在 [[OECD]] 专题对话中，系统提炼并批判了教育证据治理中的统计正态化陷阱，呼吁在追求科学严谨的同时必须坚守捍卫弱势离群群体的专业受托伦理。[[Argument_Bangs_2022_PerspectivesOnResearch\|(Bangs et al., 2022, pp. 224–227)]]
 

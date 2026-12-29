@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 11
+person_related_count: 12
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -23,6 +23,7 @@ tags:
   - region/france
 related_concepts:
   - "[[Praxeology]]"
+  - "[[Total Society]]"
   - "[[Habitus]]"
   - "[[International Schools]]"
   - "[[Cultural Capital]]"
@@ -42,14 +43,14 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-15
-updated: 2026-12-17
+updated: 2026-12-29
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 法国社会学家与社会人类学家（1872–1950），高等研究[[Praxeology|实践学]]院（EPHE）宗教史教授及法兰西学院社会学教授，[[Émile Durkheim|埃米尔·涂尔干]]（Émile Durkheim）的外甥与法国社会学年鉴学派主要继承人。
-> - **核心角色** 在社会学与人类学之间架设经验桥梁，通过“总体社会事实”（total social fact）、礼物交换与“身体技术”（techniques of the body）概念，将宏观集体意识落脚为具体的日常互惠、身体实践与符号交换机制。
+> - **核心角色** 在社会学与人类学之间架设经验桥梁，通过“[[Total Society|总体社会]]事实”（total social fact）、礼物交换与“身体技术”（techniques of the body）概念，将宏观集体意识落脚为具体的日常互惠、身体实践与符号交换机制。
 > - **代表贡献** 礼物交换三重义务理论、总体社会事实分析视角与身体技术（后被[[Pierre Bourdieu|布迪厄]]发展为[[Habitus|习性]]概念）。
 
 ---

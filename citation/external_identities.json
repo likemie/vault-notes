@@ -20026,8 +20026,11 @@
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch10.md",
         "wiki/concepts/educational-philosophy/Aesthetic Experience.md",
         "wiki/concepts/educational-philosophy/The Nonidentical.md",
+        "wiki/concepts/educational-philosophy/Total Society.md",
         "wiki/concepts/epistemology/Aesthetic Truth.md",
+        "wiki/facts/germany/Aesthetic Theory.md",
         "wiki/persons/germany/Theodor Adorno.md",
+        "wiki/persons/schools/Frankfurt School.md",
         "wiki/theories/educational-philosophy/Adorno's Aesthetics.md",
         "wiki/theories/educational-philosophy/Critical Theory.md"
       ],
@@ -26828,14 +26831,6 @@
       "seen_in": [
         "wiki/concepts/instruction-pedagogy/Direct Instruction.md",
         "wiki/concepts/research-methodology/Unit of Analysis.md"
-      ],
-      "title": ""
-    },
-    "Christoph Menke, 1988": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/educational-philosophy/Aesthetic Negativity.md"
       ],
       "title": ""
     },
@@ -43968,7 +43963,9 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch10.md",
+        "wiki/concepts/educational-philosophy/Ecological Aesthetics.md",
         "wiki/concepts/educational-philosophy/Natural Beauty.md",
+        "wiki/facts/germany/Aesthetic Theory.md",
         "wiki/persons/germany/Theodor Adorno.md"
       ],
       "title": "Theodor W. Adorno: Das Naturschöne als spekulative Gedankenfigur"
@@ -55767,6 +55764,7 @@
         "wiki/concepts/educational-philosophy/Positivism.md",
         "wiki/concepts/educational-philosophy/Scientism.md",
         "wiki/concepts/educational-philosophy/Value Neutrality.md",
+        "wiki/facts/germany/The Work of Art in the Age of Its Technological Reproducibility.md",
         "wiki/methods/qualitative/Ideology Critique.md",
         "wiki/persons/france/Auguste Comte.md",
         "wiki/persons/germany/Jürgen Habermas.md",
@@ -62221,7 +62219,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch10.md"
+        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch10.md",
+        "wiki/persons/germany/Christoph Menke.md"
       ],
       "title": "Prismatic Thought: Theodor W. Adorno"
     },
@@ -75070,6 +75069,15 @@
         "wiki/facts/us/New Math.md"
       ],
       "title": "Why Johnny can’t add: The failure of the new math"
+    },
+    "Kline, 1985": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Lin_2026_JECNUES.md",
+        "wiki/concepts/university-industry-collaboration/Chain-linked Model.md"
+      ],
+      "title": "Innovation is not a linear process"
     },
     "Kline, 2000": {
       "doi": "",
@@ -92526,7 +92534,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch10.md"
+        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch10.md",
+        "wiki/concepts/educational-philosophy/Aesthetic Negativity.md"
       ],
       "title": "The Sovereignty of Art: Aesthetic Negativity in Adorno and Derrida"
     },
@@ -92534,7 +92543,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch10.md"
+        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch10.md",
+        "wiki/concepts/educational-philosophy/Aesthetic Negativity.md"
       ],
       "title": "Die Souveränität der Kunst: Ästhetische Erfahrung nach Adorno und Derrida"
     },
@@ -101902,8 +101912,7 @@
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Rizvi_Lingard_2009_OECDEducationPolicy.md",
         "wiki/arguments/journal-articles/Comparative Education Review/Argument_McCormick_2012_CER.md",
         "wiki/arguments/journal-articles/New Zealand Journal of Educational Studies/Argument_Snook_2009_NZJES.md",
-        "wiki/arguments/journal-articles/Technological Forecasting and Social Change/Argument_Caraca_2009_TFSC.md",
-        "wiki/concepts/university-industry-collaboration/Chain-linked Model.md"
+        "wiki/arguments/journal-articles/Technological Forecasting and Social Change/Argument_Caraca_2009_TFSC.md"
       ],
       "title": ""
     },
@@ -119993,6 +120002,7 @@
         "wiki/concepts/educational-philosophy/Aesthetic Experience.md",
         "wiki/concepts/educational-philosophy/Regression of Listening.md",
         "wiki/persons/germany/Theodor Adorno.md",
+        "wiki/persons/schools/Frankfurt School.md",
         "wiki/theories/educational-philosophy/Adorno's Aesthetics.md"
       ],
       "title": "Popularmusik als somatische Stimulanz: Adornos Kritik der 'leichten Musik'"
@@ -120402,6 +120412,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/concepts/educational-philosophy/Engaged Literature.md",
         "wiki/persons/france/Jean-Paul Sartre.md"
       ],
       "title": "Qu'est-ce que la littérature?"
@@ -146271,6 +146282,14 @@
       ],
       "title": "Didaktik"
     },
+    "Wiggershaus, 1998": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/germany/Aesthetic Theory.md"
+      ],
+      "title": "Adorno"
+    },
     "Wiggins et al., 2012": {
       "doi": "",
       "isbn": "",
@@ -153653,6 +153672,15 @@
       ],
       "title": "发挥高等教育龙头作用 促进教育强国建设"
     },
+    "任建兰等, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Lin_2026_JECNUES.md",
+        "wiki/concepts/educational-policy-reform/Meso-Scale Regional Governance.md"
+      ],
+      "title": "基于“尺度”的区域环境管理的几点思考——以中观尺度区域(省域)环境管理为例"
+    },
     "伍兹, 1979": {
       "doi": "",
       "isbn": "",
@@ -153758,6 +153786,14 @@
         "wiki/theories/comparative-education/Dependency Theory.md"
       ],
       "title": ""
+    },
+    "余晓晖, 2026": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Lin_2026_JECNUES.md"
+      ],
+      "title": "准确把握人工智能发展前沿与竞争格局"
     },
     "余晖, 2024": {
       "doi": "",
@@ -154670,6 +154706,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md",
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Lin_2026_JECNUES.md",
+        "wiki/concepts/science-policy/Institutional Coupling.md",
         "wiki/concepts/sociology-of-education/Organizational Legitimacy.md"
       ],
       "title": "组织社会学十讲"
@@ -154887,6 +154925,12 @@
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Kazamias_2009_HistoricalReflections.md"
       ],
       "title": ""
+    },
+    "国务院发展研究中心课题组, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [],
+      "title": "中国新能源产业发展符合市场经济规律、有效支持全球绿色低碳转型"
     },
     "国家知识产权局战略规划司和国家知识产权局知识产权发展研究中心, 2022": {
       "doi": "",
@@ -155333,6 +155377,14 @@
       ],
       "title": ""
     },
+    "布什等, 2021": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Lin_2026_JECNUES.md"
+      ],
+      "title": "科学: 无尽的前沿"
+    },
     "布卢默, 1969": {
       "doi": "",
       "isbn": "",
@@ -155624,6 +155676,14 @@
         "wiki/theories/comparative-education/Center and Periphery in Higher Education.md"
       ],
       "title": ""
+    },
+    "张学文, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Lin_2026_JECNUES.md"
+      ],
+      "title": "科教何以兴国: 大变局中的政策议程及中国实践"
     },
     "张心悦和马莉萍, 2022": {
       "doi": "",
@@ -155926,6 +155986,14 @@
         "wiki/concepts/science-policy/Cumulative Innovation.md"
       ],
       "title": ""
+    },
+    "怀进鹏, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Lin_2026_JECNUES.md"
+      ],
+      "title": "统筹推进教育科技人才体制机制一体改革"
     },
     "思想先声, 1925": {
       "doi": "",
@@ -156257,6 +156325,14 @@
         "wiki/facts/us/Science, The Endless Frontier 1945.md"
       ],
       "title": ""
+    },
+    "斯托克斯, 1999": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Lin_2026_JECNUES.md"
+      ],
+      "title": "基础科学与技术创新: 巴斯德象限"
     },
     "斯莱文与支持阵营, 2019": {
       "doi": "",
@@ -156607,6 +156683,14 @@
       ],
       "title": "以行动者为中心的制度主义——基于转型政治体系的思考"
     },
+    "李永刚, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Lin_2026_JECNUES.md"
+      ],
+      "title": "无功利的有组织: 高校学科交叉科研合作的形成机制分析"
+    },
     "李汉林等, 2005": {
       "doi": "",
       "isbn": "",
@@ -156760,7 +156844,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Global Education Outlook/Argument_Peng_2009_GEO.md"
+        "wiki/arguments/journal-articles/Global Education Outlook/Argument_Peng_2009_GEO.md",
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Lin_2026_JECNUES.md"
       ],
       "title": "杜威五大讲演"
     },
@@ -157235,6 +157320,15 @@
         "wiki/persons/us/Michael Porter.md"
       ],
       "title": ""
+    },
+    "洪汉鼎, 1998": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Lin_2026_JECNUES.md",
+        "wiki/concepts/educational-philosophy/Phronesis.md"
+      ],
+      "title": "当代诠释学与实践智慧概念"
     },
     "洪银兴和姜集闯, 2024": {
       "doi": "",
@@ -158999,14 +159093,6 @@
         "wiki/arguments/journal-articles/Education and Economy/Argument_Zong_Fan_Wang_2026_EduEcon.md"
       ],
       "title": "人力资本对我国区域创新及经济增长的影响——基于空间计量的实证研究"
-    },
-    "门克, 1988": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/educational-philosophy/Aesthetic Negativity.md"
-      ],
-      "title": ""
     },
     "闫广芬和杜剑涛, 2022": {
       "doi": "",

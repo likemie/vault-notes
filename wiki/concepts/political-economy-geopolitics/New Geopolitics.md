@@ -5,10 +5,10 @@ aliases:
 summary: "20世纪90年代以来以批判地缘政治为代表的一系列地缘政治理论范式，采取建构主义立场，将空间理解为流动的社会建构，将知识置于地缘政治分析的中心"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 22
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
 - theme/geopolitics
 - paradigm/constructivism
@@ -32,15 +32,18 @@ related_theories:
   - "[[Governmentality]]"
 related_methods: []
 related_persons:
+  - "[[Frankfurt School]]"
+  - "[[Karl Marx]]"
   - "[[Theodor Adorno]]"
   - "[[Jürgen Habermas]]"
+  - "[[Michel Foucault]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Yu_Xie_2025_JHE]]"
 confidence: medium
 status: draft
 created: 2026-06-26
-updated: 2026-11-15
+updated: 2026-12-29
 ---
 
 ---
@@ -63,7 +66,7 @@ updated: 2026-11-15
 > - **知识作为权力形式** 知识作为嵌入特定历史—地理位置的权力表达形式，脱离了[[Value Neutrality\|价值中立]]认知成果的预设。通过理论生产、学术规范和学科体系，某些认识框架得以普遍化，其他知识传统则被边缘化或去合法化。
 > - **多层级行动者网络** 行动主体突破同质化民族国家的局限，扩展为包含国家机构、国际组织、专家群体、教育机构、媒体和"普通行动者"的多层级网络。
 > - **话语与治理分析** 新[[Geopolitics|地缘政治]]致力于解构显性权力对抗背后隐藏的合法性生产、[[Problem Finding\|问题界定]]与常识化过程。地缘政治不仅是一种国家[[Governmentality\|治理术]]（statecraft），更是一种"理解、叙述与组织世界的方式"。
-> - **哲学基础** 源于法兰克福学派及其他西方马克思主义分支的哲学思想，包括[[Theodor Adorno|阿多诺]]（T. Adorno）、[[Jürgen Habermas\|哈贝马斯]]、德里达，以及在[[Geopolitics of Higher Education\|高等教育地缘政治]]研究中被广泛引用的福柯（M. Foucault）和葛兰西等人的思想。
+> - **哲学基础** 源于[[Frankfurt School|法兰克福学派]]及其他西方[[Karl Marx|马克思]]主义分支的哲学思想，包括[[Theodor Adorno|阿多诺]]（T. Adorno）、[[Jürgen Habermas\|哈贝马斯]]、德里达，以及在[[Geopolitics of Higher Education\|高等教育地缘政治]]研究中被广泛引用的[[Michel Foucault|福柯]]（M. Foucault）和葛兰西等人的思想。
 
 ---
 

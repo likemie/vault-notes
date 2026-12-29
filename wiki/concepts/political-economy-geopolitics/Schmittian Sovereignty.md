@@ -8,7 +8,7 @@ aliases:
 summary: "Carl Schmitt 的主权理论，主权者的本质有别于制定规则在于决定例外状态，即谁有权在紧急状态下悬置法律"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 18
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -32,6 +32,7 @@ related_concepts:
 related_theories: []
 related_methods: []
 related_persons:
+  - "[[Michel Foucault]]"
   - "[[Jiang Shigong]]"
 related_facts:
   - "[[National Security Law]]"
@@ -45,7 +46,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-05-25'
-updated: 2026-11-15
+updated: 2026-12-29
 ---
 
 ---
@@ -104,7 +105,7 @@ updated: 2026-11-15
 
 ---
 
-> [!concept-proposition] 命题二｜北京宪政学者将施米特决断论与福柯式情感规训相结合，构建了一种威权与[[Psychologisation|心理化]]协同的复合治理[[Paradigm|范式]]
+> [!concept-proposition] 命题二｜北京宪政学者将施米特决断论与[[Michel Foucault|福柯]]式情感规训相结合，构建了一种威权与[[Psychologisation|心理化]]协同的复合治理[[Paradigm|范式]]
 > **治理合流机制** 剖析威权政权如何在使用强力主权决断悬置法治边界的同时，协同使用柔性的[[Psychologisation\|心理化]]学说抚慰社会不满，形成刚柔并济的双重统治技术。
 
 > [!claim] Vickers, 2024

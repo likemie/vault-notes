@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 38
-person_related_level: 3
-person_related_stars: "💎"
-person_related_color: "#ede9fe"
+person_related_count: 41
+person_related_level: 4
+person_related_stars: "💎⭐"
+person_related_color: "#fce7f3"
 born: "1950"
 died: ""
 lifespan: "1950–至今"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Financial-Intellectual Complex]]"
   - "[[Discourse]]"
   - "[[Global Citizenship]]"
+  - "[[Popular Education]]"
   - "[[Epistemology]]"
   - "[[Champ]]"
   - "[[Pact of Domination]]"
@@ -39,7 +40,7 @@ related_concepts:
   - "[[Development Education]]"
   - "[[Positivism]]"
   - "[[Educational Privatisation]]"
-  - "[[Popular Education]]"
+  - "[[Epistemic Stances]]"
   - "[[Conscientization]]"
   - "[[Value Neutrality]]"
   - "[[Dual School System]]"
@@ -54,12 +55,14 @@ related_theories:
 related_methods:
   - "[[Analytic Framework]]"
   - "[[Participatory Action Research]]"
+  - "[[Action Research]]"
 related_persons:
   - "[[Paulo Freire]]"
   - "[[Karl Marx]]"
   - "[[Liliana Esther Olmos]]"
   - "[[Martin Carnoy]]"
   - "[[Michael W. Apple]]"
+  - "[[Frankfurt School]]"
   - "[[Adriana Puiggrós]]"
   - "[[Robert Arnove]]"
 related_facts:
@@ -72,7 +75,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-19
-updated: 2026-12-07
+updated: 2026-12-29
 ---
 
 ---
@@ -92,14 +95,14 @@ updated: 2026-12-07
 > [!timeline] 生平与职涯
 > - **1950** 出生于阿根廷布宜诺斯艾利斯，早年求学于阿根廷与墨西哥拉丁美洲社会科学院（FLACSO），受[[Paulo Freire|弗莱雷]]与拉美依附学派思想熏陶。
 > - **1980s** 赴斯坦福大学与多伦多大学进修并获教育社会学博士学位，长期在拉美开展成人教育政策、识字运动与工会政治实证考察。
-> - **1990s** 任职于加州大学洛杉矶分校教育研究生院，1992 年提出参与式行动研究的五项批判原则，1993 年创立 UCLA 保罗·弗莱雷研究所并任创始主任。
+> - **1990s** 任职于加州大学洛杉矶分校教育研究生院，1992 年提出参与式[[Action Research|行动研究]]的五项批判原则，1993 年创立 UCLA 保罗·弗莱雷研究所并任创始主任。
 > - **2000s–2010s** 晋升 UCLA 杰出教育学教授，历任[[World Council of Comparative Education Societies|世界比较教育学会联合会]]（WCCES）主席（2013–2016）与[[UNESCO|联合国教科文组织]][[Global Citizenship|全球公民教育]]教席；与[[Liliana Esther Olmos|奥尔莫斯]]合著多篇关于[[Conditioned State Theory|受限国家]]与全球化教育政治经济学的核心论著。
 
 ---
 
 > [!work-line] 主要著作
 > - **1990 — *The Politics of Nonformal Education in Latin America*** 系统剖析拉美非正规教育中[[Neocorporatism|法团主义]]国家的权力控制逻辑与底层民众阶层的抵抗空间。
-> - **1992 — *Participatory Action Research and Popular Education in Latin America*** 明确确立[[Participatory Action Research|参与式行动研究]]（PAR）的五大[[Epistemology|认识论]]与实践原则。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|(Cohen et al., 2011, Ch. 18, p. 349)]]
+> - **1992 — *Participatory Action Research and [[Popular Education]] in Latin America*** 明确确立[[Participatory Action Research|参与式行动研究]]（PAR）的五大[[Epistemology|认识论]]与实践原则。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|(Cohen et al., 2011, Ch. 18, p. 349)]]
 > - **1998 — *Education, Power, and Personal Biography: Dialogues with Critical Educators*** 与[[Michael W. Apple|迈克尔·阿普尔]]（Michael Apple）等学者对话，深化[[Critical Pedagogy|批判教育学]]对国家权力与意识形态再生产的解构。
 > - **2009 — *Theories of The State, Educational Expansion, Development, and Globalizations: Marxian and Critical Approaches*** （与[[Liliana Esther Olmos|奥尔莫斯]]合著）系统构建国家理论与教育扩张的宏观政治经济学框架，确立[[Conditioned State Theory|受限国家理论]]。[[Argument_Olmos_Torres_2009_StateTheories|(Olmos & Torres, 2009, pp. 73–86)]]
 > - **2011 — *In the Shadow of Neoliberalism: Thirty Years of Educational Reform in North America*** （与[[Liliana Esther Olmos|奥尔莫斯]]等合编）深入剖析新自由主义对北美及拉美公共教育公平与民主公民身份的系统性侵蚀。
@@ -125,13 +128,13 @@ updated: 2026-12-07
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 融合法兰克福学派[[Critical Theory|批判理论]]、葛兰西[[Hegemony|文化霸权]]学说与拉美[[Dependency Theory|依附论]]，构建起剖析[[Development Education|发展中国家教育]]政策与扩张困境的“[[Conditioned State Theory|受限国家]]”宏观政治社会学[[Analytic Framework|分析框架]]。
+> - **理论路径** 融合[[Frankfurt School|法兰克福学派]][[Critical Theory|批判理论]]、葛兰西[[Hegemony|文化霸权]]学说与拉美[[Dependency Theory|依附论]]，构建起剖析[[Development Education|发展中国家教育]]政策与扩张困境的“[[Conditioned State Theory|受限国家]]”宏观政治社会学[[Analytic Framework|分析框架]]。
 > - **方法路径** 规范并推广[[Participatory Action Research|参与式行动研究]]（PAR）的政治导向与民众赋权原则，打破将研究对象视作被动被测者的[[Positivism|实证主义]]主客二分传统。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|(Cohen et al., 2011, Ch. 18, p. 349)]]
 > - **政策路径** 解构以[[World Bank|世界银行]]为代表的国际金融组织所推行的新自由主义[[Educational Privatisation|教育私有化]][[Discourse|话语]]，揭示[[Financial-Intellectual Complex|金融-智识复合体]]的技术官僚议程。
 > - **跨国／跨领域传播** 依托 UCLA 弗莱雷研究所与[[World Council of Comparative Education Societies|世界比较教育学会联合会]]（WCCES），搭建全球[[Critical Pedagogy|批判教育学]]与[[Popular Education|民众教育]]学术网络，推动[[Global Citizenship|全球公民教育]]理念落地。
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|Cohen et al. (2011, Ch. 18, p. 349)]] — 援引 Torres (1992) 五项原则阐明参与式行动研究的拉美批判传统与认识论立场。
+> - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|Cohen et al. (2011, Ch. 18, p. 349)]] — 援引 Torres (1992) 五项原则阐明参与式行动研究的拉美批判传统与[[Epistemic Stances|认识论立场]]。
 
 ---
 

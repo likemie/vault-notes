@@ -7,7 +7,7 @@ aliases:
 summary: "格奥尔格·卢卡奇融合席勒美育关切、黑格尔辩证法与马克思列宁主义的系统美学理论，以现实主义摹仿、典型性与理性卡塔西斯为核心，旨在借艺术克服异化并揭示社会历史总体性。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 42
+theory_related_count: 44
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -18,6 +18,7 @@ tags:
   - theme/realism
 related_concepts:
   - "[[Mimesis]]"
+  - "[[Aesthetic Experience]]"
   - "[[Alienation]]"
   - "[[Aestheticism]]"
   - "[[Philosophical Aesthetics]]"
@@ -53,6 +54,7 @@ related_persons:
   - "[[Aristotle]]"
   - "[[Gotthold Ephraim Lessing]]"
   - "[[Georg Wilhelm Friedrich Hegel]]"
+  - "[[Frankfurt School]]"
   - "[[Georg Lukács]]"
   - "[[Thomas Mann]]"
   - "[[Walter Benjamin]]"
@@ -68,16 +70,16 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-12-24
+updated: 2026-12-29
 ---
 
 ---
 
 > [!theory-position] 理论定位
-> - **解释对象** 艺术[[Mimesis|摹仿]]社会历史现实的认知机制、文学形式对欣赏过程的客观引导，以及审美经验克服日常劳动[[Alienation|异化]]与促成伦理转变的功能。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 162–168)]]
+> - **解释对象** 艺术[[Mimesis|摹仿]]社会历史现实的认知机制、文学形式对欣赏过程的客观引导，以及[[Aesthetic Experience|审美经验]]克服日常劳动[[Alienation|异化]]与促成伦理转变的功能。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 162–168)]]
 > - **理论问题** 回应新[[Immanuel Kant|康德]]主义的非历史形式观与[[Friedrich Nietzsche|尼采]]式的自我孤立[[Aestheticism|唯美主义]]，探索艺术如何在不沦为纯粹政治宣传工具的前提下，履行改造社会、通向无异化自由共同体的历史使命。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 158–160)]]
 > - **理论类型** 融合新[[Friedrich Schiller|席勒]]式历史人类学与[[Karl Marx|马克思]]列宁主义的现实主义规范[[Philosophical Aesthetics|美学]]体系。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 159, 162–163)]]
-> - **知识位置** 20 世纪马克思主义美学与现实主义文论的核心体系，承接[[Aristotle|亚里士多德]]、[[Gotthold Ephraim Lessing|莱辛]]（Gotthold Ephraim Lessing）、席勒与[[Georg Wilhelm Friedrich Hegel|黑格尔]]（Georg Wilhelm Friedrich Hegel）传统，并与法兰克福学派及布莱希特等现代主义辩护者展开长期争论。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 159, 166–168)]]
+> - **知识位置** 20 世纪马克思主义美学与现实主义文论的核心体系，承接[[Aristotle|亚里士多德]]、[[Gotthold Ephraim Lessing|莱辛]]（Gotthold Ephraim Lessing）、席勒与[[Georg Wilhelm Friedrich Hegel|黑格尔]]（Georg Wilhelm Friedrich Hegel）传统，并与[[Frankfurt School|法兰克福学派]]及布莱希特等现代主义辩护者展开长期争论。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 159, 166–168)]]
 
 > [!claim] 核心判断
 > [[Georg Lukács|卢卡奇]]美学将艺术界定为克服资本主义异化的高级自觉劳动，主张唯有具备[[Typicality|典型性]]（*Besonderheit*）与[[Parteilichkeit|党性]]（*Parteilichkeit*）的现实主义[[Mimesis|摹仿]]能穿透表面事实而揭示客观历史总体，并通过理性[[Catharsis|卡塔西斯]]推动日常“完整的人”向精神凝聚的“人的完整”转化；然而，其将历史本质的鉴别权赋予马克思主义理论，使艺术面临退化为理论图解或“强制和解”的风险。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 163–169)]]

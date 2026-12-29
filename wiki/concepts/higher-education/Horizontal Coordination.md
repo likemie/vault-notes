@@ -43,7 +43,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-25
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 ---
@@ -127,6 +127,7 @@ updated: 2026-12-21
 > - **1979 — 专业[[Bureaucracy|官僚制]]分析** Mintzberg 在《组织的结构》（*The Structuring of Organizations*）中指出专业组织主要依靠专业技能标准化实现横向协同，行政规程介入往往适得其反。
 > - **2019 — 大学科层治理实证批判** Maassen 与 Stensaker 在《高等教育季刊》（*Higher Education Quarterly*）实证论证：在追求[[Complete Organisation|完整组织]]转型的现代大学中，由于缺乏跨部门协调机制，横向协调赤字成为大学定型为[[De-coupled Bureaucracy|解耦型官僚制]]的核心机制。[[Argument_Maassen_Stensaker_2019_HEQ|(Maassen & Stensaker, 2019, pp. 463–465)]]
 > - **2024–2026 — 专业支持部门微观协同与科研管理实践检验** [[Argument_DeJong_2024_SHE|de Jong and del Junco (2024)]] 综合高校支持人员研究揭示跨单元主管协调与知识共享氛围的作用（pp. 1043, 1051–1052）；[[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] 实证检验欧洲高校科研管理者对跨职能团队支持与跨部门协调的日常需求（pp. 18, 25）。
+> - **2026 — 宏观教育科技人才改革中的跨部门协调局限** 林炊利（[[Argument_Lin_2026_JECNUES|林炊利, 2026]]）在教育、科技、人才一体推进语境下指出，仅增设跨部门协调机构、完善清单管理难以化解各系统运行逻辑的内在张力，须从临时性政策协同转向稳定的[[Institutional Coupling|制度耦合]]接口。
 
 ---
 
@@ -163,6 +164,7 @@ updated: 2026-12-21
 > | [[Penetrated Hierarchies]] | 概念 | 外部规制压力直接穿透不同职能部门，造成各部门各自针对外部要求筑起合规防线，恶化了横向协调。[[Argument_Maassen_Stensaker_2019_HEQ\|(Maassen & Stensaker, 2019, p. 457)]] |
 > | [[Bureaucracy]] | 概念 | 横向协调赤字是韦伯式科层专门化分工在知识密集型专业组织中引发的典型官僚主义副效应。[[Argument_Maassen_Stensaker_2019_HEQ\|(Maassen & Stensaker, 2019, p. 463)]] |
 > | [[Professional Support Staff]] | 概念 | 跨越图书馆、IT、法务与科研管理等部门推进联合项目协同与知识共享的专门化执行群体。[[Argument_DeJong_2024_SHE\|(de Jong & del Junco, 2024, pp. 1051–1052)]] |
+> | [[Institutional Coupling]] | 概念 | 指出在保留系统运行逻辑差异前提下建立长期边界接口，区别于仅依赖临时跨部门协调的政策协同。[[Argument_Lin_2026_JECNUES\|(林炊利, 2026)]] |
 > | [[Loosely Coupled Systems]] | 理论 | 横向协调赤字表明大学不同结构单元之间的弱响应与独立性依然深刻存在，并未被行政科层所消除。[[Argument_Maassen_Stensaker_2019_HEQ\|(Maassen & Stensaker, 2019, p. 458)]] |
 
 ---
@@ -171,3 +173,4 @@ updated: 2026-12-21
 > - [[Argument_Maassen_Stensaker_2019_HEQ|Maassen and Stensaker (2019)]] — 设立专节实证考察 5 国公立大学内部治理，阐明部门壁垒与横向协调赤字如何阻碍一体化整合并促成解耦型官僚制（pp. 463–465）。
 > - [[Argument_DeJong_2024_SHE|de Jong and del Junco (2024)]] — 综述指出跨部门协调需求推高大学管理者规模，并总结专业支持单位借助主管互信跨越分歧与知识共享助推外部经费的机制（pp. 1043, 1051–1052）。
 > - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 调查欧洲高校科研管理者发现跨职能团队支持与跨部门协调具较高实践重要性，呼吁通过跨部门实践共同体固化协同（pp. 18, 25）。
+> - [[Argument_Lin_2026_JECNUES|林炊利 (2026)]] — 指出宏观教育科技人才改革中仅叠加跨部门协调与任务清单难以化解时间、治理、组织与功能四重张力，主张转向制度耦合接口建设。

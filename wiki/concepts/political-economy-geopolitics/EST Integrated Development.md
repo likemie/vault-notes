@@ -8,9 +8,9 @@ aliases:
 summary: "教育、科技与人才三个子系统协同演进的一体化发展战略构想，以系统论和协同论为理论基础，强调教育的基础支撑、科技的动力牵引与人才的核心驱动之间的协同协调机制。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 63
-related_level: 6
-related_stars: "💎💎"
+related_count: 70
+related_level: 7
+related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - theme/education-economics
@@ -27,12 +27,18 @@ related_concepts:
   - "[[School Preparation and Workplace Talent Development]]"
   - "[[Reverse Integration of Education, Science and Technology, and Talent]]"
   - "[[National Strategic Sci-Tech Strength System]]"
+  - "[[Institutional Coupling]]"
+  - "[[Heterogeneity]]"
+  - "[[Horizontal Coordination]]"
+  - "[[Institutional Conversion]]"
+  - "[[Alienation]]"
+  - "[[Meso-Scale Regional Governance]]"
   - "[[Development Education]]"
   - "[[Leading Country in Education]]"
   - "[[Total Factor Productivity]]"
-  - "[[Heterogeneity]]"
   - "[[Epistemology]]"
   - "[[Innovation-Driven Science-Technology Support System]]"
+  - "[[Linear Model of Innovation]]"
   - "[[Variable]]"
   - "[[New Quality Productive Forces]]"
   - "[[Network Centrality]]"
@@ -80,6 +86,7 @@ related_arguments:
   - "[[Argument_Zhang_Zhao_2026_EDR]]"
   - "[[Argument_Qu_2026_MEM]]"
   - "[[Argument_Ren_2026_EDR]]"
+  - "[[Argument_Lin_2026_JECNUES]]"
   - "[[Argument_Zhao_Li_2026_EDR]]"
   - "[[Argument_He_Zhang_Wang_2026_EduEcon]]"
   - "[[Argument_Zhao_Liu_2026_EDR]]"
@@ -90,7 +97,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-12
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 ---
@@ -190,6 +197,14 @@ updated: 2026-12-21
 
 ---
 
+> [!concept-proposition] 命题六｜一体推进的制度实质是[[Institutional Coupling|制度耦合]]，需在保留系统[[Heterogeneity|异质性]]前提下建设边界接口
+> **运行逻辑异质性与接口治理** [[Horizontal Coordination|跨部门协同]]反复叠加而错配持续存在时，分析重心需要从行政合并转向跨系统接口建设与区域[[Institutional Conversion|制度转换]]。
+
+> [!claim] 林炊利
+> **四重制度张力与中观尺度实现** 教育、科技、人才和产业在跨系统流动中存在时间、治理、组织与功能四重内在张力。一体推进以[[Institutional Coupling|制度耦合]]超越“体制合一”，通过战略问题共同凝练、科研资源与人才培养嵌合、按不确定性梯度差[[Alienation|异化]]资助以及科学—工程—产业反馈循环四类接口实现功能互补，并依托省域等[[Meso-Scale Regional Governance|中观尺度区域治理]]空间完成政策协同向制度耦合的转换，同时守住学术自主、育人周期、市场判断与同行评议四重边界。[[Argument_Lin_2026_JECNUES|(林炊利, 2026)]]
+
+---
+
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
@@ -198,6 +213,7 @@ updated: 2026-12-21
 > | **长期训练** | 实验室和工程岗位提供不同的独立工作机会 | 学术与工程人才培养 | 张娟、赵祥辉、瞿振元 |
 > | **两种次序互补** | 攻关任务引导培养方向，长期教育投入为后续技术创新提供人才 | 国家重大科技项目与高校人才培养 | [[Argument_Qu_2026_MEM\|瞿振元 (2026)]] |
 > | **部门分工** | 企业参与选题，学校和项目团队分担培养责任 | 科研立项与用人制度 | 瞿振元、任少波 |
+> | **制度耦合** | 保留各系统运行逻辑，在边界建设四类接口并经省域中观治理转换 | 教育科技人才体制机制改革 | [[Argument_Lin_2026_JECNUES\|林炊利 (2026)]] |
 
 ---
 
@@ -211,6 +227,7 @@ updated: 2026-12-21
 > - **2026 年　检验招生政策的影响** 何勤等用 15 项二级指标衡量资源支撑、协同转化与产出效能，以[[Entropy Weight Method|熵权法]]计算省级得分，再把[[Strengthening Basic Disciplines Program|强基计划]]试点视为[[Natural Experiment|准自然实验]]，用[[Difference-in-Differences|双重差分]]法估计改革的影响。[[Argument_He_Zhang_Wang_2026_EduEcon|(何勤等, 2026)]]
 > - **2026 — 中国式现代化赋能与经济增长质量调节** 研究基于 2017—2022 年中国 31 个省份面板数据，运用客观熵权法与[[Coupling Coordination Model|耦合协调模型]]测度一体化水平，检验其对中国式现代化的双向[[Fixed-Effect Model|固定效应]]净效应、全要素生产率正向调节作用及四大区域异质性。[[Argument_Zhao_Liu_2026_EDR|(赵红霞和刘畅, 2026)]]
 > - **2026 年　区分创新组织方式** 任少波从[[Epistemology|认识论]]出发，把人才、平台、资金和文化作为[[Innovation-Driven Science-Technology Support System|创新牵引的科技支撑体系]]的四项要素，区分政府、企业和高校主导的三种组织方式，并考察动力、协调、评价、开放和工具五项机制。[[Argument_Ren_2026_EDR|(任少波, 2026)]]
+> - **2026 年　制度耦合分析框架提出** 林炊利参照美国《科学：一个新的黄金时代》对[[Linear Model of Innovation|线性创新模型]]的反思，提出“制度张力—耦合机制—区域实现”框架，界定时间、治理、组织、功能四重制度张力及省域中观尺度治理的四重边界。[[Argument_Lin_2026_JECNUES|(林炊利, 2026)]]
 
 ---
 
@@ -249,6 +266,8 @@ updated: 2026-12-21
 > |:-----|:-----|:-----|
 > | [[Coupling Coordination Theory]] | 理论 | 用于考察三个子系统之间的联系及其发展程度是否协调。 |
 > | [[Human Capital Theory]] | 理论 | 阐明教育投资形成劳动力技能与经济创新动力的人力资本理论基础。 |
+> | [[Institutional Coupling]] | 概念 | 阐明一体推进区别于行政合并的制度实质与四类跨系统接口机制。[[Argument_Lin_2026_JECNUES\|(林炊利, 2026)]] |
+> | [[Meso-Scale Regional Governance]] | 概念 | 为教育科技人才一体推进提供从政策协同走向制度耦合的区域转换空间。[[Argument_Lin_2026_JECNUES\|(林炊利, 2026)]] |
 > | [[Scientific Mobility]] | 概念 | 学者在高校与科研院所之间流动，能够把研究方法带到新的团队。 |
 > | [[Professional Interest]] | 概念 | 学生在课堂与实验室中接触[[Research Question\|研究问题]]，逐渐形成专业兴趣。 |
 > | [[School Preparation and Workplace Talent Development]] | 概念 | 用人单位通过项目分工与岗位实践延续学校的专业训练。[[Argument_Qu_2026_MEM\|(瞿振元, 2026, pp. 6, 9)]] |
@@ -267,3 +286,4 @@ updated: 2026-12-21
 > - [[Argument_Ren_2026_EDR|任少波 (2026)]] — 提出以人才、平台、资金、文化为要素，政府、企业、高校三元结构分工及五维运行机制为支撑的创新牵引科技支撑体系，阐明高等教育通过“会创造”转型支撑科技自立自强的现实通路。
 > - [[Argument_Qu_2026_MEM|瞿振元 (2026)]] 以五国教育史和工程院院士成长经历区分按任务选人和长期育人，提出让企业参与选题、让项目团队参与培养。
 > - [[Argument_Han_2026_STMR|韩飞等 (2026)]] — 基于 1988—2025 年 238 部中国创新政策文本构建“工具—部门—强度”三维框架，揭示三阶段演进特征及科技部门主导、教育与人才部门参与偏低的不均衡格局。
+> - [[Argument_Lin_2026_JECNUES|林炊利 (2026)]] — 以《科学：一个新的黄金时代》为参照，构建“制度张力—耦合机制—区域实现”框架，提出以制度耦合替代体制合一、以省域中观尺度治理实现接口转换。

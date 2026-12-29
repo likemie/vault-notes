@@ -12,10 +12,10 @@ cssclasses:
   - person-page
 nationality: indonesia
 person_region: "indonesia"
-person_related_count: 7
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 15
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: 1925
 died: 2006
 lifespan: "1925–2006"
@@ -25,23 +25,31 @@ tags:
   - theme/nationalism
   - theme/southeast-asia
 related_concepts:
+  - "[[Paradigm]]"
+  - "[[Nationalism]]"
+  - "[[Document]]"
+  - "[[Serialization]]"
   - "[[Print-Language]]"
+  - "[[Avatar]]"
   - "[[Horizontal Comradeship]]"
 related_theories:
-  - "[[Imagined Community]]"
   - "[[Panopticism]]"
+  - "[[Imagined Community]]"
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Benedict Anderson]]"
-related_facts: []
+  - "[[Peter Thiel]]"
+  - "[[Michel Foucault]]"
+related_facts:
+  - "[[Independent Schools Initiative]]"
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch08]]"
   - "[[Argument_Anderson_2016_Verso_Ch10]]"
 confidence: high
 status: active
 created: 2026-11-13
-updated: 2026-12-07
+updated: 2026-12-29
 ---
 
 ---
@@ -49,7 +57,7 @@ updated: 2026-12-07
 > [!person-profile] 人物档案
 > - **身份位置** 印度尼西亚小说家、左翼公共知识分子、反殖民独立战争老兵，印尼现当代文学史上影响最深远的现实主义作家。
 > - **核心角色** 以史诗长篇与细腻短篇记录印尼反殖民民族觉醒进程，揭示母语感官体验对国族认同的根基塑造，并以《玻璃之屋》揭示现代国家机器的全景监视心智。
-> - **代表贡献** 创作《布洛拉的故事》（*Tjerita dari Blora*）与《布鲁岛四部曲》（*Buru Quartet*）；被[[Benedict Anderson|本尼迪克特·安德森]]作为解剖民族语言情感隐秘性与《玻璃屋》全景监视治理范式的核心文学与思想资源。
+> - **代表贡献** 创作《布洛拉的故事》（*Tjerita dari Blora*）与《布鲁岛四部曲》（*Buru Quartet*）；被[[Benedict Anderson|本尼迪克特·安德森]]作为解剖民族语言情感隐秘性与《玻璃屋》全景监视治理[[Paradigm|范式]]的核心文学与思想资源。
 
 > [!citation-card] 安德森论普拉姆迪亚对母语私密感官体验的文学呈现
 > 印度尼西亚作家普拉姆迪亚·阿南达·杜尔在自传体小说《逝去之物》中，以无可比拟的细腻笔触描摹了人与语言相逢时的私密感官体验。正如母亲的声音在最幽暗的时刻抚慰着游子，民族语言通过儿时在母亲膝前的初次相逢，与故土的水土、气味与家庭温馨牢固交织在一起。这种不可替代的感官依恋，构成了爱国主义深情超脱功利算计与免于理性化规训的原初动力。[[Argument_Anderson_2016_Verso_Ch08|(Anderson, 2016, pp. 151–152)]]
@@ -59,10 +67,10 @@ updated: 2026-12-07
 ---
 
 > [!timeline] 生平与职涯
-> - **1925** 出生于荷属东印度爪哇省中部布洛拉（Blora），父亲为民族主义独立学校校长，自幼接受严格印尼语与荷兰语教育。
+> - **1925** 出生于荷属东印度爪哇省中部布洛拉（Blora），父亲为[[Nationalism|民族主义]][[Independent Schools Initiative|独立学校]]校长，自幼接受严格印尼语与荷兰语教育。
 > - **1945–1949** 印尼八月独立革命爆发，普拉姆迪亚加入青年武装民兵抗击荷兰殖民复辟军队，在战壕中创作大量前线短篇小说；1947年遭荷军逮捕入狱关押两年。
 > - **1952** 出版短篇小说集《布洛拉的故事》（*Tjerita dari Blora*），收录名篇《逝去之物》（*Yang Sudah Hilang*），细致剖析童年故土记忆与母语私密体验。[[Argument_Anderson_2016_Verso_Ch08|(Anderson, 2016, p. 151, n. 10)]]
-> - **1958–1965** 投身印尼左翼文化运动，担任印尼人民文化协会（Lekra）执行委员，主编《东方报》副刊，搜集整理19世纪末20世纪初被殖民史学抹杀的本土白话文献与反帝先驱遗迹。
+> - **1958–1965** 投身印尼左翼文化运动，担任印尼人民文化协会（Lekra）执行委员，主编《东方报》副刊，搜集整理19世纪末20世纪初被殖民史学抹杀的本土白话[[Document|文献]]与反帝先驱遗迹。
 > - **1965** 苏哈托陆军集团发动军事政变建立军人独裁；普拉姆迪亚未经审判即遭拘捕，全部手稿藏书被焚毁，并于1969年被流放至马鲁古群岛偏僻的布鲁岛（Buru）苦役营长达十年。
 > - **1975–1979** 在布鲁岛艰苦劳役条件下口述创作历史巨著《布鲁岛四部曲》，由狱友默记并秘密手抄保存手稿；1979年底在国际人权压力下获释返雅加达，但长期处于软禁状态。
 > - **1980–1988** 《布鲁岛四部曲》（《人世间》《万国之子》《足迹》《玻璃之屋》）陆续在雅加达出版，终卷《玻璃之屋》以彻底可见的监控隐喻剖析晚期殖民国家警察统治。[[Argument_Anderson_2016_Verso_Ch10|(Anderson, 2016, pp. 188–189)]]
@@ -79,7 +87,7 @@ updated: 2026-12-07
 >   - **关键概念／方法** 庶民史观、白话反抗传统。
 >   - **阶段转向** 投身反帝文化阵营与官方殖民史学论战。
 > - **1969–2006 — 布鲁岛史诗与印尼民族共同体源流重构期** 在苦役营中通过文学虚构全面重构19世纪末20世纪初印尼民族主义的原发历史场景，追溯印尼从封建群岛向现代民族国家觉醒的心路历程。
->   - **代表著作** 《布鲁岛四部曲》（*Buru Quartet*），终卷《玻璃之屋》（*Rumah Kaca*）被安德森作为全景敞视监视与序列化统治的理论隐喻。[[Argument_Anderson_2016_Verso_Ch10|(Anderson, 2016, pp. 188–189)]]
+>   - **代表著作** 《布鲁岛四部曲》（*Buru Quartet*），终卷《玻璃之屋》（*Rumah Kaca*）被安德森作为[[Panopticism|全景敞视]]监视与[[Serialization|序列化]]统治的理论隐喻。[[Argument_Anderson_2016_Verso_Ch10|(Anderson, 2016, pp. 188–189)]]
 >   - **关键概念／方法** [[Imagined Community]]、[[Print-Language]]、[[Panopticism]]。
 >   - **阶段转向** 构筑宏大的民族史诗，将个人苦难熔铸于现代国族共同体创生的悲壮画卷。
 
@@ -101,8 +109,7 @@ updated: 2026-12-07
 > - **政治路径** 成为印尼乃至全球抵抗军人独裁统治、坚守言论自由与民主良知的精神旗帜。
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Anderson_2016_Verso_Ch08|Anderson (2016, Ch. 08)]] — 征引普拉姆迪亚自传小说《逝去之物》，论述母语在童年构筑的爱国主义私密依恋感（pp. 151–152）。
-> - [[Argument_Anderson_2016_Verso_Ch10|Anderson (2016, Ch. 10)]] — 借用普拉姆迪亚《玻璃之屋》的隐喻，剖析晚期殖民与后殖民国家如何依托分类网格与序列化建构全景监视治理范式（pp. 188–190）。
+> - [[Argument_Anderson_2016_Verso|Anderson (2016)]] — 征引普拉姆迪亚《逝去之物》论述母语的私密依恋感（[[Argument_Anderson_2016_Verso_Ch08|Ch. 08]], pp. 151–152），并借《玻璃之屋》隐喻剖析殖民与后殖民国家的全景监视治理（[[Argument_Anderson_2016_Verso_Ch10|Ch. 10]], pp. 188–190）。
 
 ---
 
@@ -114,8 +121,8 @@ updated: 2026-12-07
 ---
 
 > [!person-network] 关系网络
-> - **思想对话者** [[Benedict Anderson|本尼迪克特·安德森]] — 安德森毕生推崇普拉姆迪亚，多次翻译并向西方世界引介其著作，视其为印尼民族良知的最高化身。
-> - **文学先驱** 蒂尔托·阿迪·苏里约（Tirto Adhi Soerjo） — 荷印早期本土新闻业先驱与民族觉醒倡导者，《布鲁岛四部曲》主人公明克（Minke）的原型。
+> - **思想对话者** [[Benedict Anderson|本尼迪克特·安德森]] — 安德森毕生推崇普拉姆迪亚，多次翻译并向西方世界引介其著作，视其为印尼民族良知的最高[[Avatar|化身]]。
+> - **文学先驱** [[Peter Thiel|蒂尔]]托·阿迪·苏里约（Tirto Adhi Soerjo） — 荷印早期本土新闻业先驱与民族觉醒倡导者，《布鲁岛四部曲》主人公明克（Minke）的原型。
 > - **政治论敌** 苏哈托（Suharto） — 印尼军人独裁统治者，残酷镇压左翼知识分子并将普拉姆迪亚流放布鲁岛苦役营十载。
 
 ---
@@ -125,7 +132,7 @@ updated: 2026-12-07
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
 > | [[Imagined Community]] | 理论 | 核心文学范本；其小说作品为安德森提供了民族想象从语言依恋走向国家监控的完整文学表象。 |
-> | [[Panopticism]] | 理论 | 隐喻同构；《玻璃之屋》将边沁与福柯的全景敞视理论具象化为殖民官僚的人身序列化监视机制。 |
+> | [[Panopticism]] | 理论 | 隐喻同构；《玻璃之屋》将边沁与[[Michel Foucault\|福柯]]的全景敞视理论具象化为殖民官僚的人身序列化监视机制。 |
 > | [[Print-Language]] | 概念 | 实践媒介；普拉姆迪亚在创作中全面释放了印尼印刷语言塑造现代政治情感与反殖民意识的力量。 |
 > | [[Horizontal Comradeship]] | 概念 | 情感呈现；对平民苦难与先驱牺牲的细腻书写展现了超越部族的深厚同胞手足情谊。 |
 > | [[Benedict Anderson]] | 人物 | 毕生推崇者；在《想象的共同体》中多次征引其文学作品解剖民族主义文化与权力根基。 |

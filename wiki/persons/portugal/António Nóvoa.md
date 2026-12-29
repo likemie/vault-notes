@@ -12,10 +12,10 @@ cssclasses:
   - person-page
 nationality: portugal
 person_region: "portugal"
-person_related_count: 4
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 39
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1954"
 died: ""
 lifespan: "1954–至今"
@@ -33,15 +33,55 @@ related_arguments:
   - "[[Argument_Beech_2009_GlobalGarden]]"
   - "[[Argument_Xie_Li_Huang_2021_GEO]]"
   - "[[Argument_Grek_2009_JEdPolicy]]"
+related_concepts:
+  - "[[Educational Space]]"
+  - "[[European Education Space]]"
+  - "[[Paradigm]]"
+  - "[[Discourse]]"
+  - "[[Student Mobility]]"
+  - "[[Knowledge Production]]"
+  - "[[Open Method of Coordination]]"
+  - "[[Subsidiarity Principle]]"
+  - "[[Champ]]"
+  - "[[Neoliberalism]]"
+  - "[[Enlightenment]]"
+  - "[[Governing by Numbers]]"
+  - "[[Rich and Thick Description]]"
+  - "[[Performance Indicators]]"
+  - "[[Absorptive Capacity]]"
+  - "[[Geopolitics]]"
+related_theories:
+  - "[[Governmentality]]"
+  - "[[Panopticism]]"
+  - "[[Pluri-Scalar Governance]]"
+related_methods:
+  - "[[Social Cartography]]"
+  - "[[Discourse Analysis]]"
+related_persons:
+  - "[[Jean Piaget]]"
+  - "[[Noah Sobe]]"
+  - "[[Jason Beech]]"
+  - "[[Michel Foucault]]"
+related_facts:
+  - "[[UNESCO]]"
+  - "[[EU]]"
+  - "[[Comparative Education Society in Europe]]"
+  - "[[Comparative and International Education Society]]"
+  - "[[Education in Europe]]"
+  - "[[Bologna Process]]"
+  - "[[OECD]]"
+  - "[[European Commission]]"
+  - "[[PISA]]"
+  - "[[German Dual Education System]]"
 confidence: high
 status: active
 created: '2026-10-10'
-updated: 2026-12-09
+updated: 2026-12-29
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 葡萄牙比较教育学家、教育历史学家，里斯本大学前校长（2006–2013）、里斯本科学院院士，曾任葡萄牙常驻[[UNESCO|联合国教科文组织]]（UNESCO）大使及教科文组织“国际未来教育委员会”研究指导委员会主席。
-> - **核心角色** 欧洲比较教育与空间批判研究的代表学者；开创了运用[[Governmentality|治理术]]分析超国家教育空间制作（Fabrication）的批判传统，并在教师专业化与教师教育比较史领域享有国际声誉。
+> - **核心角色** 欧洲比较教育与空间批判研究的代表学者；开创了运用[[Governmentality|治理术]]分析超国家[[Educational Space|教育空间]]制作（Fabrication）的批判传统，并在教师专业化与教师教育比较史领域享有国际声誉。
 > - **代表贡献** 确立[[European Education Space|欧洲教育空间]]批判分析[[Paradigm|范式]]；揭示[[EU|欧盟]]政策[[Discourse|话语]]如何借用古典人文游学传统将[[Student Mobility|学生流动]]建构为共同欧洲认同与现代公民美德；解构欧盟在主权约束下通过软治理技术渗透成员国的制度机制；揭示数目化指标催生永久自我辩护的应急治理体系。
 
 > [!citation-card] 人物定位的关键来源
@@ -55,7 +95,7 @@ updated: 2026-12-09
 > - **1954** 出生于葡萄牙瓦隆古（Valongo）。
 > - **1982** 获得瑞士日内瓦大学（University of Geneva）教育学博士学位，受[[Jean Piaget|让·皮亚杰]]与当代欧洲批判社会学思潮熏陶。
 > - **1986** 获得法国巴黎第四大学（索邦大学）现代史博士学位，确立了跨学科历史与比较研究进路。
-> - **1996–2000** 担任[[Comparative Education Society in Europe|欧洲比较教育学会]]（Comparative Education Society in Europe, CESE）主席，推动欧洲比较教育学界的理论自觉与空间转向。
+> - **1996–2000** 担任[[Comparative Education Society in Europe|欧洲比较教育学会]]（[[Comparative and International Education Society|Comparative Education Society]] in Europe, CESE）主席，推动欧洲比较教育学界的理论自觉与空间转向。
 > - **2002** 与马丁·劳恩（Martin Lawn）合著出版 *Fabricating Europe: The Formation of an Educational Space*，确立[[European Education Space|欧洲教育空间]]制作理论[[Paradigm|范式]]，剖析[[EU|欧盟]]软性治理机制（[[Argument_Sobe_Fischer_2009_MobilityMigration|Sobe & Fischer, 2009, p. 360]]; [[Argument_Beech_2009_GlobalGarden|Beech, 2009b, p. 343]]）。
 > - **2006–2013** 担任里斯本大学（University of Lisbon）校长，主导里斯本大学与里斯本科技大学合并。
 > - **2016** 作为独立候选人竞选葡萄牙总统，获得全国近 23% 的选票。
@@ -89,7 +129,7 @@ updated: 2026-12-09
 > >
 > > *Nóvoa (2002) notes that although the Treaty of Maastricht established the principle of subsidiarity, the EU exerts significant influence through three mechanisms: promoting best practices, setting common indicators and benchmarks, and driving the Bologna process.*
 
-> [!person-thesis] 主张三｜数目化治理与舆论导向的数据生产催生制造永久自我辩护的应急治理体系
+> [!person-thesis] 主张三｜[[Governing by Numbers|数目化治理]]与舆论导向的数据生产催生制造永久自我辩护的应急治理体系
 > 围绕[[Governing by Numbers|数目化治理]]与媒体化政策空间，诺沃亚与雅里夫-马沙尔指出，持续收集教育数据以迎合公众舆论的做法将复杂的教育审议转变为以即时数据反应规避长远责任的辩解机制，从而制造出永久自我辩护的应急治理体系；在教师教育领域，他相应主张超越技术官僚式量化问责，重建教师作为公共知识分子的历史自主性（[[Argument_Xie_Li_Huang_2021_GEO|Nóvoa & Yariv-Mashal, 2003, cited in Xie et al., 2021, p. 248]]）。
 >
 > > [!thesis-quote] 《媒体与教育场域》（2003）
@@ -152,7 +192,7 @@ updated: 2026-12-09
 > | [[Performance Indicators]] | 概念 | 阐明指标基准线如何作为软法手段推动成员国政策趋同。 |
 > | [[Bologna Process]] | 事实 | 指出博洛尼亚进程为超国家规训与跨国学位标准化提供了制度载体。 |
 > | [[EU]] | 政策 | 揭示欧盟在辅助性原则下发展出的三轨软治理规训技术。 |
-> | [[Governmentality]] | 理论 | 运用福柯治理术视角分析超国家教育政策的自我规训逻辑。 |
+> | [[Governmentality]] | 理论 | 运用[[Michel Foucault\|福柯]]治理术视角分析超国家教育政策的自我规训逻辑。 |
 > | [[Social Cartography]] | 方法 | 探索比较教育学科权力的空间分布与再现逻辑。 |
 > | [[Comparative Education Society in Europe\|欧洲比较教育学会]] | 组织 | 曾任主席，推动欧洲比较教育学界的理论自觉与空间转向。 |
 > | [[UNESCO\|联合国教科文组织]] | 组织 | 担任常驻大使并主持国际未来教育委员会研究指导工作。 |

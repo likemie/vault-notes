@@ -10,7 +10,7 @@ title: "Argument_Hammermeister_2002_Cambridge_Ch07"
 argument_key: "Argument_Hammermeister_2002_Cambridge_Ch07"
 argument_display_title: "The German aesthetic tradition"
 argument_kind: "book-chapter"
-argument_related_count: 50
+argument_related_count: 59
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -32,18 +32,23 @@ related_concepts:
   - "[[Positivism]]"
   - "[[Aestheticization of Philosophy]]"
   - "[[Perspectivism]]"
+  - "[[Three Stages of Existence]]"
   - "[[Indirect Communication]]"
   - "[[Sensual Cognition]]"
   - "[[Apollonian and Dionysian]]"
+  - "[[Physiological Aesthetics]]"
   - "[[Ontology]]"
   - "[[Epistemology]]"
   - "[[Natural Beauty]]"
+  - "[[Aesthetics of Terror]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Student Attitude]]"
+  - "[[Aesthetic Experience]]"
   - "[[Sittlichkeit]]"
   - "[[Aestheticism]]"
   - "[[Alienation]]"
   - "[[The Sublime]]"
+  - "[[Ecological Aesthetics]]"
   - "[[Grace and Dignity]]"
   - "[[New Mythology]]"
   - "[[Creativity]]"
@@ -51,6 +56,7 @@ related_concepts:
   - "[[Veil of Maya]]"
   - "[[The Absolute]]"
   - "[[Aesthetics of Ugliness]]"
+  - "[[Aesthetic Semblance]]"
   - "[[Thing-in-Itself]]"
   - "[[Aesthetic Truth]]"
   - "[[Scientism]]"
@@ -67,6 +73,7 @@ related_persons:
   - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Friedrich Schiller]]"
   - "[[Richard Wagner]]"
+  - "[[Michel Foucault]]"
   - "[[Theodor Adorno]]"
   - "[[Martin Heidegger]]"
   - "[[Jürgen Habermas]]"
@@ -82,25 +89,27 @@ related_persons:
   - "[[Hans-Georg Gadamer]]"
   - "[[Karl Marx]]"
 related_facts:
+  - "[[The Birth of Tragedy]]"
   - "[[Philosophy of Art]]"
+  - "[[Either Or]]"
 related_arguments: []
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 ---
 
 > [!question]
-> [[Søren Kierkegaard|索伦·克尔凯郭尔]]（Søren Kierkegaard）与[[Friedrich Nietzsche|弗里德里希·尼采]]（Friedrich Nietzsche）在反抗德国唯心主义的共同历程中，如何分别越过唯心主义思辨体系，将[[Philosophical Aesthetics|美学]]重新拉回感官知觉（*aisthesis*）与身体生理学？克尔凯郭尔为何将审美贬抑为受瞬间心境支配、须由伦理扬弃的初级生存形态，又为何最终使理论水准退回至唯心主义之前？尼采又是如何从《悲剧的诞生》中的艺术哲学，经由[[Positivism|实证主义]]科学洗礼，走向全面的[[Aestheticization of Philosophy|哲学审美化]]与[[Perspectivism|视角主义]]，并最终引来新[[Immanuel Kant|康德]]主义与[[Georg Lukács|格奥尔格·卢卡奇]]（Georg Lukács）的双重回应？
+> [[Søren Kierkegaard|索伦·克尔凯郭尔]]（Søren Kierkegaard）与[[Friedrich Nietzsche|弗里德里希·尼采]]（Friedrich Nietzsche）在反抗德国唯心主义的共同历程中，如何分别越过唯心主义思辨体系，将[[Philosophical Aesthetics|美学]]重新拉回感官知觉（*aisthesis*）与身体生理学？克尔凯郭尔为何将审美贬抑为受瞬间心境支配、须由伦理扬弃的初级生存形态，又为何最终使理论水准退回至唯心主义之前？尼采又是如何从《[[The Birth of Tragedy|悲剧的诞生]]》中的艺术哲学，经由[[Positivism|实证主义]]科学洗礼，走向全面的[[Aestheticization of Philosophy|哲学审美化]]与[[Perspectivism|视角主义]]，并最终引来新[[Immanuel Kant|康德]]主义与[[Georg Lukács|格奥尔格·卢卡奇]]（Georg Lukács）的双重回应？
 
 > [!claim] 核心主张
-> 克尔凯郭尔与尼采皆以反抗德国唯心主义思辨体系为出发点，试图越过康德至[[Georg Wilhelm Friedrich Hegel|黑格尔]]（G. W. F. Hegel）的传统，将美学重新安立于感官知觉（*aisthesis*）或身体生理学之上（pp. 128, 132, 136, 147）。[[Kierkegaard's Aesthetics|克尔凯郭尔美学]]围绕个体生存、[[Three Stages of Existence|生存三境界]]与[[Indirect Communication|间接传达]]展开，赋予“审美”两重彼此抵牾的意涵：一面指形式与内容澄明统一的古典艺术杰作，一面指沉溺于瞬间心境（*Gestimmtheit*）的感官享乐。他指出，审美生活因逃避伦理抉择而深藏绝望，又因把世界缩减为诗意构设的素材库而导致孤独与对界限的不敬，并瓦解了悲剧赖以立足的共同体纽带；唯有经由伦理决断的扬弃，最终回应上帝恩典的呼召，个体方能获致圆满生存。然而，这种生存论重构将感性窄化为情欲，彻底丢失了前唯心主义美学固有的[[Sensual Cognition|感性认知]]要素，亦未阐明艺术与伦理的和解之道，论证精密程度远逊于[[Friedrich Schiller|席勒]]（pp. 128–135）。[[Nietzsche's Aesthetics|尼采美学]]则历经三段演进：早期《悲剧的诞生》以[[Apollonian and Dionysian|阿波罗与狄奥尼索斯]]二元原则重构艺术哲学，内里仍深承唯心主义与浪漫派旧题；中期借助实证主义科学全面清算纯艺术迷信；19 世纪 80 年代则以[[Physiological Aesthetics|生理学美学]]为底色将[[Ontology|本体论]]、宇宙论、伦理学、人类学与[[Epistemology|认识论]]尽数审美化，奉美学为取代形而上学的第一哲学。然而，尼采的核心术语流变不定，取消了一切理性评判尺度，并在排斥[[Natural Beauty|自然美]]的同时将美缩减为助长权力感的生理亢奋，最终滑向拒斥他者视角的“[[Aesthetics of Terror|恐怖美学]]”，在 20 世纪激起了新康德主义的科学规范收编与卢卡奇社会历史美学的双向反击（pp. 136–150）。
+> 克尔凯郭尔与尼采皆以反抗德国唯心主义思辨体系为出发点，试图越过康德至[[Georg Wilhelm Friedrich Hegel|黑格尔]]（G. W. F. Hegel）的传统，将美学重新安立于感官知觉（*aisthesis*）或身体生理学之上（pp. 128, 132, 136, 147）。[[Kierkegaard's Aesthetics|克尔凯郭尔美学]]围绕个体生存、[[Three Stages of Existence|生存三境界]]与[[Indirect Communication|间接传达]]展开，赋予“审美”两重彼此抵牾的意涵：一面指形式与内容澄明统一的古典艺术杰作，一面指沉溺于瞬间心境（*Gestimmtheit*）的感官享乐。他指出，审美生活因逃避伦理抉择而深藏绝望，又因把世界缩减为诗意构设的素材库而导致孤独与对界限的不敬，并瓦解了悲剧赖以立足的共同体纽带；唯有经由伦理决断的扬弃，最终回应上帝恩典的呼召，个体方能获致圆满生存。然而，这种生存论重构将感性窄化为情欲，彻底丢失了前唯心主义美学固有的[[Sensual Cognition|感性认知]]要素，亦未阐明艺术与伦理的和解之道，论证精密程度远逊于[[Friedrich Schiller|席勒]]（pp. 128–135）。[[Nietzsche's Aesthetics|尼采美学]]则历经三段演进：早期《悲剧的诞生》以[[Apollonian and Dionysian|阿波罗与狄奥尼索斯]]二元原则重构[[Philosophy of Art|艺术哲学]]，内里仍深承唯心主义与浪漫派旧题；中期借助实证主义科学全面清算纯艺术迷信；19 世纪 80 年代则以[[Physiological Aesthetics|生理学美学]]为底色将[[Ontology|本体论]]、宇宙论、伦理学、人类学与[[Epistemology|认识论]]尽数审美化，奉美学为取代形而上学的第一哲学。然而，尼采的核心术语流变不定，取消了一切理性评判尺度，并在排斥[[Natural Beauty|自然美]]的同时将美缩减为助长权力感的生理亢奋，最终滑向拒斥他者视角的“[[Aesthetics of Terror|恐怖美学]]”，在 20 世纪激起了新康德主义的科学规范收编与卢卡奇社会历史美学的双向反击（pp. 136–150）。
 
 > [!concept-lens] 阅读透镜
 > - **核心文本** 克尔凯郭尔以《[[Either Or|非此即彼]]》（*Either/Or*, 1843，假托编者维克多·埃雷米塔辑录青年美学家“A”与威廉法官“B”的手稿）及《致死的疾病》（*The Sickness Unto Death*, 1849）为主轴；尼采涵盖《[[The Birth of Tragedy|悲剧的诞生]]》（1872）、《人性的，太人性的》（1878）、《快乐的科学》（1882）、《查拉图斯特拉如是说》（1883–1885）、《善恶的彼岸》（1886）、《偶像的黄昏》（1889）、《尼采反[[Richard Wagner|瓦格纳]]》及《权力意志》遗稿断片（pp. 129–149）。
-> - **思想史纽带** 克尔凯郭尔在德国浪漫派“诗意地生活”的号召，同尼采及米歇尔·福柯（Michel Foucault）的“自我审美化”之间，架起了一座承前启后的桥梁（pp. 132, 147）。
+> - **思想史纽带** 克尔凯郭尔在德国浪漫派“诗意地生活”的号召，同尼采及[[Michel Foucault|米歇尔·福柯]]（Michel Foucault）的“自我审美化”之间，架起了一座承前启后的桥梁（pp. 132, 147）。
 > - **共同局限** 两位思想家皆兼具敏锐的文学感受力，却同样在虚构文学创作上力有未逮，笔下人物因承担演示哲学立场的任务而流于概念化；两人皆试图越过唯心主义、回溯前人传统，却在概念界定或论证严密性上留下显明缺口（pp. 129–130, 135–136, 149）。
 
 ---
@@ -150,12 +159,12 @@ updated: 2026-12-21
 > > [!theory-position] 以活生生的个体生存取代抽象体系逻辑
 > > 克尔凯郭尔激烈反对黑格尔庞大的唯心主义体系，认为这些理智运思同人的日常生活毫不相干。他主张以“生存”（*Existenz*）取代黑格尔《逻辑学》中的“存在”与“生成”，使[[Ontology|本体论]]、逻辑学与形而上学全都带上了人学的色彩，同时完全搁置自然哲学、历史哲学与政治哲学（p. 128）。在他看来，生存即活生生的生命实践，是思想与感受（兼指情感与感官）、欲望与行动相融为一的整体，而这种统一始终悬于极为脆弱的平衡之中。若自我在由上帝恩典开启的自由之境中，既谦卑承认自身的受造有限性，又承担起自我塑造的义务，这就是“信仰”；若否定上帝、企图单凭一己之力为自身生存确立根据，就会陷入“绝望”（pp. 128–129）。
 >
-> > [!case] 《非此即彼》的多重体裁实验与[[Theodor Adorno|阿多诺]]的“艺术无力”诊断
+> > [!case] 《[[Either Or|非此即彼]]》的多重体裁实验与[[Theodor Adorno|阿多诺]]的“艺术无力”诊断
 > > 出于对广义伦理与个体生存的专注，克尔凯郭尔放弃单向灌输知识的学院论说，转而采用[[Indirect Communication|间接传达]]策略。他以形形色色的假名出版著作，让虚构的撰稿人作为自我反观的人格面具置身文本之中，促使读者反思其得失并自行抉择（p. 129）。成名作《非此即彼》（1843）即假托编者维克多·埃雷米塔在旧书桌暗格中发现的两捆手稿编成：上卷为青年美学家“A”的零散文章，下卷为威廉法官“B”劝说“A”步入婚姻与伦理生活的长信，汇集了虚构日记、中篇小说、格言警句与承袭泰奥弗拉斯托斯（Theophrastus）《人物志》传统的人物素描。然而就文学造诣而论，这些人物因承担演示某种生活[[Student Attitude|态度]]或伦理品格（*ethos*）的任务，丧失了动人文学形象应有的独立、丰满与多面。正如[[Theodor Adorno|阿多诺]]（Adorno, 1962, p. 17）在早期专著《克尔凯郭尔：审美的建构》中所指出的，克尔凯郭尔笔下的存在始终屈从于思辨，人物形象沦为哲学范畴的图解，最终酿成“艺术上的无力”（pp. 129–130）。
 
 ---
 
-> [!sub-claim] 2. 生存三境界虽借用黑格尔扬弃架构，审美却分裂为永恒艺术与瞬间享乐两副面孔
+> [!sub-claim] 2. [[Three Stages of Existence|生存三境界]]虽借用黑格尔扬弃架构，审美却分裂为永恒艺术与瞬间享乐两副面孔
 >
 > > [!phase] 生存三境界的递进与扬弃机制
 > > - **审美阶段** 审美生存以当下的直接性为特质，人受冲动与感官驱遣，以追逐快感为最高准则。世间绝大多数人皆滞留于此，但这种生活方式深藏绝望，因为它令人痛苦地沉溺于自我，却不肯投入真实生活。克尔凯郭尔视其为人生如同童年般的过渡期，无力走出便属于发育停滞（p. 130）。
@@ -169,7 +178,7 @@ updated: 2026-12-21
 > > | **感官人生态度** | 有别于纯然委身本能的兽类活法，人用心雕琢感性、磨砺感知力，以回应艺术与女性姣美所散发的情欲魅力（《非此即彼》上卷，423，“虚构的诗艺与女性的姣美”）。 | 试图越过唯心主义，重返前[[Alexander Gottlieb Baumgarten\|鲍姆加登]]时期感性知觉（*aisthesis*）的本义；上承浪漫派“诗意地生活”，下启[[Friedrich Nietzsche\|尼采]]与福柯的自我审美化（pp. 131–132）。 | 被视作艺术品的人生永远无法挣脱时间洪流，一切艺术营为皆无力企及永恒，与古典艺术的超历史永恒性尖锐抵牾（pp. 133–134）。 |
 >
 > > [!exegesis]- 解读：莫扎特的《唐璜》与《诱惑者日记》中的“审美浪子”
-> > 莫扎特歌剧中的唐璜与《非此即彼》上卷《诱惑者日记》的主角约翰内斯，是克尔凯郭尔剖析感官人生态度的典型化身。他们沉溺于当下情欲刺激与诗意想象的编织，拒绝任何婚姻契约或长久伦理承诺；一旦此刻快感消退，便须立刻寻觅新的猎物以逃避空虚。反观下卷威廉法官所捍卫的世俗婚姻，正是通过承担日常义务与长久承诺，使原本散漫无根的审美体验在[[Sittlichkeit|伦理生活]]中获得稳固的形态。
+> > 莫扎特歌剧中的唐璜与《非此即彼》上卷《诱惑者日记》的主角约翰内斯，是克尔凯郭尔剖析感官人生态度的典型化身。他们沉溺于当下情欲刺激与诗意想象的编织，拒绝任何婚姻契约或长久伦理承诺；一旦此刻快感消退，便须立刻寻觅新的猎物以逃避空虚。反观下卷威廉法官所捍卫的世俗婚姻，正是通过承担日常义务与长久承诺，使原本散漫无根的[[Aesthetic Experience|审美体验]]在[[Sittlichkeit|伦理生活]]中获得稳固的形态。
 
 ---
 
@@ -192,13 +201,13 @@ updated: 2026-12-21
 > [!sub-claim] 2. 感性窄化为情欲导致认知要素丧失，艺术与伦理的和解亦悬而未决
 >
 > > [!critique-logic] 前唯心主义回溯的理论代价
-> > - **丢失[[Sensual Cognition|感性认知]]要素** 从感性出发重释美学本是大有可为的尝试（当代美学亦朝类似方向建构生态美学）。但克尔凯郭尔一味将感性系于情欲，使前唯心主义美学固有的认知要素荡然无存；即便是[[Gottfried Wilhelm Leibniz|莱布尼茨]]—[[Christian Wolff|沃尔夫]]学派的“低级[[Epistemology|认识论]]”（*gnoseologia inferior*）也承认美学承担认识功能，这一环节在克尔凯郭尔的回溯中却全然隐没（pp. 132, 135）。
+> > - **丢失[[Sensual Cognition|感性认知]]要素** 从感性出发重释美学本是大有可为的尝试（当代美学亦朝类似方向建构[[Ecological Aesthetics|生态美学]]）。但克尔凯郭尔一味将感性系于情欲，使前唯心主义美学固有的认知要素荡然无存；即便是[[Gottfried Wilhelm Leibniz|莱布尼茨]]—[[Christian Wolff|沃尔夫]]学派的“低级[[Epistemology|认识论]]”（*gnoseologia inferior*）也承认美学承担认识功能，这一环节在克尔凯郭尔的回溯中却全然隐没（pp. 132, 135）。
 > > - **论证精密不及席勒** 虽然《非此即彼》（下卷，279）提出唯有以伦理眼光审视生命方能看见其美，这在直觉上呼应了席勒在《论[[Grace and Dignity|优雅与尊严]]》（1793）中关于道德与感性和谐显现为“优雅”（*Anmut*）的论述，但克尔凯郭尔在概念精确与论证澄明上皆远不及席勒（pp. 134–135）。
 > > - **艺术与伦理的和解付之阙如** 除却偶或出于宗教动机斥责艺术诱人堕落的浅陋偶像破坏论，克尔凯郭尔对如何调和艺术创作与伦理生活未曾给出任何解答，甚至似乎全不相信存在契合伦理与宗教生活的艺术形式。站在生存哲学立场重释美学，反令美学趋于贫瘠，退回到了唯心主义之前（p. 135）。
 
 ---
 
-> [!claim|step] 论证步骤三　[[Friedrich Nietzsche|尼采]]在《悲剧的诞生》中激进颠覆古典理想，内里却深承唯心主义与浪漫派旧题
+> [!claim|step] 论证步骤三　[[Friedrich Nietzsche|尼采]]在《[[The Birth of Tragedy|悲剧的诞生]]》中激进颠覆古典理想，内里却深承唯心主义与浪漫派旧题
 > 在尼采（1844–1900）笔下，反唯心主义思潮攀上了最自信、最铺张、辞采也最绚丽的顶峰。早期以《悲剧的诞生》（1872）为代表的第一阶段，尼采将美学理解为艺术哲学，颠覆了[[Johann Joachim Winckelmann|温克尔曼]]的古典静穆理想与[[Socrates|苏格拉底]]开启的科学理性传统；然而在“[[New Mythology|新神话]]”、丑的辩证消解、无利害静观与审美游戏等关键议题上，他仍深承唯心主义与早期浪漫派母题，同时悄然埋下了将艺术拓展为自然原始[[Creativity|创造力]]的伏笔（pp. 136–144）。
 
 > [!sub-claim] 1. 尼采的修辞光彩与术语流变背后，是将希腊静穆重释为抵御生存恐怖的梦境
@@ -208,7 +217,7 @@ updated: 2026-12-21
 >
 > > [!tension] 阿波罗防御性梦境 vs. 狄奥尼索斯迷醉合一
 > > - **阿波罗原则（日神精神）** 象征日光、个体、理性与秩序，在生活中体现为亚里士多德所说的节制与谦抑（*sophrosyne*），外化为绘画的“素描造型”（*disegno*）、雕塑与史诗，受[[Principium Individuationis|个体化原理]]支配而令个人在众人之中卓然自立。针对温克尔曼“高贵的单纯，静穆的伟大”及席勒的“素朴艺术”观，尼采作出彻底颠覆：古希腊的静穆实为希腊人直面可怖生存真相时，出于自保之需而凭想象筑起的奥林匹斯梦境防御机制，迥异于天性自然流露的古典理想（参见 1870 年未刊手稿《酒神世界观》；pp. 138–139）。
-> > - **狄奥尼索斯原则（酒神精神）** 来自东方的新神，在神话中历经被泰坦肢解又死而复生的命运，以“越界”为首要品格。在酒神节庆的陶醉与狂迷中，男女与主客对立尽数瓦解，个体化原理崩塌，个体如浪尖浮沫转瞬消散（一如福柯《词与物》结尾沙滩上被海浪抹去的人像），[[Veil of Maya|摩耶之幕]]被撕裂，人不再是艺术家而自身成了艺术品，在迷醉战栗中回归“太一”（pp. 139–140）。希腊悲剧正是驯服酒神冲动的精妙创造：始于不分彼此的酒神歌队，歌队在阿波罗的形象世界中反复宣泄自我而孕育出悲剧英雄，英雄的毁灭则令人重归万物为一的永恒本源而获形而上学慰藉。直至欧里庇得斯与苏格拉底登场，涤除酒神要素、以市井常人取代英雄并以科学乐观主义取代悲剧真知，希腊悲剧遂告终结（pp. 140–141）。
+> > - **狄奥尼索斯原则（酒神精神）** 来自东方的新神，在神话中历经被泰坦肢解又死而复生的命运，以“越界”为首要品格。在酒神节庆的陶醉与狂迷中，男女与主客对立尽数瓦解，个体化原理崩塌，个体如浪尖浮沫转瞬消散（一如[[Michel Foucault|福柯]]《词与物》结尾沙滩上被海浪抹去的人像），[[Veil of Maya|摩耶之幕]]被撕裂，人不再是艺术家而自身成了艺术品，在迷醉战栗中回归“太一”（pp. 139–140）。希腊悲剧正是驯服酒神冲动的精妙创造：始于不分彼此的酒神歌队，歌队在阿波罗的形象世界中反复宣泄自我而孕育出悲剧英雄，英雄的毁灭则令人重归万物为一的永恒本源而获形而上学慰藉。直至欧里庇得斯与苏格拉底登场，涤除酒神要素、以市井常人取代英雄并以科学乐观主义取代悲剧真知，希腊悲剧遂告终结（pp. 140–141）。
 >
 > > [!case] 《悲剧的诞生》的文本结构与从雕塑到音乐的艺术谱系
 > > 《悲剧的诞生》是尼采出任巴塞尔大学古典语文学教授后的首部专著，却未能替他赢得严肃学者声望。全书前十五节聚焦文化史与日神酒神二元原则，后十节（§§16–25）转而探讨悲剧重生、欧洲精神复兴与德国使命；行文已远离正统学院规范，材料回环重申、不屑细加论证，并屡屡以“我们”“志趣相投的朋友”拉近与读者的距离（p. 138）。尼采亦按[[Apollonian and Dionysian|阿波罗与狄奥尼索斯]]力量之消长排定艺术谱系：雕塑（及建筑）居于最纯粹的阿波罗一端，礼赞个体凯旋的美丽谎言；素描与蚀刻版画居中；兼重色彩与线条的绘画更趋近酒神；抒情诗发端于音乐心境而步入阿波罗形式；音乐则立于酒神主导的另一端，直诉生存阵痛。同期讲演《希腊音乐剧》更直言，正是知识扼杀了近代艺术生机，因为“艺术领域中的一切生长与生成，皆须孕育于深沉的暗夜”（p. 141）。
@@ -228,8 +237,8 @@ updated: 2026-12-21
 
 ---
 
-> [!claim|step] 论证步骤四　尼采先经[[Positivism|实证主义]]告别纯艺术，晚年则将全部[[Aestheticization of Philosophy|哲学审美化]]并滑向“恐怖美学”
-> 经历《人性的，太人性的》一段短暂的[[Positivism|实证主义]]插曲后，尼采彻底告别了将艺术紧紧等同于纯艺术的旧习，重返古希腊将艺术理解为广义“技艺”（*techne*，涵盖匠人劳作、社会群体与自我创制）的传统。到了 19 世纪 80 年代，美学取代形而上学成为哲学的“王者之道”（*via regia*）与第一哲学，告别了谢林笔下揭示真理的工具（*organon*）角色，化作富有创造力、无可避免且为人欣然接纳的虚构假象。然而，当尼采废除一切理性尺度并排斥[[Natural Beauty|自然美]]时，美学的解放便演变为拒斥他者视角的“恐怖美学”，在 20 世纪激起了双向纠偏（pp. 137–138, 144–150）。
+> [!claim|step] 论证步骤四　尼采先经[[Positivism|实证主义]]告别纯艺术，晚年则将全部[[Aestheticization of Philosophy|哲学审美化]]并滑向“[[Aesthetics of Terror|恐怖美学]]”
+> 经历《人性的，太人性的》一段短暂的[[Positivism|实证主义]]插曲后，尼采彻底告别了将艺术紧紧等同于纯艺术的旧习，重返古希腊将艺术理解为广义“技艺”（*techne*，涵盖匠人劳作、社会群体与自我创制）的传统。到了 19 世纪 80 年代，美学取代形而上学成为哲学的“王者之道”（*via regia*）与第一哲学，告别了谢林笔下揭示真理的工具（*organon*）角色，化作富有创造力、无可避免且为人欣然接纳的虚构[[Aesthetic Semblance|假象]]。然而，当尼采废除一切理性尺度并排斥[[Natural Beauty|自然美]]时，美学的解放便演变为拒斥他者视角的“恐怖美学”，在 20 世纪激起了双向纠偏（pp. 137–138, 144–150）。
 
 > [!sub-claim] 1. 中期实证主义插曲：以科学启蒙清算纯艺术迷信，宣告[[Philosophy of Art|艺术哲学]]落幕
 >
@@ -241,7 +250,7 @@ updated: 2026-12-21
 
 ---
 
-> [!sub-claim] 2. 晚期全面哲学审美化：以应用生理学、[[Perspectivism|视角主义]]与趣味重构第一哲学
+> [!sub-claim] 2. 晚期全面哲学审美化：以[[Physiological Aesthetics|应用生理学]]、[[Perspectivism|视角主义]]与趣味重构第一哲学
 >
 > > [!theory-components] 19 世纪 80 年代[[Aestheticization of Philosophy|哲学审美化]]的四大支柱
 > > - **迷醉生理学与抨击“无利害”**
@@ -272,15 +281,15 @@ updated: 2026-12-21
 > [!finding-cards] 核心发现
 > 1. **反抗唯心主义的殊途同归与彻底分流** 克尔凯郭尔与[[Friedrich Nietzsche|尼采]]皆试图越过德国唯心主义思辨体系，回溯[[Alexander Gottlieb Baumgarten|鲍姆加登]]之前感官知觉（*aisthesis*）的本义或身体生理学。然而克尔凯郭尔借伦理抉择扬弃并贬抑审美，将其定性为须跨越的初级过渡形态；尼采则在经历短暂[[Positivism|实证主义]]洗礼后走向全面[[Aestheticization of Philosophy|哲学审美化]]，将[[Philosophical Aesthetics|美学]]奉为取代形而上学的第一哲学（pp. 128, 132, 136–138）。
 > 2. **[[Kierkegaard's Aesthetics|克尔凯郭尔美学]]的洞见与退步** 他深刻洞察了沉溺瞬间心境如何瓦解人格连续性，并揭示脱离共同体伦理的“自我造物主”无法成就真正悲剧。但他将感性窄化为情欲，丢失了[[Gottfried Wilhelm Leibniz|莱布尼茨]]—[[Christian Wolff|沃尔夫]]传统固有的认知要素，未能调和古典艺术的永恒性与审美生活的瞬间性，亦未解答艺术与伦理如何融合，使美学水准退回至唯心主义之前（pp. 131–135）。
-> 3. **[[Nietzsche's Aesthetics|尼采美学]]的三段演进与隐秘承袭** 早期《悲剧的诞生》虽高调颠覆[[Johann Joachim Winckelmann|温克尔曼]]与[[Socrates|苏格拉底]]传统，内里仍深承谢林、[[Immanuel Kant|康德]]、[[Friedrich Schiller|席勒]]与[[Karl Rosenkranz|罗森克兰茨]]的旧题；中期《人性的，太人性的》以科学启蒙清算纯艺术迷信，批评艺术家滞留于幼稚童年，宣告狭义艺术哲学落幕；晚期则转向应用生理学、[[Perspectivism|视角主义]]与趣味流转，全面重塑第一哲学（pp. 136–148）。
-> 4. **“恐怖美学”的逻辑困境与 20 世纪纠偏** 晚期尼采废除理性评判尺度，以权力感与利害界定美感，将能让人邂逅他者的[[Natural Beauty|自然美]]排斥在外，最终滑向拒斥一切非审美标准的“恐怖美学”。这一激进转向随即在 20 世纪引来新康德主义的科学规范收编，以及[[Georg Lukács|卢卡奇]]承袭席勒的社会历史美学反击（pp. 149–150）。
+> 3. **[[Nietzsche's Aesthetics|尼采美学]]的三段演进与隐秘承袭** 早期《[[The Birth of Tragedy|悲剧的诞生]]》虽高调颠覆[[Johann Joachim Winckelmann|温克尔曼]]与[[Socrates|苏格拉底]]传统，内里仍深承谢林、[[Immanuel Kant|康德]]、[[Friedrich Schiller|席勒]]与[[Karl Rosenkranz|罗森克兰茨]]的旧题；中期《人性的，太人性的》以科学启蒙清算纯艺术迷信，批评艺术家滞留于幼稚童年，宣告狭义艺术哲学落幕；晚期则转向[[Physiological Aesthetics|应用生理学]]、[[Perspectivism|视角主义]]与趣味流转，全面重塑第一哲学（pp. 136–148）。
+> 4. **“[[Aesthetics of Terror|恐怖美学]]”的逻辑困境与 20 世纪纠偏** 晚期尼采废除理性评判尺度，以权力感与利害界定美感，将能让人邂逅他者的[[Natural Beauty|自然美]]排斥在外，最终滑向拒斥一切非审美标准的“恐怖美学”。这一激进转向随即在 20 世纪引来新康德主义的科学规范收编，以及[[Georg Lukács|卢卡奇]]承袭席勒的社会历史美学反击（pp. 149–150）。
 
 ---
 
 ## 关键引用
 
 > [!citation-card] 审美生存沉溺心境而排斥连续性
-> 审美的眼光看重人与周围环境的关系。这种关系作用在个人身上，表现出来的就是愉悦；而愉悦落到个人心里，在审美上就表现为心境。在心境之中，人虽在场，却模糊不清。因为过着审美生活的人，总想尽可能彻底地沉浸在当下心境里，恨不得把自己完全藏进去，不留下任何不能融入这股心境的东西。因为一旦留有余地，就会打扰这种沉浸，变成一种拖住他的连续性。（《非此即彼》下卷，234；p. 133）
+> 审美的眼光看重人与周围环境的关系。这种关系作用在个人身上，表现出来的就是愉悦；而愉悦落到个人心里，在审美上就表现为心境。在心境之中，人虽在场，却模糊不清。因为过着审美生活的人，总想尽可能彻底地沉浸在当下心境里，恨不得把自己完全藏进去，不留下任何不能融入这股心境的东西。因为一旦留有余地，就会打扰这种沉浸，变成一种拖住他的连续性。（《[[Either Or|非此即彼]]》下卷，234；p. 133）
 >
 > *The aesthetic view takes account of the personality in its relation to the environment, and the expression for this relation in its repercussion upon the individual is pleasure. But the aesthetic expression for pleasure in its relation to the individual is mood. In mood the personality is present but only dimly present. For he who lives aesthetically seeks as far as possible to be absorbed in mood, he seeks to hide himself entirely in it, so that there remains nothing in him which cannot be inflected into it; for such a remainder has always a disturbing effect, it is a continuity which would hold him back. (II, 234)*
 
@@ -290,11 +299,11 @@ updated: 2026-12-21
 > *Our age has lost all the substantial categories of family, state, and race. It must leave the individual entirely to himself, so that in a stricter sense he becomes his own creator, his guilt is consequently sin, his pain remorse; but this nullifies the tragic. (I, 147)*
 
 > [!citation-card] 阿波罗奥林匹斯梦境抵御生存恐怖
-> 希腊人知道并且感觉到生存的恐怖与可怕：为了能够活下去，他不得不将奥林匹斯众神光辉的梦境造物安放在这些恐怖之前。（《悲剧的诞生》§3；p. 139）
+> 希腊人知道并且感觉到生存的恐怖与可怕：为了能够活下去，他不得不将奥林匹斯众神光辉的梦境造物安放在这些恐怖之前。（《[[The Birth of Tragedy|悲剧的诞生]]》§3；p. 139）
 >
 > *The Greek knew and sensed the terrors and dreadfulness of existence: in order to live at all he had to place the shining dream-products of the Olympians in front of those terrors. (§3)*
 
-> [!citation-card] [[Philosophical Aesthetics|美学]]无非是应用生理学
+> [!citation-card] [[Philosophical Aesthetics|美学]]无非是[[Physiological Aesthetics|应用生理学]]
 > 我反对[[Richard Wagner|瓦格纳]]音乐的理由皆是生理学的理由：何必将它们掩藏在美学的套语之下？美学无非是应用生理学。（《[[Friedrich Nietzsche|尼采]]反瓦格纳》；p. 147）
 >
 > *My arguments against Wagner's music are physiological arguments: why hide them under aesthetic formula? Aesthetics is nothing but applied physiology.*
@@ -309,7 +318,7 @@ updated: 2026-12-21
 ## 自述局限
 
 > [!warning] 论证边界与专题文献的悬置
-> - **历史定性的偏颇与专题研究边界** [[Friedrich Nietzsche|尼采]]在《悲剧的诞生》中将欧里庇得斯与[[Socrates|苏格拉底]]斥为终结希腊悲剧的罪魁，这一历史评判既失之公允，亦不符史实（Nussbaum, 1998; Silk & Stern, 1981；关于书中激进认识论怀疑与规范性话语之可能间的张力参见 Rampley, 2000；关于席勒与尼采早期美学的比较参见 Martin, 1996）（p. 233 n.12, n.13）。
+> - **历史定性的偏颇与专题研究边界** [[Friedrich Nietzsche|尼采]]在《[[The Birth of Tragedy|悲剧的诞生]]》中将欧里庇得斯与[[Socrates|苏格拉底]]斥为终结希腊悲剧的罪魁，这一历史评判既失之公允，亦不符史实（Nussbaum, 1998; Silk & Stern, 1981；关于书中激进认识论怀疑与规范性话语之可能间的张力参见 Rampley, 2000；关于席勒与尼采早期美学的比较参见 Martin, 1996）（p. 233 n.12, n.13）。
 > - **[[Perspectivism|视角主义]]当代争论的存而不论** 尼采晚期视角主义是否等同于相对主义，抑或会引发自我指涉悖论，在当代尼采研究中颇具争议，受限于整体叙事主旨未作穷尽展开（Nehamas, 1985, 1996; Clark, 1990）（p. 234 n.30）。
 
 ---

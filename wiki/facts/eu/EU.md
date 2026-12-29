@@ -12,7 +12,7 @@ subtype: organization
 region: eu
 fact_region: "eu"
 fact_kind: "organization"
-fact_related_count: 61
+fact_related_count: 62
 fact_related_level: 6
 fact_related_stars: "💎💎"
 fact_related_color: "#fecdd3"
@@ -59,6 +59,7 @@ related_methods:
 related_persons:
   - "[[António Nóvoa]]"
   - "[[Jason Beech]]"
+  - "[[Michel Foucault]]"
 related_facts:
   - "[[Bologna Process]]"
   - "[[European Commission]]"
@@ -98,7 +99,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-16
-updated: 2026-12-15
+updated: 2026-12-29
 ---
 
 ---
@@ -224,7 +225,7 @@ updated: 2026-12-15
 > - [[Argument_Rambla_2022_Springer|Rambla (2022)]] — 剖析[[EU Skills Agenda|欧盟技能议程]]与创新联盟如何通过绩效指标建构区域治理想象的实证文献。
 > - [[Argument_Pellegrini_2021_ECNUROE|Pellegrini and Vivanet (2021)]] — 追踪欧盟如何通过 [[Education and Training 2020|ET 2020]]、EIPPEE [[Knowledge Mediation|知识中介]]网络与 Eurydice 推动证据知情教育政策。
 > - [[Argument_Sobe_Fischer_2009_MobilityMigration|Sobe and Fischer (2009)]] — 探讨欧洲教育空间中空间实践与学生流动的历史演变。
-> - [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] — 运用福柯理论解构欧盟开放协调法，揭示软法协调如何借助指标与基准构建欧洲教育全景敞视监控体系。
+> - [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] — 运用[[Michel Foucault|福柯]]理论解构欧盟开放协调法，揭示软法协调如何借助指标与基准构建欧洲教育全景敞视监控体系。
 > - [[Argument_Alexiadou_Rambla_2023_EERJ|Alexiadou and Rambla (2023)]] — 剖析欧洲教育区（EEA 2030）战略中欧盟辅助性原则硬约束、理事会与欧委会博弈及开放协调法指标锁定的文献。
 > - [[Argument_Dang_2017_ORE|Dang (2017)]] — 考察欧盟与东盟在[[Asia-Europe Meeting|亚欧会议]]及 SHARE 项目中的跨区域高等教育互动，揭示外部模式单向移植如何转向双向互学互鉴（pp. 11–13）。
 > - [[Argument_Silova_2009_EE|Silova (2009)]] — 阐释柏林墙倒塌与欧盟东扩地缘变局如何推动《欧洲教育》重构学术边界，将中东欧与后社会主义转型国家纳入跨国研究前沿视野（p. 28）。

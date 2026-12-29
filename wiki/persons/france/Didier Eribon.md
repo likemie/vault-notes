@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 12
+person_related_count: 15
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Avatar]]"
   - "[[Xiaozhen Zuotijia]]"
   - "[[Epistemology]]"
+  - "[[Alienation]]"
   - "[[Sense of Shame]]"
   - "[[Champ]]"
   - "[[Habitus]]"
@@ -37,14 +38,16 @@ related_theories:
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Michel Foucault]]"
   - "[[Pierre Bourdieu]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch06]]"
+  - "[[Argument_Benner_2024_JECNUES]]"
 confidence: high
 status: completed
 created: 2026-05-09
-updated: 2026-12-17
+updated: 2026-12-29
 ---
 
 ---
@@ -63,7 +66,7 @@ updated: 2026-12-17
 
 > [!timeline] 生平与职涯
 > - **1953** 出生于法国兰斯（Reims）工人阶级家庭。
-> - **1970 年代** 前往巴黎求学，进入学术与思想界，长期担任记者与独立学者，深受福柯与[[Pierre Bourdieu|布迪厄]]等学者启发。
+> - **1970 年代** 前往巴黎求学，进入学术与思想界，长期担任记者与独立学者，深受[[Michel Foucault|福柯]]与[[Pierre Bourdieu|布迪厄]]等学者启发。
 > - **1989** 出版传记《米歇尔·福柯传》（*Michel Foucault*）。
 > - **2009** 出版自传体社会学代表作《回归故里》（*Retour à Reims*），在法国与国际学界引发对阶级流动心理代价的广泛讨论。
 > - **2020** 《回归故里》中译本出版，启发中国学者对寒门学子、“[[Xiaozhen Zuotijia|小镇做题家]]”等议题的经验研究。
@@ -78,7 +81,7 @@ updated: 2026-12-17
 ---
 
 > [!person-thesis] 主张一｜阶层流动伴随深层文化撕裂，自我和解依赖对原生阶级文化的重新接纳
-> 弱势阶层个体在实现向上社会流动时，往往伴随着对原生家庭与底层工人文化的疏离乃至[[Sense of Shame|羞耻感]]。即使在新的知识精英[[Champ|场域]]取得世俗成功，若试图彻底割裂原生阶层印记，必将因文化身份的悬空而陷入持续的心理折磨。个体唯有直面成长轨迹中的阶级伤痕，在精神上“回归故里”并接纳曾经抵制的原生经历，才能恢复自我认同的完整性（Eribon, 2009）。[[Argument_Zheng_2023_ShanghaiSanlian_Ch06|(郑雅君, 2023, 第六章, pp. 369–370)]]
+> 弱势阶层个体在实现向上社会流动时，往往伴随着对原生家庭与底层工人文化的[[Alienation|疏离]]乃至[[Sense of Shame|羞耻感]]。即使在新的知识精英[[Champ|场域]]取得世俗成功，若试图彻底割裂原生阶层印记，必将因文化身份的悬空而陷入持续的心理折磨。个体唯有直面成长轨迹中的阶级伤痕，在精神上“回归故里”并接纳曾经抵制的原生经历，才能恢复自我认同的完整性（Eribon, 2009）。[[Argument_Zheng_2023_ShanghaiSanlian_Ch06|(郑雅君, 2023, 第六章, pp. 369–370)]]
 >
 > > [!thesis-quote] 《回归故里》（2009）
 > > 我花了那么长的时间逃离我的出身，如今我终于明白，唯有重返那个曾经令我感到羞耻的世界，我才能真正理解自己是谁。

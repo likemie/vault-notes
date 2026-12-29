@@ -8,10 +8,10 @@ aliases:
 summary: "指将理性活动限定于计算和优化达成既定目标的有效手段，而悬置对目标本身合理性与伦理价值进行反思的认知取向；在课程与教育中将思维活动降格为服务于劳动力市场与绩效考核的封闭解题技能，维系既有社会分层与权力再生产"
 type: concept
 domain: "educational-philosophy"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - concept/educational-philosophy
   - theme/instrumental-rationality
@@ -27,7 +27,10 @@ related_concepts:
   - "[[Narcissistic Rationality]]"
   - "[[The Sublime]]"
   - "[[Sacred and Profane Knowledge]]"
+  - "[[Philosophical Aesthetics]]"
+  - "[[Lifeworld]]"
   - "[[Reliability]]"
+  - "[[Ontology]]"
   - "[[Alienation]]"
   - "[[Epistemological Understanding]]"
   - "[[Standardized Tests]]"
@@ -36,12 +39,17 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Curricular Form]]"
   - "[[Examination-Oriented Education]]"
+  - "[[World and Earth]]"
+  - "[[Top-Notch Innovative Talent]]"
 related_theories:
   - "[[Bernstein's Theory of Pedagogic Codes]]"
+  - "[[Critical Theory of Technology]]"
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Martin Heidegger]]"
   - "[[Max Weber]]"
+  - "[[Frankfurt School]]"
   - "[[Max Horkheimer]]"
   - "[[Michael W. Apple]]"
   - "[[Frances Vavrus]]"
@@ -49,15 +57,18 @@ related_persons:
   - "[[Basil Bernstein]]"
 related_facts:
   - "[[International Educational Policy]]"
+  - "[[The Origin of the Work of Art]]"
   - "[[World Bank]]"
 related_arguments:
   - "[[Argument_Lim_2015_CurricInq]]"
   - "[[Argument_Vavrus_2006_CICE]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch09]]"
   - "[[Argument_Dang_2017_ORE]]"
+  - "[[Argument_Zhao_2026_EDR]]"
 confidence: high
 status: draft
 created: 2026-11-19
-updated: 2026-12-24
+updated: 2026-12-29
 ---
 
 ---
@@ -97,7 +108,7 @@ updated: 2026-12-24
 > - **深层认识论规则的悬置** 批判思考缺失了独立的[[Epistemology|认识论]]反思体系，退化为附庸于常规科目的具体解题技巧。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, p. 480)]]
 > - **世俗知识工人的身份规训** 课堂互动塑造顺从外部指令的执行型主体，压制了理智自决与批判反思潜能。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, p. 481)]]
 > - **发展经济学的工具理性折衷（Development Economics Instrumental Reduction）** [[International Educational Policy|国际教育政策]]中，技术官僚将地方微观情境降格为宏观计量经济模型的外部背景或装饰性参数，排斥对深层经济理性假设的认识论反思。[[Argument_Vavrus_2006_CICE|(King, 2006; Vavrus & Bartlett, 2006, p. 97)]]
-> - **艺术物化与现代科学的“持存物”（*Bestand*）化** [[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）指出，传统哲学美学因无力区分艺术与普通对象而与工具理性合流，将艺术降格为摆在主体对面供静观与随意支配的客体储备“持存物”；现代科学则是工具理性的历史显现，把生活世界量化、计算并对象化为单向度命题，唯有艺术中自我遮蔽的“大地”能抵御纯粹计算式的侵入。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 178, 182–183, 186–187)]]
+> - **艺术物化与现代科学的“持存物”（*Bestand*）化** [[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）指出，传统[[Philosophical Aesthetics|哲学美学]]因无力区分艺术与普通对象而与工具理性合流，将艺术降格为摆在主体对面供静观与随意支配的客体储备“持存物”；现代科学则是工具理性的历史显现，把[[Lifeworld|生活世界]]量化、计算并对象化为单向度命题，唯有艺术中自我遮蔽的“大地”能抵御纯粹计算式的侵入。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 178, 182–183, 186–187)]]
 
 > [!logic-map]- 工具理性的运作机制
 > ```mermaid
@@ -136,8 +147,8 @@ updated: 2026-12-24
 
 > [!dev-timeline] 概念演变
 > - **1920s — 社会学理论确立** [[Max Weber|马克斯·韦伯]]系统界定目的理性与价值理性，揭示现代官僚科层体制中手段计算对实质价值的压制。
-> - **1935–1950 — 海德格尔对技术计算与“持存物”的本体论批判** 海德格尔在《艺术作品的本源》中批判传统美学与工具理性合流，将艺术降格为任人支配的“持存物”（*Bestand*），并视现代科学为将生活世界量化对象化的工具理性历史显现。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 178, 182–183, 186–187)]]
-> - **1947 — 法兰克福学派批判** [[Max Horkheimer|霍克海默]]出版《理性的蚀变》，深刻剖析启蒙理性退化为征服自然与控制人群的工具理性过程。
+> - **1935–1950 — 海德格尔对技术计算与“持存物”的[[Ontology|本体论]]批判** 海德格尔在《[[The Origin of the Work of Art|艺术作品的本源]]》中批判传统美学与工具理性合流，将艺术降格为任人支配的“持存物”（*Bestand*），并视现代科学为将生活世界量化对象化的工具理性历史显现。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 178, 182–183, 186–187)]]
+> - **1947 — [[Frankfurt School|法兰克福学派]]批判** [[Max Horkheimer|霍克海默]]出版《理性的蚀变》，深刻剖析启蒙理性退化为征服自然与控制人群的工具理性过程。
 > - **1970–1980s — 批判课程理论引入** [[Michael W. Apple|迈克尔·阿普尔]]（Michael W. Apple）与让·阿尼昂（Jean Anyon）将工具理性引入学校知识分析，揭示工薪阶层学校课程如何将知识工具化以配合资本主义劳动分工。
 > - **2006 — 跨国援助政策中的经济工具理性批判** [[Frances Vavrus|瓦夫鲁斯]]与[[Lesley Bartlett|巴特利特]]（[[Argument_Vavrus_2006_CICE|Vavrus & Bartlett, 2006]]）结合[[World Bank|世界银行]]经济学家的折衷观点，揭示经济学工具理性如何将地方文化与情境贬抑为经济决策的外部背景注脚，阻碍深层比较认识论变革（p. 97）。
 > - **2015 — 亚洲思维课程实证** Lim & Apple 对比新加坡主流与精英学校，实证揭示官方倡导的批判性思维在平民学校如何被[[Alienation|异化]]为迎合统考与劳动力市场的工具理性。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, pp. 473–482)]]
@@ -180,4 +191,4 @@ updated: 2026-12-24
 > - [[Argument_Dang_2017_ORE|Dang (2017)]] — 结合东亚高教次区域合作演进，阐释国家行动逻辑由早期工具理性的物质利益算计向价值理性的共同体规范遵循之跨越（pp. 11–13）。
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 结合世界银行教育经济学家的折衷观点，揭示经济工具理性如何将地方情境降格为经济决策的外部注脚，阻碍深层认识论反思（p. 97）。
 > - [[Argument_Hammermeister_2002_Cambridge_Ch09|Hammermeister (2002)]] — 第 9 章析海德格尔批判传统美学与工具理性合流将艺术降格为“持存物”，并视现代科学为量化对象化生活世界的工具理性显现（pp. 178, 182–183, 186–187）。
-> - [[Argument_Zhao_2026_EDR|赵磊磊 (2026)]] — 从技术批判视角剖析人工智能时代[[Top-Notch Innovative Talent|拔尖创新人才]]选拔中的工具理性僭越，揭示历史成功模板依赖与可控指标锁定如何制造同质化筛选陷阱。
+> - [[Argument_Zhao_2026_EDR|赵磊磊 (2026)]] — 从[[Critical Theory of Technology|技术批判视角]]剖析人工智能时代[[Top-Notch Innovative Talent|拔尖创新人才]]选拔中的工具理性僭越，揭示历史成功模板依赖与可控指标锁定如何制造同质化筛选陷阱。

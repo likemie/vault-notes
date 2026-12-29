@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 23
+person_related_count: 26
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -22,14 +22,16 @@ tags:
   - field/philosophy
   - theme/critical-theory
 related_concepts:
+  - "[[Total Society]]"
   - "[[Culture Industry]]"
   - "[[Performative Contradiction]]"
   - "[[Reflexivity]]"
   - "[[Epistemology]]"
-  - "[[Instrumental Rationality]]"
+  - "[[Grandes Ecoles]]"
   - "[[Positivism]]"
+  - "[[Aesthetic Semblance]]"
   - "[[Enlightenment]]"
-  - "[[Alienation]]"
+  - "[[Instrumental Rationality]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Value Neutrality]]"
   - "[[Paradigm]]"
@@ -42,10 +44,11 @@ related_methods:
   - "[[Ideology Critique]]"
 related_instruments: []
 related_persons:
+  - "[[Frankfurt School]]"
   - "[[Theodor Adorno]]"
   - "[[Herbert Marcuse]]"
-  - "[[Jürgen Habermas]]"
   - "[[Karl Marx]]"
+  - "[[Jürgen Habermas]]"
 related_facts:
   - "[[Dialectic of Enlightenment]]"
 related_arguments:
@@ -54,14 +57,14 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-16"
-updated: 2026-12-25
+updated: 2026-12-29
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 20 世纪德国哲学家与社会学家，法兰克福社会研究所所长，法兰克福学派[[Critical Theory|批判理论]]的主要开创者。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02|(Cohen et al., 2011, p. 26)]]；[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, p. 196)]]
-> - **核心角色** 在《传统理论与批判理论》（1937）中界定批判理论以消除社会不公与人类解放为旨归；与[[Theodor Adorno|阿多诺]]合著《[[Dialectic of Enlightenment|启蒙辩证法]]》，诊断无产阶级被整合后的“总体社会”与[[Culture Industry|文化工业]]机制，并直面批判哲学陷入[[Performative Contradiction|施事性矛盾]]的困境。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 196–200)]]
+> - **身份位置** 20 世纪德国哲学家与社会学家，[[Frankfurt School|法兰克福社会研究所]]所长，法兰克福学派[[Critical Theory|批判理论]]的主要开创者。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02|(Cohen et al., 2011, p. 26)]]；[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, p. 196)]]
+> - **核心角色** 在《传统理论与批判理论》（1937）中界定批判理论以消除社会不公与人类解放为旨归；与[[Theodor Adorno|阿多诺]]合著《[[Dialectic of Enlightenment|启蒙辩证法]]》，诊断无产阶级被整合后的“[[Total Society|总体社会]]”与[[Culture Industry|文化工业]]机制，并直面批判哲学陷入[[Performative Contradiction|施事性矛盾]]的困境。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 196–200)]]
 > - **代表贡献** 确立[[Reflexivity|反思性]][[Ideology Critique|意识形态批判]]纲领；共同创立[[Culture Industry|文化工业]]批判与总体社会诊断。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02|(Cohen et al., 2011, pp. 26–27)]]；[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 196–197)]]
 
 > [!citation-card] 霍克海默论批判理论的实践使命
@@ -78,14 +81,14 @@ updated: 2026-12-25
 > - **1933–1940** 因纳粹迫害领导研究所流亡日内瓦与巴黎，最终迁至美国。
 > - **1937** 发表开创性名篇《传统理论与批判理论》，正式确立批判理论[[Epistemology|认识论]]与社会解放纲领。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02|(Cohen et al., 2011, p. 26)]]
 > - **1944–1947** 与[[Theodor Adorno|阿多诺]]在流亡美国期间合著《[[Dialectic of Enlightenment|启蒙辩证法]]》，揭示总体社会进程与[[Culture Industry|文化工业]]的商业算计；1947 年出版《理性的黯蚀》。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 196–200)]]
-> - **1949–1973** 重返法兰克福大学重建社会研究所并于 1951 年出任法兰克福大学校长；面对难以撼动的总体社会日渐趋向虚无主义，晚年转向形而上学以求慰藉，1973 年逝世于纽伦堡。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, p. 196)]]
+> - **1949–1973** 重返法兰克福大学重建社会研究所并于 1951 年出任法兰克福[[Grandes Ecoles|大学校]]长；面对难以撼动的总体社会日渐趋向虚无主义，晚年转向形而上学以求慰藉，1973 年逝世于纽伦堡。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, p. 196)]]
 
 ---
 
 > [!work-line] 主要著作
-> - **1937 — *Traditionelle und kritische Theorie*（《传统理论与批判理论》）** 区分[[Positivism|实证主义]]传统理论的客观中立假象与批判理论消除社会不公的解放旨趣。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02|(Cohen et al., 2011, p. 26)]]；[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, p. 196)]]
+> - **1937 — *Traditionelle und kritische Theorie*（《传统理论与批判理论》）** 区分[[Positivism|实证主义]]传统理论的客观中立[[Aesthetic Semblance|假象]]与批判理论消除社会不公的解放旨趣。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02|(Cohen et al., 2011, p. 26)]]；[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, p. 196)]]
 > - **1944 — *Dialektik der [[Enlightenment|Aufklärung]]*（《启蒙辩证法》，与阿多诺合著）** 断言哲学自身开启并效仿了走向总体的进程，系统剖析[[Culture Industry|文化工业]]商品如何以“娱乐意味着同意”清除批判思考。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 196–200)]]
-> - **1947 — *Eclipse of Reason*（《理性的黯蚀》）** 诊断主观工具理性对客观理性的僭越，批判[[Pragmatic Paradigm|实用主义]]将理性沦为技术控制工具。
+> - **1947 — *Eclipse of Reason*（《理性的黯蚀》）** 诊断主观[[Instrumental Rationality|工具理性]]对客观理性的僭越，批判[[Pragmatic Paradigm|实用主义]]将理性沦为技术控制工具。
 
 ---
 
@@ -130,7 +133,7 @@ updated: 2026-12-25
 > > [!axis] 总体社会全称诊断与[[Performative Contradiction|施事性矛盾]]困境
 > > 争论《启蒙辩证法》关于哲学卷入总体化与清除反抗概念的全称论断是否摧毁了批判理论自身的真理依据。
 > >
-> > - **自反性难题与交往理性批评** 汉默迈斯特指出，倘若批判哲学自身亦身处总体社会之中，它凭何跳出总体宣称真理，由此触发施事性矛盾并令批判理论时刻面临滑回意识形态的风险（[[Argument_Hammermeister_2002_Cambridge_Ch10|Hammermeister, 2002, pp. 196–197]]）；哈贝马斯进一步主张以主体间[[Communicative Rationality|交往理性]]重构规范性根基。
+> > - **自反性难题与[[Communicative Rationality|交往理性]]批评** 汉默迈斯特指出，倘若批判哲学自身亦身处总体社会之中，它凭何跳出总体宣称真理，由此触发施事性矛盾并令批判理论时刻面临滑回意识形态的风险（[[Argument_Hammermeister_2002_Cambridge_Ch10|Hammermeister, 2002, pp. 196–197]]）；哈贝马斯进一步主张以主体间[[Communicative Rationality|交往理性]]重构规范性根基。
 > > - **霍克海默的晚年转向** 面对难以撼动的总体社会与[[Technical Rationality|技术理性]]支配，霍克海默拒绝向现存秩序妥协，在经历虚无主义低谷后于晚年转向形而上学寻求慰藉。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, p. 196)]]
 
 ---

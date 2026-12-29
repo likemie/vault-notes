@@ -13,7 +13,7 @@ subtype: event
 region: germany
 fact_region: "germany"
 fact_kind: "event"
-fact_related_count: 25
+fact_related_count: 26
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
@@ -46,6 +46,7 @@ related_persons:
   - "[[Wolfgang Mitter]]"
   - "[[Karl Popper]]"
   - "[[Nicholas Hans]]"
+  - "[[Frankfurt School]]"
   - "[[Theodor Adorno]]"
   - "[[Jürgen Habermas]]"
   - "[[Brian Holmes]]"
@@ -58,7 +59,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-29
-updated: 2026-12-09
+updated: 2026-12-29
 ---
 
 ---
@@ -70,7 +71,7 @@ updated: 2026-12-09
 > - **时间跨度 / 核心发源地** 1961 年 10 月发轫于西德蒂宾根举行的德国社会学会工作会议（DGfS-Arbeitstagung），白热化交锋持续至 1970 年代初，1969 年正式汇编出版《德国社会学中的实证主义争论》文集。
 > - **核心阵营与领军学者**
 >   - **批判理性主义阵营（Critical Rationalism）** 由[[Karl Popper|卡尔·波普尔]]（[[Karl Popper]]）与[[Nicholas Hans|汉斯]]·阿尔伯特（Hans Albert）领衔，坚持经验[[Falsification|证伪]]、假说演绎模型、逻辑严密性与[[Critical Dualism|批判二元论]]（事实与规范分离）；
->   - **法兰克福学派[[Critical Theory|批判理论]]阵营（Frankfurt School Critical Theory）** 由狄奥多·[[Theodor Adorno|阿多诺]]（Theodor W. Adorno）与[[Jürgen Habermas|尤尔根·哈贝马斯]]（[[Jürgen Habermas]]）领衔，坚持辨证总体性（Totalität）、历史实践批判、事实与价值的辩证交织以及社会科学的解放性功能。
+>   - **[[Frankfurt School|法兰克福学派]][[Critical Theory|批判理论]]阵营（Frankfurt School Critical Theory）** 由狄奥多·[[Theodor Adorno|阿多诺]]（Theodor W. Adorno）与[[Jürgen Habermas|尤尔根·哈贝马斯]]（[[Jürgen Habermas]]）领衔，坚持辨证总体性（Totalität）、历史实践批判、事实与价值的辩证交织以及社会科学的解放性功能。
 > - **深层思想史危机** 战后德国学界试图从纳粹主义崩溃的意识形态创伤中重建社会科学。实证派试图通过彻底的[[Empiricism|经验主义]]与价值中立清洗极权意识形态毒素；法兰克福学派则反驳认为，缺乏总体性批判与历史自省的纯粹实证主义，本质上是技术官僚统治对现存统治秩序的被动顺从。
 
 ---

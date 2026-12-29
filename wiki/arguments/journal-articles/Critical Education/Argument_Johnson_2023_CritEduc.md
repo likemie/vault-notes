@@ -7,9 +7,9 @@ title: "Argument_Johnson_2023_CritEduc"
 argument_key: "Argument_Johnson_2023_CritEduc"
 argument_display_title: "Leading the blind: A critical look at Visible Learning"
 argument_kind: "journal-article"
-argument_related_count: 58
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
+argument_related_count: 60
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 journal: "Critical Education"
 authors:
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Class Size]]"
   - "[[Educational Decentralization]]"
   - "[[Homework]]"
+  - "[[Contextual Variability]]"
   - "[[Professional Judgment]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Zone of Desired Effects]]"
@@ -56,6 +57,7 @@ related_concepts:
   - "[[School Finances]]"
   - "[[Self-reported Grades]]"
   - "[[Academic Achievement]]"
+  - "[[Achievement Gap]]"
   - "[[Positivism]]"
   - "[[Scientism]]"
   - "[[Social Regime]]"
@@ -101,7 +103,7 @@ sources:
 part_of: ""
 status: draft
 created: "2026-05-04"
-updated: 2026-12-07
+updated: 2026-12-29
 ---
 ---
 
@@ -162,7 +164,7 @@ updated: 2026-12-07
 ---
 
 > [!claim|step] 论证步骤一　[[Meta-meta-analysis|元-元分析]]隐藏数学公式且采用无加权简单平均，造成误导性的数字霸凌
-> 《[[Visible Learning|可见的学习]]》所自创的[[Meta-meta-analysis|元-元分析]]并未提供严谨的统计规范，其核心计算公式在正文中被完全隐去；[[John Hattie|哈蒂]]对[[Sample Size Determination|样本量]]悬殊、研究背景差异极大的一级[[Meta-analysis|元分析]]进行简单算术平均，抹杀了关键的教育情境差异，用缺乏实体意义的数字压制一线教育者的常识与[[Professional Judgment|专业判断]]。
+> 《[[Visible Learning|可见的学习]]》所自创的[[Meta-meta-analysis|元-元分析]]并未提供严谨的统计规范，其核心计算公式在正文中被完全隐去；[[John Hattie|哈蒂]]对[[Sample Size Determination|样本量]]悬殊、研究背景差异极大的一级[[Meta-analysis|元分析]]进行简单算术平均，抹杀了关键的教育[[Contextual Variability|情境差异]]，用缺乏实体意义的数字压制一线教育者的常识与[[Professional Judgment|专业判断]]。
 
 > [!sub-claim] 1. 家庭作业效应量依赖未加权的简单算术平均，掩盖了研究间的样本量差距
 
@@ -281,7 +283,7 @@ VL 自诞生之日起便作为一项被推向市场的商业品牌进行运营�
 > *说明：原图展示在控制良好的[[Experimental Research|实验研究]]中，班级规模从 40 人减少到 1 人时，学生成绩百分位从 50% 显著上升至 80% 以上，差异超过 30 个百分位点。（p. 32, citing Glass & Smith, 1979, p. 15）*
 
 > [!critique-method] 班级规模结论中的多重取舍问题
-> - **数据提取与原始文献相反** 哈蒂声称从格拉斯与史密斯（1979）的元分析中提取出 $d=0.09$ 的极低效应量，但 Glass 与 Smith 在该文献正文中根本没有报告过该数值；其调查明确指出：在 40 人班级与个别辅导之间存在超过 30 个百分位的成绩差距，在其他条件相同时，小班学到的东西明显更多。哈蒂极有可能是单独截取了曲线最右端极其平缓的局部尾部。
+> - **数据提取与原始文献相反** 哈蒂声称从格拉斯与史密斯（1979）的元分析中提取出 $d=0.09$ 的极低效应量，但 Glass 与 Smith 在该文献正文中根本没有报告过该数值；其调查明确指出：在 40 人班级与个别辅导之间存在超过 30 个百分位的[[Achievement Gap|成绩差距]]，在其他条件相同时，小班学到的东西明显更多。哈蒂极有可能是单独截取了曲线最右端极其平缓的局部尾部。
 > - **用大学大课数据指导中小学** 纳入的研究包括了将 100 人的大学阶梯教室讲座与 20 人的辅导班进行对比的研究。哈蒂以此断言小班无效是因为教师没有改变教法，但在[[OECD|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, OECD）国家的中小学里根本不存在 80 人以上的大课堂，把高等教育讲座的研究发现照搬到小学非常不当。
 > - **剥离配套条件的制度教训** 1996 年美国加利福尼亚州州长为了与工会斗争，仓促立法要求在全州小学 1–3 年级推行小班制（加利福尼亚州 1996 年班级规模缩减法案），导致师资培训严重脱节，大量缺乏资质的新人被临时派进临时板房上课（Turley & Nakai, 1998）；这说明如果脱离教师培训与校舍配套，孤立压减班额自然无法产生预期效果。
 

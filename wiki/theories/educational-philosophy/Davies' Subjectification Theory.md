@@ -8,7 +8,7 @@ aliases:
 summary: "澳大利亚学者布朗温·戴维斯（Bronwyn Davies）基于福柯权力话语理论与巴特勒主体化论述发展出的主体生成理论。主张主体是在特定话语秩序与权力关系网络中动态生成的产物。个体成为被认可的合法主体，依赖于同时屈从于既有话语规范并精熟驾驭该话语实践的双重悖论过程。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 28
+theory_related_count: 29
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -48,6 +48,7 @@ related_methods:
   - "[[In-depth Interview]]"
 related_instruments: []
 related_persons:
+  - "[[Michel Foucault]]"
   - "[[Bronwyn Davies]]"
 related_facts: []
 related_arguments:
@@ -55,7 +56,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-29
 ---
 
 ---
@@ -64,7 +65,7 @@ updated: 2026-11-25
 > - **解释对象** 个体在教育与社会机构中如何经由[[Discourse|话语实践]]被塑造成可理解、被认可且具备能动性的主体。
 > - **理论问题** 克服自由主义人文主义将主体预设为理性自主、超脱语境的先验本质，同时避免机械结构[[Determinism|决定论]]将个体贬低为被动受控容器的理论困境。
 > - **理论类型** [[Post-structuralism|后结构主义]]女性主义批判视角与微观[[Discourse Analysis|话语分析]]框架。
-> - **知识位置** 植根于[[Post-structuralism|后结构主义]]哲学传统，直接继承米歇尔·福柯（Michel Foucault）的权力[[Theory of Knowledge|知识论]]与朱迪斯·巴特勒（Judith Butler）的主体化悖论学说。
+> - **知识位置** 植根于[[Post-structuralism|后结构主义]]哲学传统，直接继承[[Michel Foucault|米歇尔·福柯]]（Michel Foucault）的权力[[Theory of Knowledge|知识论]]与朱迪斯·巴特勒（Judith Butler）的主体化悖论学说。
 
 > [!claim] 核心判断
 > 主体的生成是在流动话语网络中持续展开的从属与赋权纠缠过程。个体唯有首先向特定的社会话语规范俯首屈从，方能获得借由该套话语表达自身、展现能动性并被共同体认可为合法行动者的资格。[[Argument_VanderKloet_Campisi_2023_JHEPM|(Vander Kloet & Campisi, 2023, pp. 660–661)]]

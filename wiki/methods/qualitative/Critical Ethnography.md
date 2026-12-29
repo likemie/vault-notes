@@ -7,7 +7,7 @@ summary: "批判理论在行动中的民族志：将权力、不平等和解放�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 15
+method_related_count: 18
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#dbeafe"
@@ -34,14 +34,17 @@ related_methods:
   - "[[Qualitative Research]]"
   - "[[Ideology Critique]]"
 related_persons:
+  - "[[Frankfurt School]]"
   - "[[Jürgen Habermas]]"
-related_facts: []
+  - "[[Karl Marx]]"
+related_facts:
+  - "[[Zhongkao]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch11]]"
 confidence: medium
 status: draft
 created: 2026-06-24
-updated: 2026-10-29
+updated: 2026-12-29
 ---
 
 > [!def] Critical Ethnography
@@ -50,7 +53,7 @@ updated: 2026-10-29
 > [!method-scope] 方法范围
 > - **研究对象** 社会群体和文化情境中的权力关系、不平等、压迫结构，以及这些结构如何维持和再生产。
 > - **问题类型** 传统[[Ethnography\|民族志]]关注"是什么"的客观描述是否足以揭示深层的社会不公？研究者的"中立"立场是否在事实上巩固了现状？
-> - **理论传统** [[Critical Theory\|批判理论]]传统（法兰克福学派、[[Jürgen Habermas\|哈贝马斯]]）、文化马克思主义、[[Post-colonial Theory\|后殖民理论]]、女性主义理论；核心文本包括 Thomas (1993)、Carspecken (1996)、Madison (2005)。
+> - **理论传统** [[Critical Theory\|批判理论]]传统（[[Frankfurt School|法兰克福学派]]、[[Jürgen Habermas\|哈贝马斯]]）、文化[[Karl Marx|马克思]]主义、[[Post-colonial Theory\|后殖民理论]]、女性主义理论；核心文本包括 Thomas (1993)、Carspecken (1996)、Madison (2005)。
 > - **方法属性** 批判取向的方法论框架——既是民族志方法的一种，也是批判社会理论在民族志实践中的应用。
 
 > [!claim] 核心主张
@@ -89,7 +92,7 @@ updated: 2026-10-29
 > - **作为理论框架** 将[[Research Question\|研究问题]]定位在权力、不平等和解放的坐标中，追问"谁受益、谁受害、为什么"。
 > - **作为分析工具** 使用[[Ideology Critique\|意识形态批判]]程序分析田野数据——揭示想当然的假设、追踪系统关系、将微观行为与宏观结构关联。
 > - **作为批判视角** 拒绝接受参与者对现状的定义为"事实"，将之视为权力关系中的位置性表达；暴露"中立"研究中的政治预设。
-> - **报告方式** 研究报告中须明确声明研究者的政治位置和伦理承诺，让被研究者参与结果的协商和确认，在研究发表中考虑参与者的利益和安全。
+> - **报告方式** 研究报告中须明确声明研究者的政治位置和伦理承诺，让被研究者参与结果的协商和确认，在研究发表[[Zhongkao|中考]]虑参与者的利益和安全。
 
 > [!method-boundary] 适用边界
 > - **适合解释** 教育中的结构性不平等、权力与资源分配、[[Hidden Curriculum|隐性课程]]的政治功能、制度性歧视、教育政策的阶级/种族/性别效应。

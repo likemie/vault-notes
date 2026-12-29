@@ -94,9 +94,11 @@ related_theories:
 related_methods:
   - "[[Analytic Framework]]"
 related_persons:
+  - "[[Simon Marginson]]"
   - "[[Harry S. Truman]]"
   - "[[Philip Altbach]]"
   - "[[Marcel Mauss]]"
+  - "[[Michel Foucault]]"
   - "[[Jürgen Habermas]]"
 related_facts:
   - "[[Bologna Process]]"
@@ -120,14 +122,14 @@ sources:
 part_of:
 status: draft
 created: 2026-06-26
-updated: 2026-12-20
+updated: 2026-12-29
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Yu_Xie_2025_JHE"
 argument_key: "Argument_Yu_Xie_2025_JHE"
 argument_display_title: "空间、权力与高等教育：地缘政治视角下的高等教育研究"
 argument_kind: "journal-article"
-argument_related_count: 93
+argument_related_count: 95
 argument_related_level: 9
 argument_related_stars: "💎💎💎"
 argument_related_color: "#fecdd3"
@@ -199,7 +201,7 @@ journal: "Journal of Higher Education"
 > 全球高等教育正经历深刻变局。传统学术合作受阻，俄罗斯退出[[Bologna Process\|博洛尼亚进程]]，中美合作论文比例显著下降，部分合作办学甚至终止；新的交流方向同时生成，中国学生大规模转向英新德法日韩等国，[[ASEAN|东盟]]与[[SEAMEO|东南亚教育部长组织]]联合签署了《[[Southeast Asian Higher Education Common Space\|东南亚高等教育共同空间]]宣言》。一度隐退在高等教育交流和合作背后的政治主体重新浮现，各个国家和地区在推进高等教育交流合作时都带着明确的政治议程。[[Internationalization of Higher Education\|高等教育国际化]]日益成为由民族国家主导的策略性活动，不再以世纪之初由高校主导时所呈现的偶发性、碎片化和边缘化的面貌示人。地缘政治因素已成为全球高等教育发展与变革的显性逻辑。
 
 > [!chain-link] 证据到判断：既有理论工具的解释力不足
-> - **起点** 马金森（S. Marginson）指出，高等教育领域的上述骤变并非完全基于自身的逻辑演化而来，它反映了长久以来一直存在的一个现实：地缘政治和高等教育之间存在很强的关联。在不少情况下，与高等教育有关的决策或行动其实有着鲜明的地缘政治逻辑，但很少被用"地缘政治"来描述，结果是它往往在实践中存在，却在语言中消失（p.3; Marginson, 2024）。
+> - **起点** 马金森（[[Simon Marginson|S. Marginson]]）指出，高等教育领域的上述骤变并非完全基于自身的逻辑演化而来，它反映了长久以来一直存在的一个现实：地缘政治和高等教育之间存在很强的关联。在不少情况下，与高等教育有关的决策或行动其实有着鲜明的地缘政治逻辑，但很少被用"地缘政治"来描述，结果是它往往在实践中存在，却在语言中消失（p.3; Marginson, 2024）。
 > - **机制** 在分析高等教育国际化中的人员和机构流动现象时，社会学和经济学一直是最主要的理论工具箱，它们或许可以解释流动背后的社会或经济动因（如对社会地位或经济收入的追求），却难以充分阐释国际权力关系对流动图景的形塑以及新的流动格局对国际政治的反向影响。高等教育国际化在这一时期已日益成为由民族国家主导的策略性活动，不再是高校主导时的偶发性、碎片化和边缘化面貌（p.3; 文雯等, 2023）。
 > - **结论** 随着全球多极化与区域化趋势凸显，以及国际力量对比发生重大变化，社会科学领域出现地缘政治回归热，这在很大程度上促成了高等教育研究地缘政治视角的兴起。
 
@@ -333,7 +335,7 @@ journal: "Journal of Higher Education"
 > 一项针对俄罗斯莫斯科国际关系学院的研究显示，课堂教学围绕伟大强国的想象组织课程内容与设置评估机制，将俄罗斯的国家身份与学生的认同深度绑定（Müller, 2011）。课程叙事不仅定义了国家是谁，也规定了公民应成为什么样的人。
 
 > [!case] 德国教科书中的环境安全叙事
-> 另一项针对德国教科书的研究表明，该国的课程文本常将环境冲突构建为对全球安全的威胁，强调全球北方国家对全球秩序稳定的责任，这间接合法化了针对外部的干预与军事预算的正当性（p.7; Ide, 2016）。正如福柯（M. Foucault）所言，教育机构通过有序的[[Knowledge Production\|知识生产]]与分配程序，将这些特定叙事转化为看似客观的[[Regimes of Truth|真理体制]]（Foucault, 1980），从而有助于特定地缘政治秩序的再生产。
+> 另一项针对德国教科书的研究表明，该国的课程文本常将环境冲突构建为对全球安全的威胁，强调全球北方国家对全球秩序稳定的责任，这间接合法化了针对外部的干预与军事预算的正当性（p.7; Ide, 2016）。正如[[Michel Foucault|福柯]]（M. Foucault）所言，教育机构通过有序的[[Knowledge Production\|知识生产]]与分配程序，将这些特定叙事转化为看似客观的[[Regimes of Truth|真理体制]]（Foucault, 1980），从而有助于特定地缘政治秩序的再生产。
 
 > [!case] 全球南方国家课程中的西方中心主义
 > 已有研究指出，全球南方国家的高校往往以国际化和世界一流为办学导向，在教学语言与评估标准上对标全球北方国家体系，这使得学生在学术训练中不断接触并内化了以全球北方国家为中心的知识形式与研究范式（p.7; Marginson, 2023）。我国人文社会科学各学科的教学法大多数方法都是来源于西方并根据中国的具体情况进行了不同程度的改良（Lim et al., 2020），这可能导致文化或知识帝国主义，限制学术界[[Emergence\|涌现]]多样化的声音和视角（p.7; Tlostanova, 2015）。教学场域也可能因此成为全球象征权力运行的重要节点，持续强化认知空间中的不平等结构。

@@ -7,7 +7,7 @@ aliases:
 summary: "尼采提出的认识论立场，主张不存在单一客观真理，真理价值源于认知者基于自身信念、欲望与生命视角的阐释建构。"
 type: concept
 domain: "epistemology"
-related_count: 14
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,6 +21,7 @@ related_concepts:
   - "[[Creativity]]"
   - "[[Student Attitude]]"
   - "[[Philosophical Aesthetics]]"
+  - "[[Physiological Aesthetics]]"
   - "[[Epoché]]"
 related_theories:
   - "[[Critical Theory]]"
@@ -31,6 +32,7 @@ related_persons:
   - "[[Friedrich Nietzsche]]"
   - "[[Martin Heidegger]]"
   - "[[Jürgen Habermas]]"
+  - "[[Frankfurt School]]"
 related_facts:
   - "[[Philosophy of Art]]"
 related_arguments:
@@ -39,7 +41,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-15
-updated: 2026-12-20
+updated: 2026-12-29
 ---
 
 ---
@@ -65,7 +67,7 @@ updated: 2026-12-20
 
 > [!feature] 核心要素
 > - **真理的修辞与诗性生成** 早在《论道德外意义上的真理与谎言》中，尼采便以[[Philosophical Aesthetics|美学]]修辞界定真理，并在《查拉图斯特拉如是说》与《善恶的彼岸》中把“诗人说谎太多”推广为世人皆是说谎者与艺术家（遥相呼应奥斯卡·王尔德 1889 年名篇《谎言的衰朽》），指出人们常将自身虚构误认为客观真理。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 147–148)]]
-> - **生命生理学根基** [[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）最先将尼采的认识论视角主义与其生理学美学连接起来，指出流动不居的审美视角是回应创造性生命的唯一恰当方式，而对永恒真理的执着会窒息生命发展。
+> - **生命生理学根基** [[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）最先将尼采的认识论视角主义与其[[Physiological Aesthetics|生理学美学]]连接起来，指出流动不居的审美视角是回应创造性生命的唯一恰当方式，而对永恒真理的执着会窒息生命发展。
 > - **趣味流转取代逻辑论证** 与视角主义相伴随，尼采在《快乐的科学》（§39）与《善恶的彼岸》（§2）中主张推动哲学前行的力量在于改变普遍趣味，各种意见连同其证明与反驳不过是趣味已然改变后的症候。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, p. 148)]]
 
 ---
@@ -100,7 +102,7 @@ updated: 2026-12-20
 > [!debates|notitle] 学术争议
 >
 > > [!axis] 视角主义是否必然滑向相对主义与自我指涉悖论
-> > 围绕视角主义在废除单一客观真理后，究竟保留了何种评判高下的尺度，当代分析哲学阐释与法兰克福学派批判理论存在尖锐分歧。
+> > 围绕视角主义在废除单一客观真理后，究竟保留了何种评判高下的尺度，当代分析哲学阐释与[[Frankfurt School|法兰克福学派]]批判理论存在尖锐分歧。
 > >
 > > - **非相对主义辩护（Nehamas, 1985; Clark, 1990）** 主张视角主义承认不同视角存在解释力与生命效力的高下之分，与某些阐释为真兼容，不构成自我指涉悖论。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, p. 234 n.30)]]
 > > - **理性批判悖论批评（Habermas, 1985）** 指出摒弃一切非审美理性尺度后，视角主义与审美原则本身也丧失了评判理性失败的合法依据，陷入自我矛盾。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 148–149)]]

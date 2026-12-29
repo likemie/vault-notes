@@ -9,7 +9,7 @@ aliases:
 summary: "索蒂里亚·格雷克与约阿基姆·林德格伦主编的比较教育研究确立的核心理论；分析现代国家在分权化与办学市场化后，放弃传统的直接行政命令，转而依托外部学校督导、专项质量审计、统一评估常模与公开评级，建立起新型的远程治理网络；督察人员被赋予知识中介与中继站功能，借助循证修辞与合规问责，促使学校在自主假象下达成对国家宏观目标的自我规训。"
 type: theory
 theory_field: "educational-policy-reform"
-theory_related_count: 27
+theory_related_count: 28
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -45,6 +45,7 @@ related_methods:
   - "[[External Auditor]]"
 related_instruments: []
 related_persons:
+  - "[[Michel Foucault]]"
   - "[[Jenny Ozga]]"
 related_facts:
   - "[[European Education]]"
@@ -57,7 +58,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-21
-updated: 2026-12-08
+updated: 2026-12-29
 ---
 
 ---
@@ -66,7 +67,7 @@ updated: 2026-12-08
 > - **解释对象** 解释欧洲及全球教育治理中，国家如何在经历学校分权化、地方自治与教育市场化改革后，重新维系中央集权控制与系统等值性的制度机制。
 > - **理论问题** 回应“国家放权是否意味着国家退出教育控制”的治理谜题，揭示现代国家如何通过转型为“规制国家”（Regulatory State），以看似专业、独立的中立督导取代以往粗暴的直接行政干预。
 > - **理论类型** 中层解释理论与批判政策社会学框架。
-> - **知识位置** 跨越比较教育学、政策社会学与公共治理研究，将福柯主义的“[[Governing at a Distance|远程治理]]”具体化落地为现代学校督察实践。
+> - **知识位置** 跨越比较教育学、政策社会学与公共治理研究，将[[Michel Foucault|福柯]]主义的“[[Governing at a Distance|远程治理]]”具体化落地为现代学校督察实践。
 
 > [!claim] 核心判断
 > 现代[[School Inspection|外部学校督导]]体现为一种高度精密的国家政治治理形态（Governing by Inspection）；国家通过设置法定评估领域、发布质量审计报告与实施法律制裁，将宏观政治意志转化为对单体学校的微观监控，督察人员则扮演着将宏观改革翻译进地方情境的“[[Boundary Spanner|知识经纪人]]与中继站”角色，促使学校在制度压力下主动依循国家常模重构自身实践。[[Argument_Segerholm_Lindgren_Novak_2022_SJER|(Segerholm et al., 2022, pp. 642, 654; Grek & Lindgren, 2015)]]
@@ -89,7 +90,7 @@ updated: 2026-12-08
 > [!feature] 借督导治理的核心构件
 > - **知识中继站与经纪人（Inspectors as Relays and Brokers）** 督察人员不仅是挑刺者，更是国家意识形态与教育研究知识的中介转译者，负责将抽象国家方针注入微观学校实践。[[Argument_Segerholm_Lindgren_Novak_2022_SJER|(Segerholm et al., 2022, p. 654)]]
 > - **硬控制与软循证的混合双轨（Amalgamation of Hard & Soft Governance）** 督导既手握行政撤销办学许可与罚款的“硬惩戒”底牌，又以发布研究综述与最佳实践指南的“软循证”形态塑造学校自我认同。[[Argument_Segerholm_Lindgren_Novak_2022_SJER|(Segerholm et al., 2022, p. 653)]]
-> - **[[Performativity|表演性]]透明与公众问责（Performative Transparency & Public Display）** 督导报告全网公开，成为家长[[School Choice|择校]]与媒体排名的核心数据源，借助社会舆论压力反向倒逼学校合规。
+> - **[[Performativity|表演性]]透明与公众问责（Performative Transparency & Public Display）** 督导报告全网公开，成为家长[[School Choice|择校]]与媒体排名的核心数据源，借助社会舆论压力反向促使学校合规。
 
 ---
 

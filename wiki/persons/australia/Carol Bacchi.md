@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: australia
 person_region: "australia"
-person_related_count: 26
+person_related_count: 27
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -51,14 +51,15 @@ related_methods:
   - "[[Critical Discourse Analysis]]"
   - "[[Content Analysis]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Michel Foucault]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Kuortti_2025_JEdPolicy]]"
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-12-12
+updated: 2026-12-29
 ---
 
 ---
@@ -89,7 +90,7 @@ updated: 2026-12-12
 >   - **代表著作** *Same Difference: Feminism and Sexual Difference* (1990); *Women, Policy and Politics* (1999)。
 >   - **关键概念／方法** 概念二元对立、[[Problem Finding|问题界定]]话语。
 >   - **阶段转向** 由传统实证政策评估转向[[Critical Discourse Analysis|批判话语分析]]，奠定对“问题建构”的理论敏感度。
-> - **2000 年代–2010 年代 — WPR 分析框架创立与政策[[Epistemology|认识论]]革命** 吸收福柯治理术、[[Regimes of Truth|真理政制]]与考古学思想，将 WPR 操作化为包含六大提问的完整后结构分析工具，确立“由政策干预措施逆推问题表征”的分析范式。
+> - **2000 年代–2010 年代 — WPR 分析框架创立与政策[[Epistemology|认识论]]革命** 吸收[[Michel Foucault|福柯]]治理术、[[Regimes of Truth|真理政制]]与考古学思想，将 WPR 操作化为包含六大提问的完整后结构分析工具，确立“由政策干预措施逆推问题表征”的分析范式。
 >   - **代表著作** *Analysing Policy: What's the Problem Represented to Be?* (2009)。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, p. 380)]]
 >   - **关键概念／方法** [[Bacchi's WPR Approach]]、[[Problematisation]]、政策实践文本。
 >   - **阶段转向** 突破传统[[Policy Science in Comparative Education|政策科学]]的“识别客观问题—设计中立方案”逻辑，确立政策生产知识与真理的[[Constructivist Paradigm|建构主义]]认识论。

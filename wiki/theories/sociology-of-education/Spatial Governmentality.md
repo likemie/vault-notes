@@ -7,7 +7,7 @@ aliases:
 summary: "空间治理术是尼古拉斯·罗斯对福柯治理术理论的空间化拓展，指出治理不仅是对身体与时间的规训，更本质地依赖于空间的构想、划界与操控；该理论通过领地化划界、空间化统治之眸与空间质地建模三大轴线，揭示了现代学校如何作为封闭性空间容器与资格筛选装置，规制不同人口群体的物理与社会流动。"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 30
+theory_related_count: 31
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -42,6 +42,7 @@ related_theories:
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Michel Foucault]]"
   - "[[Nikolas Rose]]"
   - "[[Noah Sobe]]"
   - "[[Thomas S. Popkewitz]]"
@@ -57,7 +58,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-10
-updated: 2026-12-18
+updated: 2026-12-29
 ---
 
 ---
@@ -66,7 +67,7 @@ updated: 2026-12-18
 > - **解释对象** 权力如何通过界定地理边界、绘制统计图表、规划建筑环境以及构建空间质地，对人类群体的流动、聚集和交往实施远距离协调与微观规训。
 > - **理论问题** 传统政治学与早期[[Governmentality|治理术]]研究过度偏重历时性时间维度与机构权力的单向压制，忽视了“空间”本身即是治理思想与行政权力的生产性构件；学校教育研究长期将校园视为中立的物理背景，无法解释空间区隔对流动人口的差[[Alienation|异化]]排斥。
 > - **理论类型** 批判社会学、教育政治学与空间社会学理论框架。
-> - **知识位置** 承袭米歇尔·福柯（Michel Foucault）的微观权力与治理术学说，由[[Nikolas Rose|尼古拉斯·罗斯]]（Nikolas Rose）在政治社会学领域系统化，并由[[Noah Sobe|诺亚·索比]]（Noah W. Sobe）与梅丽莎·菲舍尔（Melissa G. Fischer）等学者引入比较教育学与空间转向研究。
+> - **知识位置** 承袭[[Michel Foucault|米歇尔·福柯]]（Michel Foucault）的微观权力与治理术学说，由[[Nikolas Rose|尼古拉斯·罗斯]]（Nikolas Rose）在政治社会学领域系统化，并由[[Noah Sobe|诺亚·索比]]（Noah W. Sobe）与梅丽莎·菲舍尔（Melissa G. Fischer）等学者引入比较教育学与空间转向研究。
 
 > [!claim] 核心判断
 > 现代社会的权力运作本质上是空间化的；国家与专业机构并非仅在预先存在的地理空间中发号施令，而是通过“领地化划界”、“空间化统治之眸”以及“空间质地建模”三大技术，持续生产出可计算、可干预的治理单元。学校在这一体制中承担着双重空间职能：既是把人群固定于特定物理网格内的规训容器，又是评判个体是否具备进入其他社会空间资格的筛选关卡。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, pp. 360–361)]]
@@ -86,7 +87,7 @@ updated: 2026-12-18
 > [!dev-timeline] 理论演变与教育学移植
 > - **1999 年 — 政治社会学系统化** Rose 在《自由的力量》中提出治理思想空间化的三条轴线，奠定了从[[Space Production|空间生产]]透视现代自由主义治理技术的基础。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, p. 360)]]
 > - **2000 年 — [[Two Problematics of Educational Inclusion and Exclusion|双重问题式]]框架的提出** [[Thomas S. Popkewitz|托马斯·S·波普科维茨]]与斯韦克·林德布拉德（Popkewitz & Lindblad, 2000）提出教育治理中宏观“公平-参与”与微观“知识系统”的双重排斥问题式，为空间权力的文化分析奠定基础。
-> - **2009 年 — 比较教育学空间转向与双重问题式统合** Sobe 与 Fischer 将空间治理术框架全面引入流动性、移民与少数群体教育研究，明确指出学校是空间化治理的枢纽节点，并将“空间实践”（流动与阻隔）作为弥合制度准入与知识分类双重问题式的关键纽带。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, pp. 360–361, 367–368)]]
+> - **2009 年 — 比较教育学空间转向与双重问题式整合** Sobe 与 Fischer 将空间治理术框架全面引入流动性、移民与少数群体教育研究，明确指出学校是空间化治理的枢纽节点，并将“空间实践”（流动与阻隔）作为弥合制度准入与知识分类双重问题式的关键纽带。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, pp. 360–361, 367–368)]]
 
 ---
 
@@ -138,7 +139,7 @@ graph TD
 > [!example|notitle]
 > 在美国《[[No Child Left Behind Act 2001|不让一个孩子掉队法案]]》实施背景下，公立学校既通过考勤与安全门禁将底层流动儿童约束在校舍内，又在学校报告卡中将频繁中途转学的学生标记为拉低学业达标率的负面指标，使其在事实上面临隐性劝退与分流排斥。
 
-> [!theory-proposition] 命题四｜空间实践是统合教育制度准入与深层文化分类的核心纽带
+> [!theory-proposition] 命题四｜空间实践是整合教育制度准入与深层文化分类的核心纽带
 > 传统教育研究长久割裂了关注宏观资源分配与法律代表性的“公平-[[Methexis|参与问题]]式”（Equity-Participation Problematic）和关注微观思维理性与身份评判的“[[Knowledge Questions|知识问题]]式”（Problematic of Knowledge）。空间治理术表明，学校的日常运作本质上是一系列具体的“空间实践”（Spatial Practices）：通过对物理边界的构筑、对人口流动的催化或阻滞（Flows and Stoppages），学校既在物质层面硬性决定谁能进入校园空间，又在文化层面根据[[Sedentarism|定居主义]]规范裁定何种流动是合法的时代美德、何种流动是需要矫正的病态偏常。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, pp. 367–368)]]
 
 > [!example|notitle]

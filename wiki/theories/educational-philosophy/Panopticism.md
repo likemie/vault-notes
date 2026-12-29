@@ -10,10 +10,10 @@ aliases:
 summary: "源于边沁建筑构想并由福柯系统阐述的微观权力理论，指出权力依托可见性的结构性非对称与潜在注视假定，将外部强制转化为被监视者的内在心理自律，广泛用于解构教育测验软件、绩效问责与数字全景监控。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 49
-theory_related_level: 4
-theory_related_stars: "💎⭐"
-theory_related_color: "#fce7f3"
+theory_related_count: 51
+theory_related_level: 5
+theory_related_stars: "💎⭐⭐"
+theory_related_color: "#ffedd5"
 tags:
   - foucault
   - panopticism
@@ -49,6 +49,7 @@ related_concepts:
   - "[[Barometer of Achievement]]"
   - "[[Ontology]]"
 related_theories:
+  - "[[Foucault's Disciplinary Power]]"
   - "[[Post-structuralism]]"
   - "[[Societies of Control]]"
   - "[[Imagined Community]]"
@@ -57,6 +58,7 @@ related_methods:
 related_instruments:
   - "[[Assessment Tools for Teaching and Learning]]"
 related_persons:
+  - "[[Michel Foucault]]"
   - "[[Pramoedya Ananta Toer]]"
   - "[[Ewald Terhart]]"
   - "[[John Hattie]]"
@@ -80,16 +82,16 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-16
-updated: 2026-12-12
+updated: 2026-12-29
 ---
 
 ---
 
 > [!theory-position] 理论定位
-> - **解释对象** 现代规训权力如何通过可见性的空间配置、程序注视与心理假定，将外部强制转化为被治理者的内在自我约束。
+> - **解释对象** 现代[[Foucault's Disciplinary Power|规训权力]]如何通过可见性的空间配置、程序注视与心理假定，将外部强制转化为被治理者的内在自我约束。
 > - **理论问题** 传统主权权力理论将权力等同于自上而下的物理压制与肉体惩戒，无法解释现代制度中权力运作高度隐蔽、经济高效且自动运转的机制。
 > - **理论类型** 微观权力分析理论与批判哲学视角。
-> - **知识位置** 所属[[Post-structuralism|后结构主义]]权力哲学与[[Critical Pedagogy|批判教育学]]传统，源于杰里米·边沁（Jeremy Bentham）建筑学设想，由米歇尔·福柯（Michel Foucault）系统阐发，后续由吉尔·德勒兹（Gilles Deleuze）发展为[[Societies of Control|控制社会]]理论。
+> - **知识位置** 所属[[Post-structuralism|后结构主义]]权力哲学与[[Critical Pedagogy|批判教育学]]传统，源于杰里米·边沁（Jeremy Bentham）建筑学设想，由[[Michel Foucault|米歇尔·福柯]]（Michel Foucault）系统阐发，后续由吉尔·德勒兹（Gilles Deleuze）发展为[[Societies of Control|控制社会]]理论。
 
 > [!claim] 核心判断
 > 全景敞视主义的核心判断是：权力行使的成效立足于可见性的结构性非对称，通过使被监视者确信自身时刻处于潜在的注视之下，诱导主体自觉按照统治规范审查并修正自身言行，实现权力的持续[[Automaticity|自动化]]运转与最小成本治理。[[Argument_Terhart_2011_JCS|(Terhart, 2011, p. 430)]]

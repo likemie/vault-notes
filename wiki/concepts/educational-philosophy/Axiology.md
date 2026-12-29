@@ -8,10 +8,10 @@ aliases:
 summary: "研究者在探究中所持有的价值、信念与意义目的系统，位于研究推导阶梯最顶层，界定何为有价值的知识并统领本体论、认识论与方法论选择。"
 type: concept
 domain: "educational-philosophy"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 23
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - theme/epistemology
   - theme/research-philosophy
@@ -27,6 +27,8 @@ related_concepts:
   - "[[Variable]]"
   - "[[Evaluation Research]]"
   - "[[Philosophical Aesthetics]]"
+  - "[[Aesthetic Experience]]"
+  - "[[Instrumental Rationality]]"
   - "[[Postpositivism]]"
 related_theories:
   - "[[Complexity Theory]]"
@@ -34,8 +36,10 @@ related_theories:
 related_methods:
   - "[[Ideology Critique]]"
   - "[[Action Research]]"
+  - "[[Participatory Research]]"
 related_persons:
   - "[[Auguste Comte]]"
+  - "[[Frankfurt School]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
@@ -43,7 +47,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-13
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 ---
@@ -124,9 +128,9 @@ updated: 2026-12-21
 ---
 
 > [!dev-timeline] 概念演变
-> - **古典哲学时期 — 善恶与道德本体起源** 探讨伦理（道德善恶）与[[Philosophical Aesthetics|美学]]（审美体验）的本体起源，追问城邦正义与理想人性的本质。
+> - **古典哲学时期 — 善恶与道德本体起源** 探讨伦理（道德善恶）与[[Philosophical Aesthetics|美学]]（[[Aesthetic Experience|审美体验]]）的本体起源，追问城邦正义与理想人性的本质。
 > - **19世纪末至20世纪中叶 — [[Positivism\|实证主义]]的[[Value Neutrality\|价值无涉]]神话** [[Auguste Comte\|奥古斯特·孔德]]（Auguste Comte）与逻辑实证主义将科学等同于价值中立（Wertfreiheit），将价值判断斥为不可验证的形而上学臆测，试图在科学中彻底驱逐价值。
-> - **20世纪中后期 — [[Critical Theory\|批判理论]]与后实证反思** 法兰克福学派揭露工具理性的意识形态欺骗，指出“无良知科学”的毁灭性风险；[[Postpositivism\|后实证主义]]正式确立“事实必定是理论负载与价值负载（theory-laden and value-laden）”的[[Epistemology\|认识论]]命题。
+> - **20世纪中后期 — [[Critical Theory\|批判理论]]与后实证反思** [[Frankfurt School|法兰克福学派]]揭露[[Instrumental Rationality|工具理性]]的意识形态欺骗，指出“无良知科学”的毁灭性风险；[[Postpositivism\|后实证主义]]正式确立“事实必定是理论负载与价值负载（theory-laden and value-laden）”的[[Epistemology\|认识论]]命题。
 > - **21世纪前沿 — 复杂性与参与式行动共生** [[Complexity Theory\|复杂性理论]]与[[Action Research\|行动研究]]彻底确立探究者的价值内嵌性，教育研究全面拥抱价值反思、社会正义诉求与多元共生网络。
 
 ---
@@ -147,7 +151,7 @@ updated: 2026-12-21
 > | [[Positivism]] | 概念 | 宣称科学探究应保持价值无涉的研究范式，是价值论批判反思的主要对象 |
 > | [[Critical Theory]] | 理论 | 揭露工具理性背后的意识形态与权力结构，主张研究显性承担解放价值 |
 > | [[Complexity Theory]] | 理论 | 将研究者自身价值系统视为内嵌于复杂适应系统演化的重要变量 |
-> | [[Action Research]] | 方法 | 以实践改进与社会正义为显性价值承诺的参与式研究路径 |
+> | [[Action Research]] | 方法 | 以实践改进与社会正义为显性价值承诺的[[Participatory Research\|参与式研究]]路径 |
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al. (2011)]] — 将价值论作为元理论顶层纳入 Hitchcock & Hughes 研究五层推导阶梯，系统阐述教育研究与政策决策的价值共生性。

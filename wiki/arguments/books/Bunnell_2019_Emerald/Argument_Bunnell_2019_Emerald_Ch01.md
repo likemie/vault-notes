@@ -10,7 +10,7 @@ title: "Argument_Bunnell_2019_Emerald_Ch01"
 argument_key: "Argument_Bunnell_2019_Emerald_Ch01"
 argument_display_title: "International Schooling and Education in the ‘New Era’: Emerging Issues · Ch01"
 argument_kind: "book-chapter"
-argument_related_count: 76
+argument_related_count: 79
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -85,11 +85,13 @@ related_persons:
   - "[[Pierre Bourdieu]]"
   - "[[Tristan Bunnell]]"
   - "[[Jane Knight]]"
+  - "[[Steven Lukes]]"
   - "[[Émile Durkheim]]"
   - "[[Max Weber]]"
   - "[[Karl Marx]]"
   - "[[Auguste Comte]]"
   - "[[Hannah Arendt]]"
+  - "[[Michel Foucault]]"
   - "[[Jean-Jacques Rousseau]]"
   - "[[Plato]]"
   - "[[John W. Meyer]]"
@@ -106,12 +108,13 @@ related_facts:
   - "[[World Trade Organization]]"
   - "[[ASEAN]]"
   - "[[OECD]]"
+  - "[[College Board]]"
   - "[[International School of Geneva]]"
   - "[[United Nations International School]]"
   - "[[Cognita]]"
 status: draft
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-29
 ---
 
 ---
@@ -237,7 +240,7 @@ updated: 2026-12-15
 > |---|---|---|
 > | **Table 1：2000–2017 年四项指标增幅（2017 年 12 月发布，p. 23）** | 学校 **+245%**｜学生 **+385%**｜教职员工 **+398%**｜学费收入 **+778%** | 学生增速远超学校增速，反映存量校扩招与新建校单体规模扩大；学费收入暴涨且需求未减，显示部分学校具有凡勃仑/炫耀性商品（Veblen/Snob Good）的正向价格弹性（pp. 23–24） |
 > | **Table 2：2017 年 12 月四大区域学校数（合计 9,215 所，p. 24）** | 亚洲（含中东）**5,344**｜欧洲 **1,843**｜美洲 **1,199**｜非洲 **829** | 亚洲学校数为欧洲的 3 倍，东盟贸易区与海湾地区成为全球增长核心极（pp. 24–25） |
-> | **Table 3：2017 年 12 月各课程学校数**（p. 25） | 英国课程 **3,553**｜美国课程 **1,983**｜[[IB Diploma Programme\|IBDP]] **1,513**｜国际文凭小学项目（IBPYP）**847**｜国际文凭中学项目（IBMYP）**577**｜剑桥国际小学课程（Cambridge International Primary Programme, CIPP）**566** | 仅美国课程即超 IBDP，英国课程超 IB 三大项目总和；剑桥、爱德思与美国大学理事会成为可购买的品牌化质量保证，标志生源已从跨国流动侨民转向寻求名校通道与社交网络的本地学生（pp. 25–26） |
+> | **Table 3：2017 年 12 月各课程学校数**（p. 25） | 英国课程 **3,553**｜美国课程 **1,983**｜[[IB Diploma Programme\|IBDP]] **1,513**｜国际文凭小学项目（IBPYP）**847**｜国际文凭中学项目（IBMYP）**577**｜剑桥国际小学课程（Cambridge International Primary Programme, CIPP）**566** | 仅美国课程即超 IBDP，英国课程超 IB 三大项目总和；剑桥、爱德思与[[College Board\|美国大学理事会]]成为可购买的品牌化质量保证，标志生源已从跨国流动侨民转向寻求名校通道与社交网络的本地学生（pp. 25–26） |
 
 > [!sub-claim] 2. 未来十年四项核心指标都将翻倍，但每年缺口六万名教师
 
@@ -277,8 +280,8 @@ updated: 2026-12-15
 > [!sub-claim] 1. 行业协会压制批判讨论，商业私校又刻意回避外界研究
 
 > [!warrant]- 理论匮乏的制度根源与经典社会学工具箱
-> - **保护性机构的非决策权力** 冷战高峰期成立于全球北方的保护性机构，如美国海外学校办公室（US Office of Overseas Schools）、欧洲国际学校理事会（European Council of International Schools, ECIS）、英国海外学校理事会（Council of British International Schools, COBIS）与国际文凭组织（International Baccalaureate Organization, IBO），行使史蒂文·卢克斯（Steven Lukes）界定的非决策权力（non-decisional power），通过会议议程将讨论限定于实践层面，阻止对商业化与新殖民化展开批判性反思（[[Praxis|praxis]]）。（p. 32）
-> - **经典社会学缺席与补足路径** 由此导致[[Émile Durkheim|埃米尔·涂尔干]]（Émile Durkheim，如失范 anomie）、[[Max Weber|马克斯·韦伯]]（Max Weber）与[[Karl Marx|马克思]]等经典思想家长期缺席；正如卡尔·曼海姆（Karl Mannheim）所主张的，社会学应直面真实生活议题（Loader, 2018），[[Auguste Comte|奥古斯特·孔德]]（Auguste Comte）的利他主义、[[Hannah Arendt|汉娜·阿伦特]]（Hannah Arendt）的积极生活（*vita activa*）、米歇尔·福柯（Michel Foucault）的权力-知识、批判教育社会学文献（Ballantine, Hammack, & Stuber, 2017; Musgrave, 2017; Swift, 2017; Brown, 2018）以及巴斯大学教育系近 25 年的研究传统（Hayden & Thompson, 2017）亟待引入这一场域。（pp. 32–33）
+> - **保护性机构的非决策权力** 冷战高峰期成立于全球北方的保护性机构，如美国海外学校办公室（US Office of Overseas Schools）、欧洲国际学校理事会（European Council of International Schools, ECIS）、英国海外学校理事会（Council of British International Schools, COBIS）与国际文凭组织（International Baccalaureate Organization, IBO），行使[[Steven Lukes|史蒂文·卢克斯]]（Steven Lukes）界定的非决策权力（non-decisional power），通过会议议程将讨论限定于实践层面，阻止对商业化与新殖民化展开批判性反思（[[Praxis|praxis]]）。（p. 32）
+> - **经典社会学缺席与补足路径** 由此导致[[Émile Durkheim|埃米尔·涂尔干]]（Émile Durkheim，如失范 anomie）、[[Max Weber|马克斯·韦伯]]（Max Weber）与[[Karl Marx|马克思]]等经典思想家长期缺席；正如卡尔·曼海姆（Karl Mannheim）所主张的，社会学应直面真实生活议题（Loader, 2018），[[Auguste Comte|奥古斯特·孔德]]（Auguste Comte）的利他主义、[[Hannah Arendt|汉娜·阿伦特]]（Hannah Arendt）的积极生活（*vita activa*）、[[Michel Foucault|米歇尔·福柯]]（Michel Foucault）的权力-知识、批判教育社会学文献（Ballantine, Hammack, & Stuber, 2017; Musgrave, 2017; Swift, 2017; Brown, 2018）以及巴斯大学教育系近 25 年的研究传统（Hayden & Thompson, 2017）亟待引入这一场域。（pp. 32–33）
 
 > [!case] 耀中双校长制与英国私校[[Satellite College|卫星学院]]模式的研究空白
 > - **实践导向的既有研究局限** 既有国际学校研究多停留在教学目标（如国际情怀）、课程、教师专业发展、[[Third Culture Kids|第三文化孩子]]（Third Culture Kids, TCKs）与领导力等实践议题上，缺乏理论根基（Budrow & Tarc, 2018, p. 865）。（pp. 33–34）

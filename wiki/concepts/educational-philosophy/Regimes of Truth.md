@@ -7,7 +7,7 @@ aliases:
 summary: "米歇尔·福柯提出的权力-知识概念，指特定社会或治理体制中被认可为‘客观真理’的规范知识系统、真假区分技术与话语实践机制；在教育治理中，表现为将质量、竞争力与市场理性包装为不容置疑的客观准则，从而规训并合法化国家教育改革与商业化重塑。"
 type: concept
 domain: "educational-philosophy"
-related_count: 32
+related_count: 34
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -51,28 +51,30 @@ related_methods:
   - "[[Discourse Analysis]]"
 related_instruments: []
 related_persons:
+  - "[[Michel Foucault]]"
   - "[[Carol Bacchi]]"
 related_facts:
+  - "[[European Education]]"
   - "[[EU]]"
 related_arguments:
   - "[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon]]"
   - "[[Argument_Kuortti_2025_JEdPolicy]]"
 status: completed
 created: 2026-10-28
-updated: 2026-11-19
+updated: 2026-12-29
 ---
 
 ---
 
 > [!def] Regimes of Truth
-> **真理体制（Regimes of Truth）** 是法国哲学家米歇尔·福柯（Michel Foucault）提炼的核心权力-知识[[Construct|理论构念]]，指特定社会或历史时期中由制度、技术与实践支撑的[[Discourse|话语]]网络，规定了哪些知识系统是可接受的、哪些陈述具有“真理”效力，并确立区分真假陈述的标准、测量规程与制裁机制。在教育治理研究中，它被用于解构超国家机构与主权国家如何将质量保障、[[Competitiveness|竞争力]]、[[Human Capital Theory|人力资本]]与市场化逻辑自然化为不证自明的客观公理，以此掌控[[Politics of Knowledge|知识政治]]并规训成员国或地方院校的体制重塑。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 480–481, 492–493)]]; [[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 2–4)]]
+> **真理体制（Regimes of Truth）** 是法国哲学家[[Michel Foucault|米歇尔·福柯]]（Michel Foucault）提炼的核心权力-知识[[Construct|理论构念]]，指特定社会或历史时期中由制度、技术与实践支撑的[[Discourse|话语]]网络，规定了哪些知识系统是可接受的、哪些陈述具有“真理”效力，并确立区分真假陈述的标准、测量规程与制裁机制。在教育治理研究中，它被用于解构超国家机构与主权国家如何将质量保障、[[Competitiveness|竞争力]]、[[Human Capital Theory|人力资本]]与市场化逻辑自然化为不证自明的客观公理，以此掌控[[Politics of Knowledge|知识政治]]并规训成员国或地方院校的体制重塑。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 480–481, 492–493)]]; [[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 2–4)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向权力生产真理、真理反哺权力的共生网络，强调真理是植根于特定制度化规程与权力关系中被生产和维持的实践效应。
 > - **用途** 帮助研究者透视看似中立客观的教育改革词汇（如质量标准、基准线、绩效评估、自负盈亏）背后的规训实质，揭示其如何将特定的经济与政治诉求转化为不可挑战的客观理性。
 > - **边界** 侧重解构宏观到中观的话语与治理合法性机制，不直接等同于微观课堂[[Epistemology|认识论]]或个体认知真理判别。
 
-> [!citation-card] 欧洲教育治理中的真理体制建构
+> [!citation-card] [[European Education|欧洲教育]]治理中的真理体制建构
 > 在此语境下，直接源自跨国企业绩效考评程序的[[Open Method of Coordination|开放协调法]]催生了对[[Technologies of Surveillance|监视技术]]的制度需求，以此作为衡量既定目标达标进度的工具……欧洲教育图景逐步被特定的真理体制与知识系统所主导，[[Technical Rationality|技术官僚理性]]被持续引入、再生产并赋予合法性，最终依托[[Governmentality|治理术]]与监视技术构建起现代欧洲教育[[Panopticism|全景敞视]]体系。
 >
 > *Thus the European educational landscape is gradually dominated by 'regimes of truth' and 'systems of knowledge', which introduce, reproduce and legitimise the technocratic rationale in order to establish a modern European Panopticon based on technologies of governmentality, surveillance and control.* ([[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias & Roussakis, 2009, pp. 492–493]])
@@ -149,7 +151,7 @@ updated: 2026-11-19
 > > - **实证主义与技术官僚论** 坚称教育[[Performance Indicators|绩效指标]]、质量基准与国际排名是反映客观教育生产效率与治理效能的中立科学规律，为[[Evidence-Based Policy-Making|循证决策]]提供真实依据。
 > > - **福柯批判社会学派（Foucault, 1980; [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias & Roussakis, 2009]]）** 反驳指出任何真理标准皆是特定权力关系的制度化结晶，将经济效能抬升为中立真理实质上是[[Neoliberalism|新自由主义]]权力行使的规训策略。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 480–481)]]
 >
-> > [!axis] 全球真理体制刚性闭锁 vs 地方能动性与反思抵抗
+> > [!axis] 全球真理体制刚性封闭 vs 地方能动性与反思抵抗
 > > - **总体规训论** 认为超国家真理体制通过指标体系与资源配置对成员国及地方机构形成严密的全景敞视控制，地方政策制定者只能被动顺从与内化。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 492–493)]]
 > > - **在地转译与抵抗论（[[Argument_Kuortti_2025_JEdPolicy|Kuortti, 2025]]）** 指出在具体实践中，教师工会、地方行政官员与学校主体依托既有公法传统与职业伦理展开话语博弈，对真理体制的单一垄断形成局部抵抗与意义撕裂。
 

@@ -34,9 +34,10 @@ books/**/*.EPUB
 # Personal files (signature etc.), never pushed.
 private/
 
-# Local datasets, generated output, and accidental home-directory copies.
+# Local datasets, generated output, raw inbox, and accidental home-directory copies.
 /datasets/
 /output/
+/raw/
 /Users/
 
 # Rust build artifacts

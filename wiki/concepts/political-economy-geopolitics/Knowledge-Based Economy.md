@@ -7,7 +7,7 @@ aliases:
 summary: "以知识、创新、高等教育、研发与高阶思维技能作为价值创造与全球竞争核心要素的经济形态；在技术自动化与AI浪潮下，其战略重心从静态专业知识转向高阶认知能力，但面临宏观政策宣示与微观学业评价滞后的深层制度悖论。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 125
+related_count: 127
 related_level: 12
 related_stars: "💎💎💎💎"
 related_color: "#ddd6fe"
@@ -113,6 +113,7 @@ related_persons:
   - "[[Fazal Rizvi]]"
   - "[[Bob Lingard]]"
   - "[[Sotiria Grek]]"
+  - "[[Michel Foucault]]"
   - "[[Friedrich List]]"
 related_facts:
   - "[[OECD]]"
@@ -150,10 +151,11 @@ related_arguments:
   - "[[Argument_Erfurth_2022_education-hubs]]"
   - "[[Argument_Lim_2015_CurricInq]]"
   - "[[Argument_Gopinathan_2007_GSE]]"
+  - "[[Argument_Jöns_Hoyler_2013_Geoforum]]"
 confidence: high
 status: completed
 created: 2026-05-07
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 ---
@@ -273,7 +275,7 @@ updated: 2026-12-21
 > **脱离具体课程的成人生活技能与自我规制主体塑造** 格雷克论证，面向知识经济竞争的大规模测评（如 PISA）实现了教育评价认识论上的深刻转向：测验彻底跳过各个国家具体的教学大纲与课程内容，转而直接考查 15 岁学生在成人生活与未来劳动力市场中应对现实挑战所需的功能性核心素养。这一评价[[Paradigm|范式]]将传统仅针对成人的[[Lifelong Learning|终身学习]]概念前置至基础教育阶段，要求学生自我报告[[Student Motivation|学习动机]]与策略，从而将应对不确定经济竞争的风险转嫁给个体，驱动受教育者成为对自身[[Human Capital Theory|人力资本]]增值负责、具备主动自我调节能力的知识经济劳动力。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 26–27, 35)]]
 
 > [!claim] [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]]
-> **里斯本战略与知识经济的[[Panopticism|全景敞视建筑]]** 帕西亚斯与鲁萨基斯运用福柯权力-规训理论解构欧盟教育政策指出，里斯本战略将欧洲建构为“全球最具竞争力的知识经济体”的宏图，实质上打造了一座超国家教育全景敞视建筑。在这一技术官僚知识经济中，知识被重新定义为具有保质期、随技术迭代迅速折旧的易耗商品；教育体系被全面工具化为服务于地缘经济竞争的支柱，依托开放协调法（OMC）与量化指标网络将各主权成员国规训在持续横向对标的监视网络之中。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 480–482, 486–487, 492–493)]]
+> **里斯本战略与知识经济的[[Panopticism|全景敞视建筑]]** 帕西亚斯与鲁萨基斯运用[[Michel Foucault|福柯]]权力-规训理论解构欧盟教育政策指出，里斯本战略将欧洲建构为“全球最具竞争力的知识经济体”的宏图，实质上打造了一座超国家教育全景敞视建筑。在这一技术官僚知识经济中，知识被重新定义为具有保质期、随技术迭代迅速折旧的易耗商品；教育体系被全面工具化为服务于地缘经济竞争的支柱，依托开放协调法（OMC）与量化指标网络将各主权成员国规训在持续横向对标的监视网络之中。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 480–482, 486–487, 492–493)]]
 
 ---
 

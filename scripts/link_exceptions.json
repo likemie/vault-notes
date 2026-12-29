@@ -4676,5 +4676,43 @@
       "sentence": "**赋形的质料（*morphe* 与 *hyle*）** 作为一切传统美学理论的基石，同样难逃适用过宽的缺陷，几乎可套用于世间万物，甚至包括人与上帝（pp.",
       "target": "wiki/facts/germany/Aesthetic Theory.md"
     }
+  ],
+  "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Lin_2026_JECNUES.md": [
+    {
+      "sentence": "巴斯德象限与链式模型首先在知识生产层面拆除单向线性链条，使教育、科技、人才不再是流水线上依次接续的阶段，而被重新定位为同一创新网络中相互嵌入的多重维度；实践智慧理论进一步把知识生产变革与创新人才成长规律连接起来，说明为何创新能力无法单靠课堂讲授获得；制度耦合理论则划清一体推进与体制合一的边界，将改革重心从设计更完善的跨部门协调机制转向跨系统边界上的接口节点建设，进而落地为省域中观尺度区域治理的制度转换方案与四重边界意识。",
+      "target": "wiki/concepts/political-economy-geopolitics/Institutional Conversion.md"
+    },
+    {
+      "sentence": "经由学术交流、国际组织与政策模仿扩散到全球后，各国科学政策体系普遍分设教育与科技管理部门，按阶段切分高校、科研院所与企业。",
+      "target": "wiki/concepts/educational-philosophy/Mimesis.md"
+    },
+    {
+      "sentence": "贯穿创新全过程，兼具知识再生产场域功能",
+      "target": "wiki/concepts/sociology-of-education/Champ.md"
+    },
+    {
+      "sentence": "评审偏好安全研究并系统性过滤非共识、高风险探索，资助由发现驱动异化为合规驱动。",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    },
+    {
+      "sentence": "**教育系统（蓝方）** 常规学术人才培养周期长达 11 年（4 年本科、3 年硕士与 4 年博士），知识框架建构、方法掌握与学术风格形成需要时间积累；前沿知识也需经检验、筛选与结构化处理才能转化为可传授课程。",
+      "target": "wiki/concepts/curriculum/Knowledge Framework.md"
+    },
+    {
+      "sentence": "**原创基础研究（蓝方）** 起点无法清晰定义成功标准、过程无法预见关键突破时点、终点无法预知成果形态和价值维度；若立项之初即可完整描绘结果图景，便属于“技术施工图”而非真正研究。",
+      "target": "wiki/concepts/competency-and-assessment/Success Criteria.md"
+    },
+    {
+      "sentence": "case] 高校交叉研究院与协同创新中心的双重困境",
+      "target": "wiki/concepts/university-industry-collaboration/Innovation Hub.md"
+    },
+    {
+      "sentence": "“科研资源—人才培养”嵌合机制",
+      "target": "wiki/concepts/political-economy-geopolitics/Engrenage.md"
+    },
+    {
+      "sentence": "政府可以设定方向、搭建平台、配置资源，但涉及“谁是最合适的研究者”“哪条技术路线最有前景”等专业判断，仍须交由科学共同体通过同行评议作出。",
+      "target": "wiki/concepts/educational-policy-reform/Professional Judgment.md"
+    }
   ]
 }

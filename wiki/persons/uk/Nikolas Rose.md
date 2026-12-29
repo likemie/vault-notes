@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 31
+person_related_count: 32
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -52,6 +52,7 @@ related_instruments: []
 related_persons:
   - "[[Fazal Rizvi]]"
   - "[[Bob Lingard]]"
+  - "[[Michel Foucault]]"
   - "[[Jenny Ozga]]"
   - "[[Stephen Ball]]"
   - "[[Alain Desrosières]]"
@@ -65,7 +66,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-14
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 ---
@@ -84,7 +85,7 @@ updated: 2026-12-21
 
 > [!timeline] 生平与职涯
 > - **1947 年** 出生于英国伦敦，早年在萨塞克斯大学修习生物学，后转向伦敦大学学院（UCL）与伦敦政治经济学院攻读心理学与社会学，奠定了其贯通生命科学、临床医学与权力政治社会学的跨学科研究视野。
-> - **1970–1980 年代** 投身于批判心理学运动，创办著名理论期刊《意识形态与意识》（*Ideology & Consciousness*）；任教于布鲁内尔大学社会学系，运用米歇尔·福柯（Michel Foucault）晚期思想剖析现代心理学、精神病学与福利国家对公民日常行为的微观管辖。
+> - **1970–1980 年代** 投身于批判心理学运动，创办著名理论期刊《意识形态与意识》（*Ideology & Consciousness*）；任教于布鲁内尔大学社会学系，运用[[Michel Foucault|米歇尔·福柯]]（Michel Foucault）晚期思想剖析现代心理学、精神病学与福利国家对公民日常行为的微观管辖。
 > - **1989 年** 出版奠基性著作《治理灵魂：塑造私人自我》（*Governing the Soul*），系统提出“[[Psychologisation|心理化]]治理”[[Paradigm|范式]]，揭示新自由主义如何通过普及“自主、自由与自我实现”的心理学术语实现对劳动者的深度柔性规训。
 > - **1990 年代** 加盟伦敦政治经济学院（LSE）担任社会学教授并出任系主任；与彼得·米勒（Peter Miller）密切合作，开创高级自由主义[[Governmentality|治理术]]研究纲领；1999 年出版里程碑理论专著《自由的权力：重构政治思想》（*Powers of Freedom*）。
 > - **2000 年代至今** 2012 年转任伦敦国王学院社会学系创系主任；深入开拓生物政治学、神经科学社会学与全球心理健康政策研究；其关于[[Governing at a Distance|远处治理]]与量化规训的论断被全球比较教育学与批判政策分析奉为经典理论资源。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 447–448, 453)]]

@@ -7,7 +7,7 @@ aliases:
 summary: "源自德国批判理论的教育治理分析概念，指超越正式政府机构的文化性软权力过程，通过嵌入的知识实践与社会叙事实施“先诱惑、后束缚”的拥抱式治理。"
 type: concept
 domain: "comparative-education"
-related_count: 13
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -31,6 +31,7 @@ related_instruments: []
 related_persons:
   - "[[Terri Seddon]]"
   - "[[Karl Marx]]"
+  - "[[Michel Foucault]]"
 related_facts:
   - "[[PISA]]"
   - "[[World Yearbook of Education]]"
@@ -39,7 +40,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-09
-updated: 2026-12-10
+updated: 2026-12-29
 ---
 
 ---
@@ -83,7 +84,7 @@ updated: 2026-12-10
 > |:-----|:-----|:-----|
 > | [[Educational Space]] | 概念 | 社会化建构是驱动教育空间中文化治理与政策吸纳的核心机制。 |
 > | [[Travelling Policy]] | 概念 | 流动政策通过社会化建构的诱惑与规训机制穿透本土教育体系。 |
-> | [[Governmentality]] | 理论 | 社会化建构从文化与叙事维度具体化了福柯治理术的运作方式。 |
+> | [[Governmentality]] | 理论 | 社会化建构从文化与叙事维度具体化了[[Michel Foucault\|福柯]]治理术的运作方式。 |
 > | [[PISA]] | 事实 | 典型依托国际排名诱惑与基准指标束缚发挥社会化建构效应的测评项目。 |
 
 ---

@@ -6,7 +6,7 @@ aliases:
 summary: "以马克思、海德格尔、法兰克福学派、哈贝马斯与芬伯格为思想脉络的理论框架，主张技术承载社会权力与价值偏好，从社会权力批判与社会理性批判双向度审视技术对教育与人才选拔的支配逻辑及民主化重构路径。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 26
+theory_related_count: 28
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Enframing]]"
   - "[[Technical Rationality]]"
   - "[[Communicative Rationality]]"
+  - "[[Lifeworld]]"
   - "[[Top-Notch Innovative Talent]]"
   - "[[Paradigm]]"
   - "[[Open-Mindedness]]"
@@ -40,6 +41,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Karl Marx]]"
+  - "[[Frankfurt School]]"
   - "[[Martin Heidegger]]"
   - "[[Max Horkheimer]]"
   - "[[Herbert Marcuse]]"
@@ -51,7 +53,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 ---
@@ -60,7 +62,7 @@ updated: 2026-12-21
 > - **解释对象** 现代技术（特别是人工智能、大数据与算法系统）在社会与教育[[Champ|场域]]中的权力承载、理性扭曲、评价[[Alienation|异化]]及[[Man-Computer Symbiosis|人机协同]]重构机制。[[Argument_Zhao_2026_EDR|(赵磊磊, 2026, pp. 150–151)]]
 > - **理论问题** 回应“技术工具中立论”的不足，解释看似客观高效的技术手段为何会再生产社会不平等、窄化评价标准并侵蚀人文价值对话。[[Argument_Zhao_2026_EDR|(赵磊磊, 2026, pp. 148, 150, 152)]]
 > - **理论类型** 规范[[Critical Theory|批判理论]]与社会建构[[Analytic Framework|分析框架]]。
-> - **知识位置** 植根于[[Karl Marx|马克思]]主义、存在论技术哲学、法兰克福学派批判理论与[[Science and Technology Studies|科学技术研究]]（Science and Technology Studies, STS）交叉传统。[[Argument_Zhao_2026_EDR|(赵磊磊, 2026, p. 150)]]
+> - **知识位置** 植根于[[Karl Marx|马克思]]主义、存在论技术哲学、[[Frankfurt School|法兰克福学派]]批判理论与[[Science and Technology Studies|科学技术研究]]（Science and Technology Studies, STS）交叉传统。[[Argument_Zhao_2026_EDR|(赵磊磊, 2026, p. 150)]]
 
 > [!claim] 核心判断
 > 技术承载着设计者的价值观、社会权力结构与利益偏好；在教育与人才选拔中应用人工智能等技术，必须同时从社会权力批判（[[Technical Code|技术代码]]与[[Enframing|集置]]）和社会理性批判（[[Technical Rationality|技术理性]]与[[Communicative Rationality|交往理性]]）两个向度加以审视，确立“工具为辅、以人为本”的协同治理原则。[[Argument_Zhao_2026_EDR|(赵磊磊, 2026, pp. 148, 150)]]
@@ -71,7 +73,7 @@ updated: 2026-12-21
 > - **思想起源** 源于[[Karl Marx|卡尔·马克思]]（Karl Marx）对资本主义劳动异化的洞察，揭示技术作为社会权力的物质载体。
 > - **存在论确立** 20 世纪中叶，[[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）从存在论角度提出“[[Enframing|集置]]”（Gestell），揭示现代技术将万物解蔽为可计算与支配的“持存物”。
 > - **社会政治转向** 法兰克福学派（[[Max Horkheimer|马克斯·霍克海默]]、[[Herbert Marcuse|赫伯特·马尔库塞]]）提出“技术理性即政[[Governmentality|治理性]]”，批判效率逻辑压制批判思维并塑造“单向度的人”。
-> - **交往理性与经验建构扩展** 20 世纪下半叶[[Jürgen Habermas|尤尔根·哈贝马斯]]（Jürgen Habermas）以“[[Communicative Rationality|交往理性]]”揭示技术系统对公共领域沟通与生活世界的侵蚀；进入 21 世纪，[[Andrew Feenberg|安德鲁·芬伯格]]（Andrew Feenberg）提出“[[Technical Code|技术代码]]”理论，推动技术批判走向经验研究与民主化转型。[[Argument_Zhao_2026_EDR|(赵磊磊, 2026, p. 150)]]
+> - **交往理性与经验建构扩展** 20 世纪下半叶[[Jürgen Habermas|尤尔根·哈贝马斯]]（Jürgen Habermas）以“[[Communicative Rationality|交往理性]]”揭示技术系统对公共领域沟通与[[Lifeworld|生活世界]]的侵蚀；进入 21 世纪，[[Andrew Feenberg|安德鲁·芬伯格]]（Andrew Feenberg）提出“[[Technical Code|技术代码]]”理论，推动技术批判走向经验研究与民主化转型。[[Argument_Zhao_2026_EDR|(赵磊磊, 2026, p. 150)]]
 
 > [!dev-timeline] 理论演进与跨领域应用
 > - **19 世纪中叶 — 劳动异化与物质载体** 马克思指出技术承载资本主义生产关系中的社会权力。
