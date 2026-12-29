@@ -9,7 +9,7 @@ aliases:
 summary: "对真实世界复杂系统的计算机建模与交互式表征，既作为教育与科学学研究中基于复杂性理论检验假设与探索涌现规律的建模方法，又作为科学教育中为学习者提供可操纵变量与实时反馈的数字化探究微世界"
 type: concept
 domain: "educational-technology"
-related_count: 52
+related_count: 54
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -50,7 +50,9 @@ related_concepts:
   - "[[Scientific Literacy]]"
   - "[[Reflexivity]]"
   - "[[Working Memory]]"
+  - "[[Aesthetic Semblance]]"
   - "[[Construct Validity]]"
+  - "[[Moral Reasoning]]"
   - "[[Socratic Dialogue]]"
   - "[[Paradigm]]"
   - "[[Productive Failure]]"
@@ -83,7 +85,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-19
-updated: 2026-12-12
+updated: 2026-12-29
 ---
 
 ---
@@ -217,11 +219,11 @@ updated: 2026-12-12
 > > - **反还原论批判** 批评将复杂的人类行为简化为算法公式是“精致的过程与粗糙概念的结合”，容易遮蔽结构性不平等与主观意义阐释（Ruddock, 1981; Morrison, 2002a）。
 
 > [!critique] 外部批评
-> - **缺乏支架时易引发认知超载** 若未提供结构化引导，学生在多变量模拟界面中容易陷入盲目点击与胡乱试错，[[Working Memory|工作记忆]]被庞杂视觉元素挤占，造成“高操作、低思考”的假象。
+> - **缺乏支架时易引发认知超载** 若未提供结构化引导，学生在多变量模拟界面中容易陷入盲目点击与胡乱试错，[[Working Memory|工作记忆]]被庞杂视觉元素挤占，造成“高操作、低思考”的[[Aesthetic Semblance|假象]]。
 > - **初始条件设定的主观性** 模拟运行的结论高度依赖研究者预设的初始参数与算法权重，存在为了契合研究者先入之见而“调参裁剪”的[[Construct Validity|构念效度]]风险。
 
 > [!warning|limits] 适用局限
-> - **不适用于隐性情意与道德反思教学** 模拟擅长良构因果规律与系统动力学，难以承担涉及价值伦理冲突与社会道德抉择的深层人文培育。
+> - **不适用于隐性情意与[[Moral Reasoning|道德反思]]教学** 模拟擅长良构因果规律与系统动力学，难以承担涉及价值伦理冲突与社会道德抉择的深层人文培育。
 > - **必须结合即时语言整合** 仅让学生操作模拟往往不足以自发形成科学概念，必须伴随文本说明、师生[[Socratic Dialogue|苏格拉底式对话]]或即时按需直接讲解。
 > - **对高度非平稳经验网络外推受限** 计算机模拟推导基于假定的固定微观转移概率（如固定 $p$ 与 $q$），在遭遇政策干预或重大外部[[Paradigm|范式]]跃变时可能失灵。[[Argument_Wang_Barabasi_2021_Cambridge_Unit05|(Wang & Barabási, 2021, pp. 254–256)]]
 

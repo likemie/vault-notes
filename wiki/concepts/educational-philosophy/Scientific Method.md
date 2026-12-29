@@ -9,7 +9,7 @@ aliases:
 summary: "以经验观察、受控检验与假设证伪为基础的系统性探究程序；传统实证主义将其预设为贯通自然与社会的普适法则，当代科学哲学与科学教育将其重构为多元情境化的社会认识论实践，而在跨国治理中其亦被超国家机构包装为客观中立的科学决策品牌以推行去政治化协调。"
 type: concept
 domain: "educational-philosophy"
-related_count: 130
+related_count: 131
 related_level: 13
 related_stars: "💎💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -50,6 +50,7 @@ related_concepts:
   - "[[Communicative Rationality]]"
   - "[[Lifeworld]]"
   - "[[Instrumental Rationality]]"
+  - "[[Moral Reasoning]]"
   - "[[Evidence-Based Education]]"
   - "[[Deprofessionalisation]]"
   - "[[Counterfactual]]"
@@ -264,7 +265,7 @@ updated: 2026-12-29
 > **[[Scientism|科学主义]]批判与教育[[Ontology|本体论]]遮蔽** 该维度聚焦现代性[[Technical Rationality|技术理性]]膨胀对人类主体能动性、复杂[[Communicative Rationality|交往理性]]与教育本质属性的消解。
 
 > [!claim] [[Jürgen Habermas|Habermas, J.]]
-> **实证主义科学主义对[[Lifeworld|生活世界]]的[[Instrumental Rationality|工具理性]]殖民** 当实证主义将科学方法垄断为人类真理的唯一标准时，它便异化为一种霸权性的[[Scientism|科学主义]]意识形态；这种思维将所有人类知识窄化为追求技术控制的工具理性，不仅抹杀了人文审美、道德反思与批判解放的知识形式，更是将活生生的人类行动者贬低为受机械规律摆布的被动物体。[[Argument_Cohen_Manion_Morrison_2011_Routledge|(Cohen et al., 2011, pp. 437–440)]]
+> **实证主义科学主义对[[Lifeworld|生活世界]]的[[Instrumental Rationality|工具理性]]殖民** 当实证主义将科学方法垄断为人类真理的唯一标准时，它便异化为一种霸权性的[[Scientism|科学主义]]意识形态；这种思维将所有人类知识窄化为追求技术控制的工具理性，不仅抹杀了人文审美、[[Moral Reasoning|道德反思]]与批判解放的知识形式，更是将活生生的人类行动者贬低为受机械规律摆布的被动物体。[[Argument_Cohen_Manion_Morrison_2011_Routledge|(Cohen et al., 2011, pp. 437–440)]]
 
 > [!claim] Skourdoumbis, N. & Rowe, E.
 > **[[Evidence-Based Education|循证教育]]对科学方法的教条化与教学本体论抽空** 当代循证教育改革狂热标榜所谓“科学方法”，将教学有效性简化为[[Meta-analysis|元分析]][[Effect Size|效应量]]与[[Statistical Significance|统计显著性]]；这种做法在本体论上抹杀了课堂教学作为师生人际交往与情境生成的复杂生态，使教育研究退化为[[Deprofessionalisation|去专业化]]的技术测量拜物教。[[Argument_Skourdoumbis_2024_AER|(Skourdoumbis & Rowe, 2024, pp. 320–327)]]

@@ -1,6 +1,6 @@
 ---
 authors:
-  - "Sandel, M. J."
+  - "[[Michael Sandel|Sandel, M. J.]]"
 source_language: en
 summary: "桑德尔从公共争议出发，考察福利、自由与德性如何影响对正义的判断。他以共同善为出发点，讨论公民如何在公共生活中面对道德分歧。"
 type: argument
@@ -10,7 +10,7 @@ title: "Argument_Sandel_2009_AllenLane"
 argument_key: "Argument_Sandel_2009_AllenLane"
 argument_display_title: "Justice: What’s the Right Thing to Do?"
 argument_kind: "book"
-argument_related_count: 0
+argument_related_count: 7
 argument_related_level: 0
 argument_related_stars: "☆"
 argument_related_color: "#ede9fe"
@@ -26,7 +26,18 @@ citation_aliases:
 tags:
   - theme/justice
   - theme/political-philosophy
-sources: []
+sources:
+  - "[[books/Sandel_2009_AllenLane/Sandel_2009_AllenLane|Sandel_2009_AllenLane]]"
+related_concepts:
+  - "[[Trolley Problem]]"
+  - "[[Moral Reasoning]]"
+related_persons:
+  - "[[Michael Sandel]]"
+  - "[[Immanuel Kant]]"
+  - "[[John Rawls]]"
+  - "[[Aristotle]]"
+related_arguments:
+  - "[[Argument_Sandel_2009_AllenLane_Ch01]]"
 status: draft
 created: 2026-12-29
 updated: 2026-12-29
@@ -35,7 +46,7 @@ updated: 2026-12-29
 ## 全书定位
 
 > [!monograph-profile] 讨论对象
-> 迈克尔·桑德尔（Michael J. Sandel）用公共政策和日常生活中的道德两难，考察福利、自由与德性这三种理解正义的路径。（第 1 章）
+> [[Michael Sandel|迈克尔·桑德尔]]（Michael J. Sandel）用公共政策和日常生活中的道德两难，考察福利、自由与德性这三种理解正义的路径。（第 1 章）
 
 ## 研究问题与核心主张
 
@@ -43,23 +54,24 @@ updated: 2026-12-29
 > 公民判断一项制度是否公正时，如何权衡社会福利、个人权利和共同生活的目的？（第 1 章）
 
 > [!monograph-thesis] 全书核心主张
-> 桑德尔主张，公民可以通过公开讨论彼此的道德与宗教分歧，在共同生活中寻求相互尊重。（第 10 章）
+> [[Michael Sandel|桑德尔]]主张，公民可以通过公开讨论彼此的道德与宗教分歧，在共同生活中寻求相互尊重。（第 10 章）
 
 ## 章节推进
 
 原版卷首的其他著作清单随第 1 章保留，书末致谢并入第 10 章。各章附所属尾注。TXT 的页码标记来自 EPUB 内置页码表。
 
 > [!textbook-overview] 章节导航
-> | 章节 | 阅读线索 | 本地文件 |
+> | 章节 | 内容概要 | 主要关联条目 |
 > |---|---|---|
-> | 第 1 章 · DOING THE RIGHT THING（pp.3–30，含卷首著作清单） | 从灾后涨价等争议引出福利、自由与德性三种判断路径。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch01_DoingTheRightThing.epub) · [TXT](../../../../output/Sandel_2009_AllenLane/Ch01_DoingTheRightThing.txt) |
+> | 章节 | 阅读线索 | 本地文件 |
+> | [[Argument_Sandel_2009_AllenLane_Ch01\|第 1 章 · DOING THE RIGHT THING]]（pp.3–30，含卷首著作清单） | 从灾后涨价、紫心勋章与金融纾困奖金等争议引出福利、自由与德性三种正义进路，并通过[[Trolley Problem\|电车难题]]与牧羊人困境阐明[[Moral Reasoning\|道德推理]]的辩证方法。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch01_DoingTheRightThing.epub) · [TXT](../../../../raw/Sandel_2009_AllenLane/Ch01_DoingTheRightThing.txt) |
 > | 第 2 章 · THE GREATEST HAPPINESS PRINCIPLE / UTILITARIANISM（pp.31–57） | 通过道德两难考察最大幸福原则及其对个人权利的影响。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch02_Utilitarianism.epub) · [TXT](../../../../output/Sandel_2009_AllenLane/Ch02_Utilitarianism.txt) |
 > | 第 3 章 · DO WE OWN OURSELVES? / LIBERTARIANISM（pp.58–74） | 以自我所有权为起点，讨论财产权和再分配。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch03_Libertarianism.epub) · [TXT](../../../../output/Sandel_2009_AllenLane/Ch03_Libertarianism.txt) |
 > | 第 4 章 · HIRED HELP / MARKETS AND MORALS（pp.75–102） | 用征兵和代孕案例讨论自愿交易及市场的道德边界。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch04_MarketsAndMorals.epub) · [TXT](../../../../output/Sandel_2009_AllenLane/Ch04_MarketsAndMorals.txt) |
-> | 第 5 章 · WHAT MATTERS IS THE MOTIVE / IMMANUEL KANT（pp.103–139） | 讨论康德如何区分出于义务的行动与仅仅合乎义务的行动。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch05_Kant.epub) · [TXT](../../../../output/Sandel_2009_AllenLane/Ch05_Kant.txt) |
-> | 第 6 章 · THE CASE FOR EQUALITY / JOHN RAWLS（pp.140–166） | 通过无知之幕讨论选择正义原则的条件及分配问题。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch06_Rawls.epub) · [TXT](../../../../output/Sandel_2009_AllenLane/Ch06_Rawls.txt) |
+> | 第 5 章 · WHAT MATTERS IS THE MOTIVE / [[Immanuel Kant\|IMMANUEL KANT]]（pp.103–139） | 讨论康德如何区分出于义务的行动与仅仅合乎义务的行动。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch05_Kant.epub) · [TXT](../../../../output/Sandel_2009_AllenLane/Ch05_Kant.txt) |
+> | 第 6 章 · THE CASE FOR EQUALITY / [[John Rawls\|JOHN RAWLS]]（pp.140–166） | 通过无知之幕讨论选择正义原则的条件及分配问题。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch06_Rawls.epub) · [TXT](../../../../output/Sandel_2009_AllenLane/Ch06_Rawls.txt) |
 > | 第 7 章 · ARGUING AFFIRMATIVE ACTION（pp.167–183） | 比较大学录取中纠正不公、促进多样性和个人应得等理由。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch07_AffirmativeAction.epub) · [TXT](../../../../output/Sandel_2009_AllenLane/Ch07_AffirmativeAction.txt) |
-> | 第 8 章 · WHO DESERVES WHAT? / ARISTOTLE（pp.184–207） | 借助目的与荣誉，讨论如何判断谁应获得某种职位或利益。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch08_Aristotle.epub) · [TXT](../../../../output/Sandel_2009_AllenLane/Ch08_Aristotle.txt) |
+> | 第 8 章 · WHO DESERVES WHAT? / [[Aristotle\|ARISTOTLE]]（pp.184–207） | 借助目的与荣誉，讨论如何判断谁应获得某种职位或利益。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch08_Aristotle.epub) · [TXT](../../../../output/Sandel_2009_AllenLane/Ch08_Aristotle.txt) |
 > | 第 9 章 · WHAT DO WE OWE ONE ANOTHER? / DILEMMAS OF LOYALTY（pp.208–243） | 用道歉与忠诚的难题，考察共同体成员可能承担的义务。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch09_DilemmasOfLoyalty.epub) · [TXT](../../../../output/Sandel_2009_AllenLane/Ch09_DilemmasOfLoyalty.txt) |
 > | 第 10 章 · JUSTICE AND THE COMMON GOOD（pp.244–269，含致谢） | 从公共争议出发，讨论公民如何参与关于共同善的道德辩论。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch10_CommonGood.epub) · [TXT](../../../../output/Sandel_2009_AllenLane/Ch10_CommonGood.txt) |
 

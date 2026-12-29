@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 32
+person_related_count: 33
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Policy Science in Comparative Education]]"
   - "[[Epistemology]]"
   - "[[Typification]]"
+  - "[[Moral Reasoning]]"
   - "[[Positivism]]"
   - "[[Critical Dualism]]"
   - "[[Paradigm]]"
@@ -62,7 +63,7 @@ related_facts:
 confidence: high
 status: draft
 created: '2026-06-06'
-updated: 2026-12-09
+updated: 2026-12-29
 ---
 
 > [!person-profile] 人物档案
@@ -113,7 +114,7 @@ updated: 2026-12-09
 > > 金提出关键决策时刻概念，强调自由民主国家在面临重大教育危机与体制调整时，应当主动寻求比较教育学者的专业诊断与政策咨询，以跨国制度比较为公共决策提供行动参考（[[Argument_Cowen_2023_CE|Cowen, 2023, p. 333]]）。
 
 > [!person-thesis] 主张二｜人类行动者的自由意志与历史偶然性决定了社会研究无法照搬物理学式机械预测
-> 在 1967 年与霍姆斯的方法论大论战中，金拒绝将物理学式的精准预测作为比较教育科学性的划界标准。他指出，人类社会充满行动者的自由意志、道德反思、历史偶然性与非机械复杂性，比较研究必须深植于具体生态与文化情境之中，企图对人类事务作物理学式的机械预测属于不切实际的[[Positivism|实证主义]]幻想（King, 1967；引自 [[Argument_Mattheou_2009_ScientificParadigm|Mattheou, 2009, pp. 63–64, 67]]）。
+> 在 1967 年与霍姆斯的方法论大论战中，金拒绝将物理学式的精准预测作为比较教育科学性的划界标准。他指出，人类社会充满行动者的自由意志、[[Moral Reasoning|道德反思]]、历史偶然性与非机械复杂性，比较研究必须深植于具体生态与文化情境之中，企图对人类事务作物理学式的机械预测属于不切实际的[[Positivism|实证主义]]幻想（King, 1967；引自 [[Argument_Mattheou_2009_ScientificParadigm|Mattheou, 2009, pp. 63–64, 67]]）。
 >
 > > [!thesis-quote] 《比较研究与政策决策》（1967，马修 2009 转述）
 > > 在 1967 年与霍姆斯的方法论大论战中，金断然拒绝将物理学式的预测视作比较教育科学性的划界标准。他指出，人类社会充满不可预测的复杂性、历史偶然性与行动者的自由意志，将物理学式的精准预测强加于比较教育学，是不切实际的[[Positivism|实证主义]]幻想（[[Argument_Mattheou_2009_ScientificParadigm|Mattheou, 2009, pp. 63–64, 67]]，引 King, 1967）。

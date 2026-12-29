@@ -11,7 +11,7 @@ title: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06"
 argument_key: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06"
 argument_display_title: "Research Methods in Education · Ch06"
 argument_kind: "book-chapter"
-argument_related_count: 77
+argument_related_count: 78
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -53,6 +53,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Independent Variable]]"
   - "[[Standardized Tests]]"
+  - "[[Moral Reasoning]]"
   - "[[School Bullying]]"
   - "[[Self-Efficacy]]"
   - "[[Class Size]]"
@@ -114,7 +115,7 @@ sources:
 part_of: "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
 status: draft
 created: 2026-06-19
-updated: 2026-12-18
+updated: 2026-12-29
 ---
 > [!logic-map]- 论证结构
 > ```mermaid
@@ -433,7 +434,7 @@ updated: 2026-12-18
 > Piaget 在 *The Moral Judgement of the Child* 中研究了儿童道德判断的发展，样本仅为**少数几个孩子（a handful of children）**。他没有使用大样本或[[Standardized Tests|标准化测验]]，而是通过对少数儿童进行[[In-depth Interview\|深度访谈]]和对游戏规则的细致观察，提出了从他律道德（heteronomous morality，规则来自外部权威）到自律道德（autonomous morality，规则来自相互尊重和合作）的发展阶段模型。这一理论深刻影响了整个20世纪的发展心理学和教育学。
 
 > [!lessons] Axline和Piaget的共同方法论启示
-> 两个经典案例共同说明：**小样本、窄聚焦的研究可以产生卓越的成果。** 研究对象被仔细限定（Axline聚焦一个孩子的一种治疗形式，Piaget聚焦少数儿童的道德推理），研究执行深度而非广度，边界清晰使严谨性成为可能。对新手研究者的核心启示是：不要害怕做得小。小不是缺点，只要足够深、足够严谨、有清晰边界。
+> 两个经典案例共同说明：**小样本、窄聚焦的研究可以产生卓越的成果。** 研究对象被仔细限定（Axline聚焦一个孩子的一种治疗形式，Piaget聚焦少数儿童的[[Moral Reasoning|道德推理]]），研究执行深度而非广度，边界清晰使严谨性成为可能。对新手研究者的核心启示是：不要害怕做得小。小不是缺点，只要足够深、足够严谨、有清晰边界。
 
 ---
 

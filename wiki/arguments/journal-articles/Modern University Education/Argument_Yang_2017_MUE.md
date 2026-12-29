@@ -27,8 +27,10 @@ related_concepts:
   - "[[Pluralistic Federal Funding System]]"
   - "[[Big Science]]"
   - "[[Little Science]]"
+  - "[[Moral Reasoning]]"
   - "[[Research Topic]]"
   - "[[Grandes Ecoles]]"
+  - "[[Institutional Competition]]"
   - "[[Philosophical Aesthetics]]"
   - "[[Geopolitics]]"
   - "[[Alienation]]"
@@ -46,6 +48,7 @@ related_persons:
   - "[[Alan T. Waterman]]"
   - "[[James R. Killian Jr.]]"
   - "[[George Kistiakowsky]]"
+  - "[[Yu Wei]]"
 related_facts:
   - "[[Sputnik Shock 1957]]"
   - "[[Atomic Energy Commission]]"
@@ -73,14 +76,14 @@ sources:
 part_of:
 status: active
 created: 2026-11-04
-updated: 2026-12-07
+updated: 2026-12-29
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Yang_2017_MUE"
 argument_key: "Argument_Yang_2017_MUE"
 argument_display_title: "学术与政治: 卫星危机前后美国联邦政府大学科研资助政策的博弈与嬗变"
 argument_kind: "journal-article"
-argument_related_count: 43
+argument_related_count: 46
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -194,7 +197,7 @@ issuing_organization: ""
 > [!factors] 战后初期科研军事化与计划性资助的主导机制
 > - **财政规模急剧膨胀** 1951至1953年间联邦资助大学研发经费从13亿美元激增至31亿美元，至60年代达每年150亿美元；资金主要由[[Department of Defense|五角大楼]]与原子能委员会（AEC）以定向合同垄断，占据学术研发总额的76%。
 > - **管理权限归于行政官僚** 伴随战后科学管理权限的分歧，范内瓦·布什（[[Vannevar Bush]]）失去政治威信于1947年离开华府，战时建立的[[Office of Scientific Research and Development|科学研究与开发办公室]]（[[Office of Scientific Research and Development]], OSRD）随之废除，其倡导的免于政治干预的纯基础研究设想遭到搁置。
-> - **战备诉求压制学术反思** 朝鲜战争陷入僵局促使政府全力依靠技术优势尽快制胜，进一步强化科研的实用与军事倾向；经历广岛长崎原子弹轰炸后科学界产生的道德反思被行政当局压制，工程技术被固化为解决政治与社会问题的首要手段。
+> - **战备诉求压制学术反思** 朝鲜战争陷入僵局促使政府全力依靠技术优势尽快制胜，进一步强化科研的实用与军事倾向；经历广岛长崎原子弹轰炸后科学界产生的[[Moral Reasoning|道德反思]]被行政当局压制，工程技术被固化为解决政治与社会问题的首要手段。
 
 > [!tension] [[Harry S. Truman|杜鲁门]]政府军工任务导向 vs 布什无尽前沿学术自由
 > - **杜鲁门政府军事化计划模式**
@@ -221,7 +224,7 @@ issuing_organization: ""
 
 > [!sub-claim] 2. 麦卡锡主义政治审查加剧，国家科学基金会早期争取预算屡遭国会重挫
 
-> [!case] 制度博弈案例：国家科学基金会创设初期的生存抗争
+> [!case] [[Institutional Competition|制度博弈]]案例：国家科学基金会创设初期的生存抗争
 > - **理念捍卫** 1950年设立的国家科学基金会（NSF）首任主任[[Alan T. Waterman|艾伦·沃特曼]]（Alan T. Waterman）多次公开质问军方机构垄断大学科研资金的合理性，反思过度强调应用开发对科学长远发展的破坏。
 > - **政治阻力** 朝鲜战争开支压力与麦卡锡主义政治忠诚审查导致自由科学被贴上标签，国防动员办公室主任查尔斯·威尔逊（Charles Wilson）粗鲁断言绝不能让纳税人的钱耗费在纯科学上。
 > - **预算博弈** 1952财年基金会向国会申请1400万美元预算，众议院拨款委员会大幅削减至30万美元；经紧急游说参议院，最终以350万美元妥协过关，早期拨款始终在低位徘徊。
@@ -361,7 +364,7 @@ issuing_organization: ""
 > *Whether it is desirable that the great majority of the funds for research and development in non-profit institutions should be administered by agencies with military orientations... What does the emphasis of the government on applied research and development mean for basic research?*
 
 > [!citation-card] PSAC呼吁科研资助确立长期战略目标
-> 过去，联邦资助的重大科学成就源于应急压力。现在科学发展之道应该认识到科研资助应当基于伟大及其他长期目标……
+> 过去，联邦资助的重大科学成就源于应急压力。现在科学发展之道应该认识到科研资助应当基[[Yu Wei|于伟]]大及其他长期目标……
 >
 > *In the past, great scientific achievements sponsored by the Federal Government have resulted from the pressure of emergency. The current path of scientific development requires recognition that research funding must be grounded in great and long-range goals.*
 

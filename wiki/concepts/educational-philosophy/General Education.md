@@ -6,7 +6,7 @@ aliases:
 summary: "一种以多种思维方式及其迁移能力界定教育广度的课程理念，强调通过性质各异学科的跨领域分布与科内范例深究实现通识，协调知识范围、学科学习深度与共同教育经验。"
 type: concept
 domain: "educational-philosophy"
-related_count: 34
+related_count: 39
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -21,6 +21,7 @@ related_concepts:
   - "[[Evidence Standards]]"
   - "[[Epistemology]]"
   - "[[Whole Person Education]]"
+  - "[[Aesthetic Experience]]"
   - "[[Encyclopaedism]]"
   - "[[Curriculum as Process]]"
   - "[[Paradigmatic Learning]]"
@@ -31,7 +32,10 @@ related_concepts:
   - "[[Document]]"
   - "[[Language Skills]]"
   - "[[Student Attitude]]"
+  - "[[Moral Reasoning]]"
+  - "[[Intercultural Understanding]]"
   - "[[Theory of Knowledge]]"
+  - "[[Achievement Gap]]"
   - "[[Knowledge Production]]"
   - "[[Variable]]"
   - "[[Homework]]"
@@ -39,7 +43,8 @@ related_concepts:
   - "[[Creativity, Action, Service]]"
   - "[[Academic Freedom]]"
   - "[[Paradigm]]"
-related_theories: []
+related_theories:
+  - "[[Foucault's Disciplinary Power]]"
 related_methods:
   - "[[Knowledge Extent]]"
   - "[[Fieldwork]]"
@@ -59,7 +64,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-23
-updated: 2026-12-14
+updated: 2026-12-29
 ---
 
 ---
@@ -70,7 +75,7 @@ updated: 2026-12-14
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 教育广度源于学生能够进入多少种性质不同的思维活动，以及能否精准分辨各自的[[Evidence Standards|证据标准]]、判断规则与[[Epistemology|认识论]]限度。
 > - **用途** 为高中后期课程协调跨领域分布、单科学习深度和大学专业准备提供组织框架，也为国际课程无法建立共同知识全集的问题确立选择标准。
-> - **边界** 通识教育主要处理共同智识能力与思维方式的广度。[[Whole Person Education|全人教育]]还涵盖创造、社会行动、审美体验、身体技能与精神成长等多维经验。
+> - **边界** 通识教育主要处理共同智识能力与思维方式的广度。[[Whole Person Education|全人教育]]还涵盖创造、社会行动、[[Aesthetic Experience|审美体验]]、身体技能与精神成长等多维经验。
 
 > [!citation-card|notitle] 关键表述
 > 通识教育不应以掌握的信息范围来界定，而应以掌握多样化的思维方式并将这些思想工具迁移应用于新情境的能力来界定。[[Argument_Peterson_1987_OpenCourt_Ch03|(Peterson, 1987, pp. 38–44)]]
@@ -97,7 +102,7 @@ updated: 2026-12-14
 
 > [!feature] 核心要素
 > - **多样化思维方式（Diverse Modes of Thinking）** 涵盖语言、数学、历史、实证科学、道德与审美判断等性质各异的思想工具。[[Argument_Peterson_1987_OpenCourt_Ch03|(Peterson, 1987, pp. 39–44)]]
-> - **深度学科实践（Deep Disciplinary Practice）** 思维方式深植于处理真实材料、提出严密假说、检验经验证据与建构论证的过程，无法化约为脱离具体领域的抽象口诀。
+> - **深度学科实践（Deep [[Foucault's Disciplinary Power|Disciplinary Practice]]）** 思维方式深植于处理真实材料、提出严密假说、检验经验证据与建构论证的过程，无法化约为脱离具体领域的抽象口诀。
 > - **广度与深度的分层架构（Tiered Breadth & Depth）** 依托跨领域学科分布承担广度，依托科内[[Paradigmatic Learning|范例学习]]承担探究深度，避免二者退化为浮光掠影的折中。
 > - **跨领域认识论反思（Interdisciplinary Epistemic Reflection）** 引导学习者横向比较不同学科依赖何种证据形态、如何确立知识有效性以及各自的解释限度。[[Argument_Peterson_1987_OpenCourt_Ch03|(Peterson, 1987, pp. 43–48)]]
 > - **制度化资格与评价保护（Institutional & Assessment Safeguards）** 课表配比、文凭要求与外部评价必须给予通识课程正式承认，防范升学考试将时间单向吸纳至少数计分学科。[[Argument_Peterson_1987_OpenCourt_Ch03|(Peterson, 1987, pp. 50–57)]]
@@ -170,7 +175,7 @@ updated: 2026-12-14
 > | **跨科分布与科内深究** | 通识广度依托性质不同领域的结构分布，而深度依托单科内的范例探究 | 高中后期资格课程改革、文理分科平衡与单科深度选择 | Peterson; Bell; Capelle |
 > | **制度保障与资格反拨** | 补充性通识课程若未计入统考与资格文凭，易被高利害升学科目边缘化 | 升学考试反拨效应、国际文凭制度设计与学时保障 | Peterson |
 > | **国际共同性与思想工具** | 国际课程面对不可穷尽的文化内容清单，必须转向跨情境思维方式的培育 | 跨国与国际文凭课程开发、全球历史文化课程选择 | Peterson |
-> | **情感[[Student Attitude\|态度]]与理解他者** | 通识教育包含同情、道德反思与审美体验，超越工具性信息占有 | 跨文化理解、公民教育与全人人格发展 | Peterson |
+> | **情感[[Student Attitude\|态度]]与理解他者** | 通识教育包含同情、[[Moral Reasoning\|道德反思]]与审美体验，超越工具性信息占有 | [[Intercultural Understanding\|跨文化理解]]、公民教育与全人人格发展 | Peterson |
 > | **终结性广度与长期用途** | 非专业领域的广度科目应具备独立于升学准备的终结性目的与持续兴趣培养 | 辅助层级学科设计、现实问题跨学科[[Integrated Programme\|综合课程]] | Peterson |
 
 ---
@@ -181,7 +186,7 @@ updated: 2026-12-14
 > - **1960 年 — 牛津方案转向思维与判断方式** 牛津大学教育系提出以文理四门专门学科配合第五时间区块，容纳艺术、宗教与学科方法论统整课程，以能否辨识不同判断准则界定通识素养。[[Argument_Peterson_1987_OpenCourt_Ch03|(Peterson, 1987, pp. 41–43)]]
 > - **1966–1968 年 — 英美法改革思路汇聚于多样性与深度** Bell 提出通过专门化实现通识教育，Capelle 主张六门不同性质的深度学科，确立以思维发展优先于内容堆砌的共识。[[Argument_Peterson_1987_OpenCourt_Ch03|(Peterson, 1987, pp. 39–43)]]
 > - **1960 年代后期 — [[International Baccalaureate|国际文凭]]形成完整制度形态** 六大学科群承担思维方式分布，共同核心与深度选项协调背景和范例探究，[[Theory of Knowledge|知识论]]比较学科根据与限度，拓展文章与直接活动拓展探究经验。[[Argument_Peterson_1987_OpenCourt_Ch03|(Peterson, 1987, pp. 43–48)]]
-> - **1999 年 — 基础教育均质化通识教育与分流延后改革** 波兰基础教育改革创设独立初中并将职业分流推迟至 16 岁，通过全员均质通识教育与核心学科课时扩充，大幅缩小后进群体学业差距。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 5)]]
+> - **1999 年 — 基础教育均质化通识教育与分流延后改革** 波兰基础教育改革创设独立初中并将职业分流推迟至 16 岁，通过全员均质通识教育与核心学科课时扩充，大幅缩小后进群体[[Achievement Gap|学业差距]]。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 5)]]
 > - **2026 年 — 大学公共使命倡导与反指标化转向** [[Argument_Haubrock_2026_NHB|Haubrock et al. (2026)]] 针对高校评价指标化与学术短工化危机，呼吁大学摆脱唯篇数与期刊声望的束缚，重新聚焦于通识育人与[[Knowledge Production|知识生产]]的核心公共使命。
 
 ---

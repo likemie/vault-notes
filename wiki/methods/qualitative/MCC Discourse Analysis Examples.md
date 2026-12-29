@@ -8,7 +8,7 @@ summary: "母子对话研究中的话语分析材料集，按认知社会化与�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 11
+method_related_count: 12
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#dbeafe"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Parental Cognitive and Affective Socialization]]"
   - "[[Causality]]"
   - "[[Homework]]"
+  - "[[Moral Reasoning]]"
   - "[[Benevolence]]"
   - "[[Learning Virtues]]"
   - "[[Pride in Learning]]"
@@ -42,7 +43,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-24
-updated: 2026-10-30
+updated: 2026-12-29
 ---
 
 ---
@@ -375,7 +376,7 @@ updated: 2026-10-30
 > [!quote] Li 的分析
 > 母亲的说理手法是**角色互换 + 归谬法** 让你站在我的位置，你会怎么做？如果你也觉得应该纠正——那你就不能反对我的管教。这种说理将"管教"重新定义为**履行母亲的道德责任**——不是权威压制，而是责任履行。
 
-**分析要点** 两种母亲都在"说理说服"，但说理的**资源**不同——EA 母亲调用"解决问题的技术"（缩小范围、推演方案），TW 母亲调用"道德推理"（角色互换、归谬）。
+**分析要点** 两种母亲都在"说理说服"，但说理的**资源**不同——EA 母亲调用"解决问题的技术"（缩小范围、推演方案），TW 母亲调用"[[Moral Reasoning|道德推理]]"（角色互换、归谬）。
 
 ---
 

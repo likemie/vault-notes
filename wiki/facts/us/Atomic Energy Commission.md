@@ -10,7 +10,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 20
+fact_related_count: 24
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Philosophical Aesthetics]]"
   - "[[Alienation]]"
+  - "[[Moral Reasoning]]"
   - "[[Mission-Oriented Research]]"
 related_theories: []
 related_methods: []
@@ -40,10 +41,13 @@ related_instruments: []
 related_persons:
   - "[[Harry S. Truman]]"
   - "[[J. Robert Oppenheimer]]"
+  - "[[Marcel Mauss]]"
+  - "[[Edmund Burke]]"
   - "[[James B. Conant]]"
 related_facts:
   - "[[ASEAN Economic Community]]"
   - "[[Manhattan Project]]"
+  - "[[Chinese National Laboratories]]"
   - "[[Department of Defense]]"
   - "[[National Science Foundation]]"
   - "[[National Research Council]]"
@@ -53,7 +57,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-04
-updated: 2026-11-15
+updated: 2026-12-29
 ---
 
 ---
@@ -63,7 +67,7 @@ updated: 2026-11-15
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 1946年8月由[[Harry S. Truman|哈里·S·杜鲁门]]总统签署《1946年原子能法案》（麦克马洪法案）设立，旨在战时[[Manhattan Project|曼哈顿工程]]结束后将核材料与武器研发权自军方移交至文职委员会管理。[[Argument_Yang_2017_MUE|(杨九斌, 2017, p. 35)]]
-> - **总部地点 / 业务辐射** 总部设于华盛顿特区及马里兰州日耳曼敦，业务辐射全美各大国家实验室、主要研究型大学核物理与化学实验室及核能工业承包网络。
+> - **总部地点 / 业务辐射** 总部设于华盛顿特区及马里兰州日耳曼敦，业务辐射全美各大[[Chinese National Laboratories|国家实验室]]、主要研究型大学核物理与化学实验室及核能工业承包网络。
 > - **法人属性与经费基础** 属于联邦独立行政管制与战略研发机构，享有巨额国库全额专项拨款支持，统筹分配全国裂变材料与核科技研发合同。
 > - **核心宗旨与法定职责** 确保美国在核武器与热核武器研发领域的绝对军事优势，开发核动力与核能民用和平利用潜力，对全美核技术机密与放射性材料实施垄断管制。[[Argument_Yang_2017_MUE|(杨九斌, 2017, p. 35)]]
 
@@ -93,7 +97,7 @@ updated: 2026-11-15
 
 > [!actor-grid] 组织治理架构
 > - **决策机构（委员会总局）** 由总统提名并经参议院确认的5名全职文职委员组成，主席负责对外统筹联邦核政策及白宫沟通。
-> - **执行机构（国家实验室网络）** 统辖洛斯阿拉莫斯、劳伦斯伯克利、橡树岭、阿贡及布鲁克海文等国家实验室，采用政府所有、大学或承包商运营（GOCO）模式。
+> - **执行机构（国家实验室网络）** 统辖洛斯阿拉[[Marcel Mauss|莫斯]]、劳伦斯[[Edmund Burke|伯克]]利、橡树岭、阿贡及布鲁克海文等国家实验室，采用政府所有、大学或承包商运营（GOCO）模式。
 > - **专家与审议委员会（总顾问委员会 GAC）** 由9名资深民间科学家组成（奥本海默曾任首任主席），为反应堆开发与武器战略提供高层技术咨询。[[Argument_Yang_2017_MUE|(杨九斌, 2017, p. 35)]]
 > - **外部高校与工业承包商网络** 深度绑定加利福尼亚大学、芝加哥大学、麻省理工学院等顶尖高校，委托执行核物理与放射化学前沿研究。
 
@@ -141,7 +145,7 @@ updated: 2026-11-15
 > > - **学术界自治倡导者** 指责 AEC 的外包合同制将大学科研绑定于狭隘的武器制造，导致基础研究经费匮乏与程序化科研危险。[[Argument_Yang_2017_MUE|(杨九斌, 2017, p. 36)]]
 > > - **任务机构决策层** 强调冷战生存危机下必须集中力量实现战略科技突破，大学有责任为国防安全提供智力支持。[[Argument_Yang_2017_MUE|(杨九斌, 2017, pp. 35–36)]]
 >
-> > [!axis] 核武器道德反思与学术清洗
+> > [!axis] 核武器[[Moral Reasoning|道德反思]]与学术清洗
 > > 科学家对核军备竞赛提出的伦理质疑是否应受到政治压制与安全资格剥夺。
 > >
 > > - **科学家共同体立场** 认为学者有义务就核武器毁灭性风险向政府提供独立诤言，对奥本海默的政治清洗严重破坏了科学界的公信力。[[Argument_Yang_2017_MUE|(杨九斌, 2017, p. 35)]]

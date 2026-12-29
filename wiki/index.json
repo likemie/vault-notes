@@ -7501,6 +7501,27 @@
     ]
   },
   {
+    "title": "Moral Desert",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Moral Desert.md",
+    "aliases": [
+      "道德应得",
+      "应得观念",
+      "应得原则"
+    ]
+  },
+  {
+    "title": "Moral Reasoning",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Moral Reasoning.md",
+    "aliases": [
+      "道德推理",
+      "道德反思",
+      "moral reflection",
+      "dialectic of moral reflection"
+    ]
+  },
+  {
     "title": "Multiplicity",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Multiplicity.md",
@@ -8622,6 +8643,16 @@
       "巴厘岛三界和谐哲学",
       "三因和谐哲学",
       "三和哲学"
+    ]
+  },
+  {
+    "title": "Trolley Problem",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Trolley Problem.md",
+    "aliases": [
+      "电车难题",
+      "失控电车难题",
+      "runaway trolley"
     ]
   },
   {
@@ -64283,6 +64314,11 @@
     "title": "Argument_Sandel_2009_AllenLane",
     "type": "argument",
     "path": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane.md"
+  },
+  {
+    "title": "Argument_Sandel_2009_AllenLane_Ch01",
+    "type": "argument",
+    "path": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch01.md"
   },
   {
     "title": "Argument_Beywl_Zierer_2014_TranslationAndRevision",

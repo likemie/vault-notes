@@ -13,7 +13,7 @@ aliases:
 summary: "在教育政策制定与跨国治理中，实证社会科学被政治决策者和技术官僚工具化为推卸行政责任、免受道德反思与公众问责、为既定政治决策提供客观性背书的政治借口机制"
 type: concept
 domain: "educational-policy-reform"
-related_count: 57
+related_count: 59
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -25,6 +25,7 @@ tags:
   - paradigm/positivism
 related_concepts:
   - "[[Variable]]"
+  - "[[Moral Reasoning]]"
   - "[[Value Neutrality]]"
   - "[[Positivism]]"
   - "[[Champ]]"
@@ -69,6 +70,7 @@ related_persons:
   - "[[Calvin Stowe]]"
   - "[[Martin Carnoy]]"
   - "[[Andreas Kazamias]]"
+  - "[[Theodore Schultz]]"
   - "[[Karl Marx]]"
 related_facts:
   - "[[Gesamtschule]]"
@@ -90,11 +92,11 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-08
-updated: 2026-11-25
+updated: 2026-12-29
 ---
 
 > [!def] Social Science as Legitimation Alibi
-> **实证社会科学作为合法化借口（Social Science as Legitimation Alibi）** 指在教育政策制定、国家发展规划与跨国治理实践中，实证量化社会科学（尤其是[[Variable\|变量]]共变与统计预测模型）被政府官员与技术官僚工具化，用以规避决策政治责任、免受道德反思与公众问责，并为预先设定的意识形态方针披上“[[Value Neutrality\|价值中立]]”与“客观规律”外衣的政治功能机制。该概念揭示了[[Positivism\|实证主义]]在现实政策[[Champ\|场域]]中独占鳌头的动力，根源于其满足了统治权力对合法性屏障（Alibi）的制度性渴求，而非源于其在[[Epistemology\|认识论]]上的真理优越性。[[Argument_Mattheou_2009_ScientificParadigm\|(Mattheou, 2009, pp. 64, 67–69)]]
+> **实证社会科学作为合法化借口（Social Science as Legitimation Alibi）** 指在教育政策制定、国家发展规划与跨国治理实践中，实证量化社会科学（尤其是[[Variable\|变量]]共变与统计预测模型）被政府官员与技术官僚工具化，用以规避决策政治责任、免受[[Moral Reasoning|道德反思]]与公众问责，并为预先设定的意识形态方针披上“[[Value Neutrality\|价值中立]]”与“客观规律”外衣的政治功能机制。该概念揭示了[[Positivism\|实证主义]]在现实政策[[Champ\|场域]]中独占鳌头的动力，根源于其满足了统治权力对合法性屏障（Alibi）的制度性渴求，而非源于其在[[Epistemology\|认识论]]上的真理优越性。[[Argument_Mattheou_2009_ScientificParadigm\|(Mattheou, 2009, pp. 64, 67–69)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向实证社会科学研究与现代行政治理权力之间的非对称共谋关系，特别是量化硬事实如何[[Alienation|异化]]为官僚免责的工具。
@@ -167,7 +169,7 @@ updated: 2026-11-25
 > **去政治化与道德消解维度** 探讨实证硬数据如何被官僚体制用来平息民主审议、压制价值抗争，并将深层社会结构矛盾技术化。
 
 > [!claim] Mattheou, D.
-> **四大历史[[Champ\|场域]]中的去政治化操作** 战后国家机器在四个典型领域中将实证社会科学作为合法化借口：一是赫伯特·帕恩斯（Herbert Parnes）等经济学家主导的计划体制，以模型为大幅增加税收投入提供技术凭证；二是西奥多·舒尔茨（Theodore Schultz）与威廉·鲍恩（William Bowen）的[[Human Capital Theory\|人力资本理论]]与人才库测算，将教育投资塑造为经济增长发动机；三是哈尔西（A. H. Halsey）等人的阶层流动数据，为推行综合中学打破阶级双轨制提供科学旗帜；四是[[Modernization Theory|现代化理论]]为西方输出技术援助赋予学术祝福，使高度政治化的意识形态偏向转化为中立客观的技术规律。[[Argument_Mattheou_2009_ScientificParadigm\|(Mattheou, 2009, p. 68)]]
+> **四大历史[[Champ\|场域]]中的去政治化操作** 战后国家机器在四个典型领域中将实证社会科学作为合法化借口：一是赫伯特·帕恩斯（Herbert Parnes）等经济学家主导的计划体制，以模型为大幅增加税收投入提供技术凭证；二是[[Theodore Schultz|西奥多·舒尔茨]]（Theodore Schultz）与威廉·鲍恩（William Bowen）的[[Human Capital Theory\|人力资本理论]]与人才库测算，将教育投资塑造为经济增长发动机；三是哈尔西（A. H. Halsey）等人的阶层流动数据，为推行综合中学打破阶级双轨制提供科学旗帜；四是[[Modernization Theory|现代化理论]]为西方输出技术援助赋予学术祝福，使高度政治化的意识形态偏向转化为中立客观的技术规律。[[Argument_Mattheou_2009_ScientificParadigm\|(Mattheou, 2009, p. 68)]]
 
 ---
 

@@ -5,7 +5,7 @@ aliases:
 summary: "对科学方法和科学权威的过度美化与神化，将其排他性外推至原本不适用的人类精神与社会探究领域的认识论倾向。科学主义将实证科学视为唯一合法的求真法则，以工具理性和概念数学化扼杀价值伦理辩论，在当代教育治理中表现为量化霸权与对多元认知方式的系统规训。"
 type: concept
 domain: "educational-philosophy"
-related_count: 90
+related_count: 91
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -50,6 +50,7 @@ related_concepts:
   - "[[Postpositivism]]"
   - "[[Aesthetic Semblance]]"
   - "[[Barometer of Achievement]]"
+  - "[[Moral Reasoning]]"
   - "[[Scientific Paradigm]]"
   - "[[Disciplinary Institutionalization]]"
   - "[[Critique of Evidence-Based Education]]"
@@ -246,7 +247,7 @@ updated: 2026-12-29
 > |---|---|---|---|
 > | **命题一：测量中心的科学主义** | 以量化霸权排斥多元认识论，将方法论层级篡夺为价值层级 | 教育政策制定、量化绩效问责、科研成果评价 | Hayek (1942); [[Argument_Johnson_2023_CritEduc\|Johnson and Janzen (2023)]] |
 > | **命题二：课程框架载体的科学主义** | 以评估术语和考核标准暗中规训学生认同科学至上特权 | 课程哲学设计、批判性思维教材分析、跨学科评估 | [[Argument_Zemplen_2007_SciEduc\|Zemplén (2007)]] |
-> | **命题三：工具理性质疑与去人化危机** | 揭露科学主义扼杀公共伦理辩论、消解道德反思与诱发去个性化异化 | 社会[[Critical Theory\|批判理论]]、教育治理伦理反思、质性范式辩护 | Habermas and Horkheimer (1972); Ions (1977); Wittgenstein (1974) |
+> | **命题三：工具理性质疑与去人化危机** | 揭露科学主义扼杀公共伦理辩论、消解[[Moral Reasoning\|道德反思]]与诱发去个性化异化 | 社会[[Critical Theory\|批判理论]]、教育治理伦理反思、质性范式辩护 | Habermas and Horkheimer (1972); Ions (1977); Wittgenstein (1974) |
 > | **命题四：学科科学化狂热与认识论边界** | 揭露照搬自然[[Scientific Paradigm\|科学范式]]无视自然情境与非同质单位约束，主张跨学科综合并论证健康多元主义必然性 | 比较[[Disciplinary Institutionalization\|学科建制化]]、跨国跨文化量化比较、学术范式论辩 | Bereday (1964); Noah and Eckstein (1969); [[Argument_Rust_2009_Reflections\|Rust et al. (2009)]]; [[Argument_Silova_2009_EE\|Silova (2009)]]; Smelser (1976) |
 > | **命题五：研发管理主义与草包族科学** | 揭示企业研发逻辑渗透公共教育，以物理学实验假象摧毁课堂生态效度 | [[Critique of Evidence-Based Education\|循证教育批判]]、[[Meta-meta-analysis\|二阶元分析]]审查、科学哲学反思 | Feynman (1974); Phillips (2014); [[Argument_Johnson_2023_CritEduc\|Johnson and Janzen (2023)]] |
 

@@ -10309,6 +10309,8 @@
     "Foorman (1998)": "Foorman, 1998",
     "Foorman, 1997": "Foorman, 1997",
     "Foorman, 1998": "Foorman, 1998",
+    "Foot (1978)": "Foot, 1978",
+    "Foot, 1978": "Foot, 1978",
     "Foote & Rabah (2014)": "Foote & Rabah, 2014",
     "Foote & Rabah, 2014": "Foote & Rabah, 2014",
     "Foran (2020)": "Foran, 2020",
@@ -30949,9 +30951,11 @@
     "Thompson, 2022": "Thompson, 2022",
     "Thomson & Holland (2003)": "Thomson & Holland, 2003",
     "Thomson & Holland, 2003": "Thomson & Holland, 2003",
+    "Thomson (1985)": "Thomson, 1985",
     "Thomson (1999)": "Thomson, 1999",
     "Thomson (2009)": "Thomson, 2009",
     "Thomson (2013)": "Thomson, 2013",
+    "Thomson, 1985": "Thomson, 1985",
     "Thomson, 1999": "Thomson, 1999",
     "Thomson, 2009": "Thomson, 2009",
     "Thomson, 2013": "Thomson, 2013",
@@ -113076,6 +113080,22 @@
       "isbn": "",
       "seen_in": [],
       "title": "The role of instruction in learning to read  Preventing reading failure in at-risk children."
+    },
+    "Foot, 1978": {
+      "aliases": [
+        "Foot, 1978",
+        "Foot (1978)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Foot, 1978"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch01.md",
+        "wiki/concepts/educational-philosophy/Trolley Problem.md"
+      ],
+      "title": ""
     },
     "Foote & Rabah, 2014": {
       "aliases": [
@@ -266108,6 +266128,22 @@
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch11.md",
         "wiki/concepts/research-methodology/Rapport in Qualitative Research.md"
+      ],
+      "title": ""
+    },
+    "Thomson, 1985": {
+      "aliases": [
+        "Thomson, 1985",
+        "Thomson (1985)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Thomson, 1985"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch01.md",
+        "wiki/concepts/educational-philosophy/Trolley Problem.md"
       ],
       "title": ""
     },

@@ -8,9 +8,9 @@ aliases:
 summary: "西方教育思想史上关于知识组织和传授的一对经典二元范式：disciplina 侧重既有知识的灌训与规训，doctrina 侧重知识的动态生产与开放更新。在当代超国家治理与循证教育中，跨国测评排位赛与新泰勒主义清单监控作为强有力的远处规训机制（disciplina），将教学活动窄化为数据合规，严重压制了教育的人文关系建构与批判性审议（doctrina）。"
 type: concept
 domain: "educational-philosophy"
-related_count: 69
-related_level: 6
-related_stars: "💎💎"
+related_count: 70
+related_level: 7
+related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - educational-philosophy
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Standardized Tests]]"
   - "[[Epochal Key Problems]]"
+  - "[[Moral Reasoning]]"
   - "[[Performance Indicators]]"
   - "[[Scientific Literacy]]"
   - "[[Reflexivity]]"
@@ -131,7 +132,7 @@ updated: 2026-12-29
 
 > [!feature] 核心要素
 > - **Disciplina 的静态存储与秩序维护** 扮演存放已发现知识场所的角色，将知识结构化为严密的科目，主要执行代际间的社会化与生产关系再生产职能（[[Argument_Schaffar_2024_CogentEdu|Schaffar & Wolff, 2024, p. 5]]）。
-> - **Doctrina 的动态生成与主体批判** 视知识为动态演化的体系，承认过去的知识无法完全涵盖未来的可能性，教学过程必须向学生的自主提问、道德反思与共同体建构开放。
+> - **Doctrina 的动态生成与主体批判** 视知识为动态演化的体系，承认过去的知识无法完全涵盖未来的可能性，教学过程必须向学生的自主提问、[[Moral Reasoning|道德反思]]与共同体建构开放。
 > - **绩效与循证时代的结构性失衡** 当代全球教育行业过度追求可测量结果与横向绩效评估，通过技能原子化技术与管理清单，强行将具备 doctrina 特质的探究活动塞入 disciplina 的流水线框架，严重损害了教育作为人格转变与民主反思的过程（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]; [[Argument_Schaffar_2024_CogentEdu|Schaffar & Wolff, 2024]]）。
 > - **科研体制中的规训压力** 超国家机构与国家科研资助体系对学术研究施加规训压力（disciplining pressure），迫使具有探索性与批判性的[[Knowledge Production|知识生产]]（doctrina）屈从于[[Performance Indicators|绩效指标]]与[[Human Capital Theory|人力资本]]政策需求（disciplina）（[[Argument_Mitter_2009_Europe|Mitter, 2009, p. 96]]）。
 > - **跨国数字排位赛对主权国家学制的远处规训** 跨国标准化测评通过建构全球等价空间与发布绩效联赛榜，使教育质量被收窄为受测技能常模，迫使本土课程从开放探索转向应试对齐（[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi & Lingard, 2009, pp. 447–448]]）。

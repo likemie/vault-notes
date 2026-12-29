@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 28
+person_related_count: 29
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Banality of Evil]]"
   - "[[Bureaucracy]]"
   - "[[Document]]"
+  - "[[Moral Reasoning]]"
   - "[[Judgment of Taste]]"
   - "[[Critical Thinking]]"
   - "[[Neoliberalism]]"
@@ -59,7 +60,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-12-17
+updated: 2026-12-29
 ---
 
 ---
@@ -101,7 +102,7 @@ updated: 2026-12-17
 > - **1951–1963 — 行动理论与公共领域重建期** 重新发掘古希腊城邦经验，界定人的积极生活条件与教育保护性权威。
 >   - **代表著作** 《教育的危机》（*The Crisis in Education*, 1954）、《人的境况》（*The Human Condition*, 1958）、《论革命》（*On Revolution*, 1963）。
 >   - **关键概念／方法** 复多性（Plurality）、公共空间、劳动-工作-行动三元论、教育权威与保护性社会化。
->   - **阶段转向** 艾希曼审判促使其将道德反思从宏观国家机器转向微观个体认知与思维能力。
+>   - **阶段转向** 艾希曼审判促使其将[[Moral Reasoning|道德反思]]从宏观国家机器转向微观个体认知与思维能力。
 > - **1963–1975 — 艾希曼审判、[[Banality of Evil|平庸之恶]]与判断力哲学期** 剖析纳粹官僚在日常履职中的无思状态，探讨思维、道德良知与[[Judgment of Taste|审美判断]]的内在纽带。
 >   - **代表著作** 《艾希曼在耶路撒冷》（*Eichmann in Jerusalem*, 1963）、《精神生活》（*The Life of the Mind*, 1978）。
 >   - **关键概念／方法** [[Banality of Evil|平庸之恶]]、无思状态（Thoughtlessness）、扩大化思维（Enlarged Mentality）、判断力。

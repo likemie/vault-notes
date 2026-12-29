@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: "france"
 person_region: "france"
-person_related_count: 16
+person_related_count: 18
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -28,6 +28,8 @@ related_concepts:
   - "[[Doctoral Dissertation]]"
   - "[[Paradigm]]"
   - "[[Family Social Model]]"
+  - "[[Moral Reasoning]]"
+  - "[[Scientific Reasoning]]"
   - "[[Homophily]]"
   - "[[Technological Republic]]"
   - "[[Western Civilization Course]]"
@@ -37,11 +39,11 @@ related_methods:
   - "[[Fieldwork]]"
 related_instruments: []
 related_persons:
-  - "[[Claude Lévi-Strauss]]"
   - "[[Kwame Anthony Appiah]]"
   - "[[Edward Said]]"
   - "[[Alexander Karp]]"
   - "[[Nicholas Zamiska]]"
+  - "[[Jean-Paul Sartre]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07]]"
@@ -49,7 +51,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-12-07
+updated: 2026-12-29
 ---
 
 ---
@@ -85,8 +87,8 @@ updated: 2026-12-07
 > - **1950年代 — 文明批判与悲观反思** 记录原住民文明在全球扩张下的消亡，反思欧洲中心主义殖民浩劫。
 >   - **代表著作** *Tristes Tropiques* (1955); *Race and History* (1952)。
 >   - **关键概念** 忧郁热带、文化相对性、无辜人类群体。
->   - **阶段转向** 从纯形式结构分析转向文明比较哲学与道德反思。
-> - **1960–1970年代 — 野性思维与神话学大厦** 论证原始思维与现代科学思维在认知结构上的对等性。
+>   - **阶段转向** 从纯形式结构分析转向文明比较哲学与[[Moral Reasoning|道德反思]]。
+> - **1960–1970年代 — 野性思维与神话学大厦** 论证原始思维与现代[[Scientific Reasoning|科学思维]]在认知结构上的对等性。
 >   - **代表著作** *La Pensée sauvage* (1962); *Mythologiques* (四卷本, 1964–1971)。
 >   - **关键概念** 野性思维、修补术（Bricolage）、神话素。
 
@@ -109,7 +111,7 @@ updated: 2026-12-07
 > > [!axis] 普遍认知结构 vs 历史经验动态
 > > 围绕结构主义是否以静止的形式结构抹平了具体历史动态展开争论。
 > >
-> > - **萨特（Jean-Paul Sartre）** 批判结构主义是缺乏历史能动性与辩证演进的静止符号学。
+> > - **[[Jean-Paul Sartre|萨特]]（Jean-Paul Sartre）** 批判结构主义是缺乏历史能动性与辩证演进的静止符号学。
 > > - **列维-斯特劳斯（1962）** 坚持深层无意识心智结构的普遍稳定性超越具体的历史事件表象。
 >
 > > [!axis] 文明原罪批判 vs 制度现代性求真

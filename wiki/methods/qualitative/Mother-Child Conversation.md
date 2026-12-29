@@ -8,7 +8,7 @@ summary: "一种通过采集模拟母子对话样本来研究文化学习信念�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 27
+method_related_count: 29
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dbeafe"
@@ -36,11 +36,13 @@ related_concepts:
   - "[[Parental Cognitive and Affective Socialization]]"
   - "[[Scaffolding]]"
   - "[[Document]]"
+  - "[[Moral Reasoning]]"
   - "[[Cognitive Source]]"
   - "[[Benevolence]]"
   - "[[Necessary and Sufficient Conditions]]"
   - "[[Grit]]"
   - "[[Research Question]]"
+  - "[[Selection Bias]]"
   - "[[Socratic Tutoring Style]]"
   - "[[Confucian Tutoring Style]]"
 related_theories:
@@ -57,7 +59,7 @@ related_facts: []
 confidence: medium
 status: draft
 created: 2026-05-24
-updated: 2026-11-11
+updated: 2026-12-29
 ---
 
 > [!info] 定义
@@ -231,7 +233,7 @@ Li 先建立三个跨文化共同模式。这一步很重要——如果不先�
 
 1. **母亲都设置心理框架（mental frame）** 两种文化的母亲在开启对话时，都会先为儿童建立一个心理框架。差异在于框架的**内容指向**——EA 母亲指向儿童的情感反应（"How did you feel?"），TW 母亲指向[[Causality|因果关系]]（"你不复习 → 考试会发生什么？"）。
 2. **儿童都反驳（child's quibble）** 两种文化中，儿童的协商和反驳都是常态，**没有一组**是母亲单方面命令、儿童无条件服从的。这直接挑战了西方[[Document|文献]]中将亚洲家长刻画为"专制型"的刻板印象——台湾儿童的 quibble 与欧裔美国儿童同样普遍、同样强烈。
-3. **母亲都说理说服（persuasion and alignment）** 两种文化的母亲都不是通过命令，而是通过一轮一轮的说理让儿童靠近自己的认知框架——但 EA 母亲多用"逐步缩小范围的提问链"（[[Socrates|苏格拉底]]式），TW 母亲多用"角色互换 + 归谬法"（道德推理式）。
+3. **母亲都说理说服（persuasion and alignment）** 两种文化的母亲都不是通过命令，而是通过一轮一轮的说理让儿童靠近自己的认知框架——但 EA 母亲多用"逐步缩小范围的提问链"（[[Socrates|苏格拉底]]式），TW 母亲多用"角色互换 + 归谬法"（[[Moral Reasoning|道德推理]]式）。
 
 > [!tip] 详细对话记录
 > 三种共同特征的具体对话案例（Neil、Wei 的心理框架，Kate、Ruli 的反驳，Sue、Lanyi 的说理说服）以及 Li 如何逐句拆解这些对话的技术展示，见 MCC 话语分析示例。
@@ -293,7 +295,7 @@ Li 的话语分析还识别出第二种认知差异：**母亲如何向儿童解
 > **1. 模拟对话 ≠ 自然对话**。MCC 是在研究者要求下进行的模拟对话，虽然母亲和儿童是真实地在讨论真实事件，但他们知道自己正在被记录。这可能导致比自然情境中更"理想化"的对话表现([[Argument_Li_2012_Cambridge\|Li, 2012]])。
 
 > [!warning|notitle]
-> **2. [[Discourse Analysis\|话语分析]]的样本选择偏差**。Li 只呈现了 22 段对话样本，未说明选择标准。如果这些是"最能展示文化差异的 22 段"，读者看到的可能是一个被高对比度筛选过的画面。序列分析可以告诉我们"大多数台湾母亲说了更多美德"，但不能告诉我们"在例外对话中发生了什么"([[Argument_Li_2012_Cambridge\|Li, 2012]])。
+> **2. [[Discourse Analysis\|话语分析]]的样本[[Selection Bias|选择偏差]]**。Li 只呈现了 22 段对话样本，未说明选择标准。如果这些是"最能展示文化差异的 22 段"，读者看到的可能是一个被高对比度筛选过的画面。序列分析可以告诉我们"大多数台湾母亲说了更多美德"，但不能告诉我们"在例外对话中发生了什么"([[Argument_Li_2012_Cambridge\|Li, 2012]])。
 
 > [!warning|notitle]
 > **3. 中产阶级样本的推广限制**。两组均为中产阶级家庭。工人阶级家庭中观察到的文化差异模式是否相同，未在研究中讨论([[Argument_Li_2012_Cambridge\|Li, 2012]])。

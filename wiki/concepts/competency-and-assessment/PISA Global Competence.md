@@ -9,7 +9,7 @@ aliases:
 summary: "经合组织（OECD）在 PISA 2018 测评周期中确立的多维跨学科综合素养框架，评估青少年审视地方、全球和跨文化议题，理解与欣赏不同视角与世界观，与不同文化背景者进行开放、得体和有效互动，以及为了集体福祉与可持续发展采取行动的综合能力；由包含情境化认知任务的直接认知测验与学生背景问卷两部分组成，展现出从工具性劳动力技能向跨文化公民素养与全球社会责任的范式拓展，但也引发了学界关于西方价值观预设与量化治理的激烈争论。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 37
+related_count: 38
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Construct]]"
   - "[[Student Attitude]]"
   - "[[Intercultural Understanding]]"
+  - "[[Moral Reasoning]]"
   - "[[Paradigm]]"
   - "[[Standardized Tests]]"
   - "[[Self-Efficacy]]"
@@ -70,7 +71,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-21
-updated: 2026-12-18
+updated: 2026-12-29
 ---
 
 ---
@@ -81,7 +82,7 @@ updated: 2026-12-18
 > - **边界** 属于教育评价中的综合素养框架，不直接等同于单一[[Language Skills|语言能力]]或单纯的道德道德说教。
 
 > [!def] PISA Global Competence
-> **[[PISA]] [[Global Competence|全球胜任力]]（PISA Global Competence）** 是[[OECD|经济合作与发展组织]]（OECD）于 2018 年国际学生评估项目（[[PISA]]）中正式推出的多维跨学科素养测评框架。该[[Construct|构念]]将全球胜任力界定为个体综合调动知识、认知技能、[[Student Attitude|态度]]与价值观，以实现四大核心维度的综合能力系统：审视具有地方、全球与文化重要性的议题；理解并欣赏多元主体所持有的不同视角与世界观；与来自不同文化背景的人士建立开放、得体且有效的跨文化互动；为了所有人共同的福祉与可持续发展采取负责任的行动。该框架直接响应了联合国 2030 [[UN Sustainable Development Goals|可持续发展目标]]（SDG 4.7），标志着 PISA 测评从传统狭隘的读写数理工具性技能，拓展至兼具[[Intercultural Understanding|跨文化理解]]、公民参与和道德反思的综合育人[[Paradigm|范式]]。[[Argument_Zhao_2020_JEC|(Zhao, 2020)]]
+> **[[PISA]] [[Global Competence|全球胜任力]]（PISA Global Competence）** 是[[OECD|经济合作与发展组织]]（OECD）于 2018 年国际学生评估项目（[[PISA]]）中正式推出的多维跨学科素养测评框架。该[[Construct|构念]]将全球胜任力界定为个体综合调动知识、认知技能、[[Student Attitude|态度]]与价值观，以实现四大核心维度的综合能力系统：审视具有地方、全球与文化重要性的议题；理解并欣赏多元主体所持有的不同视角与世界观；与来自不同文化背景的人士建立开放、得体且有效的跨文化互动；为了所有人共同的福祉与可持续发展采取负责任的行动。该框架直接响应了联合国 2030 [[UN Sustainable Development Goals|可持续发展目标]]（SDG 4.7），标志着 PISA 测评从传统狭隘的读写数理工具性技能，拓展至兼具[[Intercultural Understanding|跨文化理解]]、公民参与和[[Moral Reasoning|道德反思]]的综合育人[[Paradigm|范式]]。[[Argument_Zhao_2020_JEC|(Zhao, 2020)]]
 
 > [!concept-scope] 概念范围
 > - **所属领域** 跨学科素养、国际比较公民教育、全球化时代的学校评价。

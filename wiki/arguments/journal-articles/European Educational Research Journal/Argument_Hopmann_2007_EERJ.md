@@ -34,9 +34,12 @@ related_concepts:
   - "[[Personalized Learning]]"
   - "[[Alienation]]"
   - "[[Causality]]"
+  - "[[Contextual Variability]]"
   - "[[Epistemology]]"
   - "[[Heterogeneity]]"
   - "[[Ontology]]"
+  - "[[Aesthetic Experience]]"
+  - "[[Moral Reasoning]]"
   - "[[Constructivist Paradigm]]"
   - "[[Tacit Knowledge]]"
   - "[[Open-Mindedness]]"
@@ -71,14 +74,14 @@ sources:
 part_of:
 status: draft
 created: 2026-11-20
-updated: 2026-12-17
+updated: 2026-12-29
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Hopmann_2007_EERJ"
 argument_key: "Argument_Hopmann_2007_EERJ"
 argument_display_title: "Restrained teaching: The common core of Didaktik"
 argument_kind: "journal-article"
-argument_related_count: 43
+argument_related_count: 46
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -222,7 +225,7 @@ issuing_organization: ""
 
 ---
 
-> [!sub-claim] 4. 价值多元与情境差异使课堂天然享有抵御外部行政控制的自主权
+> [!sub-claim] 4. 价值多元与[[Contextual Variability|情境差异]]使课堂天然享有抵御外部行政控制的自主权
 
 > [!example] 价值冲突中的多元阐释：反战信徒与职业军人的教学相遇
 > 内容与意义的差异决定了教学行动必然包含规范性选择。对于和平主义贵格会信徒而言，第一次世界大战历史的讲述具有强烈的反战伦理声调；在职业军人视阈下，战役进程则呈现为战术组织与国家战略的专业推演。在创造论者眼中，自然界数学法则映照着神圣秩序；在自然科学家眼中，数字常数则构成了经验实证模型的基石。教学论要求教师清醒意识到任何内容处理背后不可避免的价值涉入，并审思自身教学究竟允许何种意义在师生互动中展开。
@@ -241,7 +244,7 @@ issuing_organization: ""
 > [!sub-claim] 1. 统考强推唯一标准答案将深层教化贬为掌握指标的附带代价
 
 > [!critique] 唯一标准答案预设对深层人格教化的系统性剥夺
-> 基于标准的大规模测评将客观试题的正确答案假定为普遍固定的客观真理，排斥了直觉解题、审美体验与道德反思等丰富的人格维度。
+> 基于标准的大规模测评将客观试题的正确答案假定为普遍固定的客观真理，排斥了直觉解题、[[Aesthetic Experience|审美体验]]与[[Moral Reasoning|道德反思]]等丰富的人格维度。
 > 
 > 测评专家虽试图通过潜类别分析提炼通用的底层胜任能力，但教学论传统表明，根本不存在脱离具体教化语境的抽象通用能力。当教学完全围绕迎合测评掌握度展开时，深层教育内涵被彻底抽空，教化在教育治理中退化为无足轻重的附属牺牲品。
 

@@ -7,7 +7,7 @@ aliases:
 summary: "指在重大国家科技工程与高风险研发中，以行动优先、立即可见实效与技术可行性（技术精妙即去建造）为导向的工程实践哲学；强调成果交付与实战效能，同时要求反思性伦理与国家使命的校准以防止异化为科学非道德论。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 32
+related_count: 34
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Research Question]]"
   - "[[Fitness for Purpose]]"
   - "[[Progressive Education]]"
+  - "[[Technopole]]"
   - "[[Big Science]]"
   - "[[Alienation]]"
   - "[[Geopolitics]]"
@@ -45,6 +46,7 @@ related_persons:
   - "[[J. Robert Oppenheimer]]"
   - "[[John Dewey]]"
   - "[[Percy Williams Bridgman]]"
+  - "[[Marcel Mauss]]"
   - "[[Alexander Karp]]"
   - "[[Nicholas Zamiska]]"
   - "[[Herbert Hoover]]"
@@ -59,7 +61,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-11-15
+updated: 2026-12-29
 ---
 
 ---
@@ -96,7 +98,7 @@ updated: 2026-11-15
 
 > [!feature] 工程[[Pragmatic Paradigm|实用主义]]的核心要素
 > - **行动偏好与立即可见成效（Bias Toward Action & Immediate Results）** 偏爱对物理现实与计算系统的直接操作，追求方案在真实严苛环境中的立即可行性与落地效果（[[Argument_Karp_Zamiska_2025_Technological_Republic|Karp & Zamiska, 2025, pp. 16–17]]）。
-> - **“技术精妙”与建造攻坚精神（Technical Sweetness & Build-First Drive）** 聚焦前沿技术极限突破，在工程攻关阶段保持建造优先、解决具体工程瓶颈的敏捷精神。
+> - **“技术精妙”与建造攻坚精神（Technical Sweetness & Build-First Drive）** 聚焦前沿[[Technopole|技术极]]限突破，在工程攻关阶段保持建造优先、解决具体工程瓶颈的敏捷精神。
 > - **[[Reflexivity|反思性]]伦理与战略使命校准（Reflective Ethical Guardrails）** 坚决抵制技术精英逃避国家防卫责任的虚无主义，要求工程力量深度融入国家安全与公共治理体系（[[Argument_Karp_Zamiska_2025_Technological_Republic|Karp & Zamiska, 2025, pp. 17–18]], 26–28）。
 
 > [!logic-map]- 工程实用主义的实践动力与伦理调控机制
@@ -117,7 +119,7 @@ updated: 2026-11-15
 > **工程师行动主义与技术攻关** 探讨[[Big Science|大科学工程]]中实践行动优先于抽象思辨的工程心理机制。
 
 > [!claim] [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch02|Karp & Zamiska (2025)]]
-> **技术精妙即去实现的行动偏好推动了关键工程成功** [[J. Robert Oppenheimer|奥本海默]]在领导[[Manhattan Project|曼哈顿工程]]洛斯阿拉莫斯实验室期间展现了典型的工程[[Pragmatic Paradigm|实用主义]]特质——将建造与实现置于首位，在直面物理与化学实验的立即可见结果中推进研究。这种行动主义偏好打破了纯理论推演的迟滞，是国家在战时危机中快速取得技术突破的关键动力。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch02|(Karp & Zamiska, 2025, pp. 16–17)]]
+> **技术精妙即去实现的行动偏好推动了关键工程成功** [[J. Robert Oppenheimer|奥本海默]]在领导[[Manhattan Project|曼哈顿工程]]洛斯阿拉[[Marcel Mauss|莫斯]]实验室期间展现了典型的工程[[Pragmatic Paradigm|实用主义]]特质——将建造与实现置于首位，在直面物理与化学实验的立即可见结果中推进研究。这种行动主义偏好打破了纯理论推演的迟滞，是国家在战时危机中快速取得技术突破的关键动力。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch02|(Karp & Zamiska, 2025, pp. 16–17)]]
 
 ---
 

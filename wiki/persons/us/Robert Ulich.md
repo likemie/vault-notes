@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 47
+person_related_count: 48
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Democratic Education]]"
   - "[[Paideia]]"
   - "[[Presence]]"
+  - "[[Moral Reasoning]]"
   - "[[Discourse]]"
   - "[[Interpretive Paradigm]]"
   - "[[Enlightenment]]"
@@ -79,7 +80,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-09-06
-updated: 2026-12-21
+updated: 2026-12-29
 ---
 
 ---
@@ -130,7 +131,7 @@ updated: 2026-12-21
 > > *To understand the education of a nation, one requires deep cross-cultural and historical [[Presence|immersion]]; without understanding the spiritual and cultural forces of history, comparative analysis cannot [[Reach|reach]] the essence of institutions.*
 
 > [!person-thesis] 主张二｜教育的核心在于古希腊意义上的古典教化（Paideia），人的价值永远先于课程、建制与量化模型
-> 乌利希坚决反对将比较教育降格为技术官僚的统计核算工具或封闭自娱的学术小圈子活动。教育的根本目的是古希腊意义上的全人教化（Paideia），即促成人类个体的道德自主、理性反思与民主公民责任。对于比较研究者而言，活生生的人（anthropos）的成长与福祉始终处于教育图景的绝对中心，其价值永远先于课程技术、学科壁垒、行政建制或量化指标；比较教育的最高学术使命在于反哺一线教师培育，为其提供深邃的人文历史自觉与道德反思力量。[[Argument_Kazamias_2009_ForgottenThemes|(Kazamias, 2009b, p. 52)]]
+> 乌利希坚决反对将比较教育降格为技术官僚的统计核算工具或封闭自娱的学术小圈子活动。教育的根本目的是古希腊意义上的全人教化（Paideia），即促成人类个体的道德自主、理性反思与民主公民责任。对于比较研究者而言，活生生的人（anthropos）的成长与福祉始终处于教育图景的绝对中心，其价值永远先于课程技术、学科壁垒、行政建制或量化指标；比较教育的最高学术使命在于反哺一线教师培育，为其提供深邃的人文历史自觉与[[Moral Reasoning|道德反思]]力量。[[Argument_Kazamias_2009_ForgottenThemes|(Kazamias, 2009b, p. 52)]]
 >
 > > [!thesis-quote] 纳什转述乌利希论以人为中心的人文关切（1977）
 > > 乌利希坚决将人置于教育画卷的绝对中心；对于乌利希而言，人的价值永远先于课程、学科、学术领域、机构建制或纯粹学术研究。

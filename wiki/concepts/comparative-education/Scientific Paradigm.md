@@ -8,7 +8,7 @@ aliases:
 summary: "20 世纪 50 至 70 年代支配英美比较教育学的知识体系与研究纲领，摒弃古典历史学派主观印象与思辨归因，通过变量控制、量化共变检验与假说-演绎问题法探寻跨国规律与政策预测，并在实践中与战后国家理性规划形成合法化共谋"
 type: concept
 domain: "comparative-education"
-related_count: 73
+related_count: 76
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Shape-Shifting]]"
   - "[[Document]]"
   - "[[National Character]]"
+  - "[[Student Attitude]]"
   - "[[Value Neutrality]]"
   - "[[Falsification]]"
   - "[[Dissimilar Units]]"
@@ -48,12 +49,14 @@ related_concepts:
   - "[[The Sublime]]"
   - "[[Social Science as Legitimation Alibi]]"
   - "[[Comprehensive Education]]"
+  - "[[Moral Reasoning]]"
   - "[[Alienation]]"
   - "[[Grand Theory]]"
   - "[[Comparative Educations]]"
   - "[[Commensuration]]"
   - "[[Postpositivism]]"
   - "[[Academic Freedom]]"
+  - "[[Internationalism]]"
   - "[[Securitization of Technology]]"
   - "[[Neoliberalism]]"
   - "[[Critical Dualism]]"
@@ -100,7 +103,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-07
-updated: 2026-11-21
+updated: 2026-12-29
 ---
 
 ---
@@ -134,7 +137,7 @@ updated: 2026-11-21
 > | **核心方法路径** | 历史[[Document\|文献]]考据、哲学阐释与直觉内省 | [[Variable\|变量]][[Operationalization\|操作化]]、统计共变检验、假说-演绎[[Problem Approach\|问题法]] | 谱系学考掘、批判性[[Discourse Analysis\|话语分析]]、多视角并置 |
 > | **代表性学者** | Sadler, Kandel, Hans, Ulich | Bereday, Anderson, Foster, Noah, Eckstein, Holmes | Cowen, Schriewer, Steiner-Khamsi, Arnove |
 > | **与权力的关系** | 人文主义改良与[[National Character\|国民性格]]培养 | 直接结盟：充当国家五年计划与技术援助的合法化工具（p. 68） | 保持批判反思距离，警惕技术官僚治理与霸权借用 |
-> | **对历史的态度** | 将历史传统视为理解教育现状的根本源泉 | 视为非科学干扰；追求非历时性或情境功能规律 | 重构历史断裂面，关注被边缘化的非西方知识传统 |
+> | **对历史的[[Student Attitude\|态度]]** | 将历史传统视为理解教育现状的根本源泉 | 视为非科学干扰；追求非历时性或情境功能规律 | 重构历史断裂面，关注被边缘化的非西方知识传统 |
 
 ---
 
@@ -196,7 +199,7 @@ updated: 2026-11-21
 > **[[Knowledge Production\|知识生产]]与现代国家行政治理的共谋机制** 战后科学化运动中的不同流派在官方政策市场遭遇了剧烈分化，实证量化学派的全面胜出反映了学术[[Paradigm\|范式]]与国家机器意识形态的深度结盟。
 
 > [!claim] Mattheou, D.
-> **实证硬数据充当推卸政治责任的[[Social Science as Legitimation Alibi\|科学借口]]** 美国实证功能主义与量化学派之所以压倒霍姆斯折衷复杂的[[Problem Approach\|问题法]]，其根源直接源于现代国家规划体制（如中央五年计划、[[Comprehensive Education|综合中学制]]度重构、第三世界技术援助）急需无可置辩的客观科学依据为既定预算与意识形态方针背书；实证[[Quantitative Research\|量化研究]]产出的直观回归系数与硬数据，直接契合了技术官僚规避政治责任与逃避道德反思的工具性需求，使社会科学在实践中[[Alienation|异化]]为现存政治正统的便利借口与合法化手段（alibi）。[[Argument_Mattheou_2009_ScientificParadigm\|(Mattheou, 2009, pp. 67–68)]]
+> **实证硬数据充当推卸政治责任的[[Social Science as Legitimation Alibi\|科学借口]]** 美国实证功能主义与量化学派之所以压倒霍姆斯折衷复杂的[[Problem Approach\|问题法]]，其根源直接源于现代国家规划体制（如中央五年计划、[[Comprehensive Education|综合中学制]]度重构、第三世界技术援助）急需无可置辩的客观科学依据为既定预算与意识形态方针背书；实证[[Quantitative Research\|量化研究]]产出的直观回归系数与硬数据，直接契合了技术官僚规避政治责任与逃避[[Moral Reasoning|道德反思]]的工具性需求，使社会科学在实践中[[Alienation|异化]]为现存政治正统的便利借口与合法化手段（alibi）。[[Argument_Mattheou_2009_ScientificParadigm\|(Mattheou, 2009, pp. 67–68)]]
 
 ---
 
@@ -216,7 +219,7 @@ updated: 2026-11-21
 
 ---
 
-> [!concept-proposition] 命题五｜当代地缘科技博弈推动开放国际主义科学范式向[[Securitization of Technology|技术安全化]]与使命导向范式演进
+> [!concept-proposition] 命题五｜当代地缘科技博弈推动开放[[Internationalism|国际主义]]科学范式向[[Securitization of Technology|技术安全化]]与使命导向范式演进
 > **科学范式的地缘安全化与使命导向转向** 这类命题探讨 21 世纪大国科技竞争背景下，科学范式如何从战后以好奇心驱动、全球开放共享为特征的国际主义知识生产体系，向以国家安全、战略技术主权与有组织攻关为特征的使命导向范式发生深刻重组。
 
 > [!claim] [[Argument_Zhuo_2026_ICE|卓泽林 (2026)]]
