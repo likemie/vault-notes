@@ -4719,6 +4719,22 @@
     {
       "sentence": "跨政治光谱存在，既见于文化保守派与宗教右翼，亦深刻激励了废奴运动与马丁·路德·金（Martin Luther King, Jr.）",
       "target": "wiki/persons/germany/Martin Luther.md"
+    },
+    {
+      "sentence": "**内在张力** 现代自由主义传统倾向在德性与美好生活议题上保持价值中立以保障选择自由，日常公共义愤却持续援引关于贪婪、牺牲与应得的实质性品格判断。",
+      "target": "wiki/concepts/educational-philosophy/Buen Vivir.md"
+    },
+    {
+      "sentence": "**古代德性传统** 亚里士多德（Aristotle）教导正义在于给予人们其所应得之物；界定公正宪法之前，必须先行反思最值得追求的美好生活与值得尊崇的德性，法律难以在好生活问题上保持中立。",
+      "target": "wiki/concepts/educational-philosophy/Buen Vivir.md"
+    },
+    {
+      "sentence": "自由放任阵营（自由至上主义，捍卫成年人自愿选择）与公平阵营（平等主义倾向，主张矫正社会经济不利处境并给予公平机会）",
+      "target": "wiki/concepts/economics/Social Economy.md"
+    },
+    {
+      "sentence": "**行动意图** 司机可辩称转向意图在救五人、致死一人仅属可预见副作用；但推人者同样只需对方拦停电车，若路人幸存，推人者也会欣喜，故意图差异难以完全成立。",
+      "target": "wiki/concepts/educational-policy-reform/Side Effects.md"
     }
   ]
 }

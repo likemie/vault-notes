@@ -318,7 +318,7 @@ updated: 2026-12-29
 > | [教育研究](https://navi.cnki.net/knavi/journals/JYYJ/detail) | 中国教育科学研究院主办，全国教育科学综合性权威学术期刊 |
 > | [教育研究与实验](https://navi.cnki.net/knavi/journals/YJSY/detail) | 华中师范大学主办，侧重教育实验探索与实证研究方法 |
 > | [教育与经济](https://navi.cnki.net/knavi/journals/JYJI/detail) | 华中师范大学、中国教育经济学研究会主办，教育经济学专业期刊 |
-> | [开放教育研究](https://navi.cnki.net/knavi/journals/KFJY/detail) | 上海开放大学主办，开放远程学习与[[Lifelong Learning\|终身教育]]理论研究 |
+> | [开放教育研究](https://navi.cnki.net/knavi/journals/JFJJ/detail) | 上海开放大学主办，开放远程学习与[[Lifelong Learning\|终身教育]]理论研究 |
 > | [课程·教材·教法](https://navi.cnki.net/knavi/journals/KJJF/detail) | 人民教育出版社主办，中小学课程改革与教材教法理论研究 |
 > | [清华大学教育研究](https://navi.cnki.net/knavi/journals/QHDJ/detail) | 清华大学主办，高等教育理论与工程教育学科前沿 |
 > | [全球教育展望](https://navi.cnki.net/knavi/journals/WGJN/detail) | 华东师范大学主办，比较课程论与国际教育发展前沿 |
