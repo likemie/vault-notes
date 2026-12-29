@@ -53,9 +53,19 @@
               "icon": "lucide-file",
               "title": "01_FrontMatter_Introduction"
             }
+          },
+          {
+            "id": "0769418579c254a2",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -272,8 +282,12 @@
       "ai-usage-float:显示或隐藏额度浮窗": false
     }
   },
-  "active": "e3cc6339875f81f0",
+  "active": "1938c14344215b35",
   "lastOpenFiles": [
+    "output/related-updates/Argument_Sandel_2009_AllenLane_Ch01-5e4343a4/batch-005/result.json",
+    "output/related-updates/Argument_Sandel_2009_AllenLane_Ch01-5e4343a4/batch-004/result.json",
+    "output/Heinonen_2025_PerspectivaPress_英汉对照/01_FrontMatter_Introduction.md",
+    "output/related-updates/Argument_Sandel_2009_AllenLane_Ch01-5e4343a4/batch-003/result.json",
     "output/related-updates/Argument_Sandel_2009_AllenLane_Ch01-5e4343a4/batch-002/result.json",
     "output/related-updates/Argument_Sandel_2009_AllenLane_Ch01-5e4343a4/batch-001/result.json",
     "output/related-updates/Argument_Sandel_2009_AllenLane_Ch01-5e4343a4/batch-001/prompt.md",
@@ -287,9 +301,6 @@
     "output/related-updates/Argument_Sandel_2009_AllenLane_Ch01-5e4343a4/batch-002/batch-result.schema.json",
     "output/related-updates/Argument_Sandel_2009_AllenLane_Ch01-5e4343a4/batch-001/batch-result.schema.json",
     "output/related-updates/Argument_Sandel_2009_AllenLane_Ch01-5e4343a4/state.json",
-    "output/related-updates/Argument_Sandel_2009_AllenLane_Ch01-5e4343a4/batch-005",
-    "output/related-updates/Argument_Sandel_2009_AllenLane_Ch01-5e4343a4/batch-004",
-    "output/related-updates/Argument_Sandel_2009_AllenLane_Ch01-5e4343a4/batch-003",
     "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch01.md",
     "wiki/concepts/educational-philosophy/Moral Reasoning.md",
     "wiki/concepts/educational-philosophy/Trolley Problem.md",
@@ -309,7 +320,6 @@
     "output/related-updates/Argument_Lin_2026_JECNUES-9416b4ad/batch-005/prompt.md",
     "output/related-updates/Argument_Lin_2026_JECNUES-9416b4ad/batch-004/prompt.md",
     "output/related-updates/Argument_Lin_2026_JECNUES-9416b4ad/batch-003/prompt.md",
-    "output/related-updates/Argument_Lin_2026_JECNUES-9416b4ad/batch-002/prompt.md",
     "raw/Heinonen_2025_PerspectivaPress/images/part4_opener.png",
     "raw/Heinonen_2025_PerspectivaPress/images/part4_illustration.png",
     "raw/Heinonen_2025_PerspectivaPress/images/part3_opener.png",
