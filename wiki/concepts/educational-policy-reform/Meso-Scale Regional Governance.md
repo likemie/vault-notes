@@ -7,7 +7,7 @@ aliases:
 summary: "指介于宏观国家战略与微观行动主体之间的区域（尤其是省域）治理层级；凭借连接、组织与试验三重中介功能，承担把政策协同转化为跨系统制度耦合的制度创新场角色，同时需遵循四重治理边界。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 10
+related_count: 11
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -20,6 +20,7 @@ related_concepts:
   - "[[Institutional Coupling]]"
   - "[[Institutional Conversion]]"
   - "[[Alienation]]"
+  - "[[Resident-in-Enterprise Training]]"
   - "[[Knowledge Production]]"
   - "[[Professional Judgment]]"
   - "[[Research Topic]]"
@@ -36,7 +37,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 ---
@@ -79,7 +80,7 @@ updated: 2026-12-28
 > **从政策执行场到制度创新场** 在具体产业领域，省域改革能够把抽象的协同倡导转变为可操作、可检验的规则接口。
 
 > [!claim] 林炊利
-> **集成电路“住企培养”案例的四维接口重构** 以上海等地集成电路工程硕博士培养改革为例，改革将企业的真实技术“堵点”“卡点”课题化为攻关项目，学生采取“住企培养”进入研发一线，由企业骨干与高校教师联合指导，能解决实践难题的样品或技术草图即可作为学位申请依据。该安排在四个维度重构了跨系统接口：人才流动上打破“先学后做”的阶段序列，科研组织上实现企业问题与大学[[Knowledge Production|知识生产]]的共同凝练，评价制度上以“解决真实难题”的复合尺度兼容育人、探索与应用逻辑，资源配置上推动场景、导师与科研条件随问题流动。[[Argument_Lin_2026_JECNUES|(林炊利, 2026)]]
+> **集成电路“[[Resident-in-Enterprise Training|住企培养]]”案例的四维接口重构** 以上海等地集成电路工程硕博士培养改革为例，改革将企业的真实技术“堵点”“卡点”课题化为攻关项目，学生采取“住企培养”进入研发一线，由企业骨干与高校教师联合指导，能解决实践难题的样品或技术草图即可作为学位申请依据。该安排在四个维度重构了跨系统接口：人才流动上打破“先学后做”的阶段序列，科研组织上实现企业问题与大学[[Knowledge Production|知识生产]]的共同凝练，评价制度上以“解决真实难题”的复合尺度兼容育人、探索与应用逻辑，资源配置上推动场景、导师与科研条件随问题流动。[[Argument_Lin_2026_JECNUES|(林炊利, 2026)]]
 
 ---
 

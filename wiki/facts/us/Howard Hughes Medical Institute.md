@@ -10,9 +10,9 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 21
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
 org_type: 非营利私立医学研究资助机构
 headquarters: 美国马里兰州切维切斯（Chevy Chase, Maryland）
@@ -48,6 +48,8 @@ related_facts:
   - "[[Nobel Prize in Physiology or Medicine]]"
 related_arguments:
   - "[[Argument_Azoulay_2011_RJE]]"
+  - "[[Argument_Lin_2026_JECNUES]]"
+  - "[[Argument_Kratsios_2026_OSTP]]"
   - "[[Argument_Heinze_2009_RP]]"
 confidence: high
 status: active
@@ -165,5 +167,5 @@ updated: 2026-12-29
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Lin_2026_JECNUES|林炊利 (2026)]] — 将 HHMI “支持人而非项目”的长期低干预资助（约 7 年 1000 万美元）作为跨系统治理接口的说明性案例，对照讨论科研评价与人才信任机制（转引自 [[Argument_Kratsios_2026_OSTP|Kratsios, 2026]]）。
-> - [[Argument_Heinze_2009_RP|Heinze et al. (2009)]] — 比较欧美 20 起重大科学突破，实证确证 HHMI 等长期弹性大额资助为科研团队探索非常规高风险假说提供了抵御短期考核压力的关键组织缓冲（pp. 614, 619–620）。
+> - [[Argument_Heinze_2009_RP|Heinze et al. (2009)]] — 比较欧美 20 起重[[Big Science|大科学]]突破，实证确证 HHMI 等长期弹性大额资助为科研团队探索非常规高风险假说提供了抵御短期考核压力的关键组织缓冲（pp. 614, 619–620）。
 > - [[Argument_Azoulay_2011_RJE|Azoulay et al. (2011)]] — 运用倾向得分加权与双重差分模型比较 HHMI 研究员与 NIH 优质课题学者，证实长周期资助与宽容失败机制显著提升突破性创新产出与学术探索广度。

@@ -7,7 +7,7 @@ aliases:
 summary: "源自系统理论与组织社会学的跨系统治理概念，指在保留教育、科技、人才与产业各子系统核心运行逻辑和边界的前提下，通过稳定的制度接口、双向反馈回路与功能互补机制实现长期协同演化，区别于临时性的政策协同与消除异质性的体制合一。"
 type: concept
 domain: "science-policy"
-related_count: 24
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Chain-linked Model]]"
   - "[[Phronesis]]"
   - "[[Golden Ticket Mechanism]]"
+  - "[[Uncertainty-Gradient Differentiated Funding]]"
   - "[[Epistemology]]"
 related_theories:
   - "[[Pasteur's Quadrant]]"
@@ -50,7 +51,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 ---
@@ -148,7 +149,7 @@ updated: 2026-12-28
 > | [[Linear Model of Innovation]] | 概念 | 制度耦合回应了单向线性分工模型在当代循环创新实践中的失灵。 |
 > | [[Chain-linked Model]] | 概念 | 强调设计与科学之间的双向反馈，为科学—工程—产业循环机制提供经典理论支撑。 |
 > | [[Phronesis]] | 概念 | 在科研与产业真实场景中形成的实践智慧，构成“科研资源—人才培养”嵌合机制的育人目标。 |
-> | [[Golden Ticket Mechanism]] | 概念 | 面向高不确定性前沿研究的支持人与容忍失败逻辑，呼应差异化科研资助机制。 |
+> | [[Golden Ticket Mechanism]] | 概念 | 面向高不确定性前沿研究的支持人与容忍失败逻辑，呼应[[Uncertainty-Gradient Differentiated Funding\|差异化科研资助机制]]。 |
 > | [[Pasteur's Quadrant]] | 理论 | 打破基础与应用二元切割，为循环创新与多元赋值提供[[Epistemology\|认识论]]基础。 |
 > | [[Coupling Coordination Theory]] | 理论 | 为理解多子系统相互关联与协同演化提供系统论背景。 |
 > | [[Coupling Coordination Model]] | 方法 | 与解释性机制概念相对，该模型侧重对子系统耦合协调度的量化测度。 |

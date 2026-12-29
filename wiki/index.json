@@ -14011,6 +14011,16 @@
     ]
   },
   {
+    "title": "Resident-in-Enterprise Training",
+    "type": "concept",
+    "path": "wiki/concepts/higher-education/Resident-in-Enterprise Training.md",
+    "aliases": [
+      "住企培养",
+      "工程硕博士“住企培养”",
+      "工程硕博士住企培养"
+    ]
+  },
+  {
     "title": "Salami Publishing",
     "type": "concept",
     "path": "wiki/concepts/higher-education/Salami Publishing.md",
@@ -22570,6 +22580,7 @@
     "path": "wiki/concepts/science-policy/Golden Ticket Mechanism.md",
     "aliases": [
       "金券机制",
+      "黄金门票",
       "金券评审机制",
       "金券评审制",
       "Golden Ticket Review",
@@ -22973,6 +22984,14 @@
     ]
   },
   {
+    "title": "Narrative Compliance",
+    "type": "concept",
+    "path": "wiki/concepts/science-policy/Narrative Compliance.md",
+    "aliases": [
+      "叙事合规"
+    ]
+  },
+  {
     "title": "National Strategic Sci-Tech Strength System",
     "type": "concept",
     "path": "wiki/concepts/science-policy/National Strategic Sci-Tech Strength System.md",
@@ -23151,6 +23170,7 @@
     "path": "wiki/concepts/science-policy/People, Not Projects.md",
     "aliases": [
       "资助人才而非资助项目",
+      "支持人而非项目",
       "重学者轻项目",
       "People Not Projects",
       "重人才轻项目",
@@ -23783,6 +23803,15 @@
       "终身总引用量",
       "终身学术影响",
       "Ultimate Scientific Impact"
+    ]
+  },
+  {
+    "title": "Uncertainty-Gradient Differentiated Funding",
+    "type": "concept",
+    "path": "wiki/concepts/science-policy/Uncertainty-Gradient Differentiated Funding.md",
+    "aliases": [
+      "不确定性梯度差异化资助",
+      "差异化科研资助机制"
     ]
   },
   {

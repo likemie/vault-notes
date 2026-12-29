@@ -2,6 +2,7 @@
 title: People, Not Projects
 aliases:
   - 资助人才而非资助项目
+  - 支持人而非项目
   - 重学者轻项目
   - People Not Projects
   - 重人才轻项目

@@ -2,6 +2,7 @@
 title: Golden Ticket Mechanism
 aliases:
   - 金券机制
+  - 黄金门票
   - 金券评审机制
   - 金券评审制
   - Golden Ticket Review
@@ -9,7 +10,7 @@ aliases:
 summary: "元科学与科技资助机制设计中的非共识突破型评审工具；赋予每位评审委员会专家一张具有绝对自由裁量权的“金券”，允许其在缺乏群体共识甚至遭遇广泛质疑的情况下，强行全额资助一项极具争议的高风险前沿提案，以制度化打破同行评议追求均值妥协的避险平庸化陷阱。"
 type: concept
 domain: "science-policy"
-related_count: 21
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -21,9 +22,11 @@ tags:
   - region/us
 related_concepts:
   - "[[Metascience]]"
+  - "[[Student Attitude]]"
   - "[[Academic Risk Aversion]]"
   - "[[Paradigm]]"
   - "[[Alienation]]"
+  - "[[Regression to the Mean]]"
   - "[[Portfolio-Based Research Funding]]"
   - "[[Reliability]]"
   - "[[Document]]"
@@ -50,7 +53,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-11-15
+updated: 2026-12-29
 ---
 
 ---
@@ -67,7 +70,7 @@ updated: 2026-11-15
 > | 比较维度 | 传统同行评议打分制（Consensus Scoring） | 金券评审机制（Golden Ticket Review） |
 > |:---|:---|:---|
 > | **决策逻辑** | 少数服从多数，依据多专家打分的算术平均值或中位数排序 | 单人绝对赋权，只要有一名评委强烈看好即可一票决定立项 |
-> | **对争议的态度** | 将评委间的争议（Disagreement/Variance）视为提案不成熟的减分项 | 将高争议（高度分化）视为潜在颠覆性与非共识突破的核心信号 |
+> | **对争议的[[Student Attitude\|态度]]** | 将评委间的争议（Disagreement/Variance）视为提案不成熟的减分项 | 将高争议（高度分化）视为潜在颠覆性与非共识突破的核心信号 |
 > | **行为激励导向** | 促使申请人写出面面俱到、迎合所有评委偏好的低风险增量提案 | 激励申请人提出激进大胆、哪怕 90% 的人不赞同但能打动专家的异端方案 |
 > | **学术生态后果** | 导致均值回归与学术避险（[[Academic Risk Aversion]]），加剧文献平庸化 | 制度化保障颠覆性探索通道，打破常春藤名校人脉圈的共识垄断 |
 
@@ -88,7 +91,7 @@ updated: 2026-11-15
 
 ---
 
-> [!concept-proposition] 命题二｜金券机制通过单人不对称赋权与局部专制决策，在制度上对冲了学术评审中的均值回归陷阱
+> [!concept-proposition] 命题二｜金券机制通过单人不对称赋权与局部专制决策，在制度上对冲了学术评审中的[[Regression to the Mean|均值回归]]陷阱
 > **机制设计与极端价值捕获** 论证如何通过非对称选拔规则捕获具有肥尾分布特征的科学突破。
 
 > [!claim] [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]]
