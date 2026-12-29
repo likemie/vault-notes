@@ -16592,6 +16592,8 @@
     "Kennett et al., 2008": "Kennett et al., 2008",
     "Kenni (2020)": "Kenni, 2020",
     "Kenni, 2020": "Kenni, 2020",
+    "Kennickell (2006)": "Kennickell, 2006",
+    "Kennickell, 2006": "Kennickell, 2006",
     "Kenny (1975)": "Kenny, 1975",
     "Kenny, 1975": "Kenny, 1975",
     "Kenreich (2010)": "Kenreich, 2010",
@@ -17999,7 +18001,9 @@
     "Landfield (1971)": "Landfield, 1971",
     "Landfield, 1971": "Landfield, 1971",
     "Landler (2003)": "Landler, 2003",
+    "Landler (2004)": "Landler, 2004",
     "Landler, 2003": "Landler, 2003",
+    "Landler, 2004": "Landler, 2004",
     "Landrum et al. (2022)": "Landrum et al., 2022",
     "Landrum et al., 2022": "Landrum et al., 2022",
     "Landry (2014)": "Landry, 2014",
@@ -51487,7 +51491,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md"
       ],
-      "title": ""
+      "title": "Killer Cannibal Becomes Veggie"
     },
     "Balfakih, 2003": {
       "aliases": [
@@ -92193,7 +92197,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md"
       ],
-      "title": ""
+      "title": "Kevorkian Speaks After His Release From Prison"
     },
     "David & Talbert, 2012": {
       "aliases": [
@@ -116016,7 +116020,7 @@
         "wiki/persons/us/Milton Friedman.md",
         "wiki/theories/educational-philosophy/Libertarianism.md"
       ],
-      "title": ""
+      "title": "Capitalism and Freedom"
     },
     "Friedman, 1970": {
       "aliases": [
@@ -133905,7 +133909,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md"
       ],
-      "title": ""
+      "title": "German Court Finds Cannibal Guilty of Murder"
     },
     "Harding, 2011": {
       "aliases": [
@@ -136591,7 +136595,7 @@
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md",
         "wiki/theories/educational-philosophy/Libertarianism.md"
       ],
-      "title": ""
+      "title": "The Constitution of Liberty"
     },
     "Hayes, 1998": {
       "aliases": [
@@ -159932,6 +159936,21 @@
       "seen_in": [],
       "title": "Effect of class size on academic achievement of Chemistry students in Ikere local government area of Ekiti State, Nigeria"
     },
+    "Kennickell, 2006": {
+      "aliases": [
+        "Kennickell, 2006",
+        "Kennickell (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Kennickell, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md"
+      ],
+      "title": "Currents and Undercurrents: Changes in the Distribution of Wealth, 1989–2004"
+    },
     "Kenny, 1975": {
       "aliases": [
         "Kenny, 1975",
@@ -170217,7 +170236,22 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md"
       ],
-      "title": ""
+      "title": "Eating People Is Wrong! But Is It Homicide? Court to Rule"
+    },
+    "Landler, 2004": {
+      "aliases": [
+        "Landler, 2004",
+        "Landler (2004)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Landler, 2004"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md"
+      ],
+      "title": "German Court Convicts Internet Cannibal of Manslaughter"
     },
     "Landrum et al., 2022": {
       "aliases": [
@@ -195157,7 +195191,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md"
       ],
-      "title": ""
+      "title": "The Forbes 400"
     },
     "Miller & Rose, 1990": {
       "aliases": [
@@ -196191,7 +196225,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md"
       ],
-      "title": ""
+      "title": "The State of Working America 2006/2007: An Economic Policy Institute Book"
     },
     "Mishkind, 2014": {
       "aliases": [
@@ -206961,7 +206995,7 @@
         "wiki/persons/us/Robert Nozick.md",
         "wiki/theories/educational-philosophy/Libertarianism.md"
       ],
-      "title": ""
+      "title": "Anarchy, State, and Utopia"
     },
     "Noémi Révai, 2020": {
       "aliases": [
@@ -214851,7 +214885,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md"
       ],
-      "title": ""
+      "title": "Cannibal of Rotenburg Gets 8 Years for Eating a Willing Victim"
     },
     "Paterson, 2019": {
       "aliases": [
