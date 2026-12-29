@@ -237,7 +237,7 @@ updated: 2026-12-29
 > > [!axis] 功利主义单一价值尺度 vs 道德善与人类生命的不可通约性
 > > 围绕所有欲望、体验与人类生命能否无损折算为单一效用或货币尺度展开政治哲学与政策伦理交锋。
 > >
-> > - **功利主义与成本效益分析立场** [[Jeremy Bentham|杰里米·边沁]]（Jeremy Bentham）主张以快乐与痛苦的单一量表平等衡量一切偏好，爱德华·桑代克（Edward Thorndike, 1940）试图借受苦定价调查验证万物可测，当代[[Cost-Benefit Analysis|成本效益分析]]支持者亦主张以货币公开权衡安全与便利（Ashenfelter & Greenstone, 2004）[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 41, 45–47)]]。
+> > - **功利主义与成本效益分析立场** [[Jeremy Bentham|杰里米·边沁]]（Jeremy Bentham）主张以快乐与痛苦的单一量表平等衡量一切偏好，爱德华·桑代克（Edward Thorndike）试图借受苦定价调查验证万物可测（Thorndike, 1940），当代[[Cost-Benefit Analysis|成本效益分析]]支持者亦主张以货币公开权衡安全与便利（Ashenfelter & Greenstone, 2004）[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 41, 45–47)]]。
 > > - **价值多元与尊严批判立场** [[Michael Sandel|桑德尔]]借捷克吸烟财政报告、福特平托油箱案、环保署老年人折扣、桑代克调查中三分之一受访者拒绝标价以及牛津圣安妮学院宿规风波指出，将人命与德性强行折算为单一货币或效用尺度会造成严重的道德扭曲[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 41–48)]]。
 
 > [!tension-table] 通约落地中的核心治理张力
