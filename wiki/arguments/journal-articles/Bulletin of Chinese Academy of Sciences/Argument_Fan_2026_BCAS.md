@@ -20,6 +20,7 @@ tags:
   - source/journal-article
 related_concepts:
   - "[[Research Universities]]"
+  - "[[Social Contract]]"
   - "[[Paradigm]]"
   - "[[Research Security]]"
   - "[[Technology-Oriented Social Contract]]"
@@ -67,6 +68,7 @@ related_persons:
   - "[[Dwight D. Eisenhower]]"
   - "[[Donald Stokes]]"
 related_facts:
+  - "[[Chinese National Laboratories]]"
   - "[[Office of Scientific Research and Development]]"
   - "[[Science, The Endless Frontier 1945]]"
   - "[[Office of Science and Technology Policy]]"
@@ -94,14 +96,14 @@ sources:
 part_of:
 status: draft
 created: 2026-10-05
-updated: 2026-12-21
+updated: 2026-12-30
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Fan_2026_BCAS"
 argument_key: "Argument_Fan_2026_BCAS"
 argument_display_title: "科学还是无止境的边疆吗——从“科学的社会契约”看美国科学政策的过去与未来"
 argument_kind: "journal-article"
-argument_related_count: 64
+argument_related_count: 66
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -113,10 +115,10 @@ journal: "Bulletin of Chinese Academy of Sciences"
 > 2025 年以来美国政府与科学共同体的关系出现转折性变化：联邦研发预算遭遇非对称削减与大面积资金冻结，传统作为科研中坚的[[Research Universities|研究型大学]]面临行政与政策的多重冲击，关键联邦科学职位由传统的学术精英主导转向政治任命。如何从长时段制度演化视角理解这一转变？它究竟是政党更迭下的短期政策波动，还是二战后以《科学——无止境的边疆》为基石的[[Social Contract of Science|科学社会契约]]正在经历不可逆的结构性转向？
 
 > [!claim] 核心主张
-> 二战后美国建立在政府资助、学术自治与长期公共回报基础上的科学社会契约正在发生方向性转型。科技治理的核心[[Paradigm|范式]]正由以科学知识为中心、对基础研究给予默认信任的认知驱动模式，转向以国家地缘竞争、产业优势和任务实现为导向的能力驱动模式；无止境的边疆不再是保护科学探索免于外部干预的制度性免检前提，而演变为需要持续证明其即时效用的待正当化命题。
+> 二战后美国建立在政府资助、学术自治与长期公共回报基础上的科学[[Social Contract|社会契约]]正在发生方向性转型。科技治理的核心[[Paradigm|范式]]正由以科学知识为中心、对基础研究给予默认信任的认知驱动模式，转向以国家地缘竞争、产业优势和任务实现为导向的能力驱动模式；无止境的边疆不再是保护科学探索免于外部干预的制度性免检前提，而演变为需要持续证明其即时效用的待正当化命题。
 
 > [!concept-lens] 阅读透镜
-> - **对象** 1945 年二战结束至 2025 年以来的美国科学技术政策演进全景，重点考察联邦政府、研究型大学、国家实验室与产业界之间的制度性权利义务互动。
+> - **对象** 1945 年二战结束至 2025 年以来的美国科学技术政策演进全景，重点考察联邦政府、研究型大学、[[Chinese National Laboratories|国家实验室]]与产业界之间的制度性权利义务互动。
 > - **张力** 基础研究长周期、不确定性探索与国家即时战略技术竞争之间的张力；科学共同体同行评议专业自治与外部行政问责、[[Research Security|科研安全]]管制之间的张力。
 > - **贡献** 构建了涵盖合法性基础、制度与资源支持、自治空间、功能期待与责任结构的五维制度[[Analytic Framework|分析框架]]；提出了以技术能力快速获取和部署为中心的分析概念[[Technology-Oriented Social Contract|技术型社会契约]]，系统揭示了国家治理从以科学为中心的认知契约向以能力为中心的技术契约的演进规律。
 

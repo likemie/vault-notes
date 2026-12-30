@@ -59,6 +59,7 @@ related_concepts:
   - "[[Popular Education]]"
   - "[[Conscientization]]"
   - "[[Natural Order]]"
+  - "[[Human Dignity]]"
   - "[[Instrumental Rationality]]"
   - "[[Bureaucracy]]"
   - "[[Creativity]]"
@@ -129,7 +130,7 @@ title: "Argument_Olmos_Torres_2009_StateTheories"
 argument_key: "Argument_Olmos_Torres_2009_StateTheories"
 argument_display_title: "Theories of the state, educational expansion, development, and globalizations: Marxian and critical approaches"
 argument_kind: "book-chapter"
-argument_related_count: 90
+argument_related_count: 91
 argument_related_level: 9
 argument_related_stars: "💎💎💎"
 argument_related_color: "#fecdd3"
@@ -400,7 +401,7 @@ issuing_organization: ""
 > 新自由主义模式的演进在中心国家与外围国家呈现出非对称节奏。正如[[Robert Arnove|罗伯特·阿诺夫]]与托雷斯（Arnove & Torres, 2007）在全球与本土辩证法中所阐明的，全球化绝非单一维度的外部强加，它在进入本土社会时必然激化地方反抗力量的重组。在欧美中心国家，新自由主义模式的弊端早已暴露并引发广泛的学术和政治危机；然而在拉美外围国家，依附于跨国资本的本土买办精英却依然在死抱教条、变本加厉地推行私有化。这种时代错位不仅激化了国内矛盾，更促使学生、工会、贫困社群和知识分子看清现实，为建立广泛的抵抗联盟创造了客观条件。（pp. 84–85）
 
 > [!warrant]- 走出危机的方法：联合冷面科学分析与炽热道德乌托邦的[[Praxis|实践哲学]]
-> 借由[[Atilio Borón|阿蒂利奥·博隆]]（Atilio Borón, 2006）与[[Daniel Bensaïd|达尼埃尔·本萨义德]]（Daniel Bensaïd, 1999）对马克思当代批判力量的阐释，走出当前教育和政治危机的唯一出路，在于重构马克思主义作为行动指南的辩证实践哲学（[[Praxis]]）。正如博隆所指出的，只要资本主义无法克服其制度所内生的剥削、贫困与自然破坏，马克思主义就依然是当代社会科学不可逾越的批判地平线。批判学者不能停留在书斋里的空洞叹息，必须把严谨求实的制度分析（冷面科学）与捍卫人类尊严的道德追求（炽热乌托邦）结合起来，将理论转化为联合教师工会、学生运动与劳工大众的具体政治实践，共同构筑捍卫公共教育尊严、实现民主解放的替代道路。（pp. 76–77, 84–85）
+> 借由[[Atilio Borón|阿蒂利奥·博隆]]（Atilio Borón, 2006）与[[Daniel Bensaïd|达尼埃尔·本萨义德]]（Daniel Bensaïd, 1999）对马克思当代批判力量的阐释，走出当前教育和政治危机的唯一出路，在于重构马克思主义作为行动指南的辩证实践哲学（[[Praxis]]）。正如博隆所指出的，只要资本主义无法克服其制度所内生的剥削、贫困与自然破坏，马克思主义就依然是当代社会科学不可逾越的批判地平线。批判学者不能停留在书斋里的空洞叹息，必须把严谨求实的制度分析（冷面科学）与捍卫[[Human Dignity|人类尊严]]的道德追求（炽热乌托邦）结合起来，将理论转化为联合教师工会、学生运动与劳工大众的具体政治实践，共同构筑捍卫公共教育尊严、实现民主解放的替代道路。（pp. 76–77, 84–85）
 
 ---
 

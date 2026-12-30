@@ -8,7 +8,7 @@ aliases:
 summary: "斯托克斯（Donald Stokes）1997年提出的科研分类框架，以二维矩阵取代线性基础/应用二分法，以巴斯德象限代表同时追求机理理解与现实应用的用启发性基础研究；2026年被确立为重构联邦科研资助与新型组织形态的战略基石。"
 type: theory
 theory_field: "science-policy"
-theory_related_count: 43
+theory_related_count: 48
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -24,9 +24,10 @@ related_concepts:
   - "[[Pragmatic Paradigm]]"
   - "[[Variable]]"
   - "[[Technology-Oriented Social Contract]]"
+  - "[[Epistemology]]"
+  - "[[Institutional Coupling]]"
   - "[[Research Topic]]"
   - "[[Evaluation Research]]"
-  - "[[Epistemology]]"
   - "[[Return on Investment]]"
   - "[[Decodification]]"
   - "[[Science Programs]]"
@@ -38,6 +39,7 @@ related_concepts:
   - "[[Academic Freedom]]"
   - "[[National Innovation System]]"
   - "[[University-Industry Collaboration]]"
+  - "[[Phronesis]]"
 related_theories:
   - "[[Social Contract of Science]]"
   - "[[Discovery-Invention Cycle]]"
@@ -53,6 +55,7 @@ related_facts:
   - "[[DARPA]]"
   - "[[National Institutes of Health]]"
   - "[[Science A New Golden Age 2026]]"
+  - "[[Zhongkao]]"
   - "[[Manhattan Project]]"
   - "[[National Science Foundation]]"
   - "[[NSF Broader Impacts Criterion]]"
@@ -60,16 +63,18 @@ related_facts:
   - "[[Directorate for Technology, Innovation and Partnerships]]"
   - "[[Critical Assessment of Structure Prediction]]"
   - "[[Protein Data Bank]]"
+  - "[[Chinese National Laboratories]]"
   - "[[Institute for Advanced Study]]"
   - "[[Bell Labs]]"
 related_arguments:
   - "[[Argument_Narayanamurti_2013_IST]]"
   - "[[Argument_Kratsios_2026_OSTP]]"
   - "[[Argument_Fan_2026_BCAS]]"
+  - "[[Argument_Lin_2026_JECNUES]]"
 confidence: high
 status: active
 created: 2026-10-02
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -98,7 +103,7 @@ updated: 2026-12-29
 > - **2013 — 动态循环视角的批判修正** 纳拉亚纳穆尔提等指出，巴斯德象限保留了二分法词汇，本质上仍是立项阶段的静态动机快照，无法解释科学发现与技术发明跨越数十年演进网络中的多时间尺度双向流转，主张由[[Discovery-Invention Cycle|发现-发明循环]]理论进一步更替。[[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, pp. 32–33)]]
 > - **2025–2026 — 技术型契约重构与抗脆弱性认知** [[Argument_Fan_2026_BCAS|樊春良 (2026)]] 揭示美国转向[[Technology-Oriented Social Contract|技术型社会契约]]；在科研生态向国家任务与产业获取集中的背景下，巴斯德象限被确立为维系深层机理探索与防范技术系统陷入认知脆弱的核心支柱。
 > - **2026 — 确立为联邦科技体制战略基石** 白宫科技战略报告《[[Science A New Golden Age 2026|科学：新的黄金时代]]》以巴斯德象限全面替换失效的线性管道，将 2024 年诺贝尔化学奖（蛋白质折叠计算）、2025 年诺贝尔物理学奖（超导量子器件）以及香农信息论和晶体管归入该象限，并以此论证发展[[Focused Research Organization|聚焦研究组织]]与重组 2028 财年联邦研发预算优先序。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 6–7, 20–26)]]
-> - **2026 — 拓展至教育科技人才循环创新关系重构** [[Argument_Lin_2026_JECNUES|林炊利 (2026)]] 结合人工智能基础算法、生物医药靶点发现与新材料制备工艺的双向反馈特征，将巴斯德象限作为从阶段论转向循环论的认识论依据，论证教育、科技与人才应视为同一创新网络中相互嵌入的维度，并通过[[Institutional Coupling|制度耦合]]接口实现协同。
+> - **2026 — 拓展至教育科技人才循环创新关系重构** [[Argument_Lin_2026_JECNUES|林炊利 (2026)]] 结合人工智能基础算法、生物医药靶点发现与新材料制备工艺的双向反馈特征，将巴斯德象限作为从阶段论转向循环论的[[Epistemology|认识论]]依据，论证教育、科技与人才应视为同一创新网络中相互嵌入的维度，并通过[[Institutional Coupling|制度耦合]]接口实现协同。
 
 ---
 
@@ -117,7 +122,7 @@ updated: 2026-12-29
 ---
 
 > [!theory-proposition] 命题一｜科研动机在[[Epistemology|认识论]]与社会功能上构成二维正交空间，而非互斥的零和滑动轴
-> 布什学派的传统教条假定，对实用目的的关注必然会损害科学探索的纯洁性与自主性；斯托克斯从科学史中考证出，科学发展史上大量最卓越的理论飞跃，恰恰是在攻克工业生产、农业疫病、国家防卫等极端严苛的现实问题时被逼迫出来的。动机之间不存在天然互斥，二维正交模型更符合科学共同体的实证常态。[[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, p. 32)]]
+> 布什学派的传统教条假定，对实用目的的关注必然会损害科学探索的纯洁性与自主性；斯托克斯从科学史[[Zhongkao|中考]]证出，科学发展史上大量最卓越的理论飞跃，恰恰是在攻克工业生产、农业疫病、国家防卫等极端严苛的现实问题时被逼迫出来的。动机之间不存在天然互斥，二维正交模型更符合科学共同体的实证常态。[[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, p. 32)]]
 
 > [!example|notitle]
 > [[Manhattan Project|曼哈顿工程]]中的理论物理学家，在极其具体的核武器工程研制目标的推动下，极大地深化了中子输运理论、状态方程与流体力学非线性计算的前沿理论认知。
@@ -144,7 +149,7 @@ updated: 2026-12-29
 
 > [!theory-use] 框架入口
 > - **[[Research Question|研究问题]]** 某一国家科研基金计划、重大科技专项或科研机构在动机矩阵中呈现何种分布？是否存在基础机理探索与现实战略需求脱节的结构失衡？
-> - **分析对象与单位** 科技资助指南、大学研究机构、国家实验室与新型科研组织；[[Unit of Analysis|分析单位]]为科研项目申请书、资助组合或机构章程。
+> - **分析对象与单位** 科技资助指南、大学研究机构、[[Chinese National Laboratories|国家实验室]]与新型科研组织；[[Unit of Analysis|分析单位]]为科研项目申请书、资助组合或机构章程。
 > - **需要的材料** 基金申报指南、立项任务书、申请书中的机理创新陈述与应用指标、结题成果形式。
 > - **解释目标** 评估科研项目是否将现实重大战略问题与深层机理探索有机融合，指导资助部门优化科研资源布局并选择匹配的机构载体。
 

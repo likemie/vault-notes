@@ -10,9 +10,9 @@ title: "Argument_RoyalSociety_2026_ScienceForSociety"
 argument_key: "Argument_RoyalSociety_2026_ScienceForSociety"
 argument_display_title: "Science for society: How society and science shape each other"
 argument_kind: "report"
-argument_related_count: 58
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
+argument_related_count: 60
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 issuing_organization: "[[The Royal Society]]"
 year: 2026
@@ -49,6 +49,7 @@ related_concepts:
   - "[[Social License to Operate]]"
   - "[[Scientific Literacy]]"
   - "[[Upstream Public Engagement]]"
+  - "[[Social Contract]]"
   - "[[Science Capital]]"
   - "[[Data Literacy]]"
   - "[[AI Literacy]]"
@@ -71,6 +72,7 @@ related_methods:
   - "[[Longitudinal Study]]"
   - "[[Cohort Study]]"
   - "[[Questionnaire]]"
+  - "[[Quantile Regression]]"
   - "[[Case Study]]"
 related_instruments: []
 related_persons:
@@ -99,7 +101,7 @@ sources:
 part_of:
 status: draft
 created: 2026-08-22
-updated: 2026-12-07
+updated: 2026-12-30
 ---
 ---
 
@@ -142,7 +144,7 @@ updated: 2026-12-07
 > - **[[Public Engagement with Science\|公众科学参与]]（Public Engagement with Science, PES）** 贯穿全书的核心理念与制度支柱，确立双向平权互动、真诚倾听公众关切与内嵌于科研全生命周期三大根本原则（pp. 8–10, 14）。
 > - **[[Deficit Model of Science Communication\|科学传播赤字模型]]（Deficit Model of Science Communication）** 全书深刻反思并彻底终结的传统知识普及[[Paradigm\|范式]]，揭示单纯单向知识灌输在应对现代公众信任危机时的根本失效（pp. 4, 10）。
 > - **[[Upstream Public Engagement\|上游公众参与]]（Upstream Public Engagement）** 推动公众参与从成果落地后的“下游公关补丁”，向科研立项论证、技术伦理研判、假设构建及国家政策议程初期的“前端协同共创”系统跃迁（pp. 76, 88, 100, 105）。
-> - **[[Social License to Operate\|社会运营许可]]（Social License to Operate）** 阐释大学学术探索、产业前沿研发与颠覆性技术试验维系公共财政支持、伦理合规合法性及全社会民主信任的基础性政治与社会契约（pp. 75, 93, 102）。
+> - **[[Social License to Operate\|社会运营许可]]（Social License to Operate）** 阐释大学学术探索、产业前沿研发与颠覆性技术试验维系公共财政支持、伦理合规合法性及全社会民主信任的基础性政治与[[Social Contract|社会契约]]（pp. 75, 93, 102）。
 > - **[[Science Capital\|科学资本]]（Science Capital）与 [[Scientific Literacy\|科学素养]]（Scientific Literacy）** 解释家庭背景、社会网络与文化资源如何深层影响青少年科学抱负，阐明现代科学素养从[[Rote Learning\|死记硬背]]公式向证据评估、[[Data Literacy\|数据素养]]与 [[AI Literacy\|人工智能素养]]的当代演进（pp. 30–32）。
 > - **[[Informal Science Learning\|非正式科学学习]]（Informal Science Learning）与 [[Citizen Science\|公民科学]]（Citizen Science）** 确立科学探索中心、博物馆及社区空间作为支撑繁荣社会的文化基建地位，揭示公众作为数据生产者与研究共同体深度介入真实科研的平权力量（pp. 42–44, 75）。
 > - **[[Post-Normal Science\|后常规科学]]（POST-Normal Science）与 [[Scientific Uncertainty\|科学不确定性]]（Scientific Uncertainty）** 在事实不确定、价值存在争议、利益博弈剧烈且决策紧迫的复杂治理情境下，确立坦诚向决策者与社会公众披露科学证据不确定性与局限性的制度规范（pp. 84–86）。
@@ -253,7 +255,7 @@ updated: 2026-12-07
 
 > [!book-limits] 自述局限与使用边界
 > - **[[Research Scope\|研究范围]]与议题聚焦局限** 科学与现代社会的互动网络涵盖极广，本报告战略性聚焦于中小学科学教育、校外非正式学习、大众传媒算法治理、产业与第三部门创新、政府科技决策咨询以及大学学术共同体等核心支柱，未能巨细靡遗地涵盖所有交叉细分应用领域。（p. 8）
-> - **国家体制与法律政策边界** 报告中的[[Questionnaire\|问卷调查]]、纵向追踪数据与政策机制分析均依托英国特定的科研资助体系（如 UKRI、双重资助制 QR 拨款）、分权化教育体系以及议会民主行政传统，在向中央集权型国家科研体制或其他法域劳动力市场借鉴时，须结合本土资源禀赋审慎甄别。
+> - **国家体制与法律政策边界** 报告中的[[Questionnaire\|问卷调查]]、纵向追踪数据与政策机制分析均依托英国特定的科研资助体系（如 UKRI、双重资助制 [[Quantile Regression|QR]] 拨款）、分权化教育体系以及议会民主行政传统，在向中央集权型国家科研体制或其他法域劳动力市场借鉴时，须结合本土资源禀赋审慎甄别。
 > - **长周期社会影响的因果归因边界** 公众参与对于[[Citizen Science\|公民科学]]素养、[[Science Capital\|科学资本]]沉淀、社会民主互信构建以及文化包容性的促进往往历经数年乃至数十年的潜移默化，难以完全通过短期线性计量经济学指标予以精确因果量化；使用相关数据时应坚持多源质性与量化证据的互证。（pp. 100–101）
 > - **引用规范与回溯提醒** 本篇作为全书总览页（Overview Argument），着重提供跨章整合[[Paradigm\|范式]]、顶层逻辑图景与宏观政策矩阵。在引用具体章节的微观实证数据、细分[[Scale of Measurement\|测量量表]]、专业[[Case Study\|案例研究]]或针对性政策条款时，应优先回溯并精确引用对应的分章节 Argument（`Ch01`–`Ch06`）。
 

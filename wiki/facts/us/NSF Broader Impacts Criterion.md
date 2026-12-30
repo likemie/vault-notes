@@ -11,9 +11,9 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 20
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: "[[National Science Foundation]]"
 tags:
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Public Value]]"
   - "[[Paradigm]]"
   - "[[Variable]]"
+  - "[[Social Contract]]"
   - "[[Technology-Oriented Social Contract]]"
 related_theories:
   - "[[Social Contract of Science]]"
@@ -48,7 +49,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-05
-updated: 2026-11-11
+updated: 2026-12-30
 ---
 
 ---
@@ -154,7 +155,7 @@ updated: 2026-11-11
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[National Science Foundation]] | Fact | 制定、发布并常态化执行该准则的美国联邦基础科学核心资助机构。 |
-> | [[Social Contract of Science]] | Theory | 该准则构成了科学社会契约在同行评议微观操作层面的制度化投射，是外部社会问责取代无条件信任的典型标志。 |
+> | [[Social Contract of Science]] | Theory | 该准则构成了科学[[Social Contract\|社会契约]]在同行评议微观操作层面的制度化投射，是外部社会问责取代无条件信任的典型标志。 |
 > | [[Public Value]] | Concept | 该准则要求科学家自证其科研产出所附带的广泛公共价值与社会效益。 |
 > | [[Research Universities]] | Concept | 全美研究型大学教师与科研管理办公室（ORA）为适应此准则设立了专门的社会影响服务平台。 |
 > | [[Technology-Oriented Social Contract]] | Concept | 2025 年起美国科技政策新[[Paradigm\|范式]]，试图进一步以确定性工程目标与硬性行政复核取代多元模糊的社会影响诉求。 |

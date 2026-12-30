@@ -9,7 +9,7 @@ aliases:
 summary: "指创新活动不仅具有研发投入与扩散速率等数量维度，更具有明确的规范性社会目标与价值取向；公共政策的核心使命在于通过战略引导、规制重构、需求侧牵引与市场塑造，主动克服方向性失灵并引领技术轨道朝向绿色、包容、安全与可持续转型。"
 type: concept
 domain: "science-policy"
-related_count: 44
+related_count: 47
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Lead-and-Learn Paradigm]]"
   - "[[Neoliberalism]]"
   - "[[Research Universities]]"
+  - "[[Social Contract]]"
   - "[[Modern Industrial Policy]]"
   - "[[Paradigm]]"
   - "[[Emergence]]"
@@ -53,6 +54,7 @@ related_methods:
   - "[[Cost-Benefit Analysis]]"
 related_instruments: []
 related_persons:
+  - "[[Mark Bray]]"
   - "[[Vannevar Bush]]"
   - "[[Michael Kratsios]]"
 related_facts:
@@ -62,6 +64,7 @@ related_facts:
   - "[[Taiwan Semiconductor Manufacturing Corporation]]"
   - "[[Important Projects of Common European Interest]]"
   - "[[Netherlands Top-sector Policy]]"
+  - "[[Chinese National Laboratories]]"
   - "[[EU]]"
 related_arguments:
   - "[[Argument_Kattel_Mazzucato_2018_ICC]]"
@@ -72,7 +75,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-11-19
+updated: 2026-12-30
 ---
 
 ---
@@ -151,7 +154,7 @@ updated: 2026-11-19
 > **经济社会学与政治经济学维度** 审视创新成果与社会整体福祉之间的非对称关系。
 
 > [!claim] [[Argument_Kattel_Mazzucato_2018_ICC|Kattel and Mazzucato (2018)]]
-> **警惕技术演进的利益偏离** 创新的社会价值不能被先验地预设为必然增进全社会福利；正如约翰·肯尼思·加尔布雷思（John Kenneth Galbraith, 1973）所指出的，缺乏公共战略引导的市场探索极易被短期商业利润与特定垄断利益所俘获，导致研发资源过度集中于边际性商业优化，而深层社会转型议题长期得不到响应。因此，国家必须依托[[Lead-and-Learn Paradigm|引领与学习范式]]与[[Public Dynamic Capabilities|公共部门动态能力]]，对创新方向进行长期的[[Reflexivity|反思性]]评估与动态修正。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 788, 797–798)]]
+> **警惕技术演进的利益偏离** 创新的社会价值不能被先验地预设为必然增进全社会福利；正如约翰·肯尼思·加尔[[Mark Bray|布雷]]思（John Kenneth Galbraith, 1973）所指出的，缺乏公共战略引导的市场探索极易被短期商业利润与特定垄断利益所俘获，导致研发资源过度集中于边际性商业优化，而深层社会转型议题长期得不到响应。因此，国家必须依托[[Lead-and-Learn Paradigm|引领与学习范式]]与[[Public Dynamic Capabilities|公共部门动态能力]]，对创新方向进行长期的[[Reflexivity|反思性]]评估与动态修正。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 788, 797–798)]]
 
 ---
 
@@ -159,7 +162,7 @@ updated: 2026-11-19
 > **地缘科技政治与国家安全使命维度** 探讨当代创新方向性如何从和平时期的绿色与社会包容转型，扩展至关乎国家技术主权与战略生存的核心产业攻关。
 
 > [!claim] [[Argument_Zhuo_2026_ICE|卓泽林 (2026)]]; [[Argument_Fan_2026_BCAS|樊春良 (2026)]]
-> **安全化重塑国家创新方向性逻辑** 卓泽林与樊春良的研究表明，在[[Geopolitics|地缘政治]]竞争加剧与全球供应链脱钩背景下，创新的方向性超越了传统的[[Neoliberalism|新自由主义]]中立市场逻辑，甚至在传统绿色转型之外被赋予了更为紧迫的“国家技术安全与主权控制”属性。国家通过《[[CHIPS and Science Act|芯片法案]]》等重大战略立法明确锁定了先进制程制造回流、开源标准控制与工程人才储备等方向性目标，驱动[[Research Universities|研究型大学]]与工业界从自发分散探索转向高度组织化的战略使命攻关，重塑了科学与国家之间的底层社会契约。[[Argument_Zhuo_2026_ICE|(卓泽林, 2026, pp. 24–25)]]; [[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 20–22)]]
+> **安全化重塑国家创新方向性逻辑** 卓泽林与樊春良的研究表明，在[[Geopolitics|地缘政治]]竞争加剧与全球供应链脱钩背景下，创新的方向性超越了传统的[[Neoliberalism|新自由主义]]中立市场逻辑，甚至在传统绿色转型之外被赋予了更为紧迫的“国家技术安全与主权控制”属性。国家通过《[[CHIPS and Science Act|芯片法案]]》等重大战略立法明确锁定了先进制程制造回流、开源标准控制与工程人才储备等方向性目标，驱动[[Research Universities|研究型大学]]与工业界从自发分散探索转向高度组织化的战略使命攻关，重塑了科学与国家之间的底层[[Social Contract|社会契约]]。[[Argument_Zhuo_2026_ICE|(卓泽林, 2026, pp. 24–25)]]; [[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 20–22)]]
 
 ---
 
@@ -234,6 +237,6 @@ updated: 2026-11-19
 > [!evidence-grid] 相关研究索引
 > - [[Argument_Kattel_Mazzucato_2018_ICC|Kattel and Mazzucato (2018)]] — 奠定创新的方向性理论基石，系统论证经济增长的速率与方向之别，提出克服方向性失灵、[[Market Shaping and Creating|市场塑造]]与[[Public Dynamic Capabilities|公共部门动态能力]]框架。
 > - [[Argument_Zhuo_2026_ICE|卓泽林 (2026)]] — 系统分析美国国家半导体体系中[[Research Universities|研究型大学]]的角色重构，阐明国家[[Securitization of Technology|技术安全化]]如何作为最高方向性使命重塑大学基础研究、人才培养与产学中试共置网络。
-> - [[Argument_Fan_2026_BCAS|樊春良 (2026)]] — 论证美国科技政策从自由探索科学契约向技术导向型契约的转变，揭示国家战略方向性动员下科研体系向国家实验室、公私联合体与大学自由探索三轨分化的深层机制。
+> - [[Argument_Fan_2026_BCAS|樊春良 (2026)]] — 论证美国科技政策从自由探索科学契约向技术导向型契约的转变，揭示国家战略方向性动员下科研体系向[[Chinese National Laboratories|国家实验室]]、公私联合体与大学自由探索三轨分化的深层机制。
 > - [[Argument_OxfordUIDP_2019_UIPartnerships|Oxford and UIDP (2019)]] — 结合[[Netherlands Top-sector Policy|荷兰顶级行业政策]]实证，阐述政府如何通过设立国家级重点方向与公私合作手段，在适度研发强度下实现全球[[Competitiveness|竞争力]]的提升。
 > - [[Argument_Bulfone_2024_IAI|Bulfone et al. (2024)]] — 分析[[EU|欧盟]]通过 [[Important Projects of Common European Interest|IPCEI ME/CT]] 重大项目确立微电子与绿色转型方向，依托超国家补贴与多边产学协同网络提升技术主权。

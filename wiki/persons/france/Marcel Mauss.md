@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 12
+person_related_count: 13
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Praxeology]]"
   - "[[Total Society]]"
   - "[[Habitus]]"
+  - "[[Social Contract]]"
   - "[[International Schools]]"
   - "[[Cultural Capital]]"
   - "[[International Education]]"
@@ -43,7 +44,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-15
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -65,7 +66,7 @@ updated: 2026-12-29
 
 > [!work-line] 主要著作
 > - **1903 — *De quelques formes primitives de classification*（《论某些原始分类形式》，与涂尔干合著）** 论证人类逻辑分类体系根植于社会群体的组织结构之中。
-> - **1925 — *Essai sur le don*（《礼物》）** 系统分析波利尼西亚与北美印第安社会中的夸富宴与库拉圈交换，揭示礼物背后“给予—接受—回报”的强制性社会契约。
+> - **1925 — *Essai sur le don*（《礼物》）** 系统分析波利尼西亚与北美印第安社会中的夸富宴与库拉圈交换，揭示礼物背后“给予—接受—回报”的强制性[[Social Contract|社会契约]]。
 > - **1934 — *Les Techniques du corps*（《身体技术》）** 指出行走、游泳等身体动作均由文化与教育训练塑形，为后续[[Habitus|习性]]理论奠定身体社会学基础。
 
 ---

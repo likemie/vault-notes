@@ -10,7 +10,7 @@ title: "Argument_Hammermeister_2002_Cambridge_Ch03"
 argument_key: "Argument_Hammermeister_2002_Cambridge_Ch03"
 argument_display_title: "The German aesthetic tradition"
 argument_kind: "book-chapter"
-argument_related_count: 62
+argument_related_count: 63
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -49,6 +49,7 @@ related_concepts:
   - "[[Praxis]]"
   - "[[Enlightenment]]"
   - "[[Sage]]"
+  - "[[Human Dignity]]"
   - "[[Sense Drive]]"
   - "[[Form Drive]]"
   - "[[Free Play]]"
@@ -211,7 +212,7 @@ updated: 2026-12-30
 > [!exegesis]- 文本互证 席勒名诗《钟之歌》对启蒙与暴动的警示
 > 席勒在哲理名诗《钟之歌》（*Das Lied von der Glocke*）中明确表达了对空洞说教与盲目暴动的双重戒惧，他警告将知识之光借予盲者只会引火焚城，并断言各民族试图强行以暴力解放自身时，幸福绝无可能从中生长（p. 223 n.9）。
 
-> [!sub-claim] 3. 艺术在衰变之世守护人类尊严，以趣味转变促成历史复兴
+> [!sub-claim] 3. 艺术在衰变之世守护[[Human Dignity|人类尊严]]，以趣味转变促成历史复兴
 
 > [!phase] 人性由素朴童年向未来完满复归的历史轨迹
 > - **古希腊的素朴童年（公元前 5 世纪雅典城邦）**

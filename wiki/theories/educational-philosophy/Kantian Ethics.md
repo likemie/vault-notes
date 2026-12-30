@@ -8,7 +8,7 @@ aliases:
 summary: "以理性存在者的尊严、意志自律与无条件绝对命令为根基的义务论伦理与正义理论，拒绝以福利最大化、自我所有权或德性培育界定道德法则，主张通过纯粹实践理性确立普遍人权与理念性的社会契约。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 22
+theory_related_count: 27
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -22,12 +22,17 @@ related_concepts:
   - "[[Self-Ownership]]"
   - "[[Enlightenment]]"
   - "[[Phronesis]]"
+  - "[[Good Will and Motive of Duty]]"
   - "[[Categorical Imperative]]"
   - "[[Benevolence]]"
   - "[[Empiricism]]"
   - "[[Instrumental Rationality]]"
+  - "[[Duty of Truthfulness]]"
   - "[[Autonomy and Heteronomy]]"
+  - "[[Social Contract]]"
   - "[[Trolley Problem]]"
+  - "[[Human Dignity]]"
+  - "[[Veil of Ignorance]]"
   - "[[Research Question]]"
   - "[[Causality]]"
   - "[[Scientific Method]]"
@@ -62,15 +67,15 @@ updated: 2026-12-30
 > - **知识位置** 隶属欧洲[[Enlightenment|启蒙运动]]与德国古典哲学传统，直接呼应美国革命与法国大革命时期的人权观念，并为当代普遍人权学说及[[John Rawls|约翰·罗尔斯]]（John Rawls）契约论正义哲学提供核心思想资源。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 105, 139)]]
 
 > [!claim] 核心判断
-> 人之所以值得普遍尊重，源于人作为理性存在者具有纯粹[[Phronesis|实践理性]]与自主立法的能力。行动的道德价值取决于是否出于义务动机，遵循以普遍立法和把人视为目的本身为内容的[[Categorical Imperative|绝对命令]]；按此法则自我立法地行动，使自由（自律）与道德成为同一件事。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 104, 107, 111, 123–124)]]
+> 人之所以值得普遍尊重，源于人作为理性存在者具有纯粹[[Phronesis|实践理性]]与自主立法的能力。行动的道德价值取决于是否出于[[Good Will and Motive of Duty|义务动机]]，遵循以普遍立法和把人视为目的本身为内容的[[Categorical Imperative|绝对命令]]；按此法则自我立法地行动，使自由（自律）与道德成为同一件事。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 104, 107, 111, 123–124)]]
 
 ---
 
 > [!theory-origin] 提出者如何形成理论
 > - **提出者与原始文本** [[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）于 1785 年出版《道德形而上学原理》（*Groundwork for the Metaphysics of Morals*），系统追问道德的最高原则与自由的含义；随后在《论俗语：这在理论上可能是正确的，但在实践上是行不通的》（1793）、《论出于[[Benevolence|仁爱]]而说谎的所谓权利》（1799）及《伦理学讲演录》（1784–1785 讲课笔记）中将这套原则延伸至性伦理、说谎义务与政治契约领域。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 105, 119, 129–139)]]
 > - **原初问题** 继[[Jeremy Bentham|杰里米·边沁]]（Jeremy Bentham）1780 年出版《道德与立法原理导论》后，功利主义企图以快乐和痛苦的经验计算建立道德与立法基础；同时大卫·休谟（David Hume）与洛克等[[Empiricism|经验论]]者将理性压缩为服务欲望的工具，使普遍必然的道德法则失去立足点。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 104–108, 118)]]
-> - **理论资源与材料** 在思想对话上批判经验论、功利主义与霍布斯—休谟式的[[Instrumental Rationality|工具理性]]观，并回应本雅明·贡斯当（Benjamin Constant）对绝对诚实义务的质疑；在论证材料上依托日常道德直觉与思想案例（如精明店主、厌世自保者、冷漠助人者、虚假许诺、自杀、门前杀人犯与普鲁士审查官）。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 112–115, 120–123, 132–134)]]
-> - **形成路径** 康德先以“义务对倾向”“自律对[[Autonomy and Heteronomy|他律]]”“绝对命令对假言命令”“智思界对感官界”四组平行二元划分剥离经验欲望与外在后果，再经由纯粹实践理性确立不依附任何特定目的的绝对命令，并将同一理性立法逻辑推广至公共法律的理念性社会契约检验。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 116–129, 138–139)]]
+> - **理论资源与材料** 在思想对话上批判经验论、功利主义与霍布斯—休谟式的[[Instrumental Rationality|工具理性]]观，并回应本雅明·贡斯当（Benjamin Constant）对绝对[[Duty of Truthfulness|诚实义务]]的质疑；在论证材料上依托日常道德直觉与思想案例（如精明店主、厌世自保者、冷漠助人者、虚假许诺、自杀、门前杀人犯与普鲁士审查官）。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 112–115, 120–123, 132–134)]]
+> - **形成路径** 康德先以“义务对倾向”“自律对[[Autonomy and Heteronomy|他律]]”“绝对命令对假言命令”“智思界对感官界”四组平行二元划分剥离经验欲望与外在后果，再经由纯粹实践理性确立不依附任何特定目的的绝对命令，并将同一理性立法逻辑推广至公共法律的理念性[[Social Contract|社会契约]]检验。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 116–129, 138–139)]]
 
 > [!dev-timeline] 理论版本与贡献
 > - **1785 — 伦理体系确立** 康德出版《道德形而上学原理》，以善良意志、义务动机、绝对命令诸公式与双重视角论证建立非经验主义的道德哲学基础。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 105, 111, 119–128)]]
@@ -97,7 +102,7 @@ updated: 2026-12-30
 > 康德认为，人们的兴趣、欲望与偏好随时间与个体变动不居，以此推导普遍人权会使权利处于脆弱境地。更为根本的是，功利主义的幸福原则只能教人精于计算利害，使人快乐与使人善良属于两回事；把道德建立在偏好之上会毁掉道德的尊严。人虽然同属感性存在者、能感受苦乐，但快乐与痛苦并不构成主宰人类的绝对君主，理性能够支配意志并使人超越纯粹欲望的驱使。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 106–108, 124)]]
 
 > [!example|notitle]
-> 面对[[Trolley Problem|电车难题]]中把胖子推下桥拦车的方案，即使改良功利主义者[[John Stuart Mill|约翰·斯图亚特·密尔]]（John Stuart Mill）因担心路人日后不敢过桥的长期负效用而拒绝推人，康德伦理学仍判定这一理由站不住脚：放他活命若只是为了让他人安心过桥，实质上依旧把该人当作增进他人幸福的工具，缺乏对人格尊严本身的尊重。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 110–111)]]
+> 面对[[Trolley Problem|电车难题]]中把胖子推下桥拦车的方案，即使改良功利主义者[[John Stuart Mill|约翰·斯图亚特·密尔]]（John Stuart Mill）因担心路人日后不敢过桥的长期负效用而拒绝推人，康德伦理学仍判定这一理由站不住脚：放他活命若只是为了让他人安心过桥，实质上依旧把该人当作增进他人幸福的工具，缺乏对[[Human Dignity|人格尊严]]本身的尊重。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 110–111)]]
 
 > [!theory-proposition] 命题二｜行动的道德价值仅来自出于义务的动机，与行为后果及附带情感倾向相区分
 > 善良意志的价值在于其自身，即便缺乏实现意图的能力、竭尽全力仍一事无成，它依然像宝石般凭自身闪耀全部价值。一项行动要具备道德价值，仅仅表面合乎道德法则还不够，必须出于对道德法则本身的尊重而实施。自利、贪图回报乃至出自怜悯同情的善意都归属“倾向动机”，虽可能值得赞许或鼓励，却不能赋予行动以道德敬意；在现实中义务与倾向往往并存，只要行动者因认清义务而行善，伴随的愉悦感不会取消其道德价值。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 111–116)]]
@@ -115,7 +120,7 @@ updated: 2026-12-30
 > 康德将反功利主义立场延伸至政治与法律领域，主张正义宪法以协调每个人的自由与他人的同等自由为目标，禁止以多数人的特定幸福观强加于他人。由于历史上很难证实真实社会契约的存在，且经验事实本身无法推导道德正当性，康德将原初契约界定为一种具有实践约束力的“理性理念”：要求立法者只制定能够出自全体国民联合意志的法律，使每位公民如同曾经同意那样受其约束。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 138–139)]]
 
 > [!example|notitle]
-> 桑德尔指出，康德虽提出以“全体国民联合意志可能同意”检验一切公共法律的正当性，却未具体说明这一想象性契约的结构及其推导出的正义原则；近两百年后，罗尔斯接过这一理论任务，借无知之幕等装置系统展开现代契约论正义哲学。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, p. 139)]]
+> 桑德尔指出，康德虽提出以“全体国民联合意志可能同意”检验一切公共法律的正当性，却未具体说明这一想象性契约的结构及其推导出的正义原则；近两百年后，罗尔斯接过这一理论任务，借[[Veil of Ignorance|无知之幕]]等装置系统展开现代契约论正义哲学。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, p. 139)]]
 
 ---
 

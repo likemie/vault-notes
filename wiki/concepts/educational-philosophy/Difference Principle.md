@@ -7,21 +7,33 @@ aliases:
 summary: "约翰·罗尔斯正义论中的第二正义原则，规定只有能够改善社会最不利成员处境的社会与经济不平等才具有正当性；将自然天赋分布视为共同资产，在不削弱才能发挥的前提下通过制度安排共享收益。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 12
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/justice
   - theme/political-philosophy
   - theme/equality
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Social Economy]]"
+  - "[[Student Attitude]]"
+  - "[[Moral Arbitrariness]]"
+  - "[[Moral Desert]]"
+  - "[[Veil of Ignorance]]"
+related_theories:
+  - "[[Libertarianism]]"
+  - "[[Justice as Fairness]]"
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[John Rawls]]"
+  - "[[Michael Sandel]]"
+related_facts:
+  - "[[Head Start]]"
+related_arguments:
+  - "[[Argument_Sandel_2009_AllenLane_Ch06]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: draft
 created: 2026-12-30
@@ -34,7 +46,7 @@ updated: 2026-12-30
 > 差异原则（Difference Principle）是[[John Rawls|约翰·罗尔斯]]（John Rawls）在《正义论》（*A Theory of Justice*, 1971）中提出的第二正义原则核心条款。该原则允许收入与财富存在差异，前提是社会基本结构中的社会与经济不平等能够切实惠及社会最不利成员。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 142, 151–152)]]
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 以最不利群体的处境改善作为检验社会经济不平等正当性的规范判准。
+> - **含义** 以最不利群体的处境改善作为检验[[Social Economy|社会经济]]不平等正当性的规范判准。
 > - **用途** 为在避免绝对平均主义拉平与放任市场不平等之间提供第三条平等主义分配路径，并评估税制、公共医疗与教育投入等基本制度安排。
 > - **边界** 针对社会基本结构（权利义务、税收与福利体系的整体配置），不直接对单个个体的具体薪资数额作孤立道德裁定。
 
@@ -50,7 +62,7 @@ updated: 2026-12-30
 ---
 
 > [!contrast-table|notitle] 四种分配正义理论中的差异原则定位
-> | 分配正义理论 | 核心制度特征 | 对道德任意因素的态度 |
+> | 分配正义理论 | 核心制度特征 | 对道德任意因素的[[Student Attitude\|态度]] |
 > |---|---|---|
 > | **封建或种姓制度** | 基于出身的固定等级秩序 | 直接由出身偶然决定收入、权力与机会 |
 > | **[[Libertarianism\|自由至上主义]]** | 自由市场配合形式机会平等 | 消除法定身份壁垒，听任家庭财富与教育差距左右起点 |
@@ -70,11 +82,11 @@ updated: 2026-12-30
 > **超越唯才制与拉平主义的第三条路径** 批评者常把平等主义等同于对杰出者施加人为限制，差异原则通过制度性共享收益化解了这一两难。
 
 > [!claim] [[John Rawls|Rawls, J.]]
-> **无需消除天赋差异而重塑制度安排** 既然没人配得上自己更好的自然禀赋或更有利的社会起点，公平唯才制把分配交给“自然彩票”同样有失公正。然而，消除道德任意性不需要抹平人与人之间的才能差别；社会可以通过安排基本结构，让自然与社会境遇的偶然优势在制度上服务于最不利群体的福祉。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 154–157)]]
+> **无需消除天赋差异而重塑制度安排** 既然没人配得上自己更好的自然禀赋或更有利的社会起点，公平唯才制把分配交给“[[Moral Arbitrariness|自然彩票]]”同样有失公正。然而，消除道德任意性不需要抹平人与人之间的才能差别；社会可以通过安排基本结构，让自然与社会境遇的偶然优势在制度上服务于最不利群体的福祉。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 154–157)]]
 
 ---
 
-> [!concept-proposition] 命题二｜差异原则下的薪酬激励正当性来自对最不利者的实际助益，独立于个人道德应得
+> [!concept-proposition] 命题二｜差异原则下的薪酬激励正当性来自对最不利者的实际助益，独立于个人[[Moral Desert|道德应得]]
 > **激励机制的规范重释** 允许收入差距并不意味着承认成功者对其劳动果实享有先验的特权道德主张。
 
 > [!claim] [[Michael Sandel|Sandel, M. J.]]

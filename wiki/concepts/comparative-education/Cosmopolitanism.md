@@ -9,7 +9,7 @@ aliases:
 summary: "主张个体首要伦理忠诚应归于全人类共同体而非特定民族国家的规范哲学与教育思潮。在比较教育中主张超越狭隘爱国主义培育世界公民；在政治哲学与战略治理中则引发深层张力——批评者指出抽象世界主义常制造公共道德真空，弱化民主政体的防卫意志与制度凝聚力；安德森在民族主义研究中揭示其对爱国政治之爱的病理化误判，并展示启蒙普遍主义如何使早期美洲独立实践被体验为自明的全人类真理。"
 type: concept
 domain: "comparative-education"
-related_count: 63
+related_count: 67
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -20,6 +20,7 @@ tags:
   - theme/national-identity
   - theme/moral-philosophy
 related_concepts:
+  - "[[Human Dignity]]"
   - "[[Global Perspectives]]"
   - "[[Nationalism]]"
   - "[[Post-Nationalism]]"
@@ -54,6 +55,7 @@ related_concepts:
   - "[[Cultural Hierarchy]]"
   - "[[Cultural Capital]]"
   - "[[International Schools]]"
+  - "[[Transnational Accreditation]]"
 related_theories:
   - "[[Pluralism]]"
   - "[[Imagined Community]]"
@@ -77,6 +79,7 @@ related_facts:
   - "[[Education for All]]"
   - "[[World Bank]]"
   - "[[EdInvest]]"
+  - "[[PISA]]"
 related_arguments:
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17]]"
   - "[[Argument_Anderson_2016_Verso_Ch08]]"
@@ -89,16 +92,17 @@ related_arguments:
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
   - "[[Argument_Bunnell_2019_Emerald]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch03]]"
+  - "[[Argument_Steiner-Khamsi_2018_JCS]]"
 confidence: high
 status: active
 created: 2026-10-09
-updated: 2026-12-15
+updated: 2026-12-30
 ---
 
 ---
 
 > [!def] Cosmopolitanism
-> **世界主义（Cosmopolitanism）** 是一种主张所有人类在道德上均属于单一普遍共同体的规范政治与伦理哲学。它认为个体的最高道德责任应当跨越种族、地域与国界，将普世人权、人类尊严与全球正义置于对特定民族国家的政治忠诚之上。在教育研究中，它延伸为旨在培养学生[[Global Perspectives|全球视野]]与跨文化同理心的世界公民教育；在当代国家建构与地缘安全研究中，它构成了批判狭隘[[Nationalism|民族主义]]的理论支柱，同时也因可能消解本土共同体纽带、掏空公共认同与防卫意志而面临重大反思。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, pp. 198–201)]]
+> **世界主义（Cosmopolitanism）** 是一种主张所有人类在道德上均属于单一普遍共同体的规范政治与伦理哲学。它认为个体的最高道德责任应当跨越种族、地域与国界，将普世人权、[[Human Dignity|人类尊严]]与全球正义置于对特定民族国家的政治忠诚之上。在教育研究中，它延伸为旨在培养学生[[Global Perspectives|全球视野]]与跨文化同理心的世界公民教育；在当代国家建构与地缘安全研究中，它构成了批判狭隘[[Nationalism|民族主义]]的理论支柱，同时也因可能消解本土共同体纽带、掏空公共认同与防卫意志而面临重大反思。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, pp. 198–201)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向超越特定政体边界的普遍人类道德连带机制，主张将道德义务扩展至全人类尺度。
@@ -247,4 +251,4 @@ updated: 2026-12-15
 > - [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] — 结合生态正义转向与黑格尔世界精神隐喻，分析美国保守派对世界主义的抵制及国际教育与本土传统对话的可能。
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 探讨世界主义作为[[Cultural Capital|文化资本]]促进社会流动与分层（Friedman, 2018），并区分科威特[[International Schools|国际学校]]的务实与忠诚世界主义家长（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, pp. 76, 87]]）。
 > - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 对比澳巴两国教育中的草根世界主义与作为文化资本的精英世界主义，揭示国际化课程如何维系殖民以来的社会与种族区隔。
-> - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 揭示中产阶层世界主义诉求如何推动政府出资引入国际文凭与 PISA 跨国认证，但课程仍延续欧洲中心等级（pp. 595, 602–604）。
+> - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 揭示中产阶层世界主义诉求如何推动政府出资引入国际文凭与 [[PISA]] [[Transnational Accreditation|跨国认证]]，但课程仍延续欧洲中心等级（pp. 595, 602–604）。

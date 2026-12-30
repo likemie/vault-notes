@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 12
+person_related_count: 18
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -24,27 +24,33 @@ tags:
   - region/us
 related_concepts:
   - "[[Cosmopolitanism]]"
-  - "[[Pride in Learning]]"
   - "[[Post-Nationalism]]"
+  - "[[Human Dignity]]"
+  - "[[Philosophical Aesthetics]]"
   - "[[Geopolitics]]"
   - "[[Technological Republic]]"
 related_theories:
   - "[[Capability Approach]]"
   - "[[Imagined Community]]"
-related_methods: []
+related_methods:
+  - "[[Systematic Review]]"
 related_instruments: []
 related_persons:
+  - "[[Friedrich Nietzsche]]"
+  - "[[Arthur Schopenhauer]]"
   - "[[Richard Sennett]]"
   - "[[Alexander Karp]]"
   - "[[Nicholas Zamiska]]"
-related_facts: []
+related_facts:
+  - "[[The Birth of Tragedy]]"
 related_arguments:
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
@@ -76,7 +82,7 @@ updated: 2026-12-21
 ---
 
 > [!person-thesis] 主张一｜道德效忠应指向全人类世界共同体，爱国自豪感在伦理上蕴含沙文主义风险
-> 道德效忠的核心应当赋予所有人类构成的普世世界共同体（Kosmopolitēs），有别于偶然出生的民族国家；将爱国主义自豪感置于首位在伦理上是危险的，容易滑向道德沙文主义与宗派排他；教育与公共生活应当以普遍人类尊严与可行能力的平等对待为最高准则。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, p. 198)]]
+> 道德效忠的核心应当赋予所有人类构成的普世世界共同体（Kosmopolitēs），有别于偶然出生的民族国家；将爱国主义自豪感置于首位在伦理上是危险的，容易滑向道德沙文主义与宗派排他；教育与公共生活应当以普遍[[Human Dignity|人类尊严]]与可行能力的平等对待为最高准则。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, p. 198)]]
 >
 > > [!thesis-quote] 《爱国主义与世界主义》（1994；引自 Karp & Zamiska, 2025）
 > > 爱国自豪感在道德上是危险的；我们最根本、首要的效忠对象，应当是全世界全人类所构成的世界共同体。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, p. 198)]]
@@ -88,7 +94,7 @@ updated: 2026-12-21
 > [!influence-path] 影响路径
 > - **政治哲学与伦理学路径** 重塑了当代关于全球正义、[[Cosmopolitanism|世界主义]]与爱国主义的哲学论争，成为后国家世界公民学派的核心旗帜。
 > - **发展经济学与政策评估** 与森共同推动联合国开发计划署（United Nations Development Programme, UNDP）采用人类发展指数（Human Development Index, HDI）与可行能力框架。
-> - **古典哲学与悲剧美学考辨** 在《迷醉的变形：尼采、叔本华与狄奥尼索斯》（Nussbaum, 1998）中系统综述反驳[[Friedrich Nietzsche|尼采]]《[[The Birth of Tragedy|悲剧的诞生]]》贬斥欧里庇得斯终结希腊悲剧的论据，指出尼采的历史定性失之公允且不符史实。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, p. 233 n.12)]]
+> - **古典哲学与悲剧[[Philosophical Aesthetics|美学]]考辨** 在《迷醉的变形：[[Friedrich Nietzsche|尼采]]、[[Arthur Schopenhauer|叔本华]]与狄奥尼索斯》（Nussbaum, 1998）中[[Systematic Review|系统综述]]反驳[[Friedrich Nietzsche|尼采]]《[[The Birth of Tragedy|悲剧的诞生]]》贬斥欧里庇得斯终结希腊悲剧的论据，指出尼采的历史定性失之公允且不符史实。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, p. 233 n.12)]]
 > - **[[Geopolitics|地缘政治]]反思与批评** 卡普与扎米斯卡（[[Argument_Karp_Zamiska_2025_Technological_Republic|Karp & Zamiska, 2025]]）在《[[Technological Republic|技术共和国]]》中批评努斯鲍姆的后国家世界主义抽空了国家共同体防御与合作的现实精神纽带。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, p. 198)]]
 
 > [!evidence-grid-a] 相关研究索引

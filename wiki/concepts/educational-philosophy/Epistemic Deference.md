@@ -11,7 +11,7 @@ aliases:
 summary: "社会认识论、认知伦理学与人机协同核心概念，指认知主体将外部行动者或技术系统的判断视为比自身判断更具权威性与可信度，单凭来源属性而放弃自主审思与反常证据权衡的认识论让渡状态。"
 type: concept
 domain: "educational-philosophy"
-related_count: 26
+related_count: 27
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Epoché]]"
   - "[[Meaningful Human Control]]"
   - "[[Student Attitude]]"
+  - "[[Human Dignity]]"
   - "[[Defeater]]"
   - "[[Epistemic Friction]]"
   - "[[Critical Junctures]]"
@@ -57,7 +58,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-22
-updated: 2026-12-20
+updated: 2026-12-30
 ---
 
 （[[Epistemology|认识论]]顺从 / 认知让渡）
@@ -110,7 +111,7 @@ updated: 2026-12-20
 
 ---
 
-> [!concept-proposition] 命题二｜向无道德能力的自动化系统顺从构成了对人类尊严与道德责任的背离
+> [!concept-proposition] 命题二｜向无道德能力的自动化系统顺从构成了对[[Human Dignity|人类尊严]]与道德责任的背离
 > **高风险决策中的道德受托责任** 论证在关乎人的生命权与重大利益的情境中，认识论顺从具有严重的道德不正当性。
 
 > [!claim] [[Argument_Jovchevski_2026_PT|Jovchevski et al. (2026)]]

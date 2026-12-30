@@ -9,7 +9,7 @@ aliases:
 summary: "康德伦理学判定行动道德价值的唯一内在标准，主张善良意志独立于后果而自身即善，行动唯有出于对道德法则的义务动机方具道德敬意，与自利、趋利或同情等倾向动机严格区分。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
+related_count: 8
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -18,13 +18,21 @@ tags:
   - theme/moral-reasoning
   - theme/justice
   - theory/kantian-ethics
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Duty of Truthfulness]]"
+  - "[[Categorical Imperative]]"
+  - "[[Autonomy and Heteronomy]]"
+related_theories:
+  - "[[Kantian Ethics]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Immanuel Kant]]"
+  - "[[Michael Sandel]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Sandel_2009_AllenLane_Ch05]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: active
 created: 2026-12-30
@@ -66,7 +74,7 @@ updated: 2026-12-30
 > - **精明杂货店主与商业改进局** 店主因顾忌败坏商誉而不欺骗孩童顾客（Kant, 1785, p. 397），纽约商业改进局在《纽约时报》宣称“诚实是最好的策略，也是最盈利的策略”，二者均属审慎诚信，与出于原则的诚实截然有别。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 112–113)]]
 > - **马里兰大学防作弊折扣卡** 校方向签署不作弊承诺书的学生发放当地商铺 10% 至 25% 的优惠折扣卡（Herring, 1997）；即便折扣有助于降低作弊率，花钱买来的诚信出于趋利倾向，缺乏道德价值。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, p. 113)]]
 > - **厌世保命与冷漠助人** 多数人系安全带或助人出于爱生本能与同情快感；唯有当彻底绝望者单凭保命义务活下去，或丧失同情心的冷漠厌世者挣脱冷漠单凭义务伸出援手时（Kant, 1785, p. 398），义务动机才得以纯粹显现。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 113–115)]]
-> - **华盛顿拼字比赛男孩** 十三岁男孩在裁判听错其拼错单词并判其晋级后主动坦白并接受淘汰（合众国际社，United Press International, UPI；UPI, 1983），坦言部分动机是不想觉得自己像个卑鄙小人；[[Michael Sandel|迈克尔·桑德尔]]（Michael J. Sandel）指出，只要其核心出发点是认清诚实义务，伴随的内心坦荡不会剥夺该行动的道德价值。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 115–116)]]
+> - **华盛顿拼字比赛男孩** 十三岁男孩在裁判听错其拼错单词并判其晋级后主动坦白并接受淘汰（合众国际社，United Press International, UPI；UPI, 1983），坦言部分动机是不想觉得自己像个卑鄙小人；[[Michael Sandel|迈克尔·桑德尔]]（Michael J. Sandel）指出，只要其核心出发点是认清[[Duty of Truthfulness|诚实义务]]，伴随的内心坦荡不会剥夺该行动的道德价值。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 115–116)]]
 
 ---
 

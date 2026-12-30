@@ -69,6 +69,7 @@ related_concepts:
   - "[[Critical Thinking Disposition]]"
   - "[[Epistemology]]"
   - "[[Community of Shared Future for Mankind]]"
+  - "[[Common Values of Humanity]]"
   - "[[Paradigm]]"
   - "[[Incommensurability]]"
 related_theories:
@@ -118,14 +119,14 @@ sources:
 part_of:
 status: draft
 created: 2026-12-14
-updated: 2026-12-17
+updated: 2026-12-30
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Peng_2023_TJE"
 argument_key: "Argument_Peng_2023_TJE"
 argument_display_title: "世界精神的马背：为什么国际文凭课程会在美国引发争议"
 argument_kind: "journal-article"
-argument_related_count: 86
+argument_related_count: 87
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -344,7 +345,7 @@ issuing_organization: ""
 > [!sub-claim] 2. 应对全球危机需要国际教育与本土文化在互动中共同更新
 
 > [!chain-link] 全球危机为何呼唤国际教育与本土传统对话
-> - **全球危机催生思维转型** 当代人类面临的世界和平与生态危机迫切要求超越单一民族与文化的集体主义或世界主义思考方式，培育[[Community of Shared Future for Mankind|人类命运共同体]]感与全人类共同价值。
+> - **全球危机催生思维转型** 当代人类面临的世界和平与生态危机迫切要求超越单一民族与文化的集体主义或世界主义思考方式，培育[[Community of Shared Future for Mankind|人类命运共同体]]感与[[Common Values of Humanity|全人类共同价值]]。
 > - **生态正义成为国际教育共识** UNESCO 2050 教育宣言《学会与世界共生：为了未来生存的教育》呼吁教育[[Paradigm|范式]]转向生态正义，2021 年底《[[Reimagining Our Futures Together|一起重新构想我们的未来：为教育打造新的社会契约]]》进一步将生态正义提升到与社会正义、经济正义并列的全球教育共同目标（彭正梅等, 2021）；美国保守派抵制 IB 三大特质，实质上否认人类共享共同人性的可能。
 > - **IB 充当驮负世界精神的马背** 化用黑格尔的表述，IB 凭借认可度远大于非议的现实表现，成为驮负当代所需世界精神的马背，并在全球扩张中与地方文化和民族国家教育互动，催生带地方特征的世界关怀以充实自身内涵；同时这种世界精神具有复数可能，中国、印度、巴西等同样可提出自身的世界精神与国际教育项目。
 > - **跨文化世界文学与在地融合可能** 正如《共产党宣言》所言民族精神产品汇成世界文学，PYP 六大超学科主题由自我逐层扩展至全球的结构，与儒家修齐治平理想高度契合且存在有益张力；澳大利亚国家课程与 IB 之间融合与独立并存的经验（马青和黄志成, 2018）亦表明民族国家教育可借在地互动更新出世界维度。

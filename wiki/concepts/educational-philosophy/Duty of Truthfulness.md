@@ -10,7 +10,7 @@ aliases:
 summary: "康德义务论中无条件禁止说谎的形式义务，在面对门前杀人犯、善意谎言与政治丑闻质询时引出赤裸谎言与字面为真的误导性陈述在动机结构、普遍化检验及反强制原则上的道德分野。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -19,13 +19,20 @@ tags:
   - theme/moral-reasoning
   - theme/justice
   - theory/kantian-ethics
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Categorical Imperative]]"
+  - "[[Good Will and Motive of Duty]]"
+related_theories:
+  - "[[Kantian Ethics]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Immanuel Kant]]"
+  - "[[Michael Sandel]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Sandel_2009_AllenLane_Ch05]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: active
 created: 2026-12-30
@@ -40,7 +47,7 @@ updated: 2026-12-30
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 将不说谎确立为面向一切人的无条件理性法则，剥离对具体后果与听者德行的权衡。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 132–133)]]
 > - **用途** 检视义务论在门前杀人犯、礼貌性善意谎言与政治人物谨慎措辞等极限情境中的解释张力，辨明直接撒谎与策略性回避的动机差异。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 133–138)]]
-> - **边界** 康德断言不得向追杀友人的凶手说谎的立场在常识直觉上高度反直觉；[[Michael Sandel|迈克尔·桑德尔]]（Michael J. Sandel）指出，区分误导性真话虽合乎康德精神，但面对门前杀人犯拒绝说谎本身终究难以完全辩护。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 133, 138)]]
+> - **边界** [[Immanuel Kant|康德]]断言不得向追杀友人的凶手说谎的立场在常识直觉上高度反直觉；[[Michael Sandel|迈克尔·桑德尔]]（Michael J. Sandel）指出，区分误导性真话虽合乎康德精神，但面对门前杀人犯拒绝说谎本身终究难以完全辩护。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 133, 138)]]
 
 > [!citation-card|notitle] 康德论诚实作为无条件形式义务
 > 在不可回避的陈述中保持诚实，是人对所有人负有的形式义务，无论由此给自身或他人带来多么巨大的不利。在一切声明中保持诚实，是一项神圣且无条件发令的理性法则，容不得丝毫权宜之计。（Kant, 1799, pp. 64–65; [[Argument_Sandel_2009_AllenLane_Ch05|Sandel, 2009, pp. 132–133]]）

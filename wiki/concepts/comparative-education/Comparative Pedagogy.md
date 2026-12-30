@@ -7,7 +7,7 @@ aliases:
 summary: "20世纪末由罗宾·亚历山大等学者开创的比较教育学微观研究进路，主张突破宏观政策与国家制度指标的抽象局限，深入中小学具体课堂话语互动与教学过程，揭示教学法深嵌于民族国家历史、文化传统与认知信念中的社会建构本质。"
 type: concept
 domain: "comparative-education"
-related_count: 30
+related_count: 32
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -25,11 +25,13 @@ related_concepts:
   - "[[Effective Teaching]]"
   - "[[Unit of Analysis]]"
   - "[[Geisteswissenschaften]]"
+  - "[[Social Contract]]"
   - "[[Dialogue in Education]]"
-  - "[[Neoliberalism]]"
-  - "[[Learnology]]"
-  - "[[Intangible Spiritual Forces]]"
   - "[[Positivism]]"
+  - "[[Learnology]]"
+  - "[[Neoliberalism]]"
+  - "[[Intangible Spiritual Forces]]"
+  - "[[Transnational Education]]"
 related_theories:
   - "[[Behaviorism]]"
   - "[[Human Capital Theory]]"
@@ -56,7 +58,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-01
-updated: 2026-12-07
+updated: 2026-12-30
 ---
 
 ---
@@ -86,7 +88,7 @@ updated: 2026-12-07
 > |:-----|:-----|:-----|:-----|
 > | **[[Unit of Analysis\|分析单位]]** | 课堂互动过程、教学思维、文化[[Discourse\|话语]] | 民族国家体制、学制结构、财政政策 | 孤立的教师行为频次、学生注意力时长 |
 > | **知识定位** | 解释学与文化人类学[[Geisteswissenschaften\|人文科学]] | 政治社会学、比较政治经济学 | [[Behaviorism\|行为主义]]心理测量学与过程-结果实证论 |
-> | **教学法属性** | 承载历史价值与社会契约的文化实践 | 实现国家[[Human Capital Theory\|人力资本]]规划的政策工具 | 普适可通用的课堂操作技能集 |
+> | **教学法属性** | 承载历史价值与[[Social Contract\|社会契约]]的文化实践 | 实现国家[[Human Capital Theory\|人力资本]]规划的政策工具 | 普适可通用的课堂操作技能集 |
 > | **核心代表** | [[Robin Alexander\|罗宾·亚历山大]]、[[Patricia Broadfoot\|帕特丽夏·布罗德富特]] | [[Harold Noah\|哈罗德·诺亚]]、[[George Psacharopoulos\|乔治·普萨哈罗普洛斯]] | 奈德·弗兰德斯（Ned Flanders） |
 
 ---
@@ -95,15 +97,15 @@ updated: 2026-12-07
 > - **微观教学实践层** 考察课堂空间组织、时间分配、常规流程、任务设计与评价话语（如俄国课堂严整的整班集体讲授与英国初等课堂高度分散的个别化工作角）。
 > - **中观制度与课程层** 考察教师专业身份、国家课程大纲、教科书编纂与学校[[Organizational Culture|组织文化]]（如法国共和国统一公民知识体系与印度分层学校的阶级文化再生产）。
 > - **宏观社会文化理念层** 考察个人与国家的关系、知识本质观、平等定义与儿童期观念（如英美个人主义与自我表达信念，以及欧陆对公共启蒙与古典全人教化的敬畏）。
-> - **对话教学与文化包容** 亚历山大提炼出[[Dialogue in Education|对话教学]]（Dialogic Teaching），指出课堂话语互动质量直接折射社会文化的民主包容程度。(Alexander, 2000)
+> - **[[Dialogue in Education|对话教学]]与文化包容** 亚历山大提炼出[[Dialogue in Education|对话教学]]（Dialogic Teaching），指出课堂话语互动质量直接折射社会文化的民主包容程度。(Alexander, 2000)
 
 ---
 
-> [!concept-proposition] 命题一｜比较教学论通过微观课堂文化深描纠偏宏观实证主义对教室情境的盲视
+> [!concept-proposition] 命题一｜比较教学论通过微观课堂文化深描纠偏宏观[[Positivism|实证主义]]对教室情境的盲视
 > **文化情境与课堂转向** 比较教学论主张，脱离学校课堂文化生态的宏观投入-产出模型无法解释教学法在不同社会中的真实运作，比较研究必须深入课堂话语互动。
 
-> [!claim] Kazamias, A. M.
-> **英国比较教育学派的微观课堂与学习学转向** [[Andreas Kazamias|安德烈亚斯·卡扎米亚斯]]（Andreas Kazamias）考据指出，战后第三代际实证科学化运动及[[World Bank|世界银行]]、[[OECD]]等超国家机构将比较研究窄化为宏观投入-产出模型与去情境化回归方程，忽视了学校课堂这一教育核心场所；当美国学界面临[[Postmodernism|后现代主义]]碎片化与[[Neoliberalism|新自由主义]]指标狂潮时，英国学界率先发起微观课堂教学与[[Learnology|学习学]]（Learneology）转向，将[[Michael Sadler|迈克尔·萨德勒]]（Michael Sadler）关于校外文化精神力量的传统延伸至课堂教学法分析。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 147–149, 155)]]
+> [!claim] [[Andreas Kazamias|Kazamias, A.]] M.
+> **英国比较教育学派的微观课堂与[[Learnology|学习学]]转向** [[Andreas Kazamias|安德烈亚斯·卡扎米亚斯]]（Andreas Kazamias）考据指出，战后第三代际实证科学化运动及[[World Bank|世界银行]]、[[OECD]]等超国家机构将比较研究窄化为宏观投入-产出模型与去情境化回归方程，忽视了学校课堂这一教育核心场所；当美国学界面临[[Postmodernism|后现代主义]]碎片化与[[Neoliberalism|新自由主义]]指标狂潮时，英国学界率先发起微观课堂教学与[[Learnology|学习学]]（Learneology）转向，将[[Michael Sadler|迈克尔·萨德勒]]（Michael Sadler）关于校外文化精神力量的传统延伸至课堂教学法分析。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 147–149, 155)]]
 
 ---
 
@@ -124,7 +126,7 @@ updated: 2026-12-07
 > | [[Scholiocentric Approach\|以校为中心取向]] | 概念 | 早期行政视察的表层描述取向，比较教学论实现了对其质性超越。 |
 > | [[Andreas Kazamias\|安德烈亚斯·卡扎米亚斯]] | 人物 | 在学科史反思中将比较教学论定性为回归课堂与坚守文化传统的标志。 |
 > | [[Michael Sadler\|迈克尔·萨德勒]] | 人物 | 其校外精神力量与文化生态观构成比较教学论的思想渊源。 |
-> | [[Patricia Broadfoot\|帕特丽夏·布罗德富特]] | 人物 | 倡导跨国教育评价与微观学习学，与比较教学论形成方法互补。 |
+> | [[Patricia Broadfoot\|帕特丽夏·布罗德富特]] | 人物 | 倡导[[Transnational Education\|跨国教育]]评价与微观学习学，与比较教学论形成方法互补。 |
 > | [[Robin Alexander\|罗宾·亚历山大]] | 人物 | 比较教学论开创学者，完成英法印俄美五国跨文化课堂教学研究。 |
 > | [[Ethnography\|民族志]] | 方法 | 深入课堂开展微观长时段观察与[[Rich and Thick Description\|深描]]的关键方法。 |
 > | [[Fieldwork\|田野调查]] | 方法 | 获取第一手课堂教学实态与师生访谈材料的基础研究设计。 |

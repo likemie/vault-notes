@@ -12,7 +12,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 15
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Big Science]]"
   - "[[Little Science]]"
   - "[[Academic Freedom]]"
+  - "[[Social Contract]]"
 related_theories:
   - "[[Social Contract of Science]]"
 related_methods: []
@@ -47,7 +48,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-04
-updated: 2026-11-11
+updated: 2026-12-30
 ---
 
 ---
@@ -154,7 +155,7 @@ updated: 2026-11-11
 > | [[National Science Foundation]] | 事实 | 承接报告小科学资助倡议并落实各学科预算增长的核心民事联邦机构。 |
 > | [[United States Congress]] | 事实 | 质询基础研究价值并最终依据报告达成预算共识的联邦立法中枢。 |
 > | [[Academic Freedom]] | 概念 | 报告通过小科学 15% 增长基准所极力守护的学者分散选题与探索自主权。 |
-> | [[Social Contract of Science]] | 理论 | 报告所践行的以国家财政支持换取长期科学繁荣与人才储备的社会契约理念。 |
+> | [[Social Contract of Science]] | 理论 | 报告所践行的以国家财政支持换取长期科学繁荣与人才储备的[[Social Contract\|社会契约]]理念。 |
 
 ---
 

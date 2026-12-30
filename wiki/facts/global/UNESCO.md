@@ -10,7 +10,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 124
+fact_related_count: 126
 fact_related_level: 12
 fact_related_stars: "💎💎💎💎"
 fact_related_color: "#fecdd3"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Learning Crisis]]"
   - "[[Sustainability Education]]"
   - "[[Inclusive Education]]"
+  - "[[Social Contract]]"
   - "[[International Understanding]]"
   - "[[Global Citizenship]]"
   - "[[Generative Artificial Intelligence]]"
@@ -56,6 +57,7 @@ related_concepts:
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Transnational Education]]"
   - "[[Peer Pressure]]"
+  - "[[Human Dignity]]"
   - "[[Alienation]]"
   - "[[Discursive Field]]"
   - "[[Instrumental Rationality]]"
@@ -213,7 +215,7 @@ updated: 2026-12-30
 >   - **2006** 《[[Global Education Monitoring Report|全民教育全球监测报告]]》（*EFA Global Monitoring Report 2006*）显示，多数依赖西方外援与[[International Monetary Fund|国际货币基金组织]]／世界银行结构调整贷款的发展中国家未能如期达成 2005 年性别均等与基础教育普及指标；不依赖西方外援、顶住私有化浪潮的古巴则凭借国家组织动员与人道主义优先保障率先实现优质普及基础教育，印证教育公共属性依赖于主权国家的实质政治承诺。[[Argument_Rust_2009_Reflections|(UNESCO, 2006, cited in Rust et al., 2009, p. 134)]]
 >   - **2013 / 2014** 全球监测报告《教学与学习：实现全员质量》首次系统界定全球学习危机：至少 2.5 亿学龄儿童在接受数年基础教育后仍无法读写简单句子或完成基础运算（其中 1.3 亿已完成四年小学学业），每年造成约 1,290 亿美元的教育财政浪费。报告指出入学普及若不伴随教学质量提升，弱势群体将面临在校却无所获的隐性失学，这也成为世界银行等机构研制 Teach 等[[Classroom Observation|课堂观察]]工具的宏观问题起点。[[Argument_WorldBank_2019_Teach|(World Bank Group, 2019, p. 2)]]
 >   - **2015** 仁川世界教育论坛通过《教育 2030 行动框架》，教科文组织被联合国大会指定为 SDG 4 的全球牵头与协调机构。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 545)]]
->   - **2021** 发布《[[Reimagining Our Futures Together|一起重新构想我们的未来：为教育打造新的社会契约]]》，警示经济不平等、气候变化、民主倒退与两极分化引发的价值观危机，呼吁以终身受教育权确立教育作为公共事业的新社会契约；同年联合世行、[[UNICEF|联合国儿童基金会]]（United Nations Children’s Fund，UNICEF）发起[[Learning Data Compact|学习数据契约]]。
+>   - **2021** 发布《[[Reimagining Our Futures Together|一起重新构想我们的未来：为教育打造新的社会契约]]》，警示经济不平等、气候变化、民主倒退与两极分化引发的价值观危机，呼吁以终身受教育权确立教育作为公共事业的新[[Social Contract|社会契约]]；同年联合世行、[[UNICEF|联合国儿童基金会]]（United Nations Children’s Fund，UNICEF）发起[[Learning Data Compact|学习数据契约]]。
 >   - **2022** 修订《关于[[International Understanding|国际理解]]、合作与和平的教育以及关于人权和基本自由的教育的建议书》，将[[Global Citizenship|全球公民]]教育与[[Sustainability Education|可持续发展教育]]纳入框架，重申国际理解、合作与和平不可分割。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
 >
 > - **2023–至今** **人工智能时代的以人为本教育治理与主体性倡导**
@@ -297,7 +299,7 @@ updated: 2026-12-30
 > > 争论教科文组织在当代全球治理中是坚守了《[[Delors Report|德洛尔报告]]》的人文主义底线，还是向[[OECD|经合组织]]与世行的知识经济话语妥协。
 > >
 > > - **批判政策社会学派（[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi & Lingard, 2009]]）** 指出，在经合组织 1996 年提出《以知识为基础的经济》之后，教科文组织与世界银行均紧随其后采纳并重申了知识经济话语，将教育绑定于经济生产力；同时在 1997 年加入由经合组织主导的“[[World Education Indicators|世界教育指标]]”（WEI）同盟，将深植于新自由主义预设的比较指标技术推广至转型国家，暴露出其规范理念在跨国经济竞争话语冲击下的妥协与同化（pp. 443–445）。
-> > - **教科文组织捍卫者** 辩称采纳知识经济等术语属于顺应全球现实的策略性对话，机构在《德洛尔报告》及后续文件中始终将四大支柱、人格尊严与社会公平置于经济工具性之上。
+> > - **教科文组织捍卫者** 辩称采纳知识经济等术语属于顺应全球现实的策略性对话，机构在《德洛尔报告》及后续文件中始终将四大支柱、[[Human Dignity|人格尊严]]与社会公平置于经济工具性之上。
 >
 > > [!axis] 全球教育理念领导权易手与免费建议的制度无效性：道德号召 vs. 信贷资金约束
 > > 争论教科文组织以纯粹无偿咨询与人道主义宣言为基础的治理模式，在面临政治阻力时是否具备实质效能。

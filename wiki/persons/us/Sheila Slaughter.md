@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: "us"
 person_region: "us"
-person_related_count: 25
+person_related_count: 26
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -22,6 +22,7 @@ tags:
   - theme/science-policy
 related_concepts:
   - "[[Competitiveness]]"
+  - "[[Social Contract]]"
   - "[[Entrepreneurial University]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Epistemic Inequality]]"
@@ -54,7 +55,7 @@ related_persons:
 confidence: high
 status: draft
 created: 2026-10-05
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
@@ -65,7 +66,7 @@ updated: 2026-12-21
 > - **代表贡献** 与拉里·莱斯利（Larry L. Leslie）及[[Gary Rhoades|加里·罗兹]]（Gary Rhoades）合作出版《学术资本主义》（1997）与《学术资本主义与新经济》（2004），实证揭示冷战后大学如何通过专利转让与商业化融入市场，并论证了后冷战时期联邦科研中“多重契约并存”的制度生态。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1060)]]
 
 > [!citation-card] 多重契约交叠与学术资本主义
-> 希拉·斯劳特（Sheila Slaughter）等学者的实证研究表明，冷战后实际形成了冷战遗产契约、经济[[Competitiveness|竞争力]]契约与健康研究专项契约交叠共存的复合生态，有别于从国防契约向经济契约的一刀切替换假设；大学科研人员主动利用市场化手段获取资源，重塑了科学社会契约的内部微观机制。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1060)]]
+> 希拉·斯劳特（Sheila Slaughter）等学者的实证研究表明，冷战后实际形成了冷战遗产契约、经济[[Competitiveness|竞争力]]契约与健康研究专项契约交叠共存的复合生态，有别于从国防契约向经济契约的一刀切替换假设；大学科研人员主动利用市场化手段获取资源，重塑了科学[[Social Contract|社会契约]]的内部微观机制。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1060)]]
 >
 > *Empirical research by Sheila Slaughter and colleagues demonstrated that the post-Cold War era did not witness a simple substitution of one contract for another, but rather a composite ecology where the Cold War legacy contract, economic [[Competitiveness]] contract, and health research contract overlapped.*
 

@@ -10,9 +10,9 @@ title: "Argument_Sandel_2009_AllenLane_Ch02"
 argument_key: "Argument_Sandel_2009_AllenLane_Ch02"
 argument_display_title: "Justice: What’s the right thing to do? Allen Lane"
 argument_kind: "book-chapter"
-argument_related_count: 19
-argument_related_level: 1
-argument_related_stars: "⭐"
+argument_related_count: 20
+argument_related_level: 2
+argument_related_stars: "⭐⭐"
 argument_related_color: "#fef3c7"
 book_title: "Justice: What’s the Right Thing to Do?"
 publication_place: "London"
@@ -33,7 +33,7 @@ sources:
 related_concepts:
   - "[[Harm Principle]]"
   - "[[Higher and Lower Pleasures]]"
-  - "[[Moral Reasoning]]"
+  - "[[Human Dignity]]"
   - "[[Ticking Time Bomb Scenario]]"
   - "[[Value of a Statistical Life]]"
   - "[[Commensuration]]"
@@ -41,6 +41,7 @@ related_concepts:
 related_theories:
   - "[[Utilitarianism]]"
   - "[[Libertarianism]]"
+  - "[[Institutional Logics]]"
   - "[[Panopticism]]"
 related_methods:
   - "[[Cost-Benefit Analysis]]"
@@ -58,7 +59,7 @@ related_facts:
 related_arguments: []
 status: draft
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -67,7 +68,7 @@ updated: 2026-12-29
 > 道德与正义究竟能否归结为清点人数与权衡社会成本收益，还是存在某些凌驾于后果计算之上的基本义务与人权？当政府、企业与社会科学家把一切偏好乃至人命折算为单一货币或效用尺度时，究竟会遗漏哪些关键的道德考量？[[John Stuart Mill|密尔]]对[[Utilitarianism|古典功利主义]]的人道化修订，能否在不背离效用前提的情况下化解上述难题？（pp. 33, 37, 41, 48, 56）
 
 > [!claim] 核心主张
-> [[Jeremy Bentham|杰里米·边沁]]（Jeremy Bentham）创立的古典[[Utilitarianism|功利主义]]立足趋乐避苦的心理事实，主张以整体快乐净余额最大化作为道德与立法的唯一最高原则；但这一学说在个体基本权利与共同价值尺度两项检验上均陷入困境。[[John Stuart Mill|约翰·斯图亚特·密尔]]（John Stuart Mill）试图借长远效用、[[Harm Principle|伤害原则]]与[[Higher and Lower Pleasures|高级快乐]]的质性区分挽救功利主义，但其辩护最终仍须诉诸独立于实际偏好的个性、品格与人类尊严理想；在两位大师之中，密尔更有人情味，边沁在逻辑上则更彻底一贯。（pp. 34–56）
+> [[Jeremy Bentham|杰里米·边沁]]（Jeremy Bentham）创立的古典[[Utilitarianism|功利主义]]立足趋乐避苦的心理事实，主张以整体快乐净余额最大化作为道德与立法的唯一最高原则；但这一学说在个体基本权利与共同价值尺度两项检验上均陷入困境。[[John Stuart Mill|约翰·斯图亚特·密尔]]（John Stuart Mill）试图借长远效用、[[Harm Principle|伤害原则]]与[[Higher and Lower Pleasures|高级快乐]]的质性区分挽救功利主义，但其辩护最终仍须诉诸独立于实际偏好的个性、品格与[[Human Dignity|人类尊严]]理想；在两位大师之中，密尔更有人情味，边沁在逻辑上则更彻底一贯。（pp. 34–56）
 
 > [!concept-lens] 阅读透镜
 > - **考察对象** 古典[[Utilitarianism|功利主义]]（边沁）与修订版功利主义（密尔）的核心主张，以及 1884 年救生艇食人案、边沁刑罚与济贫构想、古罗马斗兽场、反恐刑讯、奥梅拉斯寓言、烟草与汽车安全[[Cost-Benefit Analysis|成本效益分析]]、桑代克受苦定价调查、牛津女校宿规与哈佛课堂娱乐投票等十余则现实与文学案例。（pp. 31–57）
@@ -133,7 +134,7 @@ updated: 2026-12-29
 > 3. **共同体作为虚构团体** 效用原则既管个人，也管立法者；共同体只是由全体成员加总构成的虚构团体，因此公民与立法者在决定法律或政策时，只需把全部收益相加再减去全部成本，选出净幸福更高的方案。（p. 34）
 > 4. **道德论证的唯一立足点** 边沁蔑视自然权利，斥之为“踩在高跷上的胡说”（nonsense upon stilts），并大胆断言没人能找到反驳效用原则的理由：凡宣称信奉绝对义务或权利的人，若没有守规矩能带来长远最大幸福的暗中支撑便无从辩护；一切道德争执归根结底都是在争如何运用效用原则，正如撬动地球必须先找到另一个落脚点，效用原则正是道德论证唯一的地球。（pp. 34–35）
 
-> [!sub-claim] 2. 圆形监狱与自负盈亏济贫院体现了将社会治理化为效用计算的制度逻辑
+> [!sub-claim] 2. 圆形监狱与自负盈亏济贫院体现了将社会治理化为效用计算的[[Institutional Logics|制度逻辑]]
 
 > [!case] 边沁的刑罚改革构想：圆形监狱（[[Panopticism|Panopticon]]）
 > - **建筑与监视机制** 边沁把效用原则视作可指导政治改革的道德科学，据此设计了带中央监视塔的圆形监狱，让监管者能在不被囚犯察觉的情况下随时盯着每一个在押人员。
@@ -225,7 +226,7 @@ updated: 2026-12-29
 ---
 
 > [!claim|step] 论证步骤五　[[John Stuart Mill|密尔]]对功利主义的人道化修订实质依赖独立于效用的品格与尊严理想
-> 面对权利与价值尺度两项质疑，[[John Stuart Mill|约翰·斯图亚特·密尔]]（1806–1873）借长远效用、[[Harm Principle|伤害原则]]与高级快乐重构功利主义，但深层论证均跨越了纯粹效用前提。（pp. 48–57）
+> 面对权利与价值尺度两项质疑，[[John Stuart Mill|约翰·斯图亚特·密尔]]（1806–1873）借长远效用、[[Harm Principle|伤害原则]]与[[Higher and Lower Pleasures|高级快乐]]重构功利主义，但深层论证均跨越了纯粹效用前提。（pp. 48–57）
 
 > [!sub-claim] 1. 密尔以长远社会进步为伤害原则辩护，却在回应权利根基追问时诉诸个性与品格发展
 
@@ -243,7 +244,7 @@ updated: 2026-12-29
 > - **漏掉对受迫害者本身的不公** 把权利绑在整体社会福祉上，忽略了多数派迫害小众信仰者这件事本身就对受害个人构成了不公，无论对社会长远后果如何。（pp. 50–51）
 > - **诉诸个性与人类繁荣的异端转向** 密尔回应说，强迫人随大流之所以错，在于阻碍人实现人生最高目的，即让人的各种官能全面自由地成长；感知、判断、辨别力、心智活动与道德偏好就像肌肉力量，只在自主选择中才能练出来。听凭世人替自己拿主意的人只用得着猿猴般的模仿本能，欲望与冲动不属于自己的人就像蒸汽机一样毫无品格。密尔强调，真正要紧的不仅在于人做什么，更在于“做这些事的是怎样的人”（Mill, 1859）。这种对个性、品格与人类繁荣的礼赞虽是《论自由》最动人的贡献，实质上却已放弃了边沁的纯效用原则。（pp. 51–52）
 
-> [!sub-claim] 2. 密尔以经验偏好区分高级与低级快乐，但在现实偏好反例下转而诉诸人类尊严理想
+> [!sub-claim] 2. 密尔以经验偏好区分高级与低级快乐，但在现实偏好反例下转而诉诸[[Human Dignity|人类尊严]]理想
 
 > [!tension] 边沁的纯数量快乐观 vs. 密尔的[[Higher and Lower Pleasures|高级快乐]]区分
 > - **边沁的数量平等立场** 边沁认为快乐就是快乐、痛苦就是痛苦，唯一尺度是强度与持续时间，“只要带来的快乐一样多，玩图钉游戏就跟读诗一样好”（Harrison, 1983）。无论莫扎特还是麦当娜、芭蕾还是保龄球、[[Plato|柏拉图]]还是《阁楼》，所有偏好一律平等计数。但这答不上来一个尖锐反问：清教徒禁止斗熊、现代立法禁止斗狗与斗鸡，除防止虐待动物外，更体现文明社会对从残忍中取乐的道德厌恶；要是爱看斗狗的人多过爱看伦勃朗画展的人，社会难道该补贴斗狗场而非美术馆？（pp. 52–53）
@@ -270,7 +271,7 @@ updated: 2026-12-29
 
 > [!finding-cards] 第 2 章核心结论
 > 1. **[[Utilitarianism|古典功利主义]]的两大结构性难题** [[Jeremy Bentham|边沁]]以趋乐避苦与虚构团体建构起逻辑一贯的道德算术，但在救生艇案、斗兽场、反恐刑讯与奥梅拉斯寓言中暴露出对无辜个体基本权利的漠视，在烟草财政报告、福特平托油箱案、环保署老年折扣、桑代克受苦定价与圣安妮学院宿规案中暴露出单一价值尺度的换算失真。（pp. 31–48）
-> 2. **[[John Stuart Mill|密尔]]修订的内在张力与跨界** [[John Stuart Mill|密尔]]试图以长远效用和[[Harm Principle|伤害原则]]捍卫自由，以两种体验都尝过者的偏好区分[[Higher and Lower Pleasures|高级快乐]]，但面对专制幸福反例与莎士比亚对比《辛普森一家》的检验，其论证最终均依赖独立于实际偏好的个性、品格与人类尊严理想。（pp. 48–56）
+> 2. **[[John Stuart Mill|密尔]]修订的内在张力与跨界** [[John Stuart Mill|密尔]]试图以长远效用和[[Harm Principle|伤害原则]]捍卫自由，以两种体验都尝过者的偏好区分[[Higher and Lower Pleasures|高级快乐]]，但面对专制幸福反例与莎士比亚对比《辛普森一家》的检验，其论证最终均依赖独立于实际偏好的个性、品格与[[Human Dignity|人类尊严]]理想。（pp. 48–56）
 > 3. **福利进路向权利进路的过渡** 密尔更有人情味，边沁更彻底一贯；功利主义无法单靠自身逻辑为基本人权与不可[[Commensuration|通约]]的道德尊严提供稳固根基，从而推动全书在后续章节转向以个人权利与[[Self-Ownership|自我所有权]]为核心的[[Libertarianism|自由至上主义]]和[[Immanuel Kant|康德]]哲学。（pp. 33, 56）
 
 ---
@@ -292,7 +293,7 @@ updated: 2026-12-29
 >
 > *He who lets the world, or his own portion of it, choose his plan of life for him, has no need of any other faculty than the ape-like one of imitation. He who chooses his plan for himself, employs all his faculties. ... It really is of importance, not only what men do, but also what manner of men they are that do it.*
 
-> [!citation-card] 密尔论[[Higher and Lower Pleasures|高级快乐]]与人类尊严
+> [!citation-card] 密尔论[[Higher and Lower Pleasures|高级快乐]]与[[Human Dignity|人类尊严]]
 > 宁做不满足的人，不做满足的猪；宁做不满足的[[Socrates|苏格拉底]]，不做满足的蠢人。蠢人和猪若不服气，只因他们没见过另一番天地。（p. 55）
 >
 > *“It is better to be a human being dissatisfied than a pig satisfied; better to be Socrates dissatisfied than a fool satisfied. And if the fool, or the pig, are of a different opinion, it is because they only know their own side of the question.”*

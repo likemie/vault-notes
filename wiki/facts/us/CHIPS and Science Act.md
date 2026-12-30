@@ -12,7 +12,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 77
+fact_related_count: 79
 fact_related_level: 7
 fact_related_stars: "💎💎⭐"
 fact_related_color: "#fecdd3"
@@ -81,6 +81,7 @@ related_facts:
   - "[[National Institute of Standards and Technology]]"
   - "[[Manufacturing USA]]"
   - "[[Regional Technology and Innovation Hubs]]"
+  - "[[Advanced Technology Research Institutes]]"
   - "[[DARPA]]"
   - "[[Semiconductor Research Corporation]]"
   - "[[Joint University Microelectronics Program 2.0]]"
@@ -93,6 +94,7 @@ related_facts:
   - "[[EU]]"
   - "[[October 2022 US Semiconductor Export Controls]]"
   - "[[European Chips Act]]"
+  - "[[Chinese National Laboratories]]"
 related_arguments:
   - "[[Argument_Brint_2023_IHE]]"
   - "[[Argument_Reynolds_2024_JICT]]"
@@ -112,7 +114,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-05-28
-updated: 2026-12-17
+updated: 2026-12-30
 ---
 
 ---
@@ -151,7 +153,7 @@ updated: 2026-12-17
 > - **全流程法定附加条件机制（[[Policy Conditionalities]]）**
 >   - **国家安全十年护栏条款（National Security Guardrails）** 凡接受直接补贴的企业，在获得资金后 10 年内严禁在关切国家（特别是中国）大幅扩建或新建先进制程制造产能（扩产上限 5%），违者全额追回联邦补贴；[[Argument_Bown_2024_JEconPersp|(Bown & Wang, 2024, p. 97)]]
 >   - **社会政策附加条款与[[Public Value|公共价值]]护栏** 申请直接补贴超过 1.5 亿美元的企业必须提交为员工及施工人员提供可负担高质量托儿服务的方案；必须遵守法定劳工标准并全额支付符合《[[Bronwyn Davies|戴维斯]]-[[Francis Bacon|培根]]法》（Davis-Bacon Act）的现行体面工资（Prevailing Wages）；[[Argument_Reynolds_2024_JICT|(Reynolds, 2024, pp. 8–9)]]
->   - **资本再分配纪律与超额利润分享** 严禁将联邦补贴资金用于股票回购（Share buybacks）或向股东发放股息分红；要求受助企业与联邦政府分享超出预定门槛的超额商业利润；由美国国家标准与技术研究院（NIST）行使全周期合规监督、中止拨付与资金追缴权力。[[Argument_Bulfone_2024_IAI|(Bulfone et al., 2024, pp. 14–15)]]
+>   - **资本再分配纪律与超额利润分享** 严禁将联邦补贴资金用于股票回购（Share buybacks）或向股东发放股息分红；要求受助企业与联邦政府分享超出预定门槛的超额商业利润；由美国国家标准与[[Advanced Technology Research Institutes|技术研究院]]（NIST）行使全周期合规监督、中止拨付与资金追缴权力。[[Argument_Bulfone_2024_IAI|(Bulfone et al., 2024, pp. 14–15)]]
 
 > [!citation-card] 芯片法案的资金规模与护栏约束
 > 2022 年《芯片与科学法案》包含 527 亿美元直接资金，其中 390 亿美元用于制造业激励，110 亿美元用于研发和[[Workforce Development|劳动力发展]]；此外还提供 25% 的先进制造投资税收抵免。为了确保国家安全，法案设定了严格的护栏条款：禁止获得补贴的公司在未来 10 年内在被界定为关切国家（特别是中国）大幅扩大先进制程制造产能。[[Argument_Bown_2024_JEconPersp|(Bown & Wang, 2024, p. 97)]]
@@ -308,4 +310,4 @@ updated: 2026-12-17
 > - [[Argument_Bulfone_2024_IAI|Bulfone et al. (2024)]] — 采用五维比较产业政策框架对比美欧芯片法案的治理模式、财政承诺与制度化约束。
 > - [[Argument_Murphy_2026_JTS|Murphy Jr. et al. (2026)]] — 实证研究高水平研究型大学在《芯片与科学法案》激励下通过专班机制与工作坊动员跨学科科研团队的微观过程。
 > - [[Argument_Zhuo_2026_ICE|卓泽林 (2026)]] — 系统剖析《芯片与科学法案》统筹推进下美国研究型大学在国家半导体体系中的角色重构、人才梯队培养模式及[[Securitization of Technology|技术安全化]]张力。
-> - [[Argument_Fan_2026_BCAS|樊春良 (2026)]] — 从[[Social Contract of Science|科学社会契约]]演进视角，系统阐述《芯片与科学法案》如何推动科技政策转向技术能力掌控，剖析国家实验室、公私联合体与大学的三轨分化生态。
+> - [[Argument_Fan_2026_BCAS|樊春良 (2026)]] — 从[[Social Contract of Science|科学社会契约]]演进视角，系统阐述《芯片与科学法案》如何推动科技政策转向技术能力掌控，剖析[[Chinese National Laboratories|国家实验室]]、公私联合体与大学的三轨分化生态。

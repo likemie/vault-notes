@@ -9,7 +9,7 @@ aliases:
 summary: "由非营利慈善信托全资控股营利性商业有限责任公司的组织与制度套利架构，教育管理组织（EMO）借此将公立学校政府采购预算转化为免税商业利润并大额留存，同时规避企业所得税与官方信息公开监管，形成对公共教育资源的实质性资本净汲取。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 11
+related_count: 12
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,6 +21,7 @@ tags:
 related_concepts:
   - "[[Educational Management Organisation]]"
   - "[[Return on Investment]]"
+  - "[[Social Contract]]"
   - "[[Network Governance]]"
   - "[[Exogenous Privatisation]]"
   - "[[Variable]]"
@@ -38,7 +39,7 @@ related_arguments:
   - "[[Argument_ONeill_2016_Report]]"
 status: active
 created: '2026-10-16'
-updated: 2026-11-03
+updated: 2026-12-30
 ---
 
 ---
@@ -107,7 +108,7 @@ updated: 2026-11-03
 > **问责真空与福利契约侵蚀** 聚焦双层架构如何绕过行政信息公开法案，导致公共教育资源被系统性抽吸。
 
 > [!claim] O'Neill et al.
-> **公共教育资源净抽取** 商业教育管理组织从公立学校系统取走的采购资金远高于其以转包服务和微薄捐赠形式返还的价值，其实质是从公立系统净抽取资源，动摇了免费义务教育的社会契约。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 18, 134–136)]]
+> **公共教育资源净抽取** 商业教育管理组织从公立学校系统取走的采购资金远高于其以转包服务和微薄捐赠形式返还的价值，其实质是从公立系统净抽取资源，动摇了免费义务教育的[[Social Contract|社会契约]]。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 18, 134–136)]]
 
 > [!claim] [[Stephen Ball|Ball, S.]] J.
 > **[[Network Governance|网络治理]]对民主审计的遮蔽** 当教育管理组织采用复杂的双层架构并在闭门网络中协商合同时，传统的议会听证与代议制民主审计机制完全失效，公共政策议程被商业资本的隐性利益所俘获。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 22–24)]]

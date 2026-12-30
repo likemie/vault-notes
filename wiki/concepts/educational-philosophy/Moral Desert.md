@@ -7,27 +7,33 @@ aliases:
 summary: "判断个体或群体依据德性、牺牲、过错或结果成因应当获得何种荣誉、报酬或惩罚的核心规范概念；揭示灾后暴利、军事勋章与危机高薪等分配争议中难以回避的品格判断与责任归属。"
 type: concept
 domain: "educational-philosophy"
-related_count: 6
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 12
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/justice
   - theme/ethics
   - theme/political-philosophy
 related_concepts:
   - "[[Public Value]]"
-related_theories: []
+  - "[[Price Gouging]]"
+  - "[[Moral Arbitrariness]]"
+  - "[[Difference Principle]]"
+related_theories:
+  - "[[Justice as Fairness]]"
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[John Rawls]]"
   - "[[Aristotle]]"
   - "[[Michael Sandel]]"
   - "[[Immanuel Kant]]"
-  - "[[John Rawls]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch01]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch06]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: medium
 status: draft
 created: 2026-12-29
@@ -59,7 +65,7 @@ updated: 2026-12-30
 > [!contrast-table|notitle] 三种典型情境中的道德应得判定
 > | 争议情境 | 表面争点 | 隐含的道德应得问题 | 代表性对立立场 |
 > |---|---|---|---|
-> | **灾后哄抬物价**（2004 年查理飓风） | 价格管制是否损害灾后供给效率与交易自由 | 趁人之危获取暴利是否属于应当受到惩罚的贪婪 | 支持限价者强调公民共担牺牲的德性；反对限价者强调市场供需与恢复效率。[[Argument_Sandel_2009_AllenLane_Ch01\|(Sandel, 2009, pp. 3–8)]] |
+> | **灾后[[Price Gouging\|哄抬物价]]**（2004 年查理飓风） | 价格管制是否损害灾后供给效率与交易自由 | 趁人之危获取暴利是否属于应当受到惩罚的贪婪 | 支持限价者强调公民共担牺牲的德性；反对限价者强调市场供需与恢复效率。[[Argument_Sandel_2009_AllenLane_Ch01\|(Sandel, 2009, pp. 3–8)]] |
 > | **紫心勋章授予范围**（创伤后应激障碍） | 心理创伤是否像躯体流血伤残一样难以客观诊断 | 心理损伤是否与流血负伤同等体现为国家牺牲的荣誉 | 退伍军人团体主张流血伤才配得勋章；倡导者认为长期心理创伤同样见证光荣牺牲。[[Argument_Sandel_2009_AllenLane_Ch01\|(Sandel, 2009, pp. 10–12)]] |
 > | **金融纾困高管奖金**（2008–09 年危机） | 动用纳税人资金挽救濒危金融巨头是否妥当 | 导致机构崩溃的高管是否因贪婪或失败而失去高额回报的资格 | 公众与政界谴责“奖励失败”；部分高管辩称危机源于无法控制的“金融海啸”。[[Argument_Sandel_2009_AllenLane_Ch01\|(Sandel, 2009, pp. 12–19)]] |
 
@@ -83,7 +89,7 @@ updated: 2026-12-30
 
 ---
 
-> [!concept-proposition] 命题二｜双重道德任意性使分配正义须与道德应得脱钩并转向正当期望的资格
+> [!concept-proposition] 命题二｜双重[[Moral Arbitrariness|道德任意性]]使分配正义须与道德应得脱钩并转向正当期望的资格
 > **平等主义契约论对道德应得的系统拒斥** 在[[Justice as Fairness|作为公平的正义]]框架下，自然禀赋与社会偏好结构的双重偶然性切断了市场回报与内在道德德性之间的必然联系。
 
 > [!claim] [[John Rawls|Rawls, J.]]

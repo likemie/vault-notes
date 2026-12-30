@@ -11,7 +11,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 23
+fact_related_count: 24
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -40,6 +40,7 @@ related_theories:
   - "[[Pasteur's Quadrant]]"
 related_facts:
   - "[[Office of Science and Technology Policy]]"
+  - "[[Chinese National Laboratories]]"
   - "[[Research in Schools Evaluation]]"
   - "[[National Science and Technology Council]]"
   - "[[DARPA]]"
@@ -53,7 +54,7 @@ related_methods:
 confidence: high
 status: draft
 created: 2026-10-05
-updated: 2026-12-15
+updated: 2026-12-30
 ---
 
 ---
@@ -71,7 +72,7 @@ updated: 2026-12-15
 
 > [!policy-design] 政策设计
 > - **政策目标** 投资美国创新基本要素、营造富有市场活力的竞争生态，并催化清洁能源、先进制造等国家优先突破。
-> - **适用对象** [[Research Universities|研究型大学]]科研团队、国家实验室、初创企业孵化网络及战略高新技术产业部门。
+> - **适用对象** [[Research Universities|研究型大学]]科研团队、[[Chinese National Laboratories|国家实验室]]、初创企业孵化网络及战略高新技术产业部门。
 > - **政策工具** 设立宏大挑战重大专项基金、永久性研发税收抵免、建设区域创新集群与先进制造创新网络。
 > - **约束机制** 强化基于国家使命的立项评估，将解决现实复杂挑战与跨学科协同能力作为前置考核门槛。
 

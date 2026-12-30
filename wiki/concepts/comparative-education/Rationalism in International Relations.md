@@ -8,7 +8,7 @@ aliases:
 summary: "Martin Wight 国际关系三大传统之一（对应 Grotius 思想），视国际社会为通过多边合作与规则缓和无政府冲突的“存在制度缺陷的社会”，以“权威”为核心概念。在比较教育中，它将学科塑造成促进国际理解与远处治理规范趋同的“理性事业”。"
 type: concept
 domain: "comparative-education"
-related_count: 34
+related_count: 36
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -44,11 +44,13 @@ related_concepts:
   - "[[Global Citizenship]]"
   - "[[Travelling Policy]]"
   - "[[Methodological Educationism]]"
+  - "[[Human Dignity]]"
   - "[[Methodological Statism]]"
 related_theories:
   - "[[Wight's Three Traditions of International Theory]]"
   - "[[Governing at a Distance]]"
   - "[[Actor-Network Theory]]"
+  - "[[Foucault's Disciplinary Power]]"
   - "[[Human Capital Theory]]"
 related_methods: []
 related_persons:
@@ -66,7 +68,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-09
-updated: 2026-12-14
+updated: 2026-12-30
 ---
 
 ---
@@ -122,7 +124,7 @@ updated: 2026-12-14
 > **国际联盟 IIIC 与欧洲比较教育学社（[[Comparative Education Society in Europe|CESE]]）的和平理性实践** 阐明，在理性主义框架下，比较教育承载着消除[[Nationalism|民族主义]]狭隘性的 Pacifist 承诺。两战期间，国际思想合作组织（IIIC，国联下属机构）召集跨国比较，致力于清除学校历史教科书中的偏见与盲区，以构建跨主观客观的学校知识，塑造 Zimmern 提出的“[[International Mind|国际心智]]”；二战后，这一实践在 [[UNESCO]] 科学人道主义倡议下延续。Joseph Lauwerys（英国首位比较教育教授）与 [[Saul B. Robinsohn|Saul Robinsohn]]（UNESCO 教育研究所所长）紧密协作，于 1961 年建立 CESE 学会，旨在通过[[European Education|欧洲教育]]的跨国学术交换与技术探讨，实现民主化与人类福利的理性增长。([[Argument_Klerides_2023_CE|Klerides, 2023, pp. 423–424]])
 
 > [!concept-proposition] 命题二｜[[Neoliberalism|新自由主义]]全球化下，比较教育转化为由大数据基准驱动的“[[Governing at a Distance|远处治理]]”中介
-> **规训权力与科学客观性** 这一命题解析为何看似[[Value Neutrality|价值中立]]的数据测试会成为强效的跨国行政干预武器。
+> **[[Foucault's Disciplinary Power|规训权力]]与科学客观性** 这一命题解析为何看似[[Value Neutrality|价值中立]]的数据测试会成为强效的跨国行政干预武器。
 
 > [!claim] [[António Nóvoa|Nóvoa, A.]] & Yariv-Mashal, A.
 > **基准测试作为[[Governing at a Distance|远处治理]]的科学神话** 证明，理性主义在当代不再局限于传统的[[Policy Borrowing|政策借用]]，是发展出强烈的“远处治理”模式。多边组织（如[[OECD|经合组织]] OECD）运用基准测试与大型跨国评估（如 [[PISA]]），以科学客观的数据结果引导舆论，将绩效效率内化为本国教育改革的“免责良方”和“合理追赶”要求。这导致了“人人皆是比较教育者”的繁荣，但也使学科高度服务于新自由主义的[[Human Capital Theory|人力资本]]增殖目的，将受教育者主体性统一纳入“[[Global Citizenship|全球公民]]”和“效率劳动工具”的量化考量。([[Argument_Klerides_2023_CE|Klerides, 2023, pp. 424–425]])
@@ -140,7 +142,7 @@ updated: 2026-12-14
 >
 > > [!axis] 多边合作理性趋同 vs 方法论国家/[[Methodological Educationism|教育主义]]盲区
 > > 争论世界文化的规范性趋同究竟是促进全球民主与人权的进步合作，还是打着“中立科学”旗号对异质本土情境的体制化抹杀。
-> > - **理性世界文化论者 (Meyer, Ramirez)** 认为全球教育标准的一致化代表了人类尊严、人权和科学理性的合法单向整合。(引自 [[Argument_Klerides_2023_CE|Klerides, 2023, p. 425]])
+> > - **理性世界文化论者 (Meyer, Ramirez)** 认为全球教育标准的一致化代表了[[Human Dignity|人类尊严]]、人权和科学理性的合法单向整合。(引自 [[Argument_Klerides_2023_CE|Klerides, 2023, p. 425]])
 > > - **去国家中心批判学者 (Dale, Robertson)** 犀利指出，理性主义的研究极易陷入“[[Methodological Statism|方法论国家主义]]、[[Methodological Statism|方法论国家中心主义]]和方法论 educationism”的陷阱，由于过度依赖多边指标而忽视了这些指标在实质上复制和掩盖了新自由主义资本主义的不平等权力压迫。(引自 [[Argument_Klerides_2023_CE|Klerides, 2023, p. 423]])
 
 ---

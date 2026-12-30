@@ -7,9 +7,9 @@ aliases:
 summary: "以国家战略意志为导向、依赖巨额公共财政与集中式国家实验室攻关突破性物理与工程极限的科研组织范式；在冷战技术使命中奠定强大物理突破力，现代演进为兼具超级算力、聚焦研究组织（FRO）与前竞争联合体的创新基础设施，其实证规律展现出推进渐进发展与精细攻关的显著优势，但颠覆性创新主要由敏捷小团队引领。"
 type: concept
 domain: "science-policy"
-related_count: 83
-related_level: 8
-related_stars: "💎💎⭐⭐"
+related_count: 90
+related_level: 9
+related_stars: "💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - theme/science-policy
@@ -22,6 +22,7 @@ related_concepts:
   - "[[Focused Research Organization]]"
   - "[[Little Science]]"
   - "[[Megascience Installations]]"
+  - "[[Social Contract]]"
   - "[[Reproducibility Crisis]]"
   - "[[Knowledge Production]]"
   - "[[Document]]"
@@ -39,7 +40,10 @@ related_concepts:
   - "[[Learning by Doing]]"
   - "[[Competitiveness]]"
   - "[[Technology-Oriented Social Contract]]"
+  - "[[Institutional Competition]]"
+  - "[[Institutional Embeddedness]]"
   - "[[Research Universities]]"
+  - "[[Five-Only Evaluation]]"
   - "[[Early-Career Researchers]]"
   - "[[Grand Theory]]"
   - "[[Mind Mapping]]"
@@ -76,6 +80,7 @@ related_persons:
   - "[[Albert-László Barabási]]"
   - "[[Alvin Weinberg]]"
 related_facts:
+  - "[[Chinese National Laboratories]]"
   - "[[NSF X-Labs]]"
   - "[[Genesis Mission]]"
   - "[[Manhattan Project]]"
@@ -83,6 +88,8 @@ related_facts:
   - "[[National Science Foundation]]"
   - "[[Engineering Research Centers]]"
   - "[[Science and Technology Centers]]"
+  - "[[State Key Laboratories]]"
+  - "[[Advanced Technology Research Institutes]]"
   - "[[Protein Data Bank]]"
   - "[[Directorate for Technology, Innovation and Partnerships]]"
   - "[[EUV LLC]]"
@@ -108,13 +115,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
 
 > [!def] Big Science
-> 大科学（Big Science）是指二战及冷战时期兴起的一种由国家战略意志与安全需求主导的科研组织[[Paradigm|范式]]；其核心特征在于依赖巨额国家财政预算、大规模集中式层级化国家实验室、跨学科工程协同以及权威型科技主管挂帅，针对界定清晰的突破性物理与工程[[Technopole|技术极]]限（如原子能利用、雷达开发与阿波罗登月）开展集中攻关。这一概念最早由阿尔温·温伯格（Alvin Weinberg, 1961, 1967）系统界定并反思，并由[[Rainer Kattel|莱纳·卡特尔]]（Rainer Kattel）与[[Mariana Mazzucato|玛丽安娜·马祖卡托]]（Mariana Mazzucato）引入使命导向政策演进分析。进入 21 世纪，大科学从传统的单体物理巨型装置拓展为包含超算中心、自主机器人实验室、中等规模[[Focused Research Organization|聚焦研究组织]]（FRO）与大规模前竞争产学研联合体的分布式超级创新基础设施；大数据实证表明，大科学团队精于解决公认难题与工程精细化，但颠覆性探索仍高度依赖敏捷小团队。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 789–790, 793–795)]]; [[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 5–6, 21–26, 61–63)]]; [[Argument_Wang_Barabasi_2021_Cambridge_Unit05|(Wang & Barabási, 2021, pp. 124–133)]]
+> 大科学（Big Science）是指二战及冷战时期兴起的一种由国家战略意志与安全需求主导的科研组织[[Paradigm|范式]]；其核心特征在于依赖巨额国家财政预算、大规模集中式层级化[[Chinese National Laboratories|国家实验室]]、跨学科工程协同以及权威型科技主管挂帅，针对界定清晰的突破性物理与工程[[Technopole|技术极]]限（如原子能利用、雷达开发与阿波罗登月）开展集中攻关。这一概念最早由阿尔温·温伯格（Alvin Weinberg, 1961, 1967）系统界定并反思，并由[[Rainer Kattel|莱纳·卡特尔]]（Rainer Kattel）与[[Mariana Mazzucato|玛丽安娜·马祖卡托]]（Mariana Mazzucato）引入使命导向政策演进分析。进入 21 世纪，大科学从传统的单体物理巨型装置拓展为包含超算中心、自主机器人实验室、中等规模[[Focused Research Organization|聚焦研究组织]]（FRO）与大规模前竞争产学研联合体的分布式超级创新基础设施；大数据实证表明，大科学团队精于解决公认难题与工程精细化，但颠覆性探索仍高度依赖敏捷小团队。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 789–790, 793–795)]]; [[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 5–6, 21–26, 61–63)]]; [[Argument_Wang_Barabasi_2021_Cambridge_Unit05|(Wang & Barabási, 2021, pp. 124–133)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 标识科研范式从小作坊式学者个人探索（[[Little Science|小科学]]，Little Science）向国家动员型、资本与工程高度密集化研发攻关的结构性转变。
@@ -122,7 +129,7 @@ updated: 2026-12-21
 > - **边界** 适用于目标明确、工程界定清晰的物理极限与跨学科共性技术攻关；不等于分散在大学内部的自由探索型课题组，亦不等于企业以商业利润为驱动的封闭产品开发。
 
 > [!citation-card|notitle] 樊春良论大科学成本膨胀对[[Social Contract of Science|科学社会契约]]的制度压力
-> 科学体系自身演化进一步加剧了科学社会契约的压力，如大科学模式推高科研成本，强化了外部绩效问责与政治审计；近年来学术界广泛讨论的[[Reproducibility Crisis|可重复性危机]]则削弱了部分领域的知识权威，使基础科学在为什么值得支持、如何被评价与应当解决什么问题三个层面均失去了自动的正当性。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1060)]]
+> 科学体系自身演化进一步加剧了科学[[Social Contract|社会契约]]的压力，如大科学模式推高科研成本，强化了外部绩效问责与政治审计；近年来学术界广泛讨论的[[Reproducibility Crisis|可重复性危机]]则削弱了部分领域的知识权威，使基础科学在为什么值得支持、如何被评价与应当解决什么问题三个层面均失去了自动的正当性。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1060)]]
 >
 > *大科学模式推高科研成本并强化外部问责，与可重复性危机交织，使科学正当性从自明走向不稳定且具有争议性的结构形态。*
 
@@ -210,14 +217,14 @@ updated: 2026-12-21
 
 ---
 
-> [!concept-proposition] 命题五｜大科学模式嵌入传统高校小科学体制引发经费争夺与三维制度博弈
-> **高校科研组织转型与制度嵌入摩擦维度** 审视大科学组织模式向民用[[Research Universities|研究型大学]]渗透时，与传统单课题组自由探索、学院科层及个体评价体系之间产生的资源争夺与多维制度博弈。
+> [!concept-proposition] 命题五｜大科学模式嵌入传统高校小科学体制引发经费争夺与三维[[Institutional Competition|制度博弈]]
+> **高校科研组织转型与[[Institutional Embeddedness|制度嵌入]]摩擦维度** 审视大科学组织模式向民用[[Research Universities|研究型大学]]渗透时，与传统单课题组自由探索、学院科层及个体评价体系之间产生的资源争夺与多维制度博弈。
 >
 > > [!claim] [[Argument_Bozeman_2004_JTT|Bozeman and Boardman (2004)]]
 > > **产学中心大科学化与掠夺小科学经费争议** 1980 年代以前，大科学主要局限于国防、核能与航天等封闭国家实验室。1984 年[[National Science Foundation|美国国家科学基金会]]（NSF）启动[[Engineering Research Centers|工程研究中心]]（ERC）以及随后的[[Science and Technology Centers|科学技术中心]]（STC），标志着大科学模式（跨学科团队、巨型实验设施共享、大额多年期合作研究协议、多校联合攻关）正式向民用[[Research Universities|研究型大学]]与工程学科系统性移植。然而，这一重大组织转型直接引发了纯科学界传统学者的反弹，数学、物理、化学等基础学科批评大科学中心掠夺了小科学单项 PI 自由探索科研经费池，并担忧大学沦为产业界应用研发的短期附庸。[[Argument_Bozeman_2004_JTT|(Bozeman & Boardman, 2004, pp. 365–366, 371)]]
 >
 > > [!claim] [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]]
-> > **中国高校嵌入国家战略载体的准入、规则与目标三重制度博弈** 基于中国[[Chinese National Laboratories|国家实验室]]、[[State Key Laboratories|全国重点实验室]]、国家重大科技基础设施与先进技术研究院四类共八个载体的多案例扎根调研，使命导向的大科学模式在嵌入以学院为单元、学科为边界、个人自由探索为底色的传统高校小科学体制时，虽兼具战略支撑与人才涵育双重优势，却在实践全过程触发三维[[Institutional Competition|制度博弈]]：起点因政策操作细则缺位与校内认知分歧陷入准入博弈；过程因项目逻辑、使命逻辑、发展评价与学院科层、学术声望选聘、五唯竞争评价正面碰撞陷入规则博弈；成效因多重考核压力诱发指标化、悬浮式与防守型科研应对以及支撑岗、[[Early-Career Researchers|青年学者]]发展通道阻滞，导致战略支撑与育人价值同步流失。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, pp. 108–116)]]
+> > **中国高校嵌入国家战略载体的准入、规则与目标三重制度博弈** 基于中国[[Chinese National Laboratories|国家实验室]]、[[State Key Laboratories|全国重点实验室]]、国家重大科技基础设施与[[Advanced Technology Research Institutes|先进技术研究院]]四类共八个载体的多案例扎根调研，使命导向的大科学模式在嵌入以学院为单元、学科为边界、个人自由探索为底色的传统高校小科学体制时，虽兼具战略支撑与人才涵育双重优势，却在实践全过程触发三维[[Institutional Competition|制度博弈]]：起点因政策操作细则缺位与校内认知分歧陷入准入博弈；过程因项目逻辑、使命逻辑、发展评价与学院科层、学术声望选聘、[[Five-Only Evaluation|五唯]]竞争评价正面碰撞陷入规则博弈；成效因多重考核压力诱发指标化、悬浮式与防守型科研应对以及支撑岗、[[Early-Career Researchers|青年学者]]发展通道阻滞，导致战略支撑与育人价值同步流失。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, pp. 108–116)]]
 
 ---
 

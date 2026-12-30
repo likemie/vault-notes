@@ -11,7 +11,7 @@ aliases:
 summary: "由研究者好奇心驱动并自主设定议程的开放式探索，涉及原创知识生产、同行问责，以及教育研究和科学资助中的自主性条件。"
 type: concept
 domain: "science-policy"
-related_count: 50
+related_count: 51
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -50,6 +50,7 @@ related_concepts:
   - "[[Translational Research]]"
   - "[[Variable]]"
   - "[[Patent Citation]]"
+  - "[[Institutional Competition]]"
   - "[[University-Industry Collaboration]]"
 related_theories:
   - "[[Pasteur's Quadrant]]"
@@ -80,7 +81,7 @@ related_methods:
 confidence: high
 status: active
 created: 2026-10-05
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
@@ -254,6 +255,6 @@ updated: 2026-12-21
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch03|Cohen et al. (2011, Ch. 3)]] — 比较研究与评估的议程、问责和用途，并分析[[Categorical Funding|分类资助]]对蓝天研究自主性的约束。
 > - [[Argument_Fan_2026_BCAS|樊春良 (2026)]] — 深度追踪自由探索型研究从二战后享受国家安全庇护的“高自治—高嵌入”中心地位，到当代因行政问责与技术型契约冲击而退化为分散、边缘形态的制度变迁全过程。
 > - [[Argument_NSTC_2024_MicroelectronicsResearch|NSTC (2024)]] — 阐述全美微电子战略第一支柱“激发前沿发现（Goal 1）”中，基础自由探索与应用启发计划（FuSe）、多维[[Co-Design|协同设计]]（Co-Design）及中试转化的互动演进机制。
-> - [[Argument_Atkinson_2008_TIS|Atkinson and Blanpied (2008)]] — 系统梳理战后 [[National Science Foundation|NSF]] 资助自由探索研究的制度博弈、同行评议标准演进与[[University-Industry Collaboration|产学合作]]中心转型。
+> - [[Argument_Atkinson_2008_TIS|Atkinson and Blanpied (2008)]] — 系统梳理战后 [[National Science Foundation|NSF]] 资助自由探索研究的[[Institutional Competition|制度博弈]]、同行评议标准演进与[[University-Industry Collaboration|产学合作]]中心转型。
 > - [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]] — 白宫科技政策办公室战略报告，剖析基础科学资助体系面临的行政文书负担与同行评议保守性危机。
 

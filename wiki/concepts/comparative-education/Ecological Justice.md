@@ -7,7 +7,7 @@ aliases:
 summary: "要求在人与自然、当代与后代以及全球南北国家之间公平分配生态资源、环境负担与气候治理责任的伦理原则与教育范式目标；联合国教科文组织将其提升至与社会正义、经济正义并列的全球教育共同目标，但在民族国家政治中常遭遇高能耗经济利益与保守主义抵制。"
 type: concept
 domain: "comparative-education"
-related_count: 20
+related_count: 21
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Scientific Literacy]]"
   - "[[Competitiveness]]"
   - "[[International Education]]"
+  - "[[Social Contract]]"
   - "[[Document]]"
   - "[[Culture War]]"
   - "[[Direct Instruction]]"
@@ -46,7 +47,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-15
-updated: 2026-12-17
+updated: 2026-12-30
 ---
 
 ---
@@ -75,7 +76,7 @@ updated: 2026-12-17
 ---
 
 > [!concept-proposition] 命题一｜生态正义已从环保倡议提升为与社会正义、经济正义并列的全球教育范式共识
-> **后疫情时代的教育范式转向** 全球气候危机与公共卫生危机交织，促使[[International Education|国际教育]]组织重新界定教育的根本使命，将生态维度嵌入全球社会契约。
+> **后疫情时代的教育范式转向** 全球气候危机与公共卫生危机交织，促使[[International Education|国际教育]]组织重新界定教育的根本使命，将生态维度嵌入全球[[Social Contract|社会契约]]。
 
 > [!claim] [[Argument_Peng_2023_TJE|彭正梅等 (2023)]]
 > **UNESCO 2050 愿景与《[[Reimagining Our Futures Together|一起重新构想我们的未来]]》的范式确立** 面对紧迫的世界和平与生态危机，人类社会亟需超越各民族与各文化边界的思维方式并培养共同人性。UNESCO 的 2050 教育宣言《学会与世界共生：为了未来生存的教育》大力呼吁教育范式向生态正义转向；2021 年底发布的《[[Reimagining Our Futures Together|一起重新构想我们的未来：为教育打造新的社会契约]]》进一步将生态正义提升到与社会正义、经济正义并列的全球教育共同目标（彭正梅等, 2021）。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, p. 109)]]

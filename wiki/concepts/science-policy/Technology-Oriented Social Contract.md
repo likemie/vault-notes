@@ -6,16 +6,17 @@ aliases:
 summary: "以国家地缘竞争、产业全面复兴与绝对安全优势为导向，强调快速获取、工程部署与行政审计关键技术能力的新型科技治理形态，标志着国家与科学共同体关系由认知中心向能力中心的结构性转移。"
 type: concept
 domain: "science-policy"
-related_count: 28
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - theme/science-policy
   - theme/state-science-relations
   - theme/technology-governance
   - theme/geopolitics
 related_concepts:
+  - "[[Social Contract]]"
   - "[[Knowledge Production]]"
   - "[[Cognitive Authority]]"
   - "[[Public-Private Partnership]]"
@@ -37,6 +38,7 @@ related_theories:
   - "[[Social Contract of Science]]"
   - "[[Pasteur's Quadrant]]"
 related_facts:
+  - "[[Chinese National Laboratories]]"
   - "[[Restoring Gold Standard Science Executive Order]]"
   - "[[Office of Science and Technology Policy]]"
   - "[[Genesis Mission]]"
@@ -51,13 +53,13 @@ related_methods:
 confidence: high
 status: active
 created: 2026-10-05
-updated: 2026-12-15
+updated: 2026-12-30
 ---
 
 ---
 
 > [!def] Technology-Oriented Social Contract
-> 技术型社会契约（Technology-Oriented Social Contract）指国家与科研技术系统之间形成的一种以国家地缘竞争、产业全面复兴与绝对安全优势为首要诉求的新型制度性关系形态。其核心特征在于彻底打破以科学[[Knowledge Production|知识生产]]为基础的[[Cognitive Authority|认知权威]]作为资助合法性起点的传统假定，转向以关键战略技术能力的快速获取、工程化部署与行政可验证性为导向；国家科技治理逻辑由此展现出从以科学为中心的认知契约向以能力为中心的技术契约的根本性结构漂移。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1063)]]
+> 技术型[[Social Contract|社会契约]]（Technology-Oriented Social Contract）指国家与科研技术系统之间形成的一种以国家地缘竞争、产业全面复兴与绝对安全优势为首要诉求的新型制度性关系形态。其核心特征在于彻底打破以科学[[Knowledge Production|知识生产]]为基础的[[Cognitive Authority|认知权威]]作为资助合法性起点的传统假定，转向以关键战略技术能力的快速获取、工程化部署与行政可验证性为导向；国家科技治理逻辑由此展现出从以科学为中心的认知契约向以能力为中心的技术契约的根本性结构漂移。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1063)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 表征 2025 年以来大国科技治理中成型的一种替代性[[Institutional Logics|制度逻辑]]，科学活动由战后被奉为核心的国家认知中心，降级为服务于特定技术能力获取的从属组件。
@@ -82,7 +84,7 @@ updated: 2026-12-15
 > | **核心组织机制** | 择优同行评议、大学分散探索与长期机构化托底 | 竞争性项目制、跨部门统筹与公私研发伙伴 | 总统战略优先事项统领、集中定向动员与大额采购 |
 > | **学术自治边界** | 高自治高嵌入，政府官僚不干涉微观探索路径 | 有条件自治，学术评价主导但须频繁自证应用价值 | 政治化受限自治，行政可验证性与外部程序审计介入 |
 > | **公共责任形态** | 互惠型公共回报（知识发现间接转化为普遍福祉） | 复合型社会责任（经济效益证明与[[Research Security\|科研安全]]合规） | 单向度战略对齐（对国家竞争诉求与行政指令即时服从） |
-> | **国家创新核心** | [[Research Universities\|研究型大学]]作为国家战略能力的唯一知识源头 | 研究型大学与产业界共建网络（[[Pasteur's Quadrant\|巴斯德象限]]） | 国家实验室与私营科技巨头作为技术攻坚核心主体 |
+> | **国家创新核心** | [[Research Universities\|研究型大学]]作为国家战略能力的唯一知识源头 | 研究型大学与产业界共建网络（[[Pasteur's Quadrant\|巴斯德象限]]） | [[Chinese National Laboratories\|国家实验室]]与私营科技巨头作为技术攻坚核心主体 |
 
 ---
 

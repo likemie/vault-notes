@@ -8,10 +8,10 @@ aliases:
 summary: "由国家或公共权力自上而下设定明确战略目标、聚焦国家安全与重大关键技术突破的研发组织范式，强调战略需求牵引、资源垂直集中动员与确定性交付，与自由探索型研究及应用启发型研究构成现代科研生态的三大分化轨道。"
 type: concept
 domain: "science-policy"
-related_count: 49
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 50
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - concept/science-policy
   - theme/science-policy
@@ -48,6 +48,7 @@ related_theories:
   - "[[Pasteur's Quadrant]]"
 related_facts:
   - "[[Research in Schools Evaluation]]"
+  - "[[Chinese National Laboratories]]"
   - "[[Department of Defense]]"
   - "[[ASEAN Economic Community]]"
   - "[[Manhattan Project]]"
@@ -75,7 +76,7 @@ related_persons:
 confidence: high
 status: draft
 created: 2026-10-05
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
@@ -106,7 +107,7 @@ updated: 2026-12-21
 > | **动力起点** | 科学家个体学术兴趣与认知好奇心 | 基础机理理解与实际应用问题并重 | 国家战略安全、重大危机与地缘竞争使命 |
 > | **目标设定** | 开放未知，无预设终点与交付指标 | 解决特定领域通用瓶颈问题 | 具有明确指标、时间表与确定性交付物 |
 > | **资源配置** | 同行评议分散竞争，政府信任型托底 | 竞争性项目制，公私协同基金匹配 | 总统指令定向拨款、战略采购与专项大计划 |
-> | **主力阵地** | 综合性[[Research Universities\|研究型大学]]与前沿研究所 | 大学专业学院、产学研联合工程中心 | 国家实验室、国防军工巨头与高新技术企业 |
+> | **主力阵地** | 综合性[[Research Universities\|研究型大学]]与前沿研究所 | 大学专业学院、产学研联合工程中心 | [[Chinese National Laboratories\|国家实验室]]、国防军工巨头与高新技术企业 |
 > | **合法性来源** | 知识本身的内在自明性与长远储备价值 | 经济繁荣拉动、环境健康与社会效用 | 国家排他性战略优势与紧迫地缘安全 |
 
 ---

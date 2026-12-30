@@ -9,7 +9,7 @@ aliases:
 summary: "政治哲学中论证合法政府与公共法律正当性的核心概念，涵盖洛克诉诸历史同意的传统路径与康德将其重构为理性理念、以全体国民联合意志检验公共立法的想象性原初契约转向。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
+related_count: 9
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -19,12 +19,21 @@ tags:
   - theme/liberty
   - theory/kantian-ethics
 related_concepts: []
-related_theories: []
+related_theories:
+  - "[[Utilitarianism]]"
+  - "[[Kantian Ethics]]"
+  - "[[Social Contract of Science]]"
+  - "[[Justice as Fairness]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[John Locke]]"
+  - "[[Immanuel Kant]]"
+  - "[[John Rawls]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Sandel_2009_AllenLane_Ch05]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: active
 created: 2026-12-30
@@ -90,4 +99,4 @@ updated: 2026-12-30
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch05|第 5 章]]对照洛克历史契约与康德作为理性理念的想象原初契约，阐明康德反功利宪政观并引出罗尔斯正义论（pp. 138–139）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch05|第 5 章]]对照洛克历史契约与康德作为理性理念的想象原初契约，阐明康德反功利宪政观并引出[[Justice as Fairness|罗尔斯正义论]]（pp. 138–139）。

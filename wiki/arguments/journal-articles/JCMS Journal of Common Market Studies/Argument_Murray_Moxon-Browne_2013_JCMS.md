@@ -29,6 +29,7 @@ related_concepts:
   - "[[Mimesis]]"
   - "[[Zone of Discretion]]"
   - "[[Champ]]"
+  - "[[Social Contract]]"
   - "[[Paradigm Wars]]"
   - "[[ASEAN Way]]"
   - "[[Heterogeneity]]"
@@ -62,14 +63,14 @@ sources:
   - "[[sources/Murray_Moxon-Browne_2013_JCMS|Murray_Moxon-Browne_2013_JCMS]]"
 status: draft
 created: 2026-10-29
-updated: 2026-11-19
+updated: 2026-12-30
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Murray_Moxon-Browne_2013_JCMS"
 argument_key: "Argument_Murray_Moxon-Browne_2013_JCMS"
 argument_display_title: "The European Union as a template for regional integration? The case of ASEAN and its Committee of Permanent Representatives"
 argument_kind: "journal-article"
-argument_related_count: 27
+argument_related_count: 28
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
@@ -142,7 +143,7 @@ journal: "JCMS: Journal of Common Market Studies"
 > [!factors] 推动战后西欧走向超国家一体化的关键条件
 > - **民族国家救赎需求** 艾伦·米尔沃德（Alan Milward）的考察表明（Milward, 2000），西欧战后一体化并没有消灭民族国家，反而在国家面临提供无限安全与福利的期望能力鸿沟时拯救了国家；主权国家通过让渡部分权力换取了跨国稳定，从而维持了自身的存续。
 > - **密集陆界与地缘安全保护伞** 欧洲大陆极高的人口密度与密密麻麻的国家疆界，使得领土邻近性带来的摩擦必须通过功能性制度合作化解；冷战格局下北大西洋公约组织（North Atlantic Treaty Organization, NATO）提供了坚实的多边安全保护。
-> - **福利社会契约与超国家法治** 欧洲社会普遍将国家保障从摇篮到坟墓的公民福利视为社会认同的基石；[[Court of Justice of the European Union|欧洲法院]]确立了具有直接效力与优先性的超国家司法管辖权，为跨国经济整合提供了不可撼动的法治护栏。
+> - **福利[[Social Contract|社会契约]]与超国家法治** 欧洲社会普遍将国家保障从摇篮到坟墓的公民福利视为社会认同的基石；[[Court of Justice of the European Union|欧洲法院]]确立了具有直接效力与优先性的超国家司法管辖权，为跨国经济整合提供了不可撼动的法治护栏。
 
 > [!sub-claim] 2. 新地区主义打破了欧盟作为区域一体化唯一标杆的神话
 

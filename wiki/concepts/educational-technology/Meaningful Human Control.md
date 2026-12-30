@@ -10,7 +10,7 @@ aliases:
 summary: "人工智能伦理学、人机协同与规范技术哲学核心构念，指在自动化与智能系统辅助决策全流程中，人类保持对系统因果链的主动追踪与价值响应能力，主导分歧仲裁与道德裁决权，防止人在回路退化为形式化橡皮图章。"
 type: concept
 domain: "educational-technology"
-related_count: 37
+related_count: 38
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Construct]]"
   - "[[Trust Calibration]]"
   - "[[Epistemic Deference]]"
+  - "[[Human Dignity]]"
   - "[[Automation Bias]]"
   - "[[Epistemic Friction]]"
   - "[[Defeater]]"
@@ -68,7 +69,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-18
-updated: 2026-12-20
+updated: 2026-12-30
 ---
 
 （有意义的人类控制 / MHC）
@@ -89,7 +90,7 @@ updated: 2026-12-20
 > *Meaningful Human Control is a widely discussed [[Construct]] in AI ethics and states that systems should remain under meaningful control by humans... The RAISE guidance states that evaluation studies should determine whether an AI performs adequately in a given context, ensuring expert oversight rather than passive rubber-stamping.*
 
 > [!citation-card] 尊严关切与抵御人在回路形式化（[[Argument_Jovchevski_2026_PT|Jovchevski et al., 2026]]）
-> 在关乎人类生命与重大利益的决策中保留人在回路，其核心规范目的在于确保真实的道德能动性得以行使。如果人类操作人员因[[Trust Calibration|过度信任]]与[[Epistemic Deference|认识论顺从]]，在面对明确矛盾证据时依然对系统输出盲从核准，那么人在回路便蜕化为毫无实质意义的橡皮图章，实质上构成了对人类尊严与道德受托义务的违背。[[Argument_Jovchevski_2026_PT|(Jovchevski et al., 2026, pp. 17–20)]]
+> 在关乎人类生命与重大利益的决策中保留人在回路，其核心规范目的在于确保真实的道德能动性得以行使。如果人类操作人员因[[Trust Calibration|过度信任]]与[[Epistemic Deference|认识论顺从]]，在面对明确矛盾证据时依然对系统输出盲从核准，那么人在回路便蜕化为毫无实质意义的橡皮图章，实质上构成了对[[Human Dignity|人类尊严]]与道德受托义务的违背。[[Argument_Jovchevski_2026_PT|(Jovchevski et al., 2026, pp. 17–20)]]
 >
 > *Preserving a human in the loop is ethically aimed at securing the exercise of genuine moral agency. When operators, driven by overtrust and epistemic deference, rubber-stamp automated cues despite contradictory evidence, meaningful control is hollowed out, constituting an abdication of moral duties.*
 

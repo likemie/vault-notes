@@ -10,9 +10,9 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 37
-fact_related_level: 3
-fact_related_stars: "💎"
+fact_related_count: 40
+fact_related_level: 4
+fact_related_stars: "💎⭐"
 fact_related_color: "#dcfce7"
 org_type: 总统直属科学技术政策咨询机构
 headquarters: 美国华盛顿特区白宫（The White House, Washington, D.C., USA）
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Technology-Oriented Social Contract]]"
   - "[[Cognitive Authority]]"
+  - "[[Social Contract]]"
   - "[[Paradigm]]"
   - "[[Big Science]]"
 related_theories:
@@ -50,6 +51,7 @@ related_facts:
   - "[[Symposium on Basic Research 1959]]"
   - "[[Seaborg Report 1960]]"
   - "[[Committee on Science and Public Policy]]"
+  - "[[Chinese National Laboratories]]"
   - "[[National Defense Education Act of 1958]]"
   - "[[National Science Foundation]]"
   - "[[Office of Scientific Research and Development]]"
@@ -58,6 +60,7 @@ related_persons:
   - "[[Dwight D. Eisenhower]]"
   - "[[James R. Killian Jr.]]"
   - "[[George Kistiakowsky]]"
+  - "[[Edmund Burke]]"
   - "[[Vannevar Bush]]"
 related_arguments:
   - "[[Argument_Atkinson_2008_TIS]]"
@@ -70,7 +73,7 @@ related_instruments: []
 confidence: high
 status: active
 created: 2026-10-02
-updated: 2026-11-19
+updated: 2026-12-30
 ---
 
 ---
@@ -116,11 +119,11 @@ updated: 2026-11-19
 > - **领导层（总统科学顾问兼委员会主席）** 由总统直接任命的全职总统科学顾问（如 [[James R. Killian Jr.]]、[[George Kistiakowsky]]、Jerome Wiesner）兼任 PSAC 主席，拥有直接跨越行政部门向总统进言的特权。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, p. 38)]]; [[Argument_Yang_2017_MUE|(杨九斌, 2017, p. 38)]]
 > - **委员会成员构成** 由约 15–18 名全美声望卓著的自然科学家与工程学者组成，顶尖[[Research Universities|研究型大学]]校长与资深教授占绝对主导地位（创设初期大学学者占 82%）。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, p. 38)]]
 > - **双层治理形态** 宏观上高度嵌入总统大战略智囊圈，深度参与国家安全防御与外太空决策；微观上维系严格的同行评议自治，[[Research Topic|研究选题]]与学术评价不受行政[[Bureaucracy|官僚制]]约。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1058)]]
-> - **下设专门工作组与专家网络** 针对空间探索、战略反导、核试验监测、高等教育与基础科学资助设立专门工作组（如由伯克利学者格伦·西博格领衔的科研小组），动员全美顶尖学者参与决策。[[Argument_Stephan_2013_NBER|(Stephan, 2013, p. 15)]]
+> - **下设专门工作组与专家网络** 针对空间探索、战略反导、核试验监测、高等教育与基础科学资助设立专门工作组（如由[[Edmund Burke|伯克]]利学者格伦·西博格领衔的科研小组），动员全美顶尖学者参与决策。[[Argument_Stephan_2013_NBER|(Stephan, 2013, p. 15)]]
 
 > [!pathways] 业务运行机制
 > - **议程设置与战略建言** 紧扣总统面临的核心国家安全与科技挑战，自主设立研判议题，跨越各军种部委的信息壁垒，直接呈递高层战略报告。
-> - **学术咨询网络协同** 依托委员在大学与国家实验室的深厚学术声望，将前沿基础研究的实际发展需求转化为白宫行政政策文件，并与国家科学院相关委员会协同互动。[[Argument_Yang_2017_MUE|(杨九斌, 2017, pp. 38–39)]]
+> - **学术咨询网络协同** 依托委员在大学与[[Chinese National Laboratories|国家实验室]]的深厚学术声望，将前沿基础研究的实际发展需求转化为白宫行政政策文件，并与国家科学院相关委员会协同互动。[[Argument_Yang_2017_MUE|(杨九斌, 2017, pp. 38–39)]]
 > - **独立技术审计与去利益化评价** 对军方重大武器系统与航天项目开展独立技术论证，不盲从军种采购诉求，以客观实验数据作为评价依据。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, pp. 38–39)]]
 
 ---
@@ -173,7 +176,7 @@ updated: 2026-11-19
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Social Contract of Science]] | Theory | PSAC 构成了冷战时期科学社会契约“高自治—高嵌入”治理结构的巅峰制度化象征。 |
+> | [[Social Contract of Science]] | Theory | PSAC 构成了冷战时期科学[[Social Contract\|社会契约]]“高自治—高嵌入”治理结构的巅峰制度化象征。 |
 > | [[Technology-Oriented Social Contract]] | Concept | 2025 年起美国科技政策新[[Paradigm\|范式]]，与 PSAC 代表的以科学认知为中心的传统契约形成鲜明治理对比。 |
 > | [[Sputnik Shock 1957]] | Fact | 1957 年苏联人造卫星上天直接打破美国安全神话，促成艾森豪威尔总统正式组建 PSAC。 |
 > | [[Seaborg Report 1960]] | Fact | PSAC 发布的代表性里程碑报告，奠定了战后联邦资助大学基础研究的扩张蓝图与间接成本机制。 |

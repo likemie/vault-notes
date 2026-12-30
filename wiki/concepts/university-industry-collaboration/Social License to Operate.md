@@ -10,7 +10,7 @@ aliases:
 summary: "指大学及科研机构在法律法定办学资质之外，由周边社区、纳税人、政策制定者及广大公众基于对学术机构公共价值、透明伦理及社会贡献的认可而自发赋予的非正式、动态演变的社会信任与合法性契约"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 13
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -24,6 +24,7 @@ tags:
 related_concepts:
   - "[[Public Value]]"
   - "[[Strategic Compliance]]"
+  - "[[Social Contract]]"
   - "[[Dialogue in Education]]"
   - "[[Public Engagement with Science]]"
   - "[[Grandes Ecoles]]"
@@ -31,7 +32,8 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Academic Freedom]]"
   - "[[Quasi-markets in Higher Education]]"
-related_theories: []
+related_theories:
+  - "[[Utilitarianism]]"
 related_methods: []
 related_instruments: []
 related_persons: []
@@ -44,7 +46,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-04
-updated: 2026-12-01
+updated: 2026-12-30
 ---
 
 ---
@@ -67,7 +69,7 @@ updated: 2026-12-01
 > | 维度 | 社会运营许可（Social Licence） | 法定办学执照（Legal Charter） | 大学公共关系（Public Relations） |
 > |---|---|---|---|
 > | **授权主体** | 纳税人、在地社区、学生家庭与公众 | 国家教育部、地方政府与法定认证署 | 大学管理层自身聘用的宣传公关部门 |
-> | **契约性质** | 不成文的隐性道德信任与社会契约 | 具有法律效力的成文行政许可法规 | 旨在提升机构形象的单向传播活动 |
+> | **契约性质** | 不成文的隐性道德信任与[[Social Contract\|社会契约]] | 具有法律效力的成文行政许可法规 | 旨在提升机构形象的单向传播活动 |
 > | **维系机制** | 双向公众[[Dialogue in Education\|对话]]、伦理自律与社会责任 | 达到生师比、校舍与财务合规审计 | 媒体投放、新闻发布与品牌声誉推广 |
 > | **丧失后果** | 公共信任危机、生源流失与财政被削减 | 被吊销办学资质、勒令整改或停办 | 品牌知名度下降或公关危机事件 |
 > | **动态特征** | **脆弱易逝**，需要持续通过实践争取 | 相对稳定，遵循法定周期进行复审 | 战术性操作，随具体危机公关事件变动 |
@@ -132,7 +134,7 @@ updated: 2026-12-01
 
 > [!debates] 学术争议
 >
-> > [!axis] 功利主义公关工具 vs 规范性社会民主契约
+> > [!axis] [[Utilitarianism|功利主义]]公关工具 vs 规范性社会民主契约
 > > 学界对大学借用“社会运营许可”概念存在不同立场分歧。
 > >
 > > - **批判学者立场** 担忧高校管理者将“社会许可”退化为包装精致的高级危机公关和洗绿（Greenwashing）话术，用来平息公众对大学商业化或技术风险的质疑，背离平权对话初衷。

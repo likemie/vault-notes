@@ -66,6 +66,7 @@ related_facts:
   - "[[Partnership Schools Kura Hourua]]"
   - "[[NEXT Foundation]]"
   - "[[Teach First New Zealand]]"
+  - "[[Social Mission Score]]"
   - "[[KidsCan]]"
   - "[[Te Tiriti o Waitangi]]"
   - "[[Eat My Lunch]]"
@@ -79,14 +80,14 @@ sources:
 part_of:
 status: active
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-30
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Thrupp_2020_JEAH"
 argument_key: "Argument_Thrupp_2020_JEAH"
 argument_display_title: "Private actors in New Zealand schooling: The path to saturation"
 argument_kind: "journal-article"
-argument_related_count: 47
+argument_related_count: 48
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -201,7 +202,7 @@ issuing_organization: ""
 > > - **校舍基建与后勤外包** 校董会负责新建、翻修、维护与家具采购，因教育部对礼堂等项目拨款有限，学校普遍依赖社区筹资补足缺口。
 > > - **信息技术采购** 数字课程推进与家长[[School Choice|择校]]竞争使软硬件采购成为学校创新标志，而运营拨款中的信息技术（Information Technology, IT）专项经费微薄，迫使学校寻求外部资助。
 > > - **地方商业赞助** 校长广泛与地方企业建立赞助网络，例如南奥克兰一所小学于 1993 年更名为 Bairds Mainfreight School，以反映大型卡车运输公司 Mainfreight 资助其购置计算机的合作关系（Bairds Mainfreight Primary School, 2013）。
-> > - **学生管理系统** 应对中央教育机构新增的数据填报要求，大批提供学生管理系统（Student Management System, SMS）的小型私营供应商应运而生。
+> > - **学生管理系统** 应对中央教育机构新增的数据填报要求，大批提供学生管理系统（Student Management System, [[Social Mission Score|SMS]]）的小型私营供应商应运而生。
 > > - **教师专业发展外包** 大学顾问服务被逐步解散，支持服务转为竞标制；脱离原教育部的慈善信托设立全资营利子公司承接合同，小型顾问则承接校长评估与教师培训日。
 > > - **部分学科教学外包** 教师职前培养因大学竞争由四年压缩至三年（自奥克兰教育学院率先缩减后各校效仿），叠加专科顾问取消及读写算术考核压力，学校将体育、户外教育、艺术与戏剧外包给外部机构以向家长标榜专科教学。
 > > - **企业与行业课程项目** 麦当劳、本田、Macleans 等跨国公司，果蔬与博彩业行会，以及 Duffy Books in Homes、[[KidsCan]] 等慈善机构向学校提供课程与资助项目（Powell, 2020）。

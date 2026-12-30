@@ -10,9 +10,9 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 28
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 32
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
 org_type: 联邦战时科技动员与研发协调机构
 headquarters: 美国华盛顿特区（Washington, D.C., USA）
@@ -35,6 +35,7 @@ related_concepts:
   - "[[The Sublime]]"
   - "[[Knowledge Production]]"
   - "[[Creativity]]"
+  - "[[Institutional Competition]]"
 related_theories:
   - "[[Pool of Knowledge]]"
   - "[[Social Contract of Science]]"
@@ -42,7 +43,9 @@ related_persons:
   - "[[Michael Fullan]]"
   - "[[Franklin D. Roosevelt]]"
   - "[[Vannevar Bush]]"
+  - "[[Marcel Mauss]]"
   - "[[Harry S. Truman]]"
+  - "[[Edmund Burke]]"
 related_facts:
   - "[[Manhattan Project]]"
   - "[[MIT Radiation Laboratory]]"
@@ -51,6 +54,7 @@ related_facts:
   - "[[Bell Labs]]"
   - "[[National Science Foundation]]"
   - "[[Federally Funded Research and Development Centers]]"
+  - "[[Chinese National Laboratories]]"
   - "[[Department of Defense]]"
   - "[[DARPA]]"
 related_arguments:
@@ -60,7 +64,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-02
-updated: 2026-11-19
+updated: 2026-12-30
 ---
 
 > [!claim] 核心定位
@@ -87,7 +91,7 @@ updated: 2026-11-19
 >   OSRD 拥有直接签订军用研发合同的法律授权，深度主导并设立[[MIT Radiation Laboratory|麻省理工学院辐射实验室]]攻坚微波雷达、芝加哥大学冶金实验室攻坚链式反应，并监管曼哈顿计划早期进程，标志着科学家被置于国家生存与民主防卫的中枢。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, pp. 34–35)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|(Karp & Zamiska, 2025, pp. 4, 7)]]
 >
 >   - **1942** 微波雷达成功装备盟军并扭转大西洋反潜战局；协调青霉素实现工业化量产。
->   - **1943** 曼哈顿计划研发全面铺开，洛斯阿拉莫斯实验室合同委托加利福尼亚大学管理。
+>   - **1943** 曼哈顿计划研发全面铺开，洛斯阿拉[[Marcel Mauss|莫斯]]实验室合同委托加利福尼亚大学管理。
 >   - **1944-11** 罗斯福致信布什，要求制定战后方案，确保战时被剧烈打乱正常科研轨迹的物理学家和工程师能够将智力重新投向民用科学进步。
 >
 > - **1945–1947** **战后管理权限分歧与机构撤销**
@@ -131,7 +135,7 @@ updated: 2026-11-19
 > [!finding-cards] 关键成效与历史辐射
 > - **大学确立为国家研发中枢** 二战前全美大学研发仅占全国总额的 9% 且几无联邦常规资助；OSRD 的运作使决策层与公众深刻认识到高水平大学是国家生存与安全最不可替代的智力武器。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, pp. 30, 33–35)]]
 > - **联邦资助高校合同法制的创立** 开创了联邦政府以科研合同向大学注入研发经费的先河，打破了传统的反联邦干预禁忌，为战后多元联邦科研资助体系奠定了制度基石。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, pp. 34–37)]]
-> - **国家实验室体系（FFRDC）的雏形** 由大学托管洛斯阿拉莫斯、劳伦斯伯克利等实验室的模式，直接演进为冷战时期乃至当代美国联邦出资研发中心（FFRDC）与国家实验室体系的成熟架构。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, pp. 35, 38)]]
+> - **[[Chinese National Laboratories|国家实验室]]体系（FFRDC）的雏形** 由大学托管洛斯阿拉莫斯、劳伦斯[[Edmund Burke|伯克]]利等实验室的模式，直接演进为冷战时期乃至当代美国联邦出资研发中心（FFRDC）与国家实验室体系的成熟架构。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, pp. 35, 38)]]
 
 ---
 
@@ -168,6 +172,6 @@ updated: 2026-11-19
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Atkinson_2008_TIS|Atkinson and Blanpied (2008)]] — 系统梳理 OSRD 的战时动员创新、与大学签署固定研发合同制度的发明，以及战后转型建立 NSF 过程中的制度博弈。
+> - [[Argument_Atkinson_2008_TIS|Atkinson and Blanpied (2008)]] — 系统梳理 OSRD 的战时动员创新、与大学签署固定研发合同制度的发明，以及战后转型建立 NSF 过程中的[[Institutional Competition|制度博弈]]。
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|Karp and Zamiska (2025)]] — 探讨万尼瓦尔·布什与罗斯福总统建立的紧密战时互信，剖析 OSRD 作为“技术共和国”政产研协同原型的深远历史意义。
 > - [[Argument_Yang_2017_MUE|杨九斌 (2017)]] — 考证战后初期科学管理权限分歧导致布什失去威信、OSRD 随之废除的历史过程，揭示其纯基础研究构想搁置后大学科研陷入军事化合同垄断的制度渊源。

@@ -11,9 +11,9 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 113
-fact_related_level: 11
-fact_related_stars: "💎💎💎⭐⭐"
+fact_related_count: 120
+fact_related_level: 12
+fact_related_stars: "💎💎💎💎"
 fact_related_color: "#fecdd3"
 org_type: government-research-agency
 headquarters: "Alexandria, Virginia, USA"
@@ -54,6 +54,8 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Scientific Creativity]]"
   - "[[Innovation Ecosystem]]"
+  - "[[Side Effects]]"
+  - "[[Construct]]"
   - "[[Diversity, Equity, and Inclusion]]"
   - "[[Market Fundamentalism]]"
   - "[[Neoliberalism]]"
@@ -90,6 +92,8 @@ related_persons:
   - "[[Erich Bloch]]"
   - "[[Nam Pyo Suh]]"
   - "[[Donald Stokes]]"
+  - "[[Yong Zhao]]"
+  - "[[Milton Friedman]]"
   - "[[Fred Block]]"
   - "[[Michael Kratsios]]"
 related_facts:
@@ -120,6 +124,8 @@ related_facts:
   - "[[NSF X-Labs]]"
   - "[[Restoring Gold Standard Science Executive Order]]"
   - "[[DARPA]]"
+  - "[[United States Department of Education]]"
+  - "[[Institute of Education Sciences]]"
   - "[[Joint University Microelectronics Program 2.0]]"
   - "[[National Semiconductor Technology Center]]"
 related_arguments:
@@ -141,6 +147,7 @@ related_arguments:
   - "[[Argument_Fuchs_2010_RP]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit05]]"
   - "[[Argument_Cheng_2026_KeJiChuangXin]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch08]]"
   - "[[Argument_Mazzucato_2018_ICC]]"
   - "[[Argument_Stephan_2013_NBER]]"
   - "[[Argument_Heinze_2009_RP]]"
@@ -151,7 +158,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-28
-updated: 2026-12-24
+updated: 2026-12-30
 ---
 
 ---
@@ -257,7 +264,7 @@ updated: 2026-12-24
 > - **非医学基础科学核心支柱** 确立了战后美国大学自由探索与蓝天研究的主渠道，维持了微观个体[[Scientific Creativity|学术创造力]]与宏观科学体系的持久繁荣。[[Argument_Boccanfuso_Hall_2025_OrgStrategy|(Boccanfuso & Hall, 2025b, p. 13)]]
 > - **产学研深度协同与转化策源** 通过 I/UCRC、ERC 与 SBIR 等制度发明，有效填补了实验室原理与商业工业化之间的概念验证鸿沟，重塑了美国[[Developmental Network State|发展型网络国家]]的[[Innovation Ecosystem|创新生态]]。[[Argument_Block_2008_PS|(Block, 2008, pp. 174–178)]]
 > - **资助数据公共品化与全景可观测性** 依托开放资助元数据与 SciSciNet 等开放数据湖建设，将基金资助转化为支撑全球科学学研究的基石级公共实证资产。[[Argument_Lin_2023_SciData|(Lin et al., 2023)]]
-- **教育干预[[Side Effects|副作用]]研究资助建议** 赵勇建议 NSF 与美国教育部（尤其[[Institute of Education Sciences|教育科学研究院]]，IES）将考察副作用作为资助优先标准，待条件成熟后要求新干预研发同步检验主效应与副作用，并专项资助相关理论、构念、测量工具、研究设计与统计建模（[[Argument_Zhao_2018_TeachersCollegePress_Ch08|Zhao, 2018, Ch. 8, p. 176]]）。
+- **教育干预[[Side Effects|副作用]]研究资助建议** [[Yong Zhao|赵勇]]建议 NSF 与[[United States Department of Education|美国教育部]]（尤其[[Institute of Education Sciences|教育科学研究院]]，IES）将考察副作用作为资助优先标准，待条件成熟后要求新干预研发同步检验主效应与副作用，并专项资助相关理论、[[Construct|构念]]、测量工具、研究设计与统计建模（[[Argument_Zhao_2018_TeachersCollegePress_Ch08|Zhao, 2018, Ch. 8, p. 176]]）。
 
 > [!stat-cards]- 核心规模数据
 > - **~$9–10B** NSF 年度联邦科研预算总额。
@@ -274,7 +281,7 @@ updated: 2026-12-24
 > > [!axis] [[Market Fundamentalism|自由市场原教旨主义]]对 NSF 公共资助正当性的极端否定
 > > [[Neoliberalism|新自由主义]]教条与国家资助科学正当性的根本理念冲突。
 > >
-> > - **市场原教旨主义攻讦（Friedman & Friedman, 1980）** 米尔顿·弗里德曼与罗斯·弗里德曼在《自由选择》中宣称，政府通过国家科学基金会资助科学研究在经济上毫无正当理由，主张科学研发应完全由私人市场与慈善捐赠主导。[[Argument_Block_2008_PS|(Block, 2008, pp. 170–171)]]
+> > - **市场原教旨主义攻讦（Friedman & Friedman, 1980）** [[Milton Friedman|米尔顿·弗里德曼]]与罗斯·弗里德曼在《自由选择》中宣称，政府通过国家科学基金会资助科学研究在经济上毫无正当理由，主张科学研发应完全由私人市场与慈善捐赠主导。[[Argument_Block_2008_PS|(Block, 2008, pp. 170–171)]]
 > > - **科技政治经济学辩护（[[Argument_Block_2008_PS|Block, 2008]]; [[Argument_Mazzucato_2018_ICC|Mazzucato, 2018]]）** [[Fred Block|弗雷德·布洛克]]指出，这种极端市场原教旨主义完全脱离了战后科技演进的客观现实；若连资助基础科学都被视为非法，国家就无法在概念验证[[Valley of Death|死亡之谷]]培育[[Disruptive Innovation|颠覆性创新]]，迫使客观存在的产业干预机制转入隐形运作。[[Argument_Block_2008_PS|(Block, 2008, pp. 170–172)]]
 >
 > > [!axis] 纯基础科研 vs 应用商业化与产业竞争导向

@@ -11,7 +11,7 @@ subtype: event
 region: us
 fact_region: "us"
 fact_kind: "event"
-fact_related_count: 17
+fact_related_count: 19
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
@@ -26,7 +26,9 @@ related_concepts:
   - "[[Research Universities]]"
   - "[[Paradigm]]"
   - "[[Discourse]]"
+  - "[[Organizational Legitimacy]]"
   - "[[Geopolitics]]"
+  - "[[Social Contract]]"
 related_theories:
   - "[[Social Contract of Science]]"
 related_methods: []
@@ -47,7 +49,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-04
-updated: 2026-11-19
+updated: 2026-12-30
 ---
 
 ---
@@ -102,7 +104,7 @@ updated: 2026-11-19
 > > [!axis] 总统演讲是实质性政策转向抑或政治修辞安抚
 > > 探讨艾森豪威尔的演说是代表了联邦政府科研资助逻辑的根本性转型，抑或仅仅是对学术精英的阶段性政治怀柔。
 > >
-> > - **制度转型视角** 强调总统演讲公开打破了军工部门的垄断，将自由基础科学确立为国家战略优先项，为后续肯尼迪政府科研预算倍增提供了制度合法性。[[Argument_Yang_2017_MUE|(杨九斌, 2017, p. 38)]]
+> > - **制度转型视角** 强调总统演讲公开打破了军工部门的垄断，将自由基础科学确立为国家战略优先项，为后续肯尼迪政府科研预算倍增提供了[[Organizational Legitimacy|制度合法性]]。[[Argument_Yang_2017_MUE|(杨九斌, 2017, p. 38)]]
 > > - **冷战工具主义批判视角** 认为总统之所以慷慨支持学术自由，核心依然是服务于美苏太空与军备竞争的功利现实，学术自治始终受制于[[Geopolitics|地缘政治]]大气候的波动。[[Argument_Yang_2017_MUE|(杨九斌, 2017, pp. 38, 40)]]
 
 ---
@@ -117,7 +119,7 @@ updated: 2026-11-19
 > | [[President's Science Advisory Committee]] | 机构 | 研讨会核心学者的制度化阵地，将会议共识转化为后续政策报告。 |
 > | [[Seaborg Report 1960]] | 政策 | 研讨会直接催生、全面落地科教一体信条与间接费报销的政策成果。 |
 > | [[Academic Freedom]] | 概念 | 研讨会核心捍卫与论证的、免受军事计划干预的大学学术自主原则。 |
-> | [[Social Contract of Science]] | 理论 | 研讨会所践行的国家出资与学术自治互惠交换的科学社会契约机制。 |
+> | [[Social Contract of Science]] | 理论 | 研讨会所践行的国家出资与学术自治互惠交换的科学[[Social Contract\|社会契约]]机制。 |
 
 ---
 

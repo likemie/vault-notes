@@ -755,6 +755,7 @@
     "Allen & Ryan (1969)": "Allen & Ryan, 1969",
     "Allen & Ryan, 1969": "Allen & Ryan, 1969",
     "Allen (1964)": "Allen, 1964",
+    "Allen (1980)": "Allen, 1980",
     "Allen (2000)": "Allen, 2000",
     "Allen (2003)": "Allen, 2003",
     "Allen (2004)": "Allen, 2004",
@@ -782,6 +783,7 @@
     "Allen et al., 2016": "Allen et al., 2016",
     "Allen et al., 2018": "Allen et al., 2018",
     "Allen, 1964": "Allen, 1964",
+    "Allen, 1980": "Allen, 1980",
     "Allen, 2000": "Allen, 2000",
     "Allen, 2003": "Allen, 2003",
     "Allen, 2004": "Allen, 2004",
@@ -14606,7 +14608,9 @@
     "Humboldt (2000)": "Humboldt, 2000",
     "Humboldt, 1961": "Humboldt, 1961",
     "Humboldt, 2000": "Humboldt, 2000",
+    "Hume (1978)": "Hume, 1978",
     "Hume (2000)": "Hume, 2000",
+    "Hume, 1978": "Hume, 1978",
     "Hume, 2000": "Hume, 2000",
     "Hummel & Randler (2012)": "Hummel & Randler, 2012",
     "Hummel & Randler, 2012": "Hummel & Randler, 2012",
@@ -21498,8 +21502,6 @@
     "Miloslavic, 2011": "Miloslavic, 2011",
     "Miltiades (2008)": "Miltiades, 2008",
     "Miltiades, 2008": "Miltiades, 2008",
-    "Milton Friedman & Rose Friedman (1980)": "Milton Friedman & Rose Friedman, 1980",
-    "Milton Friedman & Rose Friedman, 1980": "Milton Friedman & Rose Friedman, 1980",
     "Milton Friedman (1955)": "Milton Friedman, 1955",
     "Milton Friedman, 1955": "Milton Friedman, 1955",
     "Milwain (1998)": "Milwain, 1998",
@@ -22017,6 +22019,8 @@
     "Mossberger & Wolman, 2003": "Mossberger & Wolman, 2003",
     "Mosse (2011)": "Mosse, 2011",
     "Mosse, 2011": "Mosse, 2011",
+    "Mossner (1954)": "Mossner, 1954",
+    "Mossner, 1954": "Mossner, 1954",
     "Mosteller & Boruch (2002)": "Mosteller & Boruch, 2002",
     "Mosteller & Boruch, 2002": "Mosteller & Boruch, 2002",
     "Mosteller (1995)": "Mosteller, 1995",
@@ -26589,8 +26593,6 @@
     "Rose (2012)": "Rose, 2012",
     "Rose (2016)": "Rose, 2016",
     "Rose (2017)": "Rose, 2017",
-    "Rose Friedman (1980)": "Rose Friedman, 1980",
-    "Rose Friedman, 1980": "Rose Friedman, 1980",
     "Rose Report (2006)": "Rose Report, 2006",
     "Rose Report, 2006": "Rose Report, 2006",
     "Rose et al. (2017)": "Rose et al., 2017",
@@ -32482,6 +32484,8 @@
     "Von Spiegel, 2008": "Von Spiegel, 2008",
     "Vondrak (1996)": "Vondrak, 1996",
     "Vondrak, 1996": "Vondrak, 1996",
+    "Vonnegut (1961)": "Vonnegut, 1961",
+    "Vonnegut, 1961": "Vonnegut, 1961",
     "Vosniadou (2013)": "Vosniadou, 2013",
     "Vosniadou, 2013": "Vosniadou, 2013",
     "Voss et al. (1989)": "Voss et al., 1989",
@@ -42209,6 +42213,21 @@
       ],
       "title": ""
     },
+    "Allen, 1980": {
+      "aliases": [
+        "Allen, 1980",
+        "Allen (1980)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Allen, 1980"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
+      ],
+      "title": "Stardust Memories"
+    },
     "Allen, 2000": {
       "aliases": [
         "Allen, 2000",
@@ -48066,7 +48085,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
       ],
-      "title": ""
+      "title": "Bill for Clogged Toilet: ,000"
     },
     "Association of Internet Researchers, 2002": {
       "aliases": [
@@ -48265,7 +48284,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
       ],
-      "title": ""
+      "title": "The Rise and Fall of Freedom of Contract"
     },
     "Atkins, 1993": {
       "aliases": [
@@ -116148,7 +116167,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
       ],
-      "title": ""
+      "title": "Contract as Promise"
     },
     "Friedlander & Robins, 1995": {
       "aliases": [
@@ -116212,9 +116231,11 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/facts/us/National Science Foundation.md"
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md",
+        "wiki/facts/us/National Science Foundation.md",
+        "wiki/persons/us/Milton Friedman.md"
       ],
-      "title": ""
+      "title": "Free to Choose"
     },
     "Friedman, 1955": {
       "aliases": [
@@ -145439,6 +145460,21 @@
         "wiki/arguments/journal-articles/European Educational Research Journal/Argument_Hopmann_2007_EERJ.md"
       ],
       "title": "Theory of Bildung"
+    },
+    "Hume, 1978": {
+      "aliases": [
+        "Hume, 1978",
+        "Hume (1978)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hume, 1978"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
+      ],
+      "title": "Treatise of Human Nature"
     },
     "Hume, 2000": {
       "aliases": [
@@ -196058,21 +196094,6 @@
       ],
       "title": ""
     },
-    "Milton Friedman & Rose Friedman, 1980": {
-      "aliases": [
-        "Milton Friedman & Rose Friedman, 1980",
-        "Milton Friedman & Rose Friedman (1980)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Milton Friedman & Rose Friedman, 1980"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/persons/us/Milton Friedman.md"
-      ],
-      "title": ""
-    },
     "Milton Friedman, 1955": {
       "aliases": [
         "Milton Friedman, 1955",
@@ -199912,6 +199933,21 @@
       ],
       "title": ""
     },
+    "Mossner, 1954": {
+      "aliases": [
+        "Mossner, 1954",
+        "Mossner (1954)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Mossner, 1954"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
+      ],
+      "title": "Life of David Hume"
+    },
     "Mosteller & Boruch, 2002": {
       "aliases": [
         "Mosteller & Boruch, 2002",
@@ -201627,7 +201663,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
       ],
-      "title": ""
+      "title": "'Squeegees' Rank High on Next Police Commissioner's Priority List"
     },
     "Myers, 2010": {
       "aliases": [
@@ -207442,7 +207478,8 @@
         "wiki/concepts/educational-philosophy/Minimal State.md",
         "wiki/concepts/educational-philosophy/Self-Ownership.md",
         "wiki/persons/us/Robert Nozick.md",
-        "wiki/theories/educational-philosophy/Libertarianism.md"
+        "wiki/theories/educational-philosophy/Libertarianism.md",
+        "wiki/theories/educational-philosophy/Utilitarianism.md"
       ],
       "title": "Anarchy, State, and Utopia"
     },
@@ -226936,7 +226973,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
       ],
-      "title": ""
+      "title": "A Theory of Justice (Revised Edition)"
     },
     "Rawls, 2005": {
       "aliases": [
@@ -233924,21 +233961,6 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch13.md",
         "wiki/concepts/research-methodology/Sampling Error.md",
         "wiki/theories/research-methodology/Central Limit Theorem.md"
-      ],
-      "title": ""
-    },
-    "Rose Friedman, 1980": {
-      "aliases": [
-        "Rose Friedman, 1980",
-        "Rose Friedman (1980)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Rose Friedman, 1980"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/theories/educational-philosophy/Justice as Fairness.md"
       ],
       "title": ""
     },
@@ -277477,6 +277499,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "The effect of preschool education on math achievement"
+    },
+    "Vonnegut, 1961": {
+      "aliases": [
+        "Vonnegut, 1961",
+        "Vonnegut (1961)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Vonnegut, 1961"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
+      ],
+      "title": "Harrison Bergeron"
     },
     "Vosniadou, 2013": {
       "aliases": [

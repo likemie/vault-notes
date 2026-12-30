@@ -12,7 +12,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 32
+fact_related_count: 33
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -53,6 +53,7 @@ related_facts:
   - "[[Science A New Golden Age 2026]]"
   - "[[Genesis Mission]]"
   - "[[Restoring Gold Standard Science Executive Order]]"
+  - "[[Chinese National Laboratories]]"
 related_arguments:
   - "[[Argument_Atkinson_2008_TIS]]"
   - "[[Argument_Kratsios_2026_OSTP]]"
@@ -66,7 +67,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-10-02
-updated: 2026-10-26
+updated: 2026-12-30
 ---
 
 ---
@@ -97,7 +98,7 @@ updated: 2026-10-26
 > - **[[Metascience|元科学]]单元法定授权机制** OSTP 推动在各联邦科学机构（[[National Science Foundation|NSF]]、[[National Institutes of Health|NIH]]、[[Department of Energy|DOE]] 等）设立直属局长的独立[[Metascience|元科学]]部门，拥有法定实验预算与开展[[Randomised Controlled Trials|随机对照试验]]（[[Randomised Controlled Trials|RCT]]）的权限，对资助机制与评审有效性进行实证评估。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 31–32)]]
 > - **联邦研发预算战略指导（OSTP-OMB Joint [[Memos]]）** 联合白宫预算局向各部委发布绑定性研发优先事项指令，要求各机构在 2028 财年预算中重新平衡资助组合，向物理科学、工程、前沿计算与[[Pasteur's Quadrant|用启发性基础研究]]倾斜。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 86)]]
 > - **跨部门重大任务统筹（Flagship Initiatives）** 统筹协调多部门联合行动，包括整合国家超级计算与仪器网络的[[Genesis Mission|创世纪计划]]，以及跨部门践行机器可读复现标准的《[[Restoring Gold Standard Science Executive Order|恢复黄金标准科学行政令]]》。
-> - **公私协同与监管试验场开放** 理顺大学与国家实验室的技术许可壁垒，推动能源部 28 个世界级用户设施向产业初创企业开放，并在全国范围内推动各州设立实体技术[[Regulatory Sandbox|监管沙盒]]。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 38–41)]]
+> - **公私协同与监管试验场开放** 理顺大学与[[Chinese National Laboratories|国家实验室]]的技术许可壁垒，推动能源部 28 个世界级用户设施向产业初创企业开放，并在全国范围内推动各州设立实体技术[[Regulatory Sandbox|监管沙盒]]。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 38–41)]]
 
 ---
 

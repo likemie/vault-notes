@@ -10,7 +10,7 @@ title: "Argument_RoyalSociety_2026_ScienceForSociety_Ch06"
 argument_key: "Argument_RoyalSociety_2026_ScienceForSociety_Ch06"
 argument_display_title: "Chapter six: Academic scientific community"
 argument_kind: "book-chapter"
-argument_related_count: 54
+argument_related_count: 56
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -51,6 +51,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Professional Interest]]"
   - "[[Soft Power]]"
+  - "[[Social Contract]]"
   - "[[Conatus]]"
   - "[[STEM Education]]"
   - "[[The Sublime]]"
@@ -81,6 +82,7 @@ related_methods:
   - "[[Questionnaire]]"
   - "[[Participatory Action Research]]"
   - "[[External Auditor]]"
+  - "[[Quantile Regression]]"
   - "[[Participatory Research]]"
 related_instruments: []
 related_persons: []
@@ -94,7 +96,7 @@ related_facts:
 related_arguments: []
 status: draft
 created: 2026-09-04
-updated: 2026-12-17
+updated: 2026-12-30
 ---
 ---
 
@@ -193,7 +195,7 @@ updated: 2026-12-17
 在研究人员个体维度的动因之外，高等院校自身拥有极其强烈的制度性诉求去推动公众科学参与。在大学机构层面，这种努力通常被框架化为五重职能目标：扩大高等教育参与（Widening participation）、面向中小学的教育外展（Outreach）、地方公民大学责任（Civic engagement）、生源招生宣传（Student recruitment）以及公共声誉关系维护（Public relations）（p. 93）。
 
 > [!concept-lens] 核心概念：[[Social License to Operate\|社会运营许可]]（Licence to Operate）
-> - **概念内涵** 大学在民主社会中维持公众信任与公共财政持续投资的深层社会契约。
+> - **概念内涵** 大学在民主社会中维持公众信任与公共财政持续投资的深层[[Social Contract|社会契约]]。
 > - **战略功能** 为颠覆性前沿科技与医学突破赢得全社会理解接纳，避免大学陷入特权精英象牙塔危机。
 > - **制度要求** 超越单向公关宣传，要求大学在科研全生命周期中建立常态化、平权式的双向公众对话。（p. 93）
 
@@ -354,7 +356,7 @@ updated: 2026-12-17
 
 > [!sub-claim] 主题二：REF 评估对公众参与的双重效应与微观申报壁垒（pp. 100–101）
 
-REF 作为决定英国各大学每年数十亿英镑质量相关（Quality-Related, QR）科研核心拨款分配的顶层审计装置，对高校管理者的资源调配行为具有绝对的指挥棒效应（pp. 100–101）：
+REF 作为决定英国各大学每年数十亿英镑质量相关（Quality-Related, [[Quantile Regression|QR]]）科研核心拨款分配的顶层审计装置，对高校管理者的资源调配行为具有绝对的指挥棒效应（pp. 100–101）：
 
 > [!case] 案例研究一：科研卓越框架（REF）主审专家协商与[[Research Impact\|科研影响力]]案例反思（pp. 100–101）
 > 皇家学会于 2020 年与 2022 年两度召集 REF 主评审面板及各子面板主席研讨，并于 2022 年对全英 58 所大学的科研主管开展专项咨询，深度解构了公众参与在国家科研评估中的真实处境：

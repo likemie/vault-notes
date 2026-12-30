@@ -25,6 +25,7 @@ related_concepts:
   - "[[Conatus]]"
   - "[[International Spinozian Curriculum]]"
   - "[[Knowledge Production]]"
+  - "[[Social Contract]]"
   - "[[Paradigm]]"
   - "[[Ontology]]"
   - "[[Alienation]]"
@@ -33,7 +34,9 @@ related_concepts:
   - "[[Feeder Mechanism]]"
   - "[[Performativity]]"
   - "[[Areas of Knowledge]]"
+  - "[[Academic Anxiety]]"
   - "[[Open-Mindedness]]"
+  - "[[Academisation]]"
   - "[[Emergence]]"
   - "[[Epistemology]]"
   - "[[Rote Learning]]"
@@ -53,14 +56,14 @@ sources:
 part_of:
 status: draft
 created: 2026-07-13
-updated: 2026-11-15
+updated: 2026-12-30
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Cole_2005_JRIE"
 argument_key: "Argument_Cole_2005_JRIE"
 argument_display_title: "An examination of Hegelian and Spinozian philosophy and their relationships with the International Baccalaureate subject, Theory of Knowledge"
 argument_kind: "journal-article"
-argument_related_count: 25
+argument_related_count: 28
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
@@ -80,7 +83,7 @@ issuing_organization: ""
 
 > [!concept-lens] 阅读透镜
 > - **对象** IB 课程的核心必修科目 TOK，以及课堂中的师生权力互动与[[Knowledge Production\|知识生成]]机制。
-> - **张力** 黑格尔式强调外部理性规训、辩证否定与公民社会契约的教化路径 vs. 斯宾诺莎式强调欲望本源、身体相遇、想象力解放的情感路径。
+> - **张力** 黑格尔式强调外部理性规训、辩证否定与公民[[Social Contract|社会契约]]的教化路径 vs. 斯宾诺莎式强调欲望本源、身体相遇、想象力解放的情感路径。
 > - **贡献** 挑战了将理性作为外在纪律压制情感的传统认知，深入论证了情感和欲望具备根本的智识生产力，并基于此提出了一种适应后现代跨学科要求的教育[[Paradigm\|范式]]。
 
 ---
@@ -163,7 +166,7 @@ issuing_organization: ""
 
 > [!proc] 实践拆解：国际斯宾诺莎课程绝非空洞口号
 > 针对“如何在教学中具体落地”的问题，Cole 指出了具体的教学实务转变：
-> 1. **重构“核心知识（Knowledge Core）”** 课程不再把先验的哲学理论作为核心，而是将“探究情感本身”作为知识核心。教学起点是审查学生身上的无意识情感（如考试焦虑、对权威的盲从），展开对常规的激进批判。
+> 1. **重构“核心知识（Knowledge Core）”** 课程不再把先验的哲学理论作为核心，而是将“探究情感本身”作为知识核心。教学起点是审查学生身上的无意识情感（如[[Academic Anxiety|考试焦虑]]、对权威的盲从），展开对常规的激进批判。
 > 2. **化“否定”为“生产”** 在传统课堂中，学生表现出的虚无主义、叛逆或冷漠会被视为必须被纠正（否定）的违纪行为。斯宾诺莎模式要求教师将这些负面情绪视为构成情感想象力的“生产性材料”，引导全班对其背后的权力机制进行自由探索。
 > 3. **跨学科的[[Feeder Mechanism\|滋养机制]]** 鼓励学生利用想象力将相互独立的学科连接起来，而非被固化的学科边界框定。
 > 4. **无必然终点的[[Open-Mindedness|开放性]]（Without Necessary Resolution）** 不追求大一统的最终真理或强制共识，允许悬而未决的开放探索。
@@ -172,7 +175,7 @@ issuing_organization: ""
 
 > [!case] [[Theory of Knowledge\|知识论]]课堂的突破性学习（Breakthrough Learning）时刻
 > **背景**
-> 在[[International Baccalaureate\|国际文凭]]（IB）体系中，学生面临六门内容繁重、高度学术化的学科。习惯了这些科目中“被动接收与高效复制”的动态关系后，优等生在初次接触探究导向的 TOK（知识论）课程时，普遍遭遇严重的认知壁垒。本案例基于阿根廷圣乔治北校的 TOK 课堂实况观察。
+> 在[[International Baccalaureate\|国际文凭]]（IB）体系中，学生面临六门内容繁重、高度[[Academisation|学术化]]的学科。习惯了这些科目中“被动接收与高效复制”的动态关系后，优等生在初次接触探究导向的 TOK（知识论）课程时，普遍遭遇严重的认知壁垒。本案例基于阿根廷圣乔治北校的 TOK 课堂实况观察。
 > 
 > **现象表现：作为额外知识的“哲学快照”与情感异化**
 > 进入 TOK 课堂的学生，仍然期望像其他科目一样“被赋予知识”，以便在考试中重现。缺乏自然反思能力的学生，往往强行将复杂的哲学问题降维成可以背诵的“哲学与逻辑快照（snapshots）”。当教师不再提供标准答案、而是要求他们质疑既有假设时，这种悬空感引发了极大的负面情绪，学生表现出深度的疏离、冷漠，甚至是对常规教学秩序的虚无主义与叛逆。

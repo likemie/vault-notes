@@ -6,7 +6,7 @@ aliases:
 summary: "共同体成员在公共生活尤其是危机时刻互助合作、共担牺牲的品格与倾向；在政治哲学中构成古代德性正义传统与现代中立自由传统之间的核心张力。"
 type: concept
 domain: "educational-philosophy"
-related_count: 14
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -19,6 +19,7 @@ related_concepts:
   - "[[Price Gouging]]"
   - "[[Buen Vivir]]"
   - "[[Civic Obligation]]"
+  - "[[Social Contract]]"
   - "[[Commodification]]"
 related_theories: []
 related_methods: []
@@ -83,7 +84,7 @@ updated: 2026-12-30
 > **公共义务的市场化代价** 围绕征兵制与全志愿兵役制的争论表明，即使在市场主导的现代民主社会，公众对雇佣兵与战争外包的不安仍源自对公民德性、爱国精神与共同牺牲的重视。
 
 > [!claim] Sandel, M. J.
-> **陪审团审议、志愿军外包与[[Jean-Jacques Rousseau|卢梭]]的公民警告** 民主社会拒绝用劳动力市场雇佣职业陪审员，正是把法庭审议视为全体公民共享的[[Civic Obligation|公民义务]]与公民教育。同理，将国防完全交由市场招募、外籍兵源或私营军事公司，会像历史学家戴维·肯尼迪（David M. Kennedy）所警示的那样，使绝大多数免于服役风险的公民与前线士兵割裂，削弱发动战争时的政治问责；[[Jean-Jacques Rousseau|让-雅克·卢梭]]（Jean-Jacques Rousseau）在《社会契约论》（Rousseau, 1762）中更指出，公民一旦习惯花钱雇人代劳而不愿亲身承担公共义务，自由与国家便濒临衰败。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, pp. 84–90)]]
+> **陪审团审议、志愿军外包与[[Jean-Jacques Rousseau|卢梭]]的公民警告** 民主社会拒绝用劳动力市场雇佣职业陪审员，正是把法庭审议视为全体公民共享的[[Civic Obligation|公民义务]]与公民教育。同理，将国防完全交由市场招募、外籍兵源或私营军事公司，会像历史学家戴维·肯尼迪（David M. Kennedy）所警示的那样，使绝大多数免于服役风险的公民与前线士兵割裂，削弱发动战争时的政治问责；[[Jean-Jacques Rousseau|让-雅克·卢梭]]（Jean-Jacques Rousseau）在《[[Social Contract|社会契约]]论》（Rousseau, 1762）中更指出，公民一旦习惯花钱雇人代劳而不愿亲身承担公共义务，自由与国家便濒临衰败。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, pp. 84–90)]]
 
 ---
 

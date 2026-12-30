@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 71
+person_related_count: 72
 person_related_level: 7
 person_related_stars: "💎💎⭐"
 person_related_color: "#fef3c7"
@@ -55,6 +55,7 @@ related_concepts:
   - "[[Enigmatic Character]]"
   - "[[Natural Beauty]]"
   - "[[Culture Industry]]"
+  - "[[Good Will and Motive of Duty]]"
   - "[[Aesthetic Intuition]]"
   - "[[Typicality]]"
   - "[[Self-Cultivation]]"
@@ -192,7 +193,7 @@ updated: 2026-12-30
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 第 1–[[Argument_Hammermeister_2002_Cambridge_Ch02|2]]、[[Argument_Hammermeister_2002_Cambridge_Ch07|7]]、[[Argument_Hammermeister_2002_Cambridge_Ch08|8]]、[[Argument_Hammermeister_2002_Cambridge_Ch09|9]]、[[Argument_Hammermeister_2002_Cambridge_Ch10|10 章]]析康德美学范式及[[Friedrich Nietzsche|尼采]]、卡西尔、卢卡奇、海德格尔、伽达默尔与阿多诺的承继与批判。
 > - [[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009)]] — 考证康德启蒙哲学如何直接催生朱利安比较教育的永久和平蓝图。
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch05|第 5 章]]系统阐释康德以义务动机、自律与绝对命令为核心的伦理与契约正义观，并借性、谎言与政治案例检验其边界。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch05|第 5 章]]系统阐释康德以[[Good Will and Motive of Duty|义务动机]]、自律与绝对命令为核心的伦理与契约正义观，并借性、谎言与政治案例检验其边界。
 
 ---
 

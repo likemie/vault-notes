@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 7
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 11
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1806"
 died: "1873"
 lifespan: "1806–1873"
@@ -26,6 +26,8 @@ tags:
 related_concepts:
   - "[[Harm Principle]]"
   - "[[Higher and Lower Pleasures]]"
+  - "[[Human Dignity]]"
+  - "[[Categorical Imperative]]"
 related_theories:
   - "[[Utilitarianism]]"
 related_methods: []
@@ -34,9 +36,11 @@ related_persons:
   - "[[Jeremy Bentham]]"
   - "[[Socrates]]"
   - "[[Michael Sandel]]"
+  - "[[Immanuel Kant]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch02]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch05]]"
 confidence: high
 status: active
 created: 2026-12-29
@@ -64,7 +68,7 @@ updated: 2026-12-30
 
 > [!work-line] 主要著作
 > - **1859 — *On Liberty*** 英语世界个人自由的经典辩护；提出[[Harm Principle|伤害原则]]，论证保护异议与个性发展在长远上促进社会进步与人类官能的充分展开。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 49–52, 275)]]
-> - **1861 — *Utilitarianism*** 坚守以幸福为道德基础的立场，同时引入快乐的质性标准，以“兼具两种体验者的偏好”与人类尊严感区分高级快乐与低级快乐。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 52–56, 275)]]
+> - **1861 — *Utilitarianism*** 坚守以幸福为道德基础的立场，同时引入快乐的质性标准，以“兼具两种体验者的偏好”与[[Human Dignity|人类尊严]]感区分高级快乐与低级快乐。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 52–56, 275)]]
 
 ---
 

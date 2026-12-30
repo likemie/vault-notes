@@ -7,7 +7,7 @@ aliases:
 summary: "英国法学家亨利·梅因在古代法中提出的社会演进命题，指进步社会中个人逐步摆脱对父权制家族先赋身份的隶属，转为通过自由契约创设权利、义务与社会地位，构成现代主体性与现代教育理想确立的社会史转折。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
+related_count: 9
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -15,17 +15,26 @@ tags:
   - field/educational-philosophy
   - theme/modernity
   - theme/educational-ideal
-related_concepts: []
+related_concepts:
+  - "[[Noble Lie]]"
+  - "[[Natural Education]]"
+  - "[[Democratic Education]]"
+  - "[[Social Contract]]"
+  - "[[Inclusive Education]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Plato]]"
+  - "[[Jean-Jacques Rousseau]]"
+  - "[[John Dewey]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Peng_2009_GEO]]"
 confidence: medium
 status: active
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-30
 ---
 
 ---
@@ -70,7 +79,7 @@ updated: 2026-12-18
 > **社会史断裂对教育理想的重组** 当社会确定性由先赋身份转向个体契约，前现代等级教育理想失去合法性基础，现代教育随之围绕契约主体的养成展开。
 
 > [!claim] [[Argument_Peng_2009_GEO|彭正梅 (2009)]]
-> **现代教育围绕契约能力与平等参与展开双重理想建构** 梅因命题揭示了个人从依附家族向独立自决个体的根本性人格转变。相应地，现代教育学在“主体性即理性”的前提下先后建构了两种理想：早期形成[[Jean-Jacques Rousseau|卢梭]]的[[Natural Education|自然教育]]（爱弥儿幻象），聚焦于培养摆脱专制臣民身份、具备独立判断与契约能力的个体；随后形成[[John Dewey|杜威]]的[[Democratic Education|民主教育]]（民主幻象），着力于让自由个体平等参与社会契约的商讨与制定。[[Argument_Peng_2009_GEO|(彭正梅, 2009)]]
+> **现代教育围绕契约能力与平等参与展开双重理想建构** 梅因命题揭示了个人从依附家族向独立自决个体的根本性人格转变。相应地，现代教育学在“主体性即理性”的前提下先后建构了两种理想：早期形成[[Jean-Jacques Rousseau|卢梭]]的[[Natural Education|自然教育]]（爱弥儿幻象），聚焦于培养摆脱专制臣民身份、具备独立判断与契约能力的个体；随后形成[[John Dewey|杜威]]的[[Democratic Education|民主教育]]（民主幻象），着力于让自由个体平等参与[[Social Contract|社会契约]]的商讨与制定。[[Argument_Peng_2009_GEO|(彭正梅, 2009)]]
 
 ---
 

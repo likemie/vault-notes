@@ -8,7 +8,7 @@ aliases:
 summary: "康德哲学美学范畴，指个别直观形象中完全切合最高完满性概念的感性显现；康德断言唯有人体因在自身内部拥有道德目的而成为美的唯一理想，从而在依附美与至高审美价值之间建立起跨越形式与伦理的枢纽。"
 type: concept
 domain: "educational-philosophy"
-related_count: 20
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -23,8 +23,11 @@ related_concepts:
   - "[[Epoché]]"
   - "[[Free Play]]"
   - "[[The Sublime]]"
+  - "[[Aesthetic Shock]]"
   - "[[Judgment of Taste]]"
+  - "[[Human Dignity]]"
   - "[[Mimesis]]"
+  - "[[Aesthetic Contemplation]]"
   - "[[Sensual Appearance of the Idea]]"
   - "[[Kunstformen]]"
   - "[[Aesthetic Idea]]"
@@ -38,7 +41,8 @@ related_persons:
   - "[[Friedrich Schiller]]"
   - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Heinrich Gustav Hotho]]"
-related_facts: []
+related_facts:
+  - "[[Critique of Judgment]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
@@ -46,13 +50,13 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-11-24"
-updated: 2026-12-17
+updated: 2026-12-30
 ---
 
 ---
 
 > [!def] Ideal of Beauty
-> **美的理想（Ideal of Beauty / *Ideal der Schönheit*）** 是[[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）在《判断力批判》（1790, §17）中确立的[[Philosophical Aesthetics|美学]]范畴，指在个别直观形象中切合最高完满性概念的感性显现。康德断言，美的理想绝不能从无目的的[[Free Beauty|自由美]]中寻得，亦不能属于任何受制于外部实用目的的动物或建筑物，而**唯有在人体的形象中方能找到**；因为人是自然界中唯一在自身之内具有生存终极目的（道德自主性）的存在者，唯有人体能够将超感官的德性力量在可见的肉身姿态与神采中充分显现出来。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 26, 38)]]
+> **美的理想（Ideal of Beauty / *Ideal der Schönheit*）** 是[[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）在《[[Critique of Judgment|判断力批判]]》（1790, §17）中确立的[[Philosophical Aesthetics|美学]]范畴，指在个别直观形象中切合最高完满性概念的感性显现。康德断言，美的理想绝不能从无目的的[[Free Beauty|自由美]]中寻得，亦不能属于任何受制于外部实用目的的动物或建筑物，而**唯有在人体的形象中方能找到**；因为人是自然界中唯一在自身之内具有生存终极目的（道德自主性）的存在者，唯有人体能够将超感官的德性力量在可见的肉身姿态与神采中充分显现出来。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 26, 38)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 区别于一般的审美标准观念（即经验各例平均化的几何比例原型），美的理想要求超感官道德人格的感性流露。
@@ -83,7 +87,7 @@ updated: 2026-12-17
 > [!feature] 核心要素
 > - **自足的生存目的** 道德自主的主体在自身内部拥有存在的终极目的，免于沦为工具。
 > - **道德人格的可见显现** 将超感官的德性力量转化为可见的形体神采与高贵举止。
-> - **消极规矩与积极赞同分野** 超越无过错的学院技术标准，达致震撼心灵的心智升华。
+> - **消极规矩与积极赞同分野** 超越无过错的学院技术标准，达致[[Aesthetic Shock|震撼]]心灵的心智升华。
 
 ---
 
@@ -95,7 +99,7 @@ updated: 2026-12-17
 
 ---
 
-> [!concept-proposition] 命题二｜美的理想要求超越经验性几何均值，将审美评价提升为对人格尊严的直观感悟
+> [!concept-proposition] 命题二｜美的理想要求超越经验性几何均值，将审美评价提升为对[[Human Dignity|人格尊严]]的直观感悟
 > **学院规矩与生命神采的本体分野** 在《判断力批判》§17 中，康德辨析了由想象力综合经验各例得出的“审美标准观念”（*Normalidee*）与“美的理想”。前者正如按标准解剖学比例绘制的人像，其线条无可挑剔，但只能带来消极的不反感，无法激发生命的振奋；美的理想则要求超越几何均值，通过身体姿态展现出纯洁、坚定、仁慈等道德品质，使审美主体在感性直观中直接遭遇超感官的人性尊严。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, p. 38)]]
 
 > [!claim] Kant, I.
@@ -104,7 +108,7 @@ updated: 2026-12-17
 ---
 
 > [!dev-timeline] 概念演变
-> - **1755–1764 — 古典理想美的确立** [[Johann Joachim Winckelmann|温克尔曼]]在《关于[[Mimesis|摹仿]]希腊作品的沉思》与《古代艺术史》中，将希腊人体雕塑概括为“高贵的单纯与静穆的伟大”，奠定古典理想美典范。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, p. 36)]]
+> - **1755–1764 — 古典理想美的确立** [[Johann Joachim Winckelmann|温克尔曼]]在《关于[[Mimesis|摹仿]]希腊作品的[[Aesthetic Contemplation|沉思]]》与《古代艺术史》中，将希腊人体雕塑概括为“高贵的单纯与静穆的伟大”，奠定古典理想美典范。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, p. 36)]]
 > - **1790 — 批判美学的先验定位** 康德在《判断力批判》（§17）中将美的理想严格限定于表达道德性的人体，使审美与理性目的论实现对接。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 26, 38)]]
 > - **1793 — 优美与尊严的融合** [[Friedrich Schiller|席勒]]在《论优美与尊严》中推进康德学说，将人体的优美视为道德自由的本能表现，将尊严视为克制感官欲望的精神显现。
 > - **1820s — [[Georg Wilhelm Friedrich Hegel|黑格尔]]艺术史体系的核心轴线与文本考辨** 据现有听课笔记，黑格尔本人谈论的是“美的理想”（*Ideal of the Beautiful*），而通行本《美学讲演录》中的名言“[[Sensual Appearance of the Idea|理念的感性显现]]”极可能由[[Heinrich Gustav Hotho|霍托]]（Heinrich Gustav Hotho）铸造；在黑格尔的三种历史[[Kunstformen|艺术形式]]中，象征型、古典型与浪漫型分别对应对理想（即美的真正理念）的追求、达成与超越，基督教对十字架受难的描绘则使丑成为必然，从内部瓦解了古典美的理想。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 98–99, 229 n.14)]]

@@ -7,7 +7,7 @@ aliases:
 summary: "指超越新古典狭隘“公共品”修补的整体性治理与创新范式；强调国家、市场与社会在应对重大战略挑战与社会技术转型的全价值链中共同创造、塑造市场，并通过制度化附加条件与护栏条款确保公共投资创造普惠的集体经济、社会与生态福祉；同时强调技术发展必须实质交付于满足公众普遍利益与国家核心职能（如国防安全、医疗突破与高效公共服务），防范因技术被狭隘私人消费主义俘获而导致公共能力空心化与民主政体合法性危机。"
 type: concept
 domain: "science-policy"
-related_count: 73
+related_count: 77
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -19,8 +19,10 @@ tags:
   - theme/industrial-policy
   - theme/technological-republic
 related_concepts:
+  - "[[De-risking]]"
   - "[[Policy Conditionalities]]"
   - "[[Problem Solving]]"
+  - "[[Social Contract]]"
   - "[[Market Failure]]"
   - "[[Market Shaping and Creating]]"
   - "[[Innovation Desert]]"
@@ -35,6 +37,7 @@ related_concepts:
   - "[[Citizen Science]]"
   - "[[Modern Industrial Policy]]"
   - "[[Apprenticeship]]"
+  - "[[Ecological Justice]]"
   - "[[Neoliberalism]]"
   - "[[Economic Fundamentalism]]"
   - "[[Alienation]]"
@@ -48,6 +51,7 @@ related_concepts:
   - "[[Intellectual Capital]]"
   - "[[Man-Computer Symbiosis]]"
   - "[[Strategic Autonomy]]"
+  - "[[Knowledge Spillover]]"
   - "[[Lifelong Learning]]"
   - "[[The Sublime]]"
   - "[[Variable]]"
@@ -100,18 +104,18 @@ related_methods:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-11-19
+updated: 2026-12-30
 ---
 
 ---
 
 > [!def] Public Value
-> **公共价值（Public Value）** 是指由公共部门、私营企业与公民社会组织在应对重大战略挑战与社会技术转型的全价值链中，通过共同投资、协同研发、制度创新与民主协商所共同创造的集体性经济、社会、生态与国家安全福祉。在创新经济学、公共行政学与当代国家战略语境下，它超越了新古典经济学将公共干预严格局限于提供非排他性与非竞争性“公共品”（Public Good）的狭隘边界，主张国家不仅是市场摩擦的消极修补者或私营资本的单向去风险者，更是系统性新市场的共同创造者；公共投资的合法性不仅来自促进经济增长，更取决于能否将公共技术能力实质交付于国防安全、公共卫生、教育改革等普遍利益领域，并通过[[Policy Conditionalities|制度化附加条件]]与护栏条款将公共资本转化为普惠共享的社会回报。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 806–807)]]; [[Argument_Reynolds_2024_JICT|(Reynolds, 2024, pp. 5, 8–13)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|(Karp & Zamiska, 2025, pp. 7–13)]]
+> **公共价值（Public Value）** 是指由公共部门、私营企业与公民社会组织在应对重大战略挑战与社会技术转型的全价值链中，通过共同投资、协同研发、制度创新与民主协商所共同创造的集体性经济、社会、生态与国家安全福祉。在创新经济学、公共行政学与当代国家战略语境下，它超越了新古典经济学将公共干预严格局限于提供非排他性与非竞争性“公共品”（Public Good）的狭隘边界，主张国家不仅是市场摩擦的消极修补者或私营资本的单向[[De-risking|去风险]]者，更是系统性新市场的共同创造者；公共投资的合法性不仅来自促进经济增长，更取决于能否将公共技术能力实质交付于国防安全、公共卫生、教育改革等普遍利益领域，并通过[[Policy Conditionalities|制度化附加条件]]与护栏条款将公共资本转化为普惠共享的社会回报。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 806–807)]]; [[Argument_Reynolds_2024_JICT|(Reynolds, 2024, pp. 5, 8–13)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|(Karp & Zamiska, 2025, pp. 7–13)]]
 
 > [!concept-lens] 概念透镜
 > - **微观组织视阈** 要求公共机构树立探索试错与动态工程能力导向，克服规避风险的防卫型官僚文化，将绩效考核从“合规防错与支出达标”转向“催化创新溢出与社会[[Problem Solving|问题解决]]”。
 > - **中观政策与契约视阈** 推动政策工具从静态[[Cost-Benefit Analysis|成本收益分析]]（Cost-Benefit Analysis, CBA）转向动态公共价值监测，并在政府资助与税收激励中嵌入具有法律约束力的附加条件（如劳工标准、托儿服务、利润分成与再投资要求）。
-> - **宏观政治经济与国家安全视阈** 重新确立公私合作的平等社会契约；警惕科技资本完全被狭隘的消费主义与流量广告所俘获，确保国家核心公共职能（国防威慑、关键基础设施、公共健康）具备先进的技术交付能力，防范因公共职能失灵引发的民主政体合法性危机。
+> - **宏观政治经济与国家安全视阈** 重新确立公私合作的平等[[Social Contract|社会契约]]；警惕科技资本完全被狭隘的消费主义与流量广告所俘获，确保国家核心公共职能（国防威慑、关键基础设施、公共健康）具备先进的技术交付能力，防范因公共职能失灵引发的民主政体合法性危机。
 
 > [!citation-card] 现代使命型创新中的公共价值共创
 > 公共部门不应仅被视为解决[[Market Failure|市场失灵]]的被动修补者，而应作为积极的共同创造者与[[Market Shaping and Creating|市场塑造]]者；公共价值是通过公私部门协同推进重大社会使命、共同承担创新风险并实现全链条收益共享而内生创造的。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 806–807)]]
@@ -195,7 +199,7 @@ updated: 2026-11-19
 > **[[Modern Industrial Policy|现代产业政策]]契约治理与社会回报机制** 阐明如何通过法定附加条件将巨额公共资本补贴转化为包容性劳工福祉与社区公共价值。
 
 > [!claim] [[Argument_Reynolds_2024_JICT|Reynolds (2024)]]
-> **附加条件契约与公共价值护栏** 埃利萨贝思·雷诺兹（Elisabeth B. Reynolds）指出，21 世纪现代产业战略的成败不仅取决于财政投入的绝对规模，更取决于政策执行的契约机制设计（The "How"）。为防范公共资金沦为私营企业的无偿输血，政府必须在资助协议中嵌入严格的[[Policy Conditionalities|制度化附加条件]]（Conditionalities）与护栏条款（Guardrails）：在《芯片与科学法》（[[CHIPS and Science Act]], CHIPS Act）中，对申请超过 1.5 亿美元补贴的半导体制造企业强制要求提供可负担的优质托儿服务（Child Care）以吸纳女性与多元技能人才，设立超额利润分成（Upside Profit Sharing）机制使财政分享商业化暴利，并严禁企业利用补贴资金进行股票回购（Stock Buyback）；在《[[Inflation Reduction Act|通胀削减法]]》（Inflation Reduction Act, [[International Reading Association|IRA]]）中，将现行工资（Prevailing Wage）与注册[[Apprenticeship|学徒制]]（Registered Apprenticeship）标准作为享受 5 倍税收抵免的前置条件；能源部（[[Department of Energy]], DOE）更在竞争性资助中引入占 20% 评分权重的社区利益计划（Community Benefits Plan, CBP），并强制落实“环境正义 40 倡议”（Justice40 Initiative，确保 40% 的气候投资收益流向历史弱势社区）。这一系列契约工具将公共价值从抽象理念转化为具法律约束力的操作性手段。[[Argument_Reynolds_2024_JICT|(Reynolds, 2024, pp. 5, 8–13)]]
+> **附加条件契约与公共价值护栏** 埃利萨贝思·雷诺兹（Elisabeth B. Reynolds）指出，21 世纪现代产业战略的成败不仅取决于财政投入的绝对规模，更取决于政策执行的契约机制设计（The "How"）。为防范公共资金沦为私营企业的无偿输血，政府必须在资助协议中嵌入严格的[[Policy Conditionalities|制度化附加条件]]（Conditionalities）与护栏条款（Guardrails）：在《芯片与科学法》（[[CHIPS and Science Act]], CHIPS Act）中，对申请超过 1.5 亿美元补贴的半导体制造企业强制要求提供可负担的优质托儿服务（Child Care）以吸纳女性与多元技能人才，设立超额利润分成（Upside Profit Sharing）机制使财政分享商业化暴利，并严禁企业利用补贴资金进行股票回购（Stock Buyback）；在《[[Inflation Reduction Act|通胀削减法]]》（Inflation Reduction Act, [[International Reading Association|IRA]]）中，将现行工资（Prevailing Wage）与注册[[Apprenticeship|学徒制]]（Registered Apprenticeship）标准作为享受 5 倍税收抵免的前置条件；能源部（[[Department of Energy]], DOE）更在竞争性资助中引入占 20% 评分权重的社区利益计划（Community Benefits Plan, CBP），并强制落实“[[Ecological Justice|环境正义]] 40 倡议”（Justice40 Initiative，确保 40% 的气候投资收益流向历史弱势社区）。这一系列契约工具将公共价值从抽象理念转化为具法律约束力的操作性手段。[[Argument_Reynolds_2024_JICT|(Reynolds, 2024, pp. 5, 8–13)]]
 
 ---
 
@@ -281,7 +285,7 @@ updated: 2026-11-19
 > > 探讨在缺乏超国家财政转移的联盟体系中，追求全联盟公共价值（如供应链安全与[[Strategic Autonomy|战略自主]]）是否会恶化内部不平等。
 > >
 > > - **[[Argument_Bulfone_2024_IAI|Bulfone et al. (2024)]]** 警示指出，依赖成员国国家援助推进产业自主，将导致财力雄厚的核心国家独占工业溢出，损害单一市场公平竞争底线，产生“以割裂大市场为代价换取局部自主”的公共价值逆转。[[Argument_Bulfone_2024_IAI|(Bulfone et al., 2024, pp. 16–17)]]
-> > - **欧洲一体化辩护** 认为 [[Important Projects of Common European Interest|IPCEI]] 强制性跨境产学研网络（180 项跨国合作）与知识溢出机制能够在一定程度上平衡技术差距，并为后续建立泛欧共同工业投资基金提供制度试验。
+> > - **欧洲一体化辩护** 认为 [[Important Projects of Common European Interest|IPCEI]] 强制性跨境产学研网络（180 项跨国合作）与[[Knowledge Spillover|知识溢出]]机制能够在一定程度上平衡技术差距，并为后续建立泛欧共同工业投资基金提供制度试验。
 >
 > > [!axis] 教育作为民主公物的本真公共价值 vs [[Human Capital Theory|人力资本]]与国家竞争力工具
 > > 争论教育的首要公共价值是培养平等批判的民主公民，还是提升劳动力市场的生产率与全球竞争力。

@@ -8,7 +8,7 @@ aliases:
 summary: "以具体经验、实例或问题为起点，引导学生通过观察、分析与比较自主提炼规则、原理或概念结构的教学范式；与演译式显性教学相对，涵盖探究学习、问题导向学习与发现学习等多元形态；在实证二阶综合中曾因效应量偏低及概念错划引发关于元分析分类偏倚的学术审视。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 44
+related_count: 49
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -40,6 +40,8 @@ related_concepts:
   - "[[Teacher as Activator]]"
   - "[[Operationalization]]"
   - "[[Progressive Education]]"
+  - "[[Free-spirited Education]]"
+  - "[[Aesthetic Contemplation]]"
   - "[[Academic Achievement]]"
   - "[[Analytical Stance]]"
   - "[[Variable]]"
@@ -48,6 +50,7 @@ related_concepts:
   - "[[Category Mistake]]"
   - "[[Constructivist Paradigm]]"
   - "[[Epistemology]]"
+  - "[[Veil of Ignorance]]"
 related_theories:
   - "[[Cognitive Load Theory]]"
   - "[[Knowledge Building Theory]]"
@@ -63,15 +66,17 @@ related_persons:
   - "[[Hans Anand Pant]]"
   - "[[John Dewey]]"
   - "[[Jerome Bruner]]"
+  - "[[Yu Wei]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Wecker_2016_ZfE]]"
   - "[[Argument_Pant_2014_VisibleEvidence]]"
+  - "[[Argument_Yu_2017_EDR]]"
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-20
+updated: 2026-12-30
 ---
 
 ---
@@ -161,7 +166,7 @@ updated: 2026-12-20
 > - **2009 年 — 可见学习综合与低效应量争议** 约翰·哈蒂在《可见的学习》中仅采纳 Lott (1983) 数据，将归纳教学排在极低位次；特哈特（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014]]）指出其在欧洲大陆教学论界引发广泛争鸣。
 > - **2014 年 — 内部数据矛盾与文献遗漏核查** 潘特（[[Argument_Pant_2014_VisibleEvidence|Pant, 2014]]）揭露 Hattie (2009) 第 243 页表 1（$d = 0.06$）与第 208 页气压计（$d = 0.33$）存在内部矛盾，且表 1 无故遗漏 Klauer 与 Phye (2008，$d = 0.59$)。
 > - **2014–2016 年 — MetaX 数据混同与方法学审视** MetaX 纳入克劳尔认知训练研究使效应量上升至 $d = 0.57$；韦克尔等（[[Argument_Wecker_2016_ZfE|Wecker et al., 2016]]）发文严厉批判这一操作将特种心理训练与课堂归纳教学混淆，指明其分类违规。
-> - **2017 年 — 本土“有过程”的归纳教学实践** 于伟（[[Argument_Yu_2017_EDR|于伟, 2017]]）在“[[Free-spirited Education|率性教育]]”框架下提出由特殊到一般的“有过程”归纳教学，将其细化为归纳过程、知识产生过程、探究推理、沉思自省与真正学习产生五重智慧，并以情境/具象、操作/体验、对话/省思三环节推进小学课堂改革。
+> - **2017 年 — 本土“有过程”的归纳教学实践** [[Yu Wei|于伟]]（[[Argument_Yu_2017_EDR|于伟, 2017]]）在“[[Free-spirited Education|率性教育]]”框架下提出由特殊到一般的“有过程”归纳教学，将其细化为归纳过程、知识产生过程、探究推理、[[Aesthetic Contemplation|沉思]]自省与真正学习产生五重智慧，并以情境/具象、操作/体验、对话/省思三环节推进小学课堂改革。
 
 ---
 
@@ -235,4 +240,4 @@ updated: 2026-12-20
 > - [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]] — 系统审计哈蒂二级综合程序，揭露将归纳教学错划为克劳尔特种心理训练的分类漂移，批判其违背认知成就测量的违规操作。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 梳理哈蒂《可见的学习》排位清单，将归纳教学（$d = 0.06$）列为低效干预典型案例，审视微观变量排序对德语教学论传统带来的冲击（p. 18）。
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 核查 Hattie (2009) 表 1（$d = 0.06$）与前文气压计（$d = 0.33$）的内部矛盾，指出其遗漏 Klauer & Phye (2008, $d = 0.59$)，人为拉大激活者与促进者的效应差距（p. 141, fn. 3）。
-> - [[Argument_Yu_2017_EDR|于伟 (2017)]] — 在小学“率性教学”中提出由特殊到一般的“有过程”归纳教学，强调还原知识产生原初状态、操作体验与对话省思。
+> - [[Argument_Yu_2017_EDR|于伟 (2017)]] — 在小学“率性教学”中提出由特殊到一般的“有过程”归纳教学，强调还原知识产生[[Veil of Ignorance|原初状态]]、操作体验与对话省思。

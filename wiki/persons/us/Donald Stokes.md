@@ -11,14 +11,14 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 46
+person_related_count: 48
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
 born: "1927"
 died: "1997"
 lifespan: "1927–1997"
-updated: 2026-12-29
+updated: 2026-12-30
 tags:
   - person/political-scientist
   - person/policy-scholar
@@ -42,7 +42,6 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Discourse]]"
   - "[[Pragmatic Paradigm]]"
-  - "[[Document]]"
 related_theories:
   - "[[Pasteur's Quadrant]]"
   - "[[Developmental Network State]]"
@@ -51,6 +50,7 @@ related_theories:
   - "[[Stokes' Quadrant Model of Scientific Research]]"
 related_methods:
   - "[[Survey Research]]"
+  - "[[Analytic Framework]]"
 related_instruments: []
 related_persons:
   - "[[Michael Kratsios]]"
@@ -58,12 +58,12 @@ related_persons:
   - "[[Fred Block]]"
   - "[[Venkatesh Narayanamurti]]"
 related_facts:
+  - "[[International Schools Review]]"
   - "[[Science, The Endless Frontier 1945]]"
   - "[[Inspired Group]]"
   - "[[Science A New Golden Age 2026]]"
   - "[[Bell Labs]]"
   - "[[AlphaFold]]"
-  - "[[Semiconductor Research Corporation]]"
   - "[[Brookings Institution]]"
   - "[[Science in the National Interest 1994]]"
   - "[[National Science Foundation]]"
@@ -72,11 +72,13 @@ related_facts:
   - "[[Department of Energy]]"
   - "[[National Institutes of Health]]"
   - "[[Office of Science and Technology Policy]]"
+  - "[[Chinese National Laboratories]]"
 related_arguments:
   - "[[Argument_Fan_2026_BCAS]]"
   - "[[Argument_Narayanamurti_2013_IST]]"
   - "[[Argument_Kratsios_2026_OSTP]]"
   - "[[Argument_Block_2008_PS]]"
+  - "[[Argument_Lin_2026_JECNUES]]"
 confidence: high
 status: active
 created: 2026-10-02
@@ -85,8 +87,8 @@ created: 2026-10-02
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美国政治学家、公共政策学者、科学与技术政策理论家；普林斯顿大学伍德罗·威尔逊公共与国际事务学院（Woodrow Wilson School of Public and International Affairs）院长（1974–1992）；曾任密歇根大学政治学教授、社会研究所（ISR）资深研究员及英国纳菲尔德学院访问学者。
-> - **核心角色** 战后美国科学政策与研究分类学的重要革新者；在 1997 年出版的代表作《[[Pasteur's Quadrant|帕斯德象限]]：基础科学与技术创新》中，首次将[[Science, The Endless Frontier 1945|布什报告]]确立的一维线性滑动轴拓展为二维研究动机矩阵，确立了“由[[Use-Inspired Basic Research|应用启发的基础研究]]”（Use-Inspired Basic Research）的正式合法地位，不仅成为 1990 年代冷战终结与赤字攀升背景下科学界与美国政府“重新签约”的核心认知蓝图，更在 2026 年白宫科技报告《[[Science A New Golden Age 2026|科学：新的黄金时代]]》中被确立为解构当代前沿科技突破与重组联邦研发资助体系的四大理论支柱之一。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1059–1060)]]; [[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, pp. 32–33)]]; [[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 7, 158)]]
+> - **身份位置** 美国政治学家、公共政策学者、科学与技术政策理论家；普林斯顿大学伍德罗·威尔逊公共与国际事务学院（Woodrow Wilson School of Public and International Affairs）院长（1974–1992）；曾任密歇根大学政治学教授、社会研究所（[[International Schools Review|ISR]]）资深研究员及英国纳菲尔德学院访问学者。
+> - **核心角色** 战后美国科学政策与研究分类学的重要革新者；在 1997 年出版的代表作《[[Pasteur's Quadrant|帕斯德象限]]：基础科学与技术创新》中，首次将[[Science, The Endless Frontier 1945|布什报告]]确立的一维线性滑动轴拓展为二维研究动机矩阵，确立了“由[[Use-Inspired Basic Research|应用启发的基础研究]]”（Use-[[Inspired Group|Inspired]] Basic Research）的正式合法地位，不仅成为 1990 年代冷战终结与赤字攀升背景下科学界与美国政府“重新签约”的核心认知蓝图，更在 2026 年白宫科技报告《[[Science A New Golden Age 2026|科学：新的黄金时代]]》中被确立为解构当代前沿科技突破与重组联邦研发资助体系的四大理论支柱之一。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1059–1060)]]; [[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, pp. 32–33)]]; [[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 7, 158)]]
 > - **代表贡献** 创立帕斯德象限理论（Pasteur's Quadrant Model）；早期与安格斯·坎贝尔（Angus Campbell）等人合著《美国选民》（*The American Voter*, 1960）奠定了当代政治行为学与选民投票理论基础；深刻重塑了西方关于[[Scientific Autarky|科学自主]]与社会责任之间关系的政策契约。
 
 > [!citation-card] 斯托克斯对战后科技政策的重塑定位
@@ -144,7 +146,7 @@ created: 2026-10-02
 > [!influence-path] 影响路径
 > - **政策[[Paradigm|范式]]重构与多重契约交叠** 终结了战后“基础研究必须远离实用”的狭隘教条，为 1990 年代冷战遗产型契约、经济[[Competitiveness|竞争力]]型契约与健康研究特定契约的复合共存提供了[[Epistemology|认识论]]基石；为[[National Science Foundation|美国国家科学基金会]]（NSF）、能源部（[[Department of Energy|DOE]]）及国立卫生研究院（[[National Institutes of Health|NIH]]）设立重大战略使命导向的跨学科研究计划提供了理论正当性。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1059–1060)]]
 > - **[[Developmental Network State|发展型网络国家]]跨越[[Valley of Death|死亡之谷]]的认识论支柱** 斯托克斯的[[Pasteur's Quadrant|巴斯德象限]]被政治社会学家[[Fred Block|弗雷德·布洛克]]（Fred Block）系统吸收，用于破除战后线性模型与[[Market Fundamentalism|市场原教旨主义]]神话，论证美国[[Developmental Network State|发展型网络国家]]（DNS）主动介入早期技术概念验证与应用研发的理论合法性。[[Argument_Block_2008_PS|(Block, 2008, pp. 173–174)]]
-> - **2026 联邦科技体制改革的理论基石** 在白宫科技政策办公室（[[Office of Science and Technology Policy|OSTP]]）2026 年战略报告中，斯托克斯理论被直接运用于诊断联邦资助机构对 1950 年代学科与单 PI 课题组的僵化固守，推动政策转向组合式资助、[[Focused Research Organization|聚焦研究组织]]（FRO）与开放国家实验室基础设施。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 7–8, 21–26)]]
+> - **2026 联邦科技体制改革的理论基石** 在白宫科技政策办公室（[[Office of Science and Technology Policy|OSTP]]）2026 年战略报告中，斯托克斯理论被直接运用于诊断联邦资助机构对 1950 年代学科与单 PI 课题组的僵化固守，推动政策转向组合式资助、[[Focused Research Organization|聚焦研究组织]]（FRO）与开放[[Chinese National Laboratories|国家实验室]]基础设施。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 7–8, 21–26)]]
 > - **高等教育与[[University-Industry Collaboration|产学合作]]路径** 促使全球[[Research Universities|研究型大学]]重新审视学术评价体系，使兼顾工业转化与前沿文章发表的应用基础研究摆脱“二等学术”的偏见，直接推动了现代高校[[Technology Transfer|技术转移]]与企业联合实验室的蓬勃发展。
 > - **理论演进路径** 启发了后续学者对[[Linear Model of Innovation|线性创新模型]]的系统解构，成为纳拉亚纳穆尔提等人提出[[Discovery-Invention Cycle|发现-发明循环]]理论的重要思想前阶与对话靶标。[[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, pp. 32–33)]]
 
@@ -176,7 +178,7 @@ created: 2026-10-02
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Lin_2026_JECNUES|林炊利 (2026)]] — 在讨论教育、科技与人才一体推进的三维分析框架中，援引斯托克斯的巴斯德象限作为核心认识论依据，拆解基础认识与应用目的互斥的二元划分，论证三者在循环创新网络中构成相互嵌入的多重维度。
+> - [[Argument_Lin_2026_JECNUES|林炊利 (2026)]] — 在讨论教育、科技与人才一体推进的三维[[Analytic Framework|分析框架]]中，援引斯托克斯的巴斯德象限作为核心认识论依据，拆解基础认识与应用目的互斥的二元划分，论证三者在循环创新网络中构成相互嵌入的多重维度。
 > - [[Argument_Block_2008_PS|Block (2008)]] — 在《游泳逆流》中吸收斯托克斯[[Stokes' Quadrant Model of Scientific Research|巴斯德象限模型]]，论证现代重大突破多发生在[[Use-Inspired Basic Research|应用启发的基础研究]]象限，为联邦公共研发网络介入[[Valley of Death|死亡之谷]]提供[[Epistemology|认识论]]支撑。
 > - [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]] — 白宫科技体制改革报告以[[Pasteur's Quadrant|巴斯德象限]]说明从晶体管、信息论到 AlphaFold 和量子器件的研究如何兼顾基础探索与实际应用，并据此建议重组联邦资助机构，设立中等规模工程科学组织和反馈回路自主实验室（Closed-Loop Autonomous Labs）。
 > - [[Argument_Fan_2026_BCAS|樊春良 (2026)]] — 从[[Social Contract of Science|科学社会契约]]演化视角，论述斯托克斯[[Pasteur's Quadrant|巴斯德象限]]如何成为 1990 年代美国应对冷战终结与赤字攀升、推动科学与社会“重新签约”并构建复合型契约的核心[[Epistemology|认识论]]支柱。

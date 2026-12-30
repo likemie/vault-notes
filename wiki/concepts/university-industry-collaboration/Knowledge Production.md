@@ -7,7 +7,7 @@ aliases:
 summary: "知识的创造、建构与合法化过程。在宏观治理与地缘场域揭示资本偏向、跨国指标自指性、国家教育督导对单一范式知识的行政建构与清洗，以及大国脱钩对知识策源地地位的冲击；在微观教学场域指向学习者在协商共同体中依托证据协调自主生成新知并内化审议价值。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 198
+related_count: 199
 related_level: 19
 related_stars: "💎💎💎💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -63,6 +63,7 @@ related_concepts:
   - "[[Theoretical Knowledge]]"
   - "[[Research Utilization]]"
   - "[[Funder Coalition for URE]]"
+  - "[[Social Contract]]"
   - "[[National Innovation System]]"
   - "[[Gold Standard Science]]"
   - "[[Robot Scientist]]"
@@ -364,7 +365,7 @@ updated: 2026-12-30
 > **地缘技术政治学与知识生产结构性变迁** 剖析国家科技政策在从二战后“科学契约”向“技术导向型契约”转变过程中，知识生产如何脱离大学自由探索的自主空间，沦为大国竞争中即时获取技术能力的从属工具。
 
 > [!claim] [[Argument_Fan_2026_BCAS|樊春良 (2026)]]
-> **知识生产的技术化降维与三轨分化假说** 樊春良论证指出，战后[[Science, The Endless Frontier 1945|布什报告]]将大学基础科学知识生产确立为国家繁荣与公共知识蓄水池（[[Pool of Knowledge]]）的源头；然而在当前大国地缘技术博弈白热化的新时期，2026 年美国白宫科技政策办公室（[[Office of Science and Technology Policy|OSTP]]）报告《迈向新的黄金时代：美国科学政策的范式转变》标志着技术导向型社会契约的实质确立。在这一新契约下，自由探索与基础知识生产从国家科技战略的认知中枢被降格为服务国家技术统治力的即时功能组件；知识生产的分流机制加剧，分化为三大异质轨道：一是联邦政府高度自上而下掌控的国家安全任务型轨道；二是受制于《[[Research Security|科研安全]]政策》严苛审查、阻断传统国际合作的大学轨道；三是依赖海量商业算力与闭源数据、日益脱离公共学术同行评议的大科技公司垄断轨道。这种三轨分化深刻动摇了大学作为全球公共知识生产策源地的中心地位。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1061–1064)]]
+> **知识生产的技术化降维与三轨分化假说** 樊春良论证指出，战后[[Science, The Endless Frontier 1945|布什报告]]将大学基础科学知识生产确立为国家繁荣与公共知识蓄水池（[[Pool of Knowledge]]）的源头；然而在当前大国地缘技术博弈白热化的新时期，2026 年美国白宫科技政策办公室（[[Office of Science and Technology Policy|OSTP]]）报告《迈向新的黄金时代：美国科学政策的范式转变》标志着技术导向型[[Social Contract|社会契约]]的实质确立。在这一新契约下，自由探索与基础知识生产从国家科技战略的认知中枢被降格为服务国家技术统治力的即时功能组件；知识生产的分流机制加剧，分化为三大异质轨道：一是联邦政府高度自上而下掌控的国家安全任务型轨道；二是受制于《[[Research Security|科研安全]]政策》严苛审查、阻断传统国际合作的大学轨道；三是依赖海量商业算力与闭源数据、日益脱离公共学术同行评议的大科技公司垄断轨道。这种三轨分化深刻动摇了大学作为全球公共知识生产策源地的中心地位。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1061–1064)]]
 
 ---
 

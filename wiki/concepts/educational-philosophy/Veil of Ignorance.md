@@ -7,21 +7,34 @@ aliases:
 summary: "约翰·罗尔斯在《正义论》中构建的思想实验装置，通过暂时屏蔽社会契约参与者关于自身阶层、性别、种族、天赋、家庭背景与价值信念的一切特殊信息，确立平等的原初状态以推导公平的正义原则。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 13
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/justice
   - theme/political-philosophy
   - theme/equality
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Social Contract]]"
+  - "[[Epoché]]"
+  - "[[Necessary and Sufficient Conditions]]"
+  - "[[Harm Principle]]"
+  - "[[Difference Principle]]"
+  - "[[Moral Arbitrariness]]"
+related_theories:
+  - "[[Utilitarianism]]"
+  - "[[Libertarianism]]"
+  - "[[Justice as Fairness]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[John Rawls]]"
+  - "[[John Locke]]"
+  - "[[Michael Sandel]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Sandel_2009_AllenLane_Ch06]]"
 confidence: high
 status: draft
 created: 2026-12-30
@@ -34,7 +47,7 @@ updated: 2026-12-30
 > 无知之幕（Veil of Ignorance）是[[John Rawls|约翰·罗尔斯]]（John Rawls）在《正义论》（*A Theory of Justice*, 1971）中提出的核心思想实验装置。该装置要求共同商定社会基本正义原则的各方暂时无法获知任何关于自身特殊身份的信息，从而使所有人在议价能力与知识完全对等的原初状态（Original Position）中进行选择，以此校正现实世界的偶然不平等并保证所达成契约原则的公平性。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 141, 150–151)]]
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 一种程序性信息屏蔽装置，在假设性社会契约中排除特殊利益、地位优势与价值偏见对原则选择的扭曲。
+> - **含义** 一种程序性信息屏蔽装置，在假设性[[Social Contract|社会契约]]中排除特殊利益、地位优势与价值偏见对原则选择的扭曲。
 > - **用途** 解释为何一个从未实际发生的假设性协议能够克服现实契约的胁迫与信息不对称，具备比实际协议更纯粹的道德约束力。
 > - **边界** 属于检验社会基本结构正义原则的规范思想实验，并不假设人们在现实生活中全由自利驱动，也不替代日常具体交易契约。
 
@@ -45,8 +58,8 @@ updated: 2026-12-30
 
 > [!boundary]- 概念边界
 > - 区别于实际契约与历史制宪：实际协议受制于谈判筹码与信息差，即便代表性充分也无法单凭同意本身保证条款公正，如 1787 年美国宪法虽经代表与各州批准却仍容忍奴隶制。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 142–143)]]
-> - 区别于[[John Locke|洛克]]（John Locke）的默示同意：行走于公共道路等默认受益行为难以在道德上等同于正式批准宪法。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, p. 140)]]
-> - 区别于现实心理预设：无知之幕要求各方在思想实验中以理性自利者身份悬置道德与宗教信念，但并不假定人们在现实生活中只受自利动机支配。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, p. 141)]]
+> - 区别于洛克（[[John Locke]]）的默示同意：行走于公共道路等默认受益行为难以在道德上等同于正式批准宪法。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, p. 140)]]
+> - 区别于现实心理预设：无知之幕要求各方在思想实验中以理性自利者身份[[Epoché|悬置]]道德与宗教信念，但并不假定人们在现实生活中只受自利动机支配。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, p. 141)]]
 
 ---
 
@@ -71,12 +84,12 @@ updated: 2026-12-30
 > **契约公平的条件重构** 现实契约之所以无法自证公正，根源在于签约各方身处不平等的权力与信息位置；无知之幕通过校正初始签约境况，使自律与互惠两项契约理想得以完全实现。
 
 > [!claim] [[Michael Sandel|Sandel, M. J.]]
-> **假设性契约的道德强化机制** 通过剖析实际契约中同意既非道德义务的充分条件（如棒球卡不公平交易与 5 万美元修马桶诈骗）也非必要条件（如大卫·休谟房屋修缮案与互惠义务），桑德尔指出实际契约的道德分量来自自律与互惠两项理想。现实中的谈判优势与信息不对称持续削弱这两项理想，而罗尔斯的无知之幕使所有参与者立于完全相同的处境来商定公民基本权利义务，消除了任何无意或有意利用议价优势的空间，从而使假设性契约成为比实际契约更具道德约束力的纯粹形态。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 144–151)]]
+> **假设性契约的道德强化机制** 通过剖析实际契约中同意既非道德义务的[[Necessary and Sufficient Conditions|充分条件]]（如棒球卡不公平交易与 5 万美元修马桶诈骗）也非必要条件（如大卫·休谟房屋修缮案与互惠义务），桑德尔指出实际契约的道德分量来自自律与互惠两项理想。现实中的谈判优势与信息不对称持续削弱这两项理想，而罗尔斯的无知之幕使所有参与者立于完全相同的处境来商定公民基本权利义务，消除了任何无意或有意利用议价优势的空间，从而使假设性契约成为比实际契约更具道德约束力的纯粹形态。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 144–151)]]
 
 ---
 
-> [!concept-proposition] 命题二｜无知之幕下的理性审慎导向平等基本自由原则与差异原则
-> **未知落点下的风险防备** 当个体不知道幕布揭开后自己是多数派还是受压迫的宗教少数派、是亿万富翁还是无家可归者时，其理性选择会自然排斥功利主义与纯粹放任市场。
+> [!concept-proposition] 命题二｜无知之幕下的理性审慎导向平等基本[[Harm Principle|自由原则]]与[[Difference Principle|差异原则]]
+> **未知落点下的风险防备** 当个体不知道幕布揭开后自己是多数派还是受压迫的宗教少数派、是亿万富翁还是无家可归者时，其理性选择会自然排斥[[Utilitarianism|功利主义]]与纯粹放任市场。
 
 > [!claim] [[John Rawls|Rawls, J.]]
 > **对功利主义与放任市场的双重拒斥** 在无知之幕背后，没人愿意冒着沦为被投入狮群取悦观众的基督徒的风险去选择[[Utilitarianism|功利主义]]，因此各方会一致确立优先于总体福利的平等基本自由原则；同样，尽管人人都可能成为比尔·盖茨，但也可能沦为无家可归者，因而各方会回避让人陷入赤贫无助的[[Libertarianism|自由至上主义]]放任制度，转而选择允许改善最不利者处境之不平等的[[Difference Principle|差异原则]]。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 141–142, 151–152)]]

@@ -10,7 +10,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 25
+fact_related_count: 29
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -25,6 +25,8 @@ related_concepts:
   - "[[Research Universities]]"
   - "[[Competitiveness]]"
   - "[[Scientific Literacy]]"
+  - "[[Social Economy]]"
+  - "[[Social Contract]]"
   - "[[Epistemology]]"
   - "[[Cooperative Research and Development Agreement]]"
   - "[[Technology Transfer Office]]"
@@ -36,11 +38,13 @@ related_concepts:
 related_theories:
   - "[[Social Contract of Science]]"
   - "[[Pasteur's Quadrant]]"
+  - "[[Utilitarianism]]"
 related_facts:
   - "[[Office of Science and Technology Policy]]"
   - "[[National Science Foundation]]"
   - "[[National Institutes of Health]]"
   - "[[Department of Defense]]"
+  - "[[Chinese National Laboratories]]"
   - "[[National Science and Technology Council]]"
   - "[[Advanced Technology Program]]"
   - "[[National Nanotechnology Initiative]]"
@@ -54,14 +58,14 @@ related_persons:
 confidence: high
 status: draft
 created: 2026-10-05
-updated: 2026-11-19
+updated: 2026-12-30
 ---
 
 ---
 
 > [!policy-context] 政策背景
 > - **发布时间 / 发布主体** 1994 年 8 月由美国总统比尔·克林顿（Bill Clinton）与副总统阿尔·戈尔（Al Gore）联合发布，[[Office of Science and Technology Policy|白宫科学技术政策办公室]]（Office of Science and Technology Policy, OSTP）主导编制。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1059–1060)]]
-> - **适用地区 / 对象** 全美联邦研发资助部门（[[National Science Foundation|NSF]]、[[National Institutes of Health|NIH]]、[[Department of Defense|DoD]]、DoE 等）、[[Research Universities|研究型大学]]、国家实验室以及高新技术产业界。
+> - **适用地区 / 对象** 全美联邦研发资助部门（[[National Science Foundation|NSF]]、[[National Institutes of Health|NIH]]、[[Department of Defense|DoD]]、DoE 等）、[[Research Universities|研究型大学]]、[[Chinese National Laboratories|国家实验室]]以及高新技术产业界。
 > - **问题背景** 伴随苏联解体与冷战结束，支撑战后近半个世纪科研高资助的“国家安全统摄性”发生动摇；与此同时，联邦面临庞大财政赤字，国会与社会公众强烈要求削减非必要公共支出，质疑科研经费“无条件投入必定带来长期福祉”的传统假定。
 > - **制度位置** 这是美国政府继 1945 年[[Vannevar Bush|万尼瓦尔·布什]]（Vannevar Bush）《科学——无止境的边疆》之后，半个世纪以来首部由总统中枢发布的国家级综合科学政策白皮书，标志着美国科学政策正式由“冷战国家安全模式”迈入“经济[[Competitiveness|竞争力]]与社会问责模式”。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1059)]]
 
@@ -74,12 +78,12 @@ updated: 2026-11-19
 > - **政策目标** 保持前沿领跑、强化基础探索与国家目标结合、构筑政产学研发战略伙伴关系、培育世界一流科技人才及提高全民[[Scientific Literacy|科学素养]]。
 > - **适用对象** 联邦资助机构、[[Research Universities|研究型大学]]学术共同体、国家实验室科研人员与私营企业研发部门。
 > - **政策工具** 设立[[National Science and Technology Council|国家科学技术委员会]]（NSTC）跨部门统筹机制、推进[[Advanced Technology Program|先进技术计划]]（ATP）与产学研联合技术计划。
-> - **约束机制** 强化研发预算竞争性项目制审核、引入纳税人绩效问责，促使科研申请明确论证社会经济贡献。
+> - **约束机制** 强化研发预算竞争性项目制审核、引入纳税人绩效问责，促使科研申请明确论证[[Social Economy|社会经济]]贡献。
 
 > [!citation-card] 关键条文
 > 克林顿与戈尔政府于 1994 年发布《科学与国家利益》，将科学功能由“支撑国防安全”全面转向“支撑经济繁荣、环境保护与社会公平”，在安全统摄性减退、经济竞争与问责压力上升的背景下，开创了战后[[Social Contract of Science|科学社会契约]]的重新签约期。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1059–1060)]]
 >
-> *In August 1994, the Clinton-Gore administration released "Science in the National Interest," comprehensively shifting the institutional function of science from supporting national defense to bolstering economic prosperity, environmental protection, and social equity, thereby initiating the re-negotiation of the post-war social contract of science.*
+> *In August 1994, the Clinton-Gore administration released "Science in the National Interest," comprehensively shifting the institutional function of science from supporting national defense to bolstering economic prosperity, environmental protection, and social equity, thereby initiating the re-negotiation of the post-war [[Social Contract|social contract]] of science.*
 
 ---
 
@@ -132,7 +136,7 @@ updated: 2026-11-19
 > [!debates] 政策争议
 >
 > > [!axis] “纯粹自由探索”与“经济国家主义”之争
-> > 各方对政策是否导致短视功利主义存在分歧。
+> > 各方对政策是否导致短视[[Utilitarianism|功利主义]]存在分歧。
 > >
 > > - **传统学术共同体** 忧虑过分强调“国家利益”与经济拉动效应会导致短视功利主义，侵蚀基础科学应对不可预测未来的战略储备功能。
 > > - **新[[Competitiveness|竞争力]]学派与政策制定者** 坚持在全球化产业竞争时代，纳税人经费必须对国家核心经济命脉有所交代，科学界不能游离于国家产业政策之外。

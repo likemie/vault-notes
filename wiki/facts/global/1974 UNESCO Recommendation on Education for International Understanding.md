@@ -10,7 +10,7 @@ subtype: policy
 region: "global"
 fact_region: "global"
 fact_kind: "policy"
-fact_related_count: 11
+fact_related_count: 12
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Sustainability Education]]"
   - "[[Lifelong Learning]]"
   - "[[Development Education]]"
+  - "[[Social Contract]]"
   - "[[Community of Shared Future for Mankind]]"
 related_theories: []
 related_methods: []
@@ -41,7 +42,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
@@ -68,7 +69,7 @@ updated: 2026-12-21
 > [!timeline] 政策时间线
 > - 1946 年 [[UNESCO|联合国教科文组织]]提出[[Education for International Understanding|国际理解教育]]理念。
 > - 1974 年 UNESCO 第 18 届大会通过《关于促进国际理解、合作与和平的教育以及关于人权与基本自由的教育的建议书》，为各国推进国际理解教育拟定系统行动方案。
-> - 2022 年 UNESCO 发布《1974年建议书》修订本，纳入[[Global Citizenship|全球公民]]教育与[[Sustainability Education|可持续发展教育]]，并呼应《[[Reimagining Our Futures Together|一起重新构想我们的未来：为教育打造新的社会契约]]》关于构建教育新社会契约的呼吁。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
+> - 2022 年 UNESCO 发布《1974年建议书》修订本，纳入[[Global Citizenship|全球公民]]教育与[[Sustainability Education|可持续发展教育]]，并呼应《[[Reimagining Our Futures Together|一起重新构想我们的未来：为教育打造新的社会契约]]》关于构建教育新[[Social Contract|社会契约]]的呼吁。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
 
 ---
 

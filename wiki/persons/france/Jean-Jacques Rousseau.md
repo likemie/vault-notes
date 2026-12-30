@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 25
+person_related_count: 29
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -32,10 +32,12 @@ related_concepts:
   - "[[Child-Centered Curriculum]]"
   - "[[National Character]]"
   - "[[Discourse]]"
+  - "[[Social Contract]]"
   - "[[Natural Education]]"
   - "[[Alienation]]"
   - "[[Western Learner]]"
   - "[[Ideal Learner]]"
+  - "[[Civic Obligation]]"
   - "[[Progressive Education]]"
   - "[[Phronesis]]"
   - "[[Climatic Determinism]]"
@@ -49,6 +51,7 @@ related_theories:
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Jin Li]]"
   - "[[Socrates]]"
   - "[[Francis Bacon]]"
   - "[[John Dewey]]"
@@ -58,6 +61,7 @@ related_facts: []
 related_arguments:
   - "[[Argument_Li_2012_Cambridge]]"
   - "[[Argument_Anderson_2016_Verso_Ch04]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch04]]"
   - "[[Argument_Anderson_2016_Verso_Ch07]]"
   - "[[Argument_Anderson_2016_Verso]]"
 confidence: high
@@ -71,9 +75,9 @@ updated: 2026-12-30
 > [!person-profile] 人物档案
 > - **身份位置** 法语哲学家、教育思想家与政治理论家（1712–1778），出生于日内瓦共和国，启蒙时代激进异见学者与浪漫主义先驱。
 > - **核心角色** 现代[[Child-Centered Curriculum|儿童中心教育]]哲学与人民主权学说的核心开创者；在西方学习传统中确立了批判怀疑与内在好奇享受的双重特质，其关于气候与[[National Character|国民性格]]的学说亦在近代跨大西洋殖民[[Discourse|话语]]中受到广泛讨论。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 33–36)]]；[[Argument_Anderson_2016_Verso_Ch04|(Anderson, 2016, pp. 60–63)]]
-> - **代表贡献** 著有《论人类不平等的起源》《社会契约论》《爱弥儿》与《忏悔录》，提出自然状态、[[Natural Education|消极教育]]、公意学说与儿童内在成长节律。
+> - **代表贡献** 著有《论人类不平等的起源》《[[Social Contract|社会契约]]论》《爱弥儿》与《忏悔录》，提出自然状态、[[Natural Education|消极教育]]、公意学说与儿童内在成长节律。
 
-> [!citation-card] 李瑾论卢梭对文明[[Alienation|异化]]的批判与西方学习传统的双重开创
+> [!citation-card] [[Jin Li|李瑾]]论卢梭对文明[[Alienation|异化]]的批判与西方学习传统的双重开创
 > 卢梭继承了[[Socrates|苏格拉底]]与[[Francis Bacon|培根]]的批判怀疑精神，以激进方式批判当时的教育、政治和宗教体制。他对儿童天然倾向的强调，使他成为[[Western Learner|西方学习者]]天然好奇心、兴趣和内在享受特质的关键理论开创者。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 33–36)]]
 >
 > *Rousseau inherited the critical spirit of Socrates and Bacon, but attacked the educational, political, and religious establishments of his day in a far more radical manner... His emphasis on children's natural inclinations laid the foundation for the Western learner's natural curiosity and enjoyment of learning.*
@@ -120,7 +124,7 @@ updated: 2026-12-30
 > >
 > > *Everything is good as it leaves the hands of the Author of things; everything degenerates in the hands of man... The first education, then, ought to be purely negative.*
 
-> [!person-thesis] 主张三｜合法国家秩序基于公意契约，亲身履行公民义务方能维系道德与政治自由
+> [!person-thesis] 主张三｜合法国家秩序基于公意契约，亲身履行[[Civic Obligation|公民义务]]方能维系道德与政治自由
 > 卢梭指出，唯一的合法政治权威必须源于全体社会成员自愿缔结的社会契约。个体通过将自身及其一切权利完全转让给整个共同体，形成了体现公共善与正义原则的公意（General Will）；由于每个成员共同构成主权者的一部分，个体服从公意本质上是服从自己所立的法则，由此克服自然状态下力量强制的脆弱性，迈向道德与政治自由。在《社会契约论》（第三卷第 15 章）中，卢梭进一步强调，一旦公民宁愿掏钱雇兵而不愿亲身履行[[Civic Obligation|公民义务]]，国家便濒临衰亡，强制劳役反倒比花钱免役的赋税更不违背自由。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, p. 87)]]
 >
 > > [!thesis-quote] 《社会契约论》（1762）

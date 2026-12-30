@@ -9,7 +9,7 @@ aliases:
 summary: "主流西方政治学与正统教育政策分析的基石国家范式，假定国家是超越生产关系与社会阶级结构的自主政治实体与中立裁判者，将公立教育界定为国家提供给全体公民的均质公共品，遭到马克思主义与批判教育政治社会学关于阶级霸权与资本积累矛盾的根本性解构"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 15
+theory_related_count: 17
 theory_related_level: 1
 theory_related_stars: "⭐"
 theory_related_color: "#dbeafe"
@@ -21,6 +21,7 @@ tags:
   - paradigm/liberal-pluralism
 related_concepts:
   - "[[Paradigm]]"
+  - "[[Social Contract]]"
   - "[[Construct]]"
   - "[[Technical Rationality]]"
   - "[[Return on Investment]]"
@@ -33,6 +34,7 @@ related_theories:
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[John Stuart Mill]]"
   - "[[Harry S. Truman]]"
   - "[[Karl Marx]]"
   - "[[Paulo Freire]]"
@@ -44,7 +46,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-28
-updated: 2026-12-14
+updated: 2026-12-30
 ---
 
 ---
@@ -53,7 +55,7 @@ updated: 2026-12-14
 > - **解释对象** 现代国家机构、法律秩序与公共政策（包括公共教育系统）的合法性基础、运作动力与社会功能。
 > - **理论问题** 解释在一个多元利益集团竞逐资源的民主社会中，公共政策如何达成妥协并维护全社会的普遍福祉。
 > - **理论类型** 规范性与解释性政治学理论[[Paradigm|范式]]。
-> - **知识位置** 洛克、密尔古典自由主义政治哲学与现代罗伯特·达尔（Robert Dahl）[[Pluralism|多元主义]]民主理论的交汇点；是主流技术官僚教育规划的默认哲学底座。
+> - **知识位置** 洛克、[[John Stuart Mill|密尔]]古典自由主义政治哲学与现代罗伯特·达尔（Robert Dahl）[[Pluralism|多元主义]]民主理论的交汇点；是主流技术官僚教育规划的默认哲学底座。
 
 > [!claim] 核心判断
 > 自由多元主义国家理论将国家构想为一个自主的政治体系，独立于生产方式与阶级结构之外；国家表现为一个中立的裁判者，监督并调控不同利益集团与精英之间的资源竞争，并将国家视作个体成员的集体创造物，旨在向绝大多数公民提供包括国防、法治与公共教育在内的均质共同社会产品。[[Argument_Olmos_Torres_2009_StateTheories|(Olmos & Torres, 2009, p. 78)]]
@@ -61,7 +63,7 @@ updated: 2026-12-14
 ---
 
 > [!theory-origin] 提出者如何形成理论
-> - **提出者与原始文本** 渊源于霍布斯、洛克的社会契约论以及托克维尔、阿瑟·本特利（Arthur Bentley）、戴维·[[Harry S. Truman|杜鲁门]]（David Truman）与罗伯特·达尔（Robert Dahl, 1961《谁统治？》）的现代多元民主论。
+> - **提出者与原始文本** 渊源于霍布斯、洛克的[[Social Contract|社会契约]]论以及托克维尔、阿瑟·本特利（Arthur Bentley）、戴维·[[Harry S. Truman|杜鲁门]]（David Truman）与罗伯特·达尔（Robert Dahl, 1961《谁统治？》）的现代多元民主论。
 > - **原初问题** 资本主义工业化催生大量工会、商业行会、公民团体与政党，如何证明政治权力没有被单一垄断阶层篡夺，而是分布在多元竞争渠道之中。
 > - **理论资源与材料** 英美自由主义宪政实践、两党选举制与利益集团游说博弈制度。
 > - **形成路径** 将政治领域从经济基础中抽离，将权力定义为“多中心博弈的分散影响”，国家官僚被定位为客观遵从法律程序、中立汇总民意偏好的服务中介。

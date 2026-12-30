@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 33
+person_related_count: 34
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -40,6 +40,7 @@ related_concepts:
   - "[[Value Neutrality]]"
   - "[[Christian Conservatism]]"
   - "[[Aesthetic Semblance]]"
+  - "[[Human Dignity]]"
   - "[[Politicity of Education]]"
   - "[[Causal Over-determination]]"
   - "[[Technical Rationality]]"
@@ -68,7 +69,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-28
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -112,7 +113,7 @@ updated: 2026-12-29
 ---
 
 > [!person-thesis] 主张一｜[[Official Knowledge|官方知识]]受制于[[Post-Fordism|后福特制]]劳动过程与课程技术控制逻辑，具有鲜明的政治属性
-> 阿普尔解构了[[Official Knowledge|官方知识]]的中立[[Aesthetic Semblance|假象]]，揭示课程不仅是权力的分配装置，更是资本积累与国家统识博弈的政治产物。在福特制向[[Post-Fordism|后福特制]]的[[Paradigm|范式]]转型中，资本主义国家为了培养顺应弹性资本积累的劳动力，引入课程形态的技术控制逻辑——将知识原子化、模块化和技能包化，通过标准测试与责任追究制剥夺教师与学生的批判空间；教育研究者与行动者的任务在于联合工会与基层民众夺回课程民主权，将学校转化为捍卫人类尊严的抵抗阵地。[[Argument_Olmos_Torres_2009_StateTheories|(Apple, 1982; Olmos & Torres, 2009, p. 79)]]
+> 阿普尔解构了[[Official Knowledge|官方知识]]的中立[[Aesthetic Semblance|假象]]，揭示课程不仅是权力的分配装置，更是资本积累与国家统识博弈的政治产物。在福特制向[[Post-Fordism|后福特制]]的[[Paradigm|范式]]转型中，资本主义国家为了培养顺应弹性资本积累的劳动力，引入课程形态的技术控制逻辑——将知识原子化、模块化和技能包化，通过标准测试与责任追究制剥夺教师与学生的批判空间；教育研究者与行动者的任务在于联合工会与基层民众夺回课程民主权，将学校转化为捍卫[[Human Dignity|人类尊严]]的抵抗阵地。[[Argument_Olmos_Torres_2009_StateTheories|(Apple, 1982; Olmos & Torres, 2009, p. 79)]]
 >
 > > [!thesis-quote] 奥尔[[Marcel Mauss|莫斯]]与托雷斯转述阿普尔论后福特制与课程技术控制
 > > 伴随资本主义生产方式向后福特制模型的范式转型，学校课程形态越来越屈从于工业生产中的技术控制逻辑。通过推行高度预先编制、按步考核的模块化技能单元，资本主义国家一方面对劳动力进行灵活的[[Cognitive Deskilling|去技能化]]与再技能化改造，另一方面将受教育者塑造为追求功利竞争、沉溺于消费选择的“占有性个人”。[[Argument_Olmos_Torres_2009_StateTheories|(Apple, 1982; Olmos & Torres, 2009, p. 79)]]

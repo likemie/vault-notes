@@ -13,7 +13,7 @@ aliases:
 summary: "彼得·A·霍尔与戴维·索斯基斯于2001年提出的比较政治经济学经典分析框架；以企业为核心协调主体，将发达资本主义划分为自由市场经济体（LMEs）与协调型市场经济体（CMEs），强调金融、劳资、职业培训与公司治理间的跨领域制度互补性；施特雷克与希伦等学者后续批判其功能主义与超稳定假定，揭示两类体制在制度互补性遮蔽下共同走向渐进自由化的演化轨迹。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 38
+theory_related_count: 39
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Patient Capital]]"
   - "[[Feedback]]"
   - "[[Neoliberalism]]"
+  - "[[Social Contract]]"
   - "[[Social Regime]]"
   - "[[Institutional Layering]]"
   - "[[Institutional Drift]]"
@@ -132,7 +133,7 @@ updated: 2026-12-30
 > 宏观生产体制的组织逻辑不仅约束私营企业，而且深度形塑公共与准公共部门（如高等教育、科研机构）的演化轨迹。一旦特定制度安排确立，它将通过政策反馈机制（Policy [[Feedback]]）催生庞大的既得利益选民群体与文化正当性预设。当面临共同的[[Neoliberalism|新自由主义]]市场化压力时，不同生产体制对外部冲击的吸纳方式展现出深度的路径依赖：自由主义体制下顺理成章的激进商品化，在保守协调体制下会触发剧烈的社会自我防御与政治回弹。[[Argument_Schulze-Cleven_2017_HE|(Schulze-Cleven et al., 2017, pp. 803–804)]]
 
 > [!example|notitle]
-> 在高等教育[[Academic Capitalism|学术资本主义]]推进中，美国（LME）依托亲市场合法性传统，大学学费在十年内翻倍并催生万亿美元学生贷款金融衍生品；而在德国（保守协调 CME），七个联邦州在 2000 年代初尝试引入每学期仅 500 欧元的大学学费，却在全德学生运动抗议与公投压力下被迫全面废止。在德国，免费公立教育被视为战后社会契约不可剥夺的基石，而美国则视教育成本为个体在资本市场上自负盈亏的[[Human Capital Theory|人力资本]]投资。
+> 在高等教育[[Academic Capitalism|学术资本主义]]推进中，美国（LME）依托亲市场合法性传统，大学学费在十年内翻倍并催生万亿美元学生贷款金融衍生品；而在德国（保守协调 CME），七个联邦州在 2000 年代初尝试引入每学期仅 500 欧元的大学学费，却在全德学生运动抗议与公投压力下被迫全面废止。在德国，免费公立教育被视为战后[[Social Contract|社会契约]]不可剥夺的基石，而美国则视教育成本为个体在资本市场上自负盈亏的[[Human Capital Theory|人力资本]]投资。
 
 > [!theory-proposition] 命题四｜静态互补性假定掩盖了两类体制在内生演进中向[[Liberalization|自由化]]漂移的共同轨迹
 > 原初资本主义多样性框架假定制度互补性赋予体制强大的自我修复与稳态适应能力，推导出“外生冲击将强化既有国家模式差异”的趋同防御论（即 LME 越发自由化，CME 越发巩固协调）。然而这一功能主义逻辑将制度简化为企业解决交易费用的工具，忽视了制度作为充满分配斗争的社会规制秩序（[[Social Regime|Social Regimes]]）。在现实历史演进中，协调型经济体内部同样经历了系统性的解体与重塑：通过[[Institutional Layering|制度分层]]引入去规制的非标准劳工、集体谈判由于服务业扩展而发生[[Institutional Drift|制度漂移]]、企业理事会转化为协助削减成本的工具，呈现出跨越生产体制边界、向自由化普遍趋同的内生演化浪潮。[[Argument_Streeck_Thelen_2005_OUP|(Streeck & Thelen, 2005, pp. 4–7, 30–31)]]

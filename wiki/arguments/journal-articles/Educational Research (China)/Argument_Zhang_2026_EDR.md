@@ -28,11 +28,11 @@ related_concepts:
   - "[[Global Citizenship]]"
   - "[[Global Competence]]"
   - "[[Sustainability Education]]"
+  - "[[Social Contract]]"
   - "[[Global Perspectives]]"
   - "[[Multiculturalism]]"
   - "[[Leading Country in Education]]"
   - "[[Axiology]]"
-  - "[[Creativity]]"
   - "[[Benevolence]]"
   - "[[People-to-People Connectivity]]"
   - "[[South-South Cooperation]]"
@@ -42,7 +42,6 @@ related_concepts:
   - "[[Augmented Reality]]"
   - "[[Inquiry-Based Learning]]"
   - "[[Problem Solving]]"
-  - "[[Zero-Sum Competition]]"
 related_theories:
   - "[[Path Dependence]]"
   - "[[Clash of Civilizations]]"
@@ -50,9 +49,9 @@ related_methods:
   - "[[Role-playing]]"
 related_instruments: []
 related_persons:
+  - "[[Derek Heater]]"
   - "[[Samuel P. Huntington]]"
   - "[[Karl Marx]]"
-  - "[[Derek Heater]]"
 related_facts:
   - "[[Outline of Building a Leading Education Nation 2024-2035]]"
   - "[[Belt and Road Initiative]]"
@@ -60,10 +59,10 @@ related_facts:
   - "[[1974 UNESCO Recommendation on Education for International Understanding]]"
   - "[[Reimagining Our Futures Together]]"
   - "[[Global Governance Initiative]]"
-  - "[[Global Civilization Initiative]]"
   - "[[Universal Declaration on Cultural Diversity]]"
-  - "[[Global Security Initiative]]"
   - "[[Global Development Initiative]]"
+  - "[[Global Security Initiative]]"
+  - "[[Global Civilization Initiative]]"
   - "[[ASEAN Regional Forum]]"
   - "[[Forum on China-Africa Cooperation]]"
 related_arguments: []
@@ -72,14 +71,14 @@ sources:
 part_of:
 status: draft
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-30
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Zhang_2026_EDR"
 argument_key: "Argument_Zhang_2026_EDR"
 argument_display_title: "构建人类命运共同体何以引领中国国际理解教育持续发展"
 argument_kind: "journal-article"
-argument_related_count: 42
+argument_related_count: 41
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -144,14 +143,14 @@ issuing_organization: ""
 
 > [!evidence-grid] 支撑双方理念相通的三项依据
 > - **人类命运共同体形成完整框架** 自 2013 年首次提出以来，2023 年 12 月中央外事工作会议将其概括为建设五个世界的目标、共商共建共享的路径、[[Common Values of Humanity|全人类共同价值]]的遵循、新型国际关系的支撑、三大全球倡议的引领与高质量共建[[Belt and Road Initiative|一带一路]]的平台（人民日报, 2023a）；2025 年 9 月 1 日[[Global Governance Initiative|全球治理倡议]]在“上海合作组织+”会议上提出后（习近平, 2025a），发展、安全、文明、治理四大倡议格局成型。该理念已连续八年写入联合国大会决议，成为各国人民共建美好世界的最大公约数（王毅, 2025）。
-> - **国际理解教育兼顾理性认知与情感共鸣** 自 1946 年[[UNESCO|联合国教科文组织]]提出这一理念，经《1974年建议书》制定行动方案（UNESCO, 1974a），至 2022 年修订本将[[Global Citizenship|全球公民]]教育与[[Sustainability Education|可持续发展教育]]纳入框架并重申国际理解、合作与和平不可分割（UNESCO, 2022），其宗旨始终指向和平、合作与跨文化尊重。英国学者[[Derek Heater|德里克·希特（Derek Heater）]]指出，理解同时包含理性认知层面的领会与感性情感层面的共鸣（Heater, 1982），这使国际理解教育超越单纯的知识传授，保有独特的人文关怀。
+> - **国际理解教育兼顾理性认知与情感共鸣** 自 1946 年[[UNESCO|联合国教科文组织]]提出这一理念，经《1974年建议书》制定行动方案（UNESCO, 1974a），至 2022 年修订本将[[Global Citizenship|全球公民]]教育与[[Sustainability Education|可持续发展教育]]纳入框架并重申国际理解、合作与和平不可分割（UNESCO, 2022），其宗旨始终指向和平、合作与跨文化尊重。英国学者[[Derek Heater|德里克·希特]]（Derek Heater）指出，理解同时包含理性认知层面的领会与感性情感层面的共鸣（Heater, 1982），这使国际理解教育超越单纯的知识传授，保有独特的人文关怀。
 > - **双方都将人类整体利益放在首位** 人类命运共同体倡导的和平、发展、公平、正义、民主、自由与国际理解教育坚持的理解、合作、和平精神一致，二者都跳出狭隘的民族中心视角，主张不同国家、种族、语言与信仰群体在平等尊重中开展对话。
 
 > [!sub-claim] 2. 应对全球分裂需要国际方案与教育培养配合
 
 > [!challenges] 全球分裂带来的双重挑战
 > - **国际秩序与治理赤字扩大** 和平、发展、安全与治理赤字不断加深，冷战思维、霸权主义与保护主义持续抬头（习近平, 2025b）。
-> - **教育与价值观危机凸显** UNESCO 2021 年报告《[[Reimagining Our Futures Together|一起重新构想我们的未来：为教育打造新的社会契约]]》警示，经济不平等扩大、气候变化、生物多样性减少、民主倒退、社会政治两极分化以及不宽容和暴力常态化正引发严峻的价值观危机，呼吁以终身受教育权确立教育作为公共事业的新社会契约（联合国教科文组织, 2022, pp. 8–9）。
+> - **教育与价值观危机凸显** UNESCO 2021 年报告《[[Reimagining Our Futures Together|一起重新构想我们的未来：为教育打造新的社会契约]]》警示，经济不平等扩大、气候变化、生物多样性减少、民主倒退、社会政治两极分化以及不宽容和暴力常态化正引发严峻的价值观危机，呼吁以终身受教育权确立教育作为公共事业的新[[Social Contract|社会契约]]（联合国教科文组织, 2022, pp. 8–9）。
 
 > [!interdependence] 国际方案与教育培养如何双向配合
 > **人类命运共同体** ⇄ **国际理解教育**
@@ -165,18 +164,18 @@ issuing_organization: ""
 
 > [!sub-claim] 1. 全人类共同价值打破西方价值垄断
 
-> [!contrast-table] 全人类共同价值与西方“普世[[Axiology|价值论]]”的对比
-> | 比较维度 | [[Common Values of Humanity\|全人类共同价值]] | 西方“普世价值论” |
+> [!contrast-table] 全人类共同价值与西方“普世价值论”的对比
+> | 比较维度 | [[Common Values of Humanity\|全人类共同价值]] | 西方“普世[[Axiology\|价值论]]” |
 > |---|---|---|
 > | **文明观基础** | 尊重世界文明多样性，坚持文明平等、互鉴、对话、包容，不以一种文明代替另一种文明（中华人民共和国国务院新闻办公室, 2023a, p. 9；人民日报, 2023b） | 西方中心主义文明观，把西方文明置于中心并夸大文明差异 |
 > | **价值诠释方式** | 凝聚不同文明共识，承认各文明对和平、发展、公平、正义、民主、自由的多元诠释 | 把西方自由、民主、人权标准强加给其他社会；[[Samuel P. Huntington\|塞缪尔·亨廷顿（Samuel P. Huntington）]]指出“普世文明”是西方对付非西方社会的意识形态（亨廷顿, 2013, p. 45） |
-> | **国际关系后果** | 寻求价值平衡，以文明交流推动国际合作，与 UNESCO《[[Universal Declaration on Cultural Diversity|世界文化多样性宣言]]》等文件呼应 | 助长[[Clash of Civilizations\|文明冲突论]]与文明优越论，加剧国际紧张与对话隔阂 |
+> | **国际关系后果** | 寻求价值平衡，以文明交流推动国际合作，与 UNESCO《[[Universal Declaration on Cultural Diversity\|世界文化多样性宣言]]》等文件呼应 | 助长[[Clash of Civilizations\|文明冲突论]]与文明优越论，加剧国际紧张与对话隔阂 |
 
 > [!sub-claim] 2. 培养目标要从理解世界转向共建世界
 
 > [!dimension] [[Global Co-builder|全球共建者]]的认知、情感与行动三方面素养
 > - **认知：合作共赢的国际交往思维**
->   人类命运共同体强调各国前途命运紧密相连、应合作共赢（中华人民共和国国务院新闻办公室, 2023a, p. 10）。学生需要摒弃[[Zero-Sum Competition|零和博弈]]的冷战思维，建立相互尊重、公平正义、合作共赢的交往观，学会识别共同利益与各国相互依存关系，用正和思维分析和解决全球问题。
+>   人类命运共同体强调各国前途命运紧密相连、应合作共赢（中华人民共和国国务院新闻办公室, 2023a, p. 10）。学生需要摒弃零和博弈的冷战思维，建立相互尊重、公平正义、合作共赢的交往观，学会识别共同利益与各国相互依存关系，用正和思维分析和解决全球问题。
 > - **情感：共创未来的使命感与担当**
 >   超越对文化差异的浅层认知，涵养全球视野、人类情怀与可持续未来观，把建设持久和平、普遍安全、共同繁荣、开放包容、清洁美丽世界的目标内化为个人追求。
 > - **行动：共商共建共享的实践能力**
@@ -196,7 +195,7 @@ issuing_organization: ""
 > | **[[Global Governance Initiative\|全球治理倡议]]** | 治理体系变革完善 | 全球治理原则、国际秩序改革方案、中国参与全球治理的立场与实践 |
 
 > [!warrant]- 文明传承与创新为何贯穿四大内容模块
-> 四大全球倡议各有侧重、并行不悖，分别从发展、安全、文明与治理四个方面支撑人类命运共同体建设，避免国际理解教育内容泛化（王毅, 2025）。关于发展、安全与治理的讨论都离不开各自植根的文明传统，全球文明倡议主张挖掘各国历史文化的时代价值，推动优秀传统文化在现代化进程中实现[[Creativity|创造性]]转化与创新性发展（人民日报, 2023b）。人类命运共同体既继承天下大同、和而不同、[[Benevolence|仁爱]]和平、亲仁善邻等中华优秀传统思想，又吸纳[[Karl Marx|马克思]]主义共同体思想。只有扎根自身传统、开放吸收世界文明成果，国际理解教育内容才能既有深度又能持久。
+> 四大全球倡议各有侧重、并行不悖，分别从发展、安全、文明与治理四个方面支撑人类命运共同体建设，避免国际理解教育内容泛化（王毅, 2025）。关于发展、安全与治理的讨论都离不开各自植根的文明传统，全球文明倡议主张挖掘各国历史文化的时代价值，推动优秀传统文化在现代化进程中实现创造性转化与创新性发展（人民日报, 2023b）。人类命运共同体既继承天下大同、和而不同、[[Benevolence|仁爱]]和平、亲仁善邻等中华优秀传统思想，又吸纳[[Karl Marx|马克思]]主义共同体思想。只有扎根自身传统、开放吸收世界文明成果，国际理解教育内容才能既有深度又能持久。
 
 > [!sub-claim] 4. 一带一路把国际理解带出课堂
 

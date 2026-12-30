@@ -12,7 +12,7 @@ subtype: policy
 region: singapore
 fact_region: "singapore"
 fact_kind: "policy"
-fact_related_count: 21
+fact_related_count: 22
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Alienation]]"
   - "[[Tactical Marketisation]]"
+  - "[[Social Contract]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Developmental State]]"
@@ -120,7 +121,7 @@ updated: 2026-12-30
 > | [[Tactical Marketisation]] | 概念 | 经济检讨委员会是强[[Developmental State\|发展型国家]]采纳战术性市场化工具推动公共部门改革的顶层政策策源地。 |
 > | [[Singapore University Corporatisation]] | 事实 | 委员会直接提出并促成的旗舰公立大学去行政化改制成果。 |
 > | [[Singapore Education Hub Policy]] | 事实 | 委员会下属服务业小组系统规划并确立的“环球校园”战略蓝图。 |
-> | [[Developmental State]] | 理论 | 展现发展型国家在面临外部严重危机时主动重塑经济与社会契约的超强调适能力。 |
+> | [[Developmental State]] | 理论 | 展现发展型国家在面临外部严重危机时主动重塑经济与[[Social Contract\|社会契约]]的超强调适能力。 |
 
 ---
 

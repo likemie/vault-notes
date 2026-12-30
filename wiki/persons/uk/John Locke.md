@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 14
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 21
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "1632"
 died: "1704"
 lifespan: "1632–1704"
@@ -29,24 +29,31 @@ tags:
 related_concepts:
   - "[[Empiricism]]"
   - "[[Epistemology]]"
-  - "[[Certainty of Knowledge]]"
+  - "[[Social Contract]]"
+  - "[[Self-Ownership]]"
   - "[[Enlightenment]]"
   - "[[Humility]]"
+  - "[[Student Attitude]]"
   - "[[Mind and Its Wonders]]"
+  - "[[Certainty of Knowledge]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Plato]]"
   - "[[René Descartes]]"
+  - "[[Jin Li]]"
   - "[[Socrates]]"
+  - "[[Anthony Ashley-Cooper]]"
+  - "[[Michael Sandel]]"
   - "[[George Berkeley]]"
-  - "[[Jean-Jacques Rousseau]]"
   - "[[Francis Bacon]]"
   - "[[Immanuel Kant]]"
+  - "[[Jean-Jacques Rousseau]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Li_2012_Cambridge]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch05]]"
 confidence: medium
 status: active
 created: 2026-05-22
@@ -57,7 +64,7 @@ updated: 2026-12-30
 
 > [!person-profile] 人物档案
 > - **身份位置** 英国哲学家与医生（1632–1704），西方[[Empiricism|经验论]]传统与古典自由主义的核心开创者。
-> - **核心角色** 在[[Epistemology|认识论]]上以白板说对抗[[Plato|柏拉图]]与[[René Descartes|笛卡尔]]的先天论，在李瑾对西方心智传统的追溯中代表与[[Socrates|苏格拉底]]—柏拉图—笛卡尔路线形成激进反题的经验论传统[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 29–30)]]；在政治哲学上提出自然权利、社会契约与有限政府学说；在教育学上开创近代英美务实教育传统。
+> - **核心角色** 在[[Epistemology|认识论]]上以白板说对抗[[Plato|柏拉图]]与[[René Descartes|笛卡尔]]的先天论，在[[Jin Li|李瑾]]对西方心智传统的追溯中代表与[[Socrates|苏格拉底]]—柏拉图—笛卡尔路线形成激进反题的经验论传统[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 29–30)]]；在政治哲学上提出自然权利、[[Social Contract|社会契约]]与有限政府学说；在教育学上开创近代英美务实教育传统。
 > - **代表贡献** 《人类理解论》（白板说与第一/第二性质区分）、《政府论两篇》（不可剥夺的自然权利与有限政府）、《教育漫话》（绅士教育与习惯养成）。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 26, 29–30, 35)]]
 
 ---
@@ -65,7 +72,7 @@ updated: 2026-12-30
 > [!timeline] 生平与职涯
 > - **1632** 出生于英格兰萨默塞特郡灵顿（Wrington），父亲为清教徒律师。
 > - **1652–1667** 就读于牛津大学基督堂学院，获学士与硕士学位并留校任教；对经院哲学不满，转向[[René Descartes|笛卡尔]]哲学与实验科学。
-> - **1667** 出任沙夫茨伯里伯爵（Lord Shaftesbury，辉格党创始人）的家庭医生、秘书与政治顾问，深刻影响其政治思想。
+> - **1667** 出任[[Anthony Ashley-Cooper|沙夫茨伯里]]伯爵（Lord Shaftesbury，辉格党创始人）的家庭医生、秘书与政治顾问，深刻影响其政治思想。
 > - **1675–1679** 因政治局势紧张旅居法国，深入接触笛卡尔哲学与欧洲思想界。
 > - **1683–1688** 因涉嫌参与辉格党反对查理二世的密谋流亡荷兰，期间完成《人类理解论》与《政府论》主要草稿（待核）。
 > - **1688–1689** 光荣革命后随玛丽公主返英，1689 年相继出版《政府论两篇》与《论宗教宽容》，1690 年出版《人类理解论》。
@@ -91,9 +98,9 @@ updated: 2026-12-30
 > > *All knowledge, perhaps except logic and mathematics, derives from our experience; all previously regarded metaphysical knowledge and world concepts are attributed to the linguistic terms we use, and even religious revelation must be judged by reason.*
 
 > [!person-thesis] 主张二｜自然权利不可任意处分，有限政府源于历史性社会契约，教育旨在通过习惯养成培育理性绅士
-> 在政治哲学上，洛克主张人在自然状态中平等自由并享有不可剥夺的生命、自由与财产权利；他拒绝无限度的自我所有权，以生命与自由来自上帝馈赠为由否定人可任意处分自身，同时主张合法政府源于人们在历史上自愿订立的社会契约，政府一旦违背保护权利的信托，人民有权反抗与更换政府。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 104, 139)]] 在教育哲学上，《教育漫话》以培养健康、有德性、有判断力的绅士为目标，强调身体锻炼优先、习惯养成重于知识灌输，倡导游戏学习与游历体验（待核）。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 35)]]
+> 在政治哲学上，洛克主张人在自然状态中平等自由并享有不可剥夺的生命、自由与财产权利；他拒绝无限度的[[Self-Ownership|自我所有权]]，以生命与自由来自上帝馈赠为由否定人可任意处分自身，同时主张合法政府源于人们在历史上自愿订立的社会契约，政府一旦违背保护权利的信托，人民有权反抗与更换政府。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 104, 139)]] 在教育哲学上，《教育漫话》以培养健康、有德性、有判断力的绅士为目标，强调身体锻炼优先、习惯养成重于知识灌输，倡导游戏学习与游历体验（待核）。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 35)]]
 >
-> > [!thesis-quote] 桑德尔评述洛克不可剥夺权利论
+> > [!thesis-quote] [[Michael Sandel|桑德尔]]评述洛克不可剥夺权利论
 > > 即便作为财产权与有限政府的伟大理论家，约翰·洛克也拒绝主张无限的自我占有权，否定人们可以随心所欲处分自身生命与自由；但洛克的不可剥夺权利论诉诸上帝，这给寻求非宗教道德根基者带来了难题。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, p. 104)]]
 > >
 > > *Even John Locke (1632–1704), the great theorist of property rights and limited government, does not assert an unlimited right of self-possession. He rejects the notion that we may dispose of our life and liberty however we please. But Locke’s theory of unalienable rights invokes God, posing a problem for those who seek a moral basis for rights that does not rest on religious assumptions.*
@@ -101,9 +108,9 @@ updated: 2026-12-30
 ---
 
 > [!influence-path] 影响路径
-> - **认识论与经验传统** 开启对心智本质与经验认知运作的替代性探究，直接启发[[George Berkeley|贝克莱]]与大卫·休谟（David Hume）进一步推进经验论；在[[Certainty of Knowledge|知识确定性]]演变中，洛克是继[[Francis Bacon|培根]]之后以更可行方法重振求知道路的代表人物。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 25–26, 29–30)]]
-> - **宪政民主与权利理论** 其自然权利与社会契约论深刻塑造现代宪政民主，美国《独立宣言》的“生命、自由和追求幸福”直接脱胎于洛克“生命、自由和财产”的表述；但康德批评其权利论依赖上帝前提、其契约论诉诸难以证实的历史事实，转而提出以理性尊严与想象原初契约替代。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 104, 139)]]
-> - **教育思想与启蒙影响** 《教育漫话》与[[Immanuel Kant|康德]]的教育论著在西方教育史中并列受引，其经由经验、习惯与榜样施教的务实渐进风格成为英美教育思想的重要资源；启蒙运动思想家伏尔泰亦盛赞洛克以[[Humility|谦逊]]态度写出了“灵魂的历史”（待核）。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 35)]]
+> - **认识论与经验传统** 开启对心智本质与经验认知运作的替代性探究，直接启发[[George Berkeley|贝克莱]]与大卫·休谟（David Hume）进一步推进经验论；在知识确定性演变中，洛克是继[[Francis Bacon|培根]]之后以更可行方法重振求知道路的代表人物。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 25–26, 29–30)]]
+> - **宪政民主与权利理论** 其自然权利与社会契约论深刻塑造现代宪政民主，美国《独立宣言》的“生命、自由和追求幸福”直接脱胎于洛克“生命、自由和财产”的表述；但[[Immanuel Kant|康德]]批评其权利论依赖上帝前提、其契约论诉诸难以证实的历史事实，转而提出以理性尊严与想象原初契约替代。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 104, 139)]]
+> - **教育思想与启蒙影响** 《教育漫话》与[[Immanuel Kant|康德]]的教育论著在西方教育史中并列受引，其经由经验、习惯与榜样施教的务实渐进风格成为英美教育思想的重要资源；[[Enlightenment|启蒙运动]]思想家伏尔泰亦盛赞洛克以[[Humility|谦逊]][[Student Attitude|态度]]写出了“灵魂的历史”（待核）。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 35)]]
 
 ---
 

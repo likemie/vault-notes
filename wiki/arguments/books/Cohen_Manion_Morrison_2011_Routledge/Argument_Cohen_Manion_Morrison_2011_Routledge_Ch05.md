@@ -11,9 +11,9 @@ title: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch05"
 argument_key: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch05"
 argument_display_title: "Research Methods in Education · Ch05"
 argument_kind: "book-chapter"
-argument_related_count: 56
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
+argument_related_count: 61
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 book_title: "Research Methods in Education"
 publisher: "Routledge"
@@ -39,10 +39,13 @@ related_concepts:
   - "[[Purpose Statement]]"
   - "[[Gatekeepers]]"
   - "[[Hawthorne Effect]]"
+  - "[[Language Experience Approach]]"
   - "[[Research Scope]]"
+  - "[[Student Attitude]]"
   - "[[Confidentiality]]"
   - "[[Access and Acceptance in Research]]"
   - "[[Research Purpose]]"
+  - "[[Human Dignity]]"
   - "[[Research Topic]]"
   - "[[Non-maleficence and Beneficence in Research]]"
   - "[[Computer Simulation]]"
@@ -50,6 +53,7 @@ related_concepts:
   - "[[Sensitive Research]]"
   - "[[Rich and Thick Description]]"
   - "[[Betrayal in Research]]"
+  - "[[Harm Principle]]"
   - "[[Creativity]]"
   - "[[Deception in Research]]"
   - "[[Hypothesis]]"
@@ -64,6 +68,7 @@ related_concepts:
 related_theories:
   - "[[Situated Ethics]]"
   - "[[Seedhouse's Ethical Pyramid]]"
+  - "[[Utilitarianism]]"
   - "[[Absolutist and Relativist Ethics]]"
 related_methods:
   - "[[Ethnography]]"
@@ -93,7 +98,7 @@ sources:
 part_of: "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
 status: draft
 created: 2026-06-18
-updated: 2026-11-17
+updated: 2026-12-30
 ---
 > [!logic-map]- 论证结构
 > ```mermaid
@@ -362,7 +367,7 @@ Ruane (2005, p. 21) 进一步提出"多少信息才算足够"的问题。她认�
 >
 > **第一层：官方许可**
 > - 联系适当官员和/或校董会主席、校长或院长
-> - 某些地方教育当局（LEAs）坚持研究请求必须通过 LEA 办公室。检查所在地区的要求
+> - 某些地方教育当局（LEAs）坚持研究请求必须通过 [[Language Experience Approach|LEA]] 办公室。检查所在地区的要求
 > - 如果研究涉及教师作为参与者，可能需要向利益相关者提出提议并协商条件
 >
 > **第二层：关键人物的许可**
@@ -398,7 +403,7 @@ Ruane (2005, p. 21) 进一步提出"多少信息才算足够"的问题。她认�
 > - **使用组织内已接受的沟通渠道** 如果信息仅限于单一通道，研究可能被与该通道相关的利益所同化
 
 > [!warning] 信息透明的限度
-> Aronson and Carlsmith (1969) 指出，无法想象研究群体压力对从众的影响的研究者提前宣布他们的意图。但另一方面，沉默共谋是危险立场。Festinger and Katz (1966) 指出，如果[[Research Scope\|研究范围]]广、持续时间长，保密态度难以维持，可能导致谣言增加和扩散（p.87）。
+> Aronson and Carlsmith (1969) 指出，无法想象研究群体压力对从众的影响的研究者提前宣布他们的意图。但另一方面，沉默共谋是危险立场。Festinger and Katz (1966) 指出，如果[[Research Scope\|研究范围]]广、持续时间长，保密[[Student Attitude|态度]]难以维持，可能导致谣言增加和扩散（p.87）。
 
 **实用的折中策略** 如果研究者不想让潜在宿主和/或参与者了解太多具体假设和目标，一个简单的方法是**在较一般层面提供明确声明，附一两例非关键性例子（p.87）**。
 
@@ -466,7 +471,7 @@ Ruane (2005, p. 21) 进一步提出"多少信息才算足够"的问题。她认�
 ### 5.4 伦理领域（The Field of Ethics）
 
 > [!def] Cavan 的伦理定义
-> 伦理被定义为"对他人权利的原则性敏感"（a matter of principled sensitivity to the rights of others），而"虽然真理是好的，但尊重人的尊严更好"（while truth is good, respect for human dignity is better）（Cavan, 1977, p. 810）（p.87）。
+> 伦理被定义为"对他人权利的原则性敏感"（a matter of principled sensitivity to the rights of others），而"虽然真理是好的，但尊重[[Human Dignity|人的尊严]]更好"（while truth is good, respect for human dignity is better）（Cavan, 1977, p. 810）（p.87）。
 
 > [!claim] Kimmel (1988) 的连续体论点
 > 伦理与不伦理行为之间的区分不是二分的，即使专业的规范守则规定了"应当"和"不应当"的行为，似乎暗示它是二分的。关于行为是否与专业价值观冲突的判断位于一个连续体上，从明确伦理到明确不伦理。**伦理原则一般不是绝对的，必须在研究情境和其他相关价值的语境中解释（pp.87–89）**。
@@ -580,7 +585,7 @@ Ruane (2005, p. 21) 进一步提出"多少信息才算足够"的问题。她认�
 > | 立场 | 核心原则 | 理论基础 | 关键案例 |
 > |---|---|---|---|
 > | **绝对主义** | 清晰、固定的原则应指导研究者工作，决定什么应当做和什么不应当做 | "原则的义务伦理"（Edwards & Mauthner, 2002, p. 20），道义论模型。研究受普遍准则如正义、诚实和尊重管辖（见 Box 5.6） | [[Stanford Prison Experiment]]（第26章）：绝对主义立场意味着实验根本不应该发生，或应在第六天之前被终止，因为参与者遭受了相当大的痛苦 |
-> | **相对主义** | 不可能有绝对指导方针，情境决定行为。尊重研究发生的文化、族裔、社会经济背景（Oliver, 2003, p. 53） | "后果的功利主义伦理"，伦理研究根据其后果判断 | 情境伦理（Simons & Usher, 2000）：总体指南在面对非常具体的情境时可能提供很少帮助 |
+> | **相对主义** | 不可能有绝对指导方针，情境决定行为。尊重研究发生的文化、族裔、社会经济背景（Oliver, 2003, p. 53） | "后果的[[Utilitarianism\|功利主义]]伦理"，伦理研究根据其后果判断 | 情境伦理（Simons & Usher, 2000）：总体指南在面对非常具体的情境时可能提供很少帮助 |
 >
 > Zimbardo (1984) 指出[[Absolutist and Relativist Ethics\|绝对主义伦理]]立场（诱导任何人类痛苦都是不正当的）将终结大量心理学或医学研究——**无论其对社会的可能收益如何**。
 
@@ -909,7 +914,7 @@ Cooper and Schindler (2001, p. 117) 补充：获得签名声明表明不披露�
 > - 将潜在有害操纵保持在中等强度
 > - 对受试者反应中的危险信号保持敏感，并准备在危机出现时应对
 > - 研究结束时花时间不仅让受试者放心，而且帮助他们**处理对经历的感受**——无论需要什么程度
-> - 受试者不应以比来时更大的焦虑或更低的自尊离开——这是正当地应用**不伤害原则**
+> - 受试者不应以比来时更大的焦虑或更低的自尊离开——这是正当地应用**不[[Harm Principle|伤害原则]]**
 > - 理想情况下，受试者应被经历所丰富，并带着他们学到了一些东西的感觉离开
 
 > [!feature] 方式三：开发新程序和新技术

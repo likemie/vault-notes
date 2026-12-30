@@ -6,7 +6,7 @@ aliases:
 summary: "大学与产业、政府及广泛社会之间通过多元双向机制进行知识流动的交互过程。涵盖合同研究、人员流动、联合研发、设施共享及隐性知识外溢，超越了传统单向线性的技术转移范式；在产业政策与创新地理视角下，知识交流高度依赖高密度专业劳动力池与实体集聚外部性。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 41
+related_count: 43
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Innovation Park]]"
   - "[[Research Universities]]"
   - "[[Academic Freedom]]"
+  - "[[Social Contract]]"
   - "[[General Education]]"
   - "[[Curiosity-Driven Research]]"
   - "[[Public Value]]"
@@ -49,6 +50,7 @@ related_concepts:
 related_theories:
   - "[[Cycle of Credit]]"
   - "[[Systems of Innovation]]"
+  - "[[Utilitarianism]]"
 related_methods:
   - "[[Analytic Framework]]"
   - "[[Systematic Review]]"
@@ -66,7 +68,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-27
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
@@ -166,7 +168,7 @@ updated: 2026-12-21
 
 > [!debates|notitle] 学术争议
 >
-> > [!axis] 商业化功利主义侵蚀[[Academic Freedom|学术自由]] vs 服务经济社会的社会契约
+> > [!axis] 商业化[[Utilitarianism|功利主义]]侵蚀[[Academic Freedom|学术自由]] vs 服务经济社会的[[Social Contract|社会契约]]
 > > 深度推进知识交流是否会诱使大学偏离基础科学探索与博雅[[General Education|通识教育]]初衷？
 > >
 > > - **学术纯洁性批判** 担忧过分强调服务产业和经济回报将导致人文学科与[[Curiosity-Driven Research|自由探索型研究]]边际化，使大学沦为企业的低成本外包研发部门。

@@ -8,10 +8,10 @@ aliases:
 summary: "允许以金钱公开买卖移植用人体器官（尤以肾脏为代表）的市场安排；在政治哲学中用于区分救命无害的实用辩护与彻底的自由至上主义自我所有权逻辑。"
 type: concept
 domain: "educational-philosophy"
-related_count: 7
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 10
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/justice
   - theme/moral-reasoning
@@ -22,14 +22,17 @@ related_concepts:
   - "[[Assisted Suicide]]"
 related_theories:
   - "[[Libertarianism]]"
+  - "[[Kantian Ethics]]"
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Immanuel Kant]]"
   - "[[Robert Nozick]]"
   - "[[Michael Sandel]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch03]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch05]]"
   - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: active
@@ -53,7 +56,7 @@ updated: 2026-12-30
 > - **供给短缺与扶贫诉求** 主张开放肾脏市场者指出，每年数千人在等待肾移植中死去，自由市场既能扩大移植器官供给，也能让缺钱者自主通过出售肾脏获益。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 70–71)]]
 > - **怪癖艺术商买肾当摆件** 假定一位身体健康的怪癖艺术品商人向发展中国家农民出价 8,000 美元收购一颗备用肾脏，用来卖给富豪客户摆在茶几上当谈资；按彻底的自我所有权逻辑，只要双方自愿处置便难以禁止，若因厌恶轻佻用途而仅放行救命移植，则意味着承认人对身体并不享有无限财产权。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, p. 71)]]
 > - **印度贫农卖掉第二颗肾脏致死** 假定一名印度贫农先卖掉一颗备用肾给美国富人以供长子上大学，几年后为供次子上大学又想高价出售第二颗肾脏；失去两颗肾必死无疑，但按自我所有权逻辑，个人不可能拥有一颗肾却不拥有另一颗。现实中 1990 年代美国加州一名囚犯希望把第二颗肾脏捐给女儿，遭到医院伦理委员会拒绝。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 71–72)]]
-> - **18 世纪买牙先例与康德反物化批判** [[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）时代虽无肾脏市场，但富人流行向穷人购买牙齿移植（如英国画家托马斯·罗兰森《移植牙齿》所绘场景）；康德以人性目的原则予以谴责，断言人无权出卖肢体甚至一颗牙齿，因为人属于目的本身，不属于可任意买卖的物件与私产（Kant, 1981, p. 165）。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, p. 131)]]
+> - **18 世纪买牙先例与[[Immanuel Kant|康德]]反物化批判** [[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）时代虽无肾脏市场，但富人流行向穷人购买牙齿移植（如英国画家托马斯·罗兰森《移植牙齿》所绘场景）；康德以人性目的原则予以谴责，断言人无权出卖肢体甚至一颗牙齿，因为人属于目的本身，不属于可任意买卖的物件与私产（Kant, 1981, p. 165）。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, p. 131)]]
 
 ---
 

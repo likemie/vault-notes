@@ -37,6 +37,7 @@ related_concepts:
   - "[[Hypothesis]]"
   - "[[Dynamic Assessment]]"
   - "[[Reliability]]"
+  - "[[Human Dignity]]"
   - "[[AI Agent in Education]]"
   - "[[Scaffolding]]"
   - "[[Reflexivity]]"
@@ -54,14 +55,14 @@ sources:
 part_of:
 status: active
 created: 2026-09-22
-updated: 2026-12-12
+updated: 2026-12-30
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Jovchevski_2026_PT"
 argument_key: "Argument_Jovchevski_2026_PT"
 argument_display_title: "What is wrong with automation bias?"
 argument_kind: "journal-article"
-argument_related_count: 22
+argument_related_count: 23
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
@@ -217,7 +218,7 @@ issuing_organization: ""
 
 > [!sub-claim] 1. 关乎生命尊严的强制性裁决必须包含真实人类道德审思，机器天然缺乏道德理解力
 
-斯坎伦传统将道德定义为人对他人所负有的受托义务。在自主武器系统（Autonomous Weapon Systems, AWS）与高危医疗决策中，基于人类尊严的伦理批判（Heyns, 2017; Sparrow, 2016）对自动化决策设定了明确的道德约束。
+斯坎伦传统将道德定义为人对他人所负有的受托义务。在自主武器系统（Autonomous Weapon Systems, AWS）与高危医疗决策中，基于[[Human Dignity|人类尊严]]的伦理批判（Heyns, 2017; Sparrow, 2016）对自动化决策设定了明确的道德约束。
 
 > [!method-position] 基于尊严的伦理约束与机器能力的不可通达性
 > - **人类生命的内在价值（Intrinsic Worth of Human Life）** 人类生命拥有不可被完全工具化或纯算法优化的内在尊严，即使在敌对战争中，致命武力的使用也必须受制于对受影响者道德地位的承认。

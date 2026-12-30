@@ -8,22 +8,42 @@ aliases:
 summary: "约翰·罗尔斯在《正义论》中提出的自由主义平等主义分配正义理论，以无知之幕下的假设性社会契约和道德任意性论证为双支柱，确立平等基本自由原则与差异原则，并以正当期望的资格取代道德应得作为分配基准。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 0
-theory_related_level: 0
-theory_related_stars: "☆"
-theory_related_color: "#e5e7eb"
+theory_related_count: 20
+theory_related_level: 2
+theory_related_stars: "⭐⭐"
+theory_related_color: "#e0e7ff"
 tags:
   - theory/justice-as-fairness
   - theme/justice
   - theme/political-philosophy
   - theme/equality
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Social Contract]]"
+  - "[[Veil of Ignorance]]"
+  - "[[Difference Principle]]"
+  - "[[Moral Desert]]"
+  - "[[Moral Arbitrariness]]"
+  - "[[Harm Principle]]"
+  - "[[Epistemic Inequality]]"
+  - "[[Home Environment]]"
+  - "[[Research Question]]"
+  - "[[Discourse]]"
+  - "[[Student Attitude]]"
+related_theories:
+  - "[[Utilitarianism]]"
+  - "[[Libertarianism]]"
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[John Locke]]"
+  - "[[Immanuel Kant]]"
+  - "[[John Rawls]]"
+  - "[[Michael Sandel]]"
+  - "[[Milton Friedman]]"
+related_facts:
+  - "[[Head Start]]"
+related_arguments:
+  - "[[Argument_Sandel_2009_AllenLane_Ch06]]"
 confidence: high
 status: draft
 created: 2026-12-30
@@ -34,7 +54,7 @@ updated: 2026-12-30
 
 > [!theory-position] 理论定位
 > - **解释对象** 社会基本结构如何公正分配公民的基本权利、义务、收入、财富、权力与机会。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 140, 152)]]
-> - **理论问题** 回应实际社会契约缺少自足公平标准、[[Utilitarianism|功利主义]]可能牺牲少数群体基本权利，以及[[Libertarianism|自由至上主义]]与精英唯才制放任道德任意因素主宰分配份额的困境。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 141–143, 151–155)]]
+> - **理论问题** 回应实际[[Social Contract|社会契约]]缺少自足公平标准、[[Utilitarianism|功利主义]]可能牺牲少数群体基本权利，以及[[Libertarianism|自由至上主义]]与精英唯才制放任道德任意因素主宰分配份额的困境。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 141–143, 151–155)]]
 > - **理论类型** 规范政治哲学理论与社会契约论分配正义框架。
 > - **知识位置** 承接[[John Locke|约翰·洛克]]（John Locke）与[[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）的社会契约传统，构筑当代美国政治哲学中极具代表性的平等主义正义体系，与功利主义、自由至上主义及唯才主义形成直接竞争。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 140, 157, 166)]]
 
@@ -56,14 +76,14 @@ updated: 2026-12-30
 > | 构件 | 类型 | 在理论中的功能 |
 > |:-----|:-----|:--------------|
 > | [[Veil of Ignorance]] | 概念 | 屏蔽当事人的社会地位、天赋、价值偏好与信仰信息，确保原初状态中议价能力与知识的严格平等。 |
-> | 平等基本自由原则 | 机制 | 第一正义原则，为所有公民确立言论、宗教与良心自由等平等基本权利，且绝对优先于社会效用与总体福利。 |
+> | 平等基本[[Harm Principle\|自由原则]] | 机制 | 第一正义原则，为所有公民确立言论、宗教与良心自由等平等基本权利，且绝对优先于社会效用与总体福利。 |
 > | [[Difference Principle]] | 概念 | 第二正义原则，将自然天赋分布视为共同资产，仅允许有利于社会最不利成员的社会与经济不平等。 |
 > | [[Moral Arbitrariness]] | 概念 | 独立于思想实验的规范论证，指出出身、社会境遇、自然天赋及社会偏好结构均具道德偶然性，不足以决定分配份额。 |
 > | 正当期望的资格（Entitlements to Legitimate Expectations） | 机制 | 在正义制度规则确立后界定个体按规则所得的合法权益，用以替代与内在德性挂钩的[[Moral Desert\|道德应得]]。 |
 
 ---
 
-> [!theory-proposition] 命题一｜无知之幕下的假设性契约因消除议价与知识不平等而具备比实际契约更纯粹的道德约束力
+> [!theory-proposition] 命题一｜无知之幕下的假设性契约因消除议价与[[Epistemic Inequality|知识不平等]]而具备比实际契约更纯粹的道德约束力
 > 实际契约的道德效力依托自律与互惠两项理想，但现实中各方在议价能力与信息掌握上的差异使自愿协议可能显失公平，因此达成协议本身不足以证明条款公正。在[[Veil of Ignorance|无知之幕]]屏蔽一切特殊身份、阶层、天赋与价值信念的原初状态中，所有参与者处于完全对等的地位，胁迫、欺诈与不公平优势失去立足之地，由此达成的假设性协议成为实际契约的纯粹形态，其产出的原则因程序本身的公平而具备正义性。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 142–151)]]
 
 > [!example|notitle]
@@ -76,7 +96,7 @@ updated: 2026-12-30
 > 医疗薪酬差异的制度检验：若给予医生高于公交司机的薪酬能够增加贫困农村地区（如阿巴拉契亚山区）的优质医疗供给，该薪酬差距符合差异原则；若高薪仅催生比佛利山庄更多的整容医生而未改善弱势群体就医条件，则难以获得正当性。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, p. 152)]]
 
 > [!theory-proposition] 命题三｜分配正义应消除出身、社会境遇与自然天赋的道德任意性，且以正当期望的资格取代道德应得
-> 封建世袭制受出身偶然支配，[[Libertarianism|自由至上主义]]仅提供形式机会平等而听任家庭与教育优势主导起点，公平唯才制虽通过[[Head Start|启蒙计划]]与教育补偿拉齐起跑线却仍听任自然彩票主宰胜负。[[Difference Principle|差异原则]]鼓励天赋者施展才能而不人为削弱其能力，同时将市场回报纳入惠及最不利者的制度安排；由于自然天赋、由早期家庭环境塑造的努力意愿以及特定社会恰好珍视哪些技能均属道德任意因素，分配正义的目标是兑现制度规则确立后的正当期望资格，而非按内在德性兑现[[Moral Desert|道德应得]]。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 153–164)]]
+> 封建世袭制受出身偶然支配，[[Libertarianism|自由至上主义]]仅提供形式机会平等而听任家庭与教育优势主导起点，公平唯才制虽通过启蒙计划与教育补偿拉齐起跑线却仍听任自然彩票主宰胜负。[[Difference Principle|差异原则]]鼓励天赋者施展才能而不人为削弱其能力，同时将市场回报纳入惠及最不利者的制度安排；由于自然天赋、由早期[[Home Environment|家庭环境]]塑造的努力意愿以及特定社会恰好珍视哪些技能均属道德任意因素，分配正义的目标是兑现制度规则确立后的正当期望资格，而非按内在德性兑现[[Moral Desert|道德应得]]。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 153–164)]]
 
 > [!example|notitle]
 > 高校招生与税制争论：围绕大学招生纳入族裔多元化考量或提高富人税率的争论，往往在道德应得与正当期望资格之间拉锯；按罗尔斯框架，高分申请者或高收入者只有在招生标准或税收制度规则先行确立后，才对规则所承诺的录取或税后收入享有正当资格，不能以道德应得反过来决定制度规则本身。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 160–162)]]
@@ -84,7 +104,7 @@ updated: 2026-12-30
 ---
 
 > [!theory-use] 框架入口
-> - **研究问题** 适用于规范评估教育财政分配、招生选拔制度、薪酬激励机制、税收与社会福利体系是否符合程序公平与弱势优先标准。
+> - **[[Research Question|研究问题]]** 适用于规范评估教育财政分配、招生选拔制度、薪酬激励机制、税收与社会福利体系是否符合程序公平与弱势优先标准。
 > - **分析对象与单位** 聚焦社会基本结构（宪法、法律、税制、公共教育与福利制度），不以孤立评判某一个体的具体薪资高低为直接对象。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, p. 152)]]
 > - **需要的材料** 制度规则文本、资源配置与再分配机制、不同社会阶层或最不利群体的机会与结果分布材料。
 > - **解释目标** 辨明现行分配格局在多大程度上受道德任意因素支配，以及允许的不平等是否切实改善了最不利群体的境况。
@@ -96,7 +116,7 @@ updated: 2026-12-30
 > | 平等基本自由原则（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 142, 151]]） | 制度是否以总体效率或多数福利为由削弱少数群体的基本权利与自由？ | 宪法条款、学校治理规章、权利保障与例外机制。 | 任何以提升总体产出或多数满意为代价牺牲平等基本自由的安排均违背第一原则。 |
 > | [[Moral Arbitrariness\|道德任意性]]四重体制比较（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 153–157]]） | 分配格局落在世袭等级、形式机会平等、公平唯才制还是差异原则的哪一层级？ | 教育起点补偿项目（如[[Head Start\|启蒙计划]]）、资源倾斜政策与准入规则。 | 仅消除法律壁垒属形式平等，拉齐社会起跑线属唯才制，唯有制度性让天赋收益惠及最不利者才进入差异原则。 |
 > | [[Difference Principle\|差异原则]]与激励边界（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 152, 157–158]]） | 允许的薪酬或资源差距是否通过税制与再分配实质改善了最不利群体的处境？ | 累进税制、公共医疗与教育投入、弱势群体福利变化对比。 | 单纯提高国内生产总值（Gross Domestic Product, GDP）或高管回报不足以证明不平等正当，须检视最不利群体相对更平等方案是否获益。 |
-> | 资格与[[Moral Desert\|道德应得]]区分（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 160–164]]） | 政策辩护是否把既有规则下的合法资格混同为先于规则的道德应得？ | 招生争议话语、税收争论材料与奖惩正当性论证。 | 合法资格依赖先行确立的正义规则，不可用作反对改革不公规则的先验道德盾牌。 |
+> | 资格与[[Moral Desert\|道德应得]]区分（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 160–164]]） | 政策辩护是否把既有规则下的合法资格混同为先于规则的道德应得？ | 招生争议[[Discourse\|话语]]、税收争论材料与奖惩正当性论证。 | 合法资格依赖先行确立的正义规则，不可用作反对改革不公规则的先验道德盾牌。 |
 
 ---
 
@@ -122,10 +142,10 @@ updated: 2026-12-30
 > > - **激励与努力反对派** 认为高税率或压缩薪酬差距会削弱才能者投入，且勤奋磨砺技艺的努力应获得道德应得认可。
 > > - **Rawls (1971)** 允许为改善最不利群体而设的必要激励差距，并指出努力意愿同样受家庭教养、社会境遇与天赋条件影响，且唯才制实际奖励的是受天赋制约的产出贡献。
 >
-> > [!axis] 面对自然与社会不公平的制度态度
+> > [!axis] 面对自然与社会不公平的制度[[Student Attitude|态度]]
 > > 围绕政府是否应当通过制度安排矫正自然天赋与家庭出身带来的不公平，平等主义与自由市场辩护者立场针锋相对。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 164–166)]]
 > >
-> > - **[[Milton Friedman|Milton Friedman]] & Rose Friedman (1980)** 承认人生与天赋分布不公平，但主张社会不应试图以政府干预矫正自然事实，而应接纳并享受天赋强者（如拳王阿里）带来的社会益处。
+> > - **[[Milton Friedman|Friedman and Friedman]] (1980)** 承认人生与天赋分布不公平，但主张社会不应试图以政府干预矫正自然事实，而应接纳并享受天赋强者（如拳王阿里）带来的社会益处。
 > > - **Rawls (1971)** 指出自然分布与出身位置本身只是无所谓正义或不正义的自然事实，真正构成正义与不正义的是社会制度处理这些事实的方式。
 
 ---

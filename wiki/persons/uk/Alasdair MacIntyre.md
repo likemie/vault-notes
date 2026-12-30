@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 15
+person_related_count: 17
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -28,8 +28,10 @@ related_concepts:
   - "[[Enlightenment]]"
   - "[[The Sublime]]"
   - "[[Document]]"
+  - "[[Instrumental Rationality]]"
   - "[[Technological Republic]]"
   - "[[Phronesis]]"
+  - "[[Veil of Ignorance]]"
   - "[[Civic Religion]]"
 related_theories:
   - "[[Pluralism]]"
@@ -47,7 +49,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-11-14
+updated: 2026-12-30
 ---
 
 ---
@@ -90,7 +92,7 @@ updated: 2026-11-14
 
 > [!influence-path] 影响路径
 > - **道德哲学与政治理论路径** 成为当代美德伦理学复兴的奠基[[Document|文献]]，与[[John Rawls|罗尔斯]]自由主义正义论展开长期学术对话。
-> - **社群主义与文化批评** 深刻启发了当代社群主义学者对契约主义、工具理性与后现代道德虚无的系统反思。
+> - **社群主义与文化批评** 深刻启发了当代社群主义学者对契约主义、[[Instrumental Rationality|工具理性]]与后现代道德虚无的系统反思。
 > - **现代国家与[[Technological Republic|技术共和国]]伦理重构** 卡普与扎米斯卡（[[Argument_Karp_Zamiska_2025_Technological_Republic|Karp & Zamiska, 2025]]）在《技术共和国》中引述麦金太尔，批判硅谷与西方社会的道德不可知论，主张确立明确的卓越德性追求。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, p. 201)]]
 
 > [!evidence-grid-a] 相关研究索引
@@ -100,7 +102,7 @@ updated: 2026-11-14
 
 > [!person-network] 关系网络
 > - **思想渊源** [[Aristotle|亚里士多德]] — 继承古希腊目的论美德伦理与[[Phronesis|实践智慧]]传统。
-> - **论辩对手** [[John Rawls|约翰·罗尔斯]] — 批判其自由主义“原初状态”与形式[[Value Neutrality|价值中立]]论。
+> - **论辩对手** [[John Rawls|约翰·罗尔斯]] — 批判其自由主义“[[Veil of Ignorance|原初状态]]”与形式[[Value Neutrality|价值中立]]论。
 > - **当代应用者** [[Alexander Karp|亚历山大·卡普]]、[[Nicholas Zamiska|尼古拉斯·扎米斯卡]] — 在《[[Technological Republic|技术共和国]]》中借用其观点批判技术精英的道德虚无。
 
 ---

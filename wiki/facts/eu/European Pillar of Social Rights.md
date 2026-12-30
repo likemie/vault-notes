@@ -11,7 +11,7 @@ subtype: policy
 region: eu
 fact_region: "eu"
 fact_kind: "policy"
-fact_related_count: 15
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Inclusive Education]]"
   - "[[Academic Attrition]]"
   - "[[Discourse]]"
+  - "[[Social Contract]]"
   - "[[Subsidiarity Principle]]"
   - "[[Peer Pressure]]"
 related_theories:
@@ -46,7 +47,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-28
-updated: 2026-10-30
+updated: 2026-12-30
 ---
 
 ---
@@ -118,7 +119,7 @@ updated: 2026-10-30
 ---
 
 > [!finding-cards] 实施成效与制度张力
-> 1. **提升教育议题的政治站位** 该支柱打破了将教育仅视作宏观经济附属工具的狭隘视角，在正式文件中将受教育权提升为欧洲社会契约的基石原则。[[Argument_Alexiadou_Rambla_2023_EERJ|(Alexiadou & Rambla, 2023, p. 855)]]
+> 1. **提升教育议题的政治站位** 该支柱打破了将教育仅视作宏观经济附属工具的狭隘视角，在正式文件中将受教育权提升为欧洲[[Social Contract|社会契约]]的基石原则。[[Argument_Alexiadou_Rambla_2023_EERJ|(Alexiadou & Rambla, 2023, p. 855)]]
 > 2. **催生具体教育专项计划** 支撑了后续《欧洲儿童保障》（European Child Guarantee）与《欧洲照料战略》（European Care Strategy）出台，推动各国扩大普惠性学前教育供给。
 > 3. **主权防线限制立法落地** 鉴于欧盟条约第 165 条严格受制于[[Subsidiarity Principle|辅助性原则]]，该支柱无法赋予公民在成员国法院直接起诉的法定权利，其实施依然依附于软法的[[Peer Pressure|同侪压力]]与有限的财政奖惩。
 > 4. **与宏观经济紧缩机制的内生冲突** 尽管设立初衷是平衡经济与社会，但在欧洲学期内部，负责防范赤字的经济官员依然掌握资源分配实质主导权，导致社会权利在财政紧缩周期面临被工具化风险。[[Argument_Alexiadou_Rambla_2023_EERJ|(Alexiadou & Rambla, 2023, pp. 855, 865)]]

@@ -10,10 +10,10 @@ aliases:
 summary: "中国学习模型中的核心情感与目的性构念，指学习者在青少年阶段反思人生意义并确立明确学业志向的承诺过程；作为连接好學心与学习美德的动力枢纽，其独特特征在于依托家庭与师友的见证人机制将个体抱负转化为社会契约。"
 type: concept
 domain: "chinese-philosophy"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - region/china
   - theme/cross-cultural-learning
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Academic Engagement]]"
   - "[[Chinese Learner]]"
   - "[[The Sublime]]"
+  - "[[Social Contract]]"
   - "[[Self-Cultivation]]"
   - "[[Junzi]]"
   - "[[Social Support]]"
@@ -47,7 +48,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-22
-updated: 2026-11-15
+updated: 2026-12-30
 ---
 
 ---
@@ -84,7 +85,7 @@ updated: 2026-11-15
 
 > [!feature] 核心要素
 > - **情感与目的的双重融合（Affect-Purpose Synthesis）** 立志整合了积极向上的[[The Sublime|崇高]]自豪感与明确具体的认知行动目标，促使学习者在思维深处产生方向确定感。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 94)]]
-> - **见证人社会契约机制（Witness Mechanism）** 学习者在确立抱负后主动向父母、师长或密友宣示决心；见证人承担日常行动一致性的监督功能，将私人意志转化为公开的社会伦理纽带。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 91–92)]]
+> - **见证人[[Social Contract|社会契约]]机制（Witness Mechanism）** 学习者在确立抱负后主动向父母、师长或密友宣示决心；见证人承担日常行动一致性的监督功能，将私人意志转化为公开的社会伦理纽带。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 91–92)]]
 > - **动力链条的承转中介（Motivational Pivot）** 在中国学习模型中充当转换器：诚心（准备状态）→ 立志（方向确立）→ 勤奋（熟练精行为）→ 恒心（持久维系）。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 91–94)]]
 > - **德性修养的伦理导向（Moral [[Self-Cultivation]]）** 立志不仅指向功利性职业成就，更包含对儒家[[Junzi|君子]]人格与造福社会的道德关怀。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 93–94)]]
 

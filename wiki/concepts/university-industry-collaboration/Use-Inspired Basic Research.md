@@ -7,10 +7,10 @@ aliases:
 summary: "Stokes (1997) 提出的研究分类概念，指既追求基础理解又受应用考虑驱动的科研模式，以巴斯德为典范，区别于纯基础研究（玻尔象限）和纯应用研究（爱迪生象限），是理解 1980年代后大学研究取向变迁的关键概念"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 39
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 41
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - "theme/innovation"
   - "theme/research-policy"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Modern Industrial Policy]]"
   - "[[Neoliberalism]]"
   - "[[Competitiveness]]"
+  - "[[Social Contract]]"
   - "[[National Innovation System]]"
   - "[[Third Mission]]"
   - "[[Big Science]]"
@@ -56,6 +57,7 @@ related_facts:
   - "[[Engineering Research Centers]]"
   - "[[CHIPS and Science Act]]"
   - "[[Industry-University Cooperative Research Centers]]"
+  - "[[Chinese National Laboratories]]"
 related_arguments:
   - "[[Argument_Ulrichsen_2025_UIR_Evolution]]"
   - "[[Argument_Wolf_2025_InternationalResearchCollab]]"
@@ -64,7 +66,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-27
-updated: 2026-12-15
+updated: 2026-12-30
 ---
 
 > [!def] Use-Inspired Basic Research
@@ -143,7 +145,7 @@ updated: 2026-12-15
 > **[[Social Contract of Science|科学社会契约]]演化与科研三轨分化** 探讨在战后布什“无止境边疆”契约动摇、国家转向以技术能力为核心的新契约时，应用启发研究如何充当基础认知与实用技术之间的中枢韧性纽带。
 
 > [!claim] [[Argument_Fan_2026_BCAS|樊春良 (2026)]]
-> **技术型契约转型与应用启发韧性假说** 樊春良论证指出，2025 年起美国科技政策开启了对战后传统[[Social Contract of Science|科学社会契约]]的实践退出，转向以技术能力的快速获取、部署与控制为核心的技术导向型社会契约。在此情境下，“无止境的边疆”从免检的制度性前提退化为待正当化命题，科研生态加速分化为三轨：联邦集中掌控的国家任务型研究、以公私网络为载体的应用启发型研究，以及支持减弱的边缘化自由探索。樊春良特别强调，若国家过度迷信爱迪生式的即时工程赶超而削弱基础理解，将使技术系统丧失科学提供的认知纠错机制并陷入长期脆弱性；应用启发的基础研究（巴斯德象限）恰恰在追求客观机理深度与回应国家战略需求之间维持了精妙平衡，因是保障[[National Innovation System|国家创新体系]]兼具突破速度与长期认知韧性的不可或缺的制度载体。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1063–1064)]]
+> **技术型契约转型与应用启发韧性假说** 樊春良论证指出，2025 年起美国科技政策开启了对战后传统[[Social Contract of Science|科学社会契约]]的实践退出，转向以技术能力的快速获取、部署与控制为核心的技术导向型[[Social Contract|社会契约]]。在此情境下，“无止境的边疆”从免检的制度性前提退化为待正当化命题，科研生态加速分化为三轨：联邦集中掌控的国家任务型研究、以公私网络为载体的应用启发型研究，以及支持减弱的边缘化自由探索。樊春良特别强调，若国家过度迷信爱迪生式的即时工程赶超而削弱基础理解，将使技术系统丧失科学提供的认知纠错机制并陷入长期脆弱性；应用启发的基础研究（巴斯德象限）恰恰在追求客观机理深度与回应国家战略需求之间维持了精妙平衡，因是保障[[National Innovation System|国家创新体系]]兼具突破速度与长期认知韧性的不可或缺的制度载体。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1063–1064)]]
 
 ---
 
@@ -178,7 +180,7 @@ updated: 2026-12-15
 > > [!axis] 技术能力即时获取 vs 深层机理理解的长期积淀
 > > 争论在当前大国博弈加速期，国家科技政策是否应当直接绕开基础理解转向纯粹的工程技术攻关，还是必须坚守应用启发基础研究的机理探索底线。
 > >
-> > - **技术速成与能力优先派** 强调在地缘竞争与危机情境下，追求速度、控制力与可审计结果是第一要务，国家实验室与大科技公司应集中资源直攻工程原型，无需在理论机理上长久耗费时间。
+> > - **技术速成与能力优先派** 强调在地缘竞争与危机情境下，追求速度、控制力与可审计结果是第一要务，[[Chinese National Laboratories|国家实验室]]与大科技公司应集中资源直攻工程原型，无需在理论机理上长久耗费时间。
 > > - **应用启发与认知纠错捍卫派（[[Argument_Fan_2026_BCAS|樊春良, 2026]]）** 警示如果单纯以技术能力和任务实现为导向、切断对微观物理与底层规律的机理求索，将导致国家技术体系丧失科学提供的认知纠错机制，使创新高度依赖短期权宜与外部输入，产生深层的长期内在脆弱性。
 
 ---

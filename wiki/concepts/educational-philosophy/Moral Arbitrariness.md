@@ -8,21 +8,31 @@ aliases:
 summary: "约翰·罗尔斯分配正义理论中的核心规范概念，指个体无法自主选择或归功于自身的出身、社会经济境遇、自然天赋、由早期环境塑造的努力意愿以及特定社会恰好珍视的技能偏好；收入与机会分配不应建立在此类偶然因素之上。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 10
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/justice
   - theme/political-philosophy
   - theme/equality
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Difference Principle]]"
+  - "[[Veil of Ignorance]]"
+  - "[[Home Environment]]"
+  - "[[Moral Desert]]"
+related_theories:
+  - "[[Libertarianism]]"
+  - "[[Justice as Fairness]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[John Rawls]]"
+  - "[[Michael Sandel]]"
+  - "[[Milton Friedman]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Sandel_2009_AllenLane_Ch06]]"
 confidence: high
 status: draft
 created: 2026-12-30
@@ -52,7 +62,7 @@ updated: 2026-12-30
 > [!feature] 四重道德任意性来源
 > - **出身偶然** 封建贵族制或种姓制按出生门第固定分配权力与财富，贵族与农奴的处境皆非本人作为。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, p. 153)]]
 > - **社会与家庭境遇** 自由至上主义虽提供法律上的形式机会平等，但出身富裕和睦家庭并享有优质教育者与贫困家庭子女起点悬殊，起跑线不等使竞赛难言公平。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 153–154)]]
-> - **自然天赋与努力倾向** 即使公平唯才制通过[[Head Start|启蒙计划]]、儿童营养医疗与教育培训将所有人拉回同一起跑线，跑得最快的人仍因“自然彩票”获胜；连努力拼搏的意愿也受早期家庭环境、自然能力及出生顺序等偶然因素塑造。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 154–155, 158–159)]]
+> - **自然天赋与努力倾向** 即使公平唯才制通过启蒙计划、儿童营养医疗与教育培训将所有人拉回同一起跑线，跑得最快的人仍因“自然彩票”获胜；连努力拼搏的意愿也受早期[[Home Environment|家庭环境]]、自然能力及出生顺序等偶然因素塑造。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 154–155, 158–159)]]
 > - **社会供需与价值偏好偶然** 一种才能能换取多少回报，取决于所处时代与社会的偶然需求。中世纪托斯卡纳看重湿壁画画家，21 世纪加利福尼亚看重程序员；现代社会中，美国中学教师平均年薪约 4.3 万美元而脱口秀主持人戴维·莱特曼（David Letterman）年入 3100 万美元，美国最高法院首席大法官约翰·罗伯茨（John Roberts）年薪 21.74 万美元而真人秀法官朱迪（Judge Judy）年入 2500 万美元，皆反映社会偶然偏好而非个人内在德性高低。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 162–164)]]
 
 ---
@@ -65,7 +75,7 @@ updated: 2026-12-30
 
 ---
 
-> [!concept-proposition] 命题二｜双重道德任意性使分配正义无法建立在个人道德应得之上
+> [!concept-proposition] 命题二｜双重道德任意性使分配正义无法建立在个人[[Moral Desert|道德应得]]之上
 > **天赋偶然与社会偏好偶然的叠加** 市场成功不仅依赖非本人创造的天赋，还依赖恰好生逢珍视该类天赋的社会结构。
 
 > [!claim] [[Michael Sandel|Sandel, M. J.]]
@@ -74,7 +84,7 @@ updated: 2026-12-30
 ---
 
 > [!tension|notitle] 面对自然与社会偶然性的两种制度立场
-> - **接纳并受惠于不公平（[[Milton Friedman|Milton Friedman]] & Rose Friedman, 1980）** 承认富裕家境、精英学校与天生才华（如拳王穆罕默德·阿里）带来不公平优势，但反对政府试图矫正自然造就的不公，认为社会大众恰恰从允许强者获取巨额回报的自由市场中获益。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 164–165)]]
+> - **接纳并受惠于不公平（[[Milton Friedman|Friedman & Friedman]], 1980）** 承认富裕家境、精英学校与天生才华（如拳王穆罕默德·阿里）带来不公平优势，但反对政府试图矫正自然造就的不公，认为社会大众恰恰从允许强者获取巨额回报的自由市场中获益。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 164–165)]]
 > - **以正义制度引导偶然事实服务共同福祉（Rawls, 1971）** 拒斥将自然偶然当作默许制度不公的借口，主张事实状态不能决定应然状态，社会应通过基本制度安排使自然与社会境遇的偶然因素仅在增进共同利益时发挥作用。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 165–166)]]
 
 ---

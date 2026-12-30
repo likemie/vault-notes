@@ -7,22 +7,34 @@ aliases:
 summary: "康德伦理学与现代普遍人权学说的核心规范概念，指理性存在者因其自主立法能力而拥有绝对内在价值，区别于仅具相对价格的物件，由此禁止工具化对待他人及任意处置自身身体。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 12
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/ethics
   - theme/justice
   - theme/political-philosophy
   - theory/kantian-ethics
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Self-Ownership]]"
+  - "[[Commodification]]"
+  - "[[Categorical Imperative]]"
+  - "[[Autonomy and Heteronomy]]"
+  - "[[Organ Markets]]"
+related_theories:
+  - "[[Kantian Ethics]]"
+  - "[[Utilitarianism]]"
+  - "[[Libertarianism]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Immanuel Kant]]"
+  - "[[Michael Sandel]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Sandel_2009_AllenLane_Ch05]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: active
 created: 2026-12-30
@@ -35,9 +47,9 @@ updated: 2026-12-30
 > 人类尊严（Human Dignity，亦称人格尊严）在[[Kantian Ethics|康德伦理学]]与当代普遍人权传统中，指理性存在者作为能够自我立法的自由主体所拥有的绝对内在价值；它标示人格与物件的根本分野，要求始终将自己与他人的理性人性视作目的本身，禁止仅将其当作达成外在效用、欲望或利润的工具（Kant, 1785, pp. 428–429）。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 104, 110, 121–123)]]
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 以人的理性与[[Autonomy and Heteronomy|自律]]能力确立超越相对市场价格与主观偏好的绝对道德地位。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 104, 121–122)]]
+> - **含义** 以人的理性与自律能力确立超越相对市场价格与主观偏好的绝对道德地位。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 104, 121–122)]]
 > - **用途** 为普遍人权提供独立于[[Utilitarianism|功利主义]]幸福计算、[[Libertarianism|自由至上主义]][[Self-Ownership|自我所有权]]与宗教神学前提的稳固道德根基。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 103–105, 123)]]
-> - **边界** 康德式尊严对个人处置自身身体与生命同样施加严格限制，因而与“只要成年人自愿同意即正当”的当代无约束同意伦理存在直接冲突。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 130–132)]]
+> - **边界** [[Immanuel Kant|康德]]式尊严对个人处置自身身体与生命同样施加严格限制，因而与“只要成年人自愿同意即正当”的当代无约束同意伦理存在直接冲突。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 130–132)]]
 
 > [!citation-card|notitle] 康德论自我立法能力与人的尊严
 > 人的尊严恰恰在于他制定普遍法则的能力，尽管这以他自身也服从于自己所制定的法则为条件。（Kant, 1785, p. 440; [[Argument_Sandel_2009_AllenLane_Ch05|Sandel, 2009, pp. 125–126]]）
@@ -46,7 +58,7 @@ updated: 2026-12-30
 
 > [!boundary]- 概念边界
 > - 区别于爱、同情与团结 — 爱指向配偶与家人，同情指向可产生认同的对象，团结指向朋友与同志，均取决于对方是谁；康德式尊重指向无差别寓于一切人身上的理性能力。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, p. 123)]]
-> - 区别于[[Self-Ownership|自我所有权]] — 自我所有权把身体与生命视作可自由买卖处置的专属财产，纵容器官商品化与自愿食人；人类尊严主张人属于目的本身，无权将自己当作物件支配。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 103–104, 130–131)]]
+> - 区别于[[Self-Ownership|自我所有权]] — 自我所有权把身体与生命视作可自由买卖处置的专属财产，纵容器官[[Commodification|商品化]]与自愿食人；人类尊严主张人属于目的本身，无权将自己当作物件支配。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 103–104, 130–131)]]
 
 ---
 

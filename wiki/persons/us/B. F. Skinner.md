@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 37
+person_related_count: 39
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -44,7 +44,9 @@ related_concepts:
   - "[[Computer-Assisted Instruction]]"
   - "[[Evidence-Based Teaching]]"
   - "[[Gamification]]"
+  - "[[Human Dignity]]"
   - "[[Creativity]]"
+  - "[[Lifeworld]]"
   - "[[Neo-Taylorism]]"
   - "[[Student Motivation]]"
   - "[[Alienation]]"
@@ -70,7 +72,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-17
-updated: 2026-12-18
+updated: 2026-12-30
 ---
 
 （伯尔赫斯·弗雷德里克·斯金纳）
@@ -139,7 +141,7 @@ updated: 2026-12-18
 > > 争论行为塑造技术是否剥夺了学习者作为能动主体的自由意志与道德责任。
 > >
 > > - **斯金纳立场** 强调环境控制始终存在；放弃盲目的自由神话、主动采用科学技术设计良好强化环境，才能从根本上消除惩罚并增进人类福祉。
-> > - **人本主义与存在主义批判（[[Carl Rogers|卡尔·罗杰斯]]）** 指出将人还原为受外在强化驱动的生物反应器，是对人类尊严、内在自主性与价值[[Creativity|创造潜能]]的严重贬损。
+> > - **人本主义与存在主义批判（[[Carl Rogers|卡尔·罗杰斯]]）** 指出将人还原为受外在强化驱动的生物反应器，是对[[Human Dignity|人类尊严]]、内在自主性与价值[[Creativity|创造潜能]]的严重贬损。
 >
 > > [!axis] 认知与语言习得机制：刺激反应联结 vs 天赋生成语法
 > > 争论人类高级语言与复杂创造性思维能否被操作条件反射所解释。
@@ -147,7 +149,7 @@ updated: 2026-12-18
 > > - **斯金纳（1957）** 试图将言语交流完全解释为环境强化刺激塑造的发音行为。
 > > - **[[Noam Chomsky|乔姆斯基]]（Chomsky, 1959）的著名反驳** 指出儿童在极度匮乏的输入刺激中自发创造出无穷语法句式，彻底击碎了[[Behaviorism|行为主义]]对语言的机械解释，直接引爆了 20 世纪下半叶的“认知革命”。
 >
-> > [!axis] 教学实践定位：生活世界的主体交往 vs [[Neo-Taylorism|新泰勒主义]]行政规训
+> > [!axis] 教学实践定位：[[Lifeworld|生活世界]]的主体交往 vs [[Neo-Taylorism|新泰勒主义]]行政规训
 > > 辨析行为强化[[Paradigm|范式]]在当代教育治理中的政治社会学后果。
 > >
 > > - **工程[[Positivism|实证主义]]倡导者** 视即时反馈与目标分解为提高教育效率、保障弱势群体达标的科学手段。

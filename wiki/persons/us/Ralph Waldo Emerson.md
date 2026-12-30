@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 16
+person_related_count: 19
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -26,12 +26,15 @@ tags:
   - theme/engineering-mindset
 related_concepts:
   - "[[Externalization]]"
+  - "[[Mimesis]]"
+  - "[[Human Dignity]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Epistemology]]"
   - "[[Epistemic Resources]]"
   - "[[Agile Governance]]"
   - "[[Engineering Mindset]]"
   - "[[Technological Republic]]"
+  - "[[Social Contract]]"
   - "[[Positivism]]"
   - "[[Critical Thinking Disposition]]"
   - "[[Habitus]]"
@@ -50,7 +53,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-10-30
+updated: 2026-12-30
 ---
 
 ---
@@ -83,7 +86,7 @@ updated: 2026-10-30
 >   - **代表著作** 《论自然》（*Nature*, 1836）。
 >   - **关键概念** 超灵、自然象征、直觉领悟。
 >   - **阶段转向** 摆脱欧洲经院哲学的抽象推演，转向关注个体与自然生命的直接共鸣。
-> - **1837–1840 — 民族思想独立与学者行动纲领** 呼吁美国文化界终结对旧大陆典籍的附庸模仿，确立在行动中思考的独立学者形象。
+> - **1837–1840 — 民族思想独立与学者行动纲领** 呼吁美国文化界终结对旧大陆典籍的附庸[[Mimesis|模仿]]，确立在行动中思考的独立学者形象。
 >   - **代表著作** 《美国学者》（*The American Scholar*, 1837）。
 >   - **关键概念** 行动中的思考者、文化自主、反对附庸。
 >   - **阶段转向** 将形而上直觉转化为民族文化创造与社会实践的行动纲领。
@@ -95,7 +98,7 @@ updated: 2026-10-30
 ---
 
 > [!claim] 核心思想
-> 拉尔夫·沃尔多·爱默生（Ralph Waldo Emerson）主张，真正的思想创造与人格尊严建立在对从众本能与教条合规的坚决抵制之上。个体要勇敢面对来自社会大众的不悦之鞭，随时抛弃自身过去的成见与陈旧理论，根据真实经验与客观物理证据果断调整认知模型。
+> 拉尔夫·沃尔多·爱默生（Ralph Waldo Emerson）主张，真正的思想创造与[[Human Dignity|人格尊严]]建立在对从众本能与教条合规的坚决抵制之上。个体要勇敢面对来自社会大众的不悦之鞭，随时抛弃自身过去的成见与陈旧理论，根据真实经验与客观物理证据果断调整认知模型。
 
 > [!citation-card] 抛弃理论尸体与动态求真
 > 知识诞生于具体事物的实践之流与动态行动，深植于对现实经验与物理事实的直接观照，超越了象牙塔经院概念的纯粹思辨演绎。优秀的工程师与实践者能够在数日内果断弃绝失败假说并重构行动方案，坚持让认知模型完全服从于客观物理事实。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch14|(Karp & Zamiska, 2025, pp. 158–159)]]
@@ -121,7 +124,7 @@ updated: 2026-10-30
 
 > [!debates] 学术争议
 >
-> > [!axis] 激进个人自立 vs 组织有机协作与社会契约
+> > [!axis] 激进个人自立 vs 组织有机协作与[[Social Contract|社会契约]]
 > > 围绕爱默生的激进自立与非从众思想究竟是激发原创活力的基石，还是会破坏团队协同与集体社会责任展开争论。
 > >
 > > - **自立主义工程派（[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch14|Karp & Zamiska, 2025]]）** 坚信颠覆性突破源自不妥协的自立品格与批判性思考碰撞，反对将“讨人喜欢”置于首位的合群文化。

@@ -10,7 +10,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 35
+fact_related_count: 37
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Comparative Education as a Cross-Sectional Area]]"
   - "[[Pluralistic Federal Funding System]]"
   - "[[Document]]"
+  - "[[Social Contract]]"
   - "[[Paradigm]]"
   - "[[Research Universities]]"
 related_theories:
@@ -52,6 +53,7 @@ related_facts:
   - "[[National Institute of Standards and Technology]]"
   - "[[National Science Board]]"
   - "[[Industrial Advisory Committee]]"
+  - "[[Chinese National Laboratories]]"
   - "[[National Advanced Packaging Manufacturing Program]]"
   - "[[Microelectronics Commons]]"
   - "[[National Quantum Initiative]]"
@@ -64,7 +66,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-05
-updated: 2026-12-12
+updated: 2026-12-30
 ---
 
 > [!warning] 机构缩写辨析
@@ -98,7 +100,7 @@ updated: 2026-12-12
 
 > [!pathways] 业务运行机制
 > - **议程设置** 每年联合白宫管理与预算办公室（OMB）发布《联邦研发预算优先序联合备忘录》，直接规范各部委下一财年研发经费报送。
-> - **研究与开发** 跨部委设立联合项目办公室，协调各部委所属国家实验室、大学合作中心共同参与重大技术攻关。
+> - **研究与开发** 跨部委设立联合项目办公室，协调各部委所属[[Chinese National Laboratories|国家实验室]]、大学合作中心共同参与重大技术攻关。
 > - **微电子与关键技术跨部门统筹** 通过 SML 定期组织微电子能力审查与联合 RFI 发布，统筹商务部（NSTC/[[National Advanced Packaging Manufacturing Program|NAPMP]]）、国防部（[[Microelectronics Commons]]）与 [[National Science Foundation|NSF]]/[[Department of Energy|DOE]] 的基础设施开放与技术路线对齐。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 9–10, 48)]]
 > - **质量控制与透明度** 制定统领全美联邦基金的[[Research Security|科研安全]]披露、利益冲突防范与数据合规指引，确保政策执行的一致性。
 
@@ -156,7 +158,7 @@ updated: 2026-12-12
 > | [[CHIPS and Science Act]] | Fact | 授权强化跨部门半导体攻关的顶层立法，NSTC 承担跨部委科技资源统筹职能。 |
 > | [[Science in the National Interest 1994]] | Fact | 克林顿政府发布的纲领性政策，NSTC 构成了将该纲领落实为各部委联合行动的组织中枢。 |
 > | [[President's Science Advisory Committee]] | Fact | 冷战时期白宫科学咨询中枢，NSTC 继承了其顶层战略协调职能，但更加突出内阁跨部委行政整合而非学者自治评议。 |
-> | [[Social Contract of Science]] | Theory | NSTC 设立标志着科学社会契约由部门自主资助进入跨部门顶层统筹与问责协调的制度化新阶段。 |
+> | [[Social Contract of Science]] | Theory | NSTC 设立标志着科学[[Social Contract\|社会契约]]由部门自主资助进入跨部门顶层统筹与问责协调的制度化新阶段。 |
 > | [[Technology-Oriented Social Contract]] | Concept | 2025 年起美国科技政策新[[Paradigm\|范式]]，NSTC 成为执行总统定向技术指令的重要行政依托。 |
 
 ---

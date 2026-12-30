@@ -9,9 +9,9 @@ aliases:
 summary: "基于大语言模型与多模态生成架构的认知中介与通用目的技术；在教育中重构人机知识确证分工，其促学成效取决于教学脚手架、评价性判断的自主维系与生产性认识论摩擦；在国家战略与地缘竞争中涌现出通用人工智能火花并引发软硬件层级逆转，成为决定21世纪大国均势与算法威慑的核心软件中枢。"
 type: concept
 domain: "educational-technology"
-related_count: 159
-related_level: 15
-related_stars: "💎💎💎💎💎"
+related_count: 160
+related_level: 16
+related_stars: "💎💎💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - educational-technology
@@ -160,6 +160,7 @@ related_persons:
 related_facts:
   - "[[Office of Science and Technology Policy]]"
   - "[[Genesis Mission]]"
+  - "[[Chinese National Laboratories]]"
   - "[[ASEAN Credit Transfer System]]"
   - "[[Universal Parallel Computing Research Centers]]"
   - "[[The Royal Society]]"
@@ -192,7 +193,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-01
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 > [!def] Generative Artificial Intelligence
@@ -211,7 +212,7 @@ updated: 2026-12-21
 > *The hierarchy between software and hardware has inverted... software is the orchestrator, and hardware is the execution layer. The next era of conflict will be won or lost with software. A new era of deterrence built on AI is set to begin.*
 
 > [!citation-card] 樊春良论人工智能作为大国技术契约的核心动员叙事
-> [[Office of Science and Technology Policy|白宫科学技术政策办公室]]（OSTP）将科学技术直接绑定国家繁荣与安全，把关键与新兴技术的全球领先视为美国“国家利益的核心”，并以“赢得 AI 竞赛、再工业化、重建供应链优势”为主要正当性叙事。通过“AI 行动计划”及“[[Genesis Mission|创世纪计划]]”（The Genesis Mission），强化国家实验室与企业在技术推进中的核心作用，使国家战略能力的获取逐步弱化对传统大学科学体系的依赖。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1062)]]
+> [[Office of Science and Technology Policy|白宫科学技术政策办公室]]（OSTP）将科学技术直接绑定国家繁荣与安全，把关键与新兴技术的全球领先视为美国“国家利益的核心”，并以“赢得 AI 竞赛、再工业化、重建供应链优势”为主要正当性叙事。通过“AI 行动计划”及“[[Genesis Mission|创世纪计划]]”（The Genesis Mission），强化[[Chinese National Laboratories|国家实验室]]与企业在技术推进中的核心作用，使国家战略能力的获取逐步弱化对传统大学科学体系的依赖。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1062)]]
 >
 > *科技政策将赢得 AI 竞赛确立为国家利益核心叙事，通过 AI 行动计划与创世纪计划动员国家实验室与企业，弱化了对传统大学基础探索的依赖。*
 

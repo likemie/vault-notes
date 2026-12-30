@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 22
+person_related_count: 23
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Big Science]]"
   - "[[Technological Republic]]"
   - "[[Paradigm]]"
+  - "[[Social Contract]]"
   - "[[Technological Agnosticism]]"
   - "[[Hard Power]]"
 related_theories:
@@ -56,7 +57,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-12-08
+updated: 2026-12-30
 ---
 
 ---
@@ -147,6 +148,6 @@ updated: 2026-12-08
 > | [[President's Science Advisory Committee]] | 机构 | 借卫星危机重组该顾问委员会，确立学术精英直通最高决策的中枢通道。 |
 > | [[DARPA]] | 机构 | 签署政令创建该机构，奠定战后美国底层数字技术与互联网创新的战略支柱。 |
 > | [[National Aeronautics and Space Administration]] | 机构 | 签署法案创建民用航天机构，开启大科学工程攻坚[[Paradigm\|范式]]。 |
-> | [[Social Contract of Science]] | 理论 | 其治下通过科教一体信条与慷慨资助实践，缔造了科学社会契约的黄金时代。 |
+> | [[Social Contract of Science]] | 理论 | 其治下通过科教一体信条与慷慨资助实践，缔造了科学[[Social Contract\|社会契约]]的黄金时代。 |
 > | [[Technological Agnosticism]] | 概念 | 其 1961 年演说被用作批判技术精英脱离公共目标盲目建造的经典参照。 |
 > | [[Technological Republic]] | 概念 | 为平衡国家[[Hard Power\|硬实力]]、科技创新与民主问责提供国家战略建构[[Paradigm\|范式]]。 |

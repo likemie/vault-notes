@@ -9,7 +9,7 @@ aliases:
 summary: "经合组织（OECD）在 PISA 2018 测评周期中确立的多维跨学科综合素养框架，评估青少年审视地方、全球和跨文化议题，理解与欣赏不同视角与世界观，与不同文化背景者进行开放、得体和有效互动，以及为了集体福祉与可持续发展采取行动的综合能力；由包含情境化认知任务的直接认知测验与学生背景问卷两部分组成，展现出从工具性劳动力技能向跨文化公民素养与全球社会责任的范式拓展，但也引发了学界关于西方价值观预设与量化治理的激烈争论。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 38
+related_count: 39
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Intercultural Understanding]]"
   - "[[Moral Reasoning]]"
   - "[[Paradigm]]"
+  - "[[Human Dignity]]"
   - "[[Standardized Tests]]"
   - "[[Self-Efficacy]]"
   - "[[Ontology]]"
@@ -71,7 +72,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-21
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -86,7 +87,7 @@ updated: 2026-12-29
 
 > [!concept-scope] 概念范围
 > - **所属领域** 跨学科素养、国际比较公民教育、全球化时代的学校评价。
-> - **构念构成要素** 涵盖知识（全球议题与跨文化知识）、认知技能（审辨分析、换位思考与适应性沟通）、态度（开放态度、对多元文化的尊重与全球心态）与价值观（人类尊严与文化多样性认同）。
+> - **构念构成要素** 涵盖知识（全球议题与跨文化知识）、认知技能（审辨分析、换位思考与适应性沟通）、态度（开放态度、对多元文化的尊重与全球心态）与价值观（[[Human Dignity|人类尊严]]与文化多样性认同）。
 > - **应用场景** 国际大规模[[Standardized Tests|标准化测验]]、中学公民教育大纲修订与学校跨学科主题探究设计。
 
 > [!citation-card] 全球胜任力的跨国界定

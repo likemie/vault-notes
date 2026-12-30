@@ -32,6 +32,7 @@ related_concepts:
   - "[[Performance Pay]]"
   - "[[School Finances]]"
   - "[[School Choice]]"
+  - "[[Social Contract]]"
   - "[[Critical Thinking Disposition]]"
   - "[[Duality of Precarity]]"
   - "[[Big Science]]"
@@ -61,6 +62,7 @@ related_facts:
   - "[[PIRLS]]"
   - "[[Education at a Glance]]"
   - "[[Pearson Inc]]"
+  - "[[The Economist]]"
   - "[[PISA for Schools]]"
   - "[[PISA for Development]]"
   - "[[UNICEF]]"
@@ -72,14 +74,14 @@ sources:
 part_of:
 status: active
 created: 2026-12-06
-updated: 2026-12-15
+updated: 2026-12-30
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Sjøberg_2015_EJMSTE"
 argument_key: "Argument_Sjøberg_2015_EJMSTE"
 argument_display_title: "PISA and global educational governance: A critique of the project, its uses and implications"
 argument_kind: "journal-article"
-argument_related_count: 40
+argument_related_count: 42
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -196,7 +198,7 @@ issuing_organization: ""
 > [!assumptions] PISA 普适真实生活指标背后的三项脆弱前提
 > - **未来挑战跨国同质假设** 假定未来世界的挑战已知，且美国、日本、土耳其、墨西哥与挪威的 15 岁青少年需要完全相同的生活技能。
 > - **工业国框架普适假设** [[PISA]] 专为富裕的 [[OECD]] 工业国设计，套用于 30 余个非 [[OECD]] 参与国时错配更为显著；同时，测评对象是综合学校末期的全体 15 岁同龄人，其中绝大多数将面向本土与国内生活现实，仅有少数进入全球化劳动力市场。
-> - **外部标准取代民主主权** 各国由民选机构制定的教育宗旨、课时分配、课程与考试制度构成了民族认同与社会契约的核心；[[PISA]] 以专家制定的无文化通用课程作为变革推手，推动政策趋同 (Lawn & Grek, 2012)，侵蚀了文化多样性与本土教育价值。
+> - **外部标准取代民主主权** 各国由民选机构制定的教育宗旨、课时分配、课程与考试制度构成了民族认同与[[Social Contract|社会契约]]的核心；[[PISA]] 以专家制定的无文化通用课程作为变革推手，推动政策趋同 (Lawn & Grek, 2012)，侵蚀了文化多样性与本土教育价值。
 
 > [!chain-link] 为何跨国公平的真实生活测试必然滑向去情境化
 > - **前提：跨国可比性要求试题在约 70 个异质国家间保持统计公平**
@@ -294,7 +296,7 @@ issuing_organization: ""
 > [!sub-claim] 2. 联手培生并推向单校、发展中国家与成人，OECD 日益像全球教育部
 
 > [!feature] PISA 权力与商业版图的四重扩张路径
-> - **绑定全球最大商业教育巨头[[Pearson Inc|培生集团]]** 培生集团（Pearson Inc.）旗下拥有《金融时报》《经济学人》、企鹅集团与多林金德斯利，全球逾 80 国雇员达 40,000 人，80% 营收来自教育板块。培生通过竞标赢得 [[PISA]] 2015 多项核心部分并与 [[OECD]] 建立紧密联系，借此为其测试服务与产品开辟庞大市场。拉维奇在《华盛顿邮报》（2012 年 5 月 7 日）公开质问：“我们真的准备好把自己的孩子、教师，乃至对知识的定义权，统统交到培生集团手里了吗？”
+> - **绑定全球最大商业教育巨头[[Pearson Inc|培生集团]]** 培生集团（Pearson Inc.）旗下拥有《金融时报》[[The Economist|《经济学人》]]、企鹅集团与多林金德斯利，全球逾 80 国雇员达 40,000 人，80% 营收来自教育板块。培生通过竞标赢得 [[PISA]] 2015 多项核心部分并与 [[OECD]] 建立紧密联系，借此为其测试服务与产品开辟庞大市场。拉维奇在《华盛顿邮报》（2012 年 5 月 7 日）公开质问：“我们真的准备好把自己的孩子、教师，乃至对知识的定义权，统统交到培生集团手里了吗？”
 > - **下沉至单校与学区的[[PISA for Schools]]** 通过面向学校的 PISA，单个学校或学区可直接购买与主测验量表可比的分析报告，将测试竞争、排名压力与商业服务直接植入学校日常运转。
 > - **延伸至发展中国家的[[PISA for Development]]** 宣称提供更契合发展中国家语境但锚定同一主测验量表的工具，使其成为国际捐助方与受援国政府的客观质量基准，可能借此排挤拥有迥异教育优先事项的 UNESCO 与[[UNICEF|联合国儿童基金会]]（United Nations Children's Fund, UNICEF）。
 > - **覆盖成人与高等教育的[[Programme for the International Assessment of Adult Competencies|国际成人能力评估项目]]** 被称为成人版 PISA 的国际成人能力评估项目（Programme for the International Assessment of Adult Competencies, PIAAC）已于 2013 年发布 24 国首轮全规模数据 (OECD, 2013c)，预计将持续扩大对高等教育与职业培训领域的规范性影响。

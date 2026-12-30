@@ -3316,6 +3316,14 @@
       ],
       "title": ""
     },
+    "Allen, 1980": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
+      ],
+      "title": "Stardust Memories"
+    },
     "Allen, 2000": {
       "doi": "",
       "isbn": "",
@@ -6778,7 +6786,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
       ],
-      "title": ""
+      "title": "Bill for Clogged Toilet: ,000"
     },
     "Association of Internet Researchers, 2002": {
       "doi": "",
@@ -6897,7 +6905,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
       ],
-      "title": ""
+      "title": "The Rise and Fall of Freedom of Contract"
     },
     "Atkins, 1993": {
       "datasets": [
@@ -47063,7 +47071,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
       ],
-      "title": ""
+      "title": "Contract as Promise"
     },
     "Friedlander & Robins, 1995": {
       "doi": "",
@@ -47099,9 +47107,11 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/facts/us/National Science Foundation.md"
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md",
+        "wiki/facts/us/National Science Foundation.md",
+        "wiki/persons/us/Milton Friedman.md"
       ],
-      "title": ""
+      "title": "Free to Choose"
     },
     "Friedman, 1955": {
       "doi": "",
@@ -64500,6 +64510,14 @@
         "wiki/arguments/journal-articles/European Educational Research Journal/Argument_Hopmann_2007_EERJ.md"
       ],
       "title": "Theory of Bildung"
+    },
+    "Hume, 1978": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
+      ],
+      "title": "Treatise of Human Nature"
     },
     "Hume, 2000": {
       "doi": "",
@@ -94708,14 +94726,6 @@
       ],
       "title": ""
     },
-    "Milton Friedman & Rose Friedman, 1980": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/persons/us/Milton Friedman.md"
-      ],
-      "title": ""
-    },
     "Milton Friedman, 1955": {
       "doi": "",
       "isbn": "",
@@ -97002,6 +97012,14 @@
       ],
       "title": ""
     },
+    "Mossner, 1954": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
+      ],
+      "title": "Life of David Hume"
+    },
     "Mosteller & Boruch, 2002": {
       "doi": "",
       "isbn": "",
@@ -98025,7 +98043,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
       ],
-      "title": ""
+      "title": "'Squeegees' Rank High on Next Police Commissioner's Priority List"
     },
     "Myers, 2010": {
       "doi": "",
@@ -101427,7 +101445,8 @@
         "wiki/concepts/educational-philosophy/Minimal State.md",
         "wiki/concepts/educational-philosophy/Self-Ownership.md",
         "wiki/persons/us/Robert Nozick.md",
-        "wiki/theories/educational-philosophy/Libertarianism.md"
+        "wiki/theories/educational-philosophy/Libertarianism.md",
+        "wiki/theories/educational-philosophy/Utilitarianism.md"
       ],
       "title": "Anarchy, State, and Utopia"
     },
@@ -112926,7 +112945,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
       ],
-      "title": ""
+      "title": "A Theory of Justice (Revised Edition)"
     },
     "Rawls, 2005": {
       "doi": "",
@@ -117054,14 +117073,6 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch13.md",
         "wiki/concepts/research-methodology/Sampling Error.md",
         "wiki/theories/research-methodology/Central Limit Theorem.md"
-      ],
-      "title": ""
-    },
-    "Rose Friedman, 1980": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/theories/educational-philosophy/Justice as Fairness.md"
       ],
       "title": ""
     },
@@ -142980,6 +142991,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "The effect of preschool education on math achievement"
+    },
+    "Vonnegut, 1961": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
+      ],
+      "title": "Harrison Bergeron"
     },
     "Vosniadou, 2013": {
       "doi": "",

@@ -8,7 +8,7 @@ aliases:
 summary: "社会整体与科学共同体围绕知识生产的公共价值形成的权利与责任结构性配置框架，核心涵盖合法性基础、制度与资源支持、自治空间、功能期待与责任结构五个分析维度"
 type: theory
 theory_field: "science-policy"
-theory_related_count: 51
+theory_related_count: 53
 theory_related_level: 5
 theory_related_stars: "💎⭐⭐"
 theory_related_color: "#ffedd5"
@@ -21,6 +21,7 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Public Value]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
+  - "[[Social Contract]]"
   - "[[Research Security]]"
   - "[[Paradigm]]"
   - "[[Mission-Oriented Research]]"
@@ -70,6 +71,7 @@ related_facts:
   - "[[Restoring Gold Standard Science Executive Order]]"
   - "[[NSF Broader Impacts Criterion]]"
   - "[[Genesis Mission]]"
+  - "[[Chinese National Laboratories]]"
   - "[[Office of Science and Technology Policy]]"
 related_arguments:
   - "[[Argument_Fan_2026_BCAS]]"
@@ -77,7 +79,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-05
-updated: 2026-12-15
+updated: 2026-12-30
 ---
 
 ---
@@ -86,7 +88,7 @@ updated: 2026-12-15
 > - **解释对象** 社会整体（通常由政府或公共权威代表）与科学共同体围绕[[Knowledge Production|知识生产]]的[[Public Value|公共价值]]形成的权利与责任结构性关系，及其在不同政治、经济与安全情境下的制度演变。
 > - **理论问题** 解释为何国家应当对不可预测的基础研究提供持续公共资助，科学共同体何以在享有高度专业自治的同时向国家回报公共福祉，以及当国家安全危机、经济竞争或政治极化冲击既有平衡时，政府与科学的关系如何调整、失衡与重构。
 > - **理论类型** 制度主义与科技政策交叉的宏观结构[[Analytic Framework|分析框架]]。
-> - **知识位置** 处于科学社会学、科技政策学与政治学[[Comparative Education as a Cross-Sectional Area|交叉领域]]；向上衔接国家治理与政治哲学中的社会契约传统，向下对接科研经费分配、同行评审、学术自治与[[Research Security|科研安全]]等制度实践。
+> - **知识位置** 处于科学社会学、科技政策学与政治学[[Comparative Education as a Cross-Sectional Area|交叉领域]]；向上衔接国家治理与政治哲学中的[[Social Contract|社会契约]]传统，向下对接科研经费分配、同行评审、学术自治与[[Research Security|科研安全]]等制度实践。
 
 > [!claim] 核心判断
 > 科学的社会契约是一种具有历史延续性的制度性关系结构，核心体现为制度和资源支持、自治空间与功能期待之间的制度配置。在不同历史阶段，契约的合法性基础、自治空间、功能期待与责任结构会随国家战略需求发生深刻重构。二战后以科学为中心的认知契约，在经历冷战鼎盛期与后冷战调整后，正逐步转向以国家竞争、任务牵引与技术能力获取为主导的技术型契约形态。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1056–1057)]]; [[Argument_Yang_2017_MUE|(杨九斌, 2017, pp. 35–40)]]
@@ -140,7 +142,7 @@ updated: 2026-12-15
 > 当地缘技术对抗急剧升温且关键新兴技术的突破主要发生于私营部门与产业生态时，国家倾向于弱化对传统学术体系漫长积累周期的依赖。政府通过行政统筹、跨部门动员、政府采购与强化安全审计，建立以技术能力快速掌控为核心的新型契约，科学由国家的认知中心降级为能力体系中的从属要素。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1062–1063)]]
 
 > [!example|notitle]
-> 2025 年特朗普政府启动[[Genesis Mission|创世纪计划]]（The Genesis Mission）并颁布《[[Restoring Gold Standard Science Executive Order|恢复黄金标准的科学]]》行政令，削减高校基础探索预算，转向直接依托国家实验室与科技企业联合推进人工智能（[[Generative Artificial Intelligence|Artificial Intelligence]], AI）与量子技术的工程化落地。
+> 2025 年特朗普政府启动[[Genesis Mission|创世纪计划]]（The Genesis Mission）并颁布《[[Restoring Gold Standard Science Executive Order|恢复黄金标准的科学]]》行政令，削减高校基础探索预算，转向直接依托[[Chinese National Laboratories|国家实验室]]与科技企业联合推进人工智能（[[Generative Artificial Intelligence|Artificial Intelligence]], AI）与量子技术的工程化落地。
 
 > [!theory-proposition] 命题四｜科学无止境边疆的制度基石动摇促发全球科研组织分化为三轨结构
 > [[Science, The Endless Frontier 1945|布什报告]]确立的科学无止境边疆是一整套具有高度约束力的制度性承诺，超越了单纯描绘知识无限性的自然隐喻。当国家撤销对长周期探索价值的默认信任、收紧时间容忍度并施加即时效用与合规审查时，无止境边疆退化为待正当化命题，促使科研组织载体分化为任务导向型（与国家安全深度绑定）、应用启发型（公私研发网络主流）与自由探索型（退缩为小众或私人慈善资助的边缘形态）三条并行轨道。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1063–1064)]]

@@ -8,7 +8,7 @@ aliases:
 summary: "大学与科研体系为保护学术研究、关键技术与知识产权免受外国不当干预、经济间谍活动与未经授权转移而建立的制度性风险防范机制；近年在大国地缘技术博弈中进一步上升为国家科技治理重塑国际科研合作边界、将学术自治置于国家安全合规之下的核心治理工具。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 42
+related_count: 43
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Geopolitics]]"
   - "[[Operationalization]]"
   - "[[Alienation]]"
+  - "[[Social Contract]]"
   - "[[Scientific Mobility]]"
   - "[[Research Topic]]"
   - "[[Knowledge Production]]"
@@ -70,7 +71,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-03
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
@@ -86,7 +87,7 @@ updated: 2026-12-21
 > [!citation-card] 开放科学公理遭遇安全化治理冲击
 > 国际科学合作首次被系统性置于国家安全与技术竞争框架之下。大国科技竞争加速推动美国[[Social Contract of Science|科学的社会契约]]从公共知识取向朝战略工具取向深刻漂移，科研安全成为重构科研正当性的核心约束。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1061)]]; [[Argument_Zhuo_2026_ICE|(卓泽林, 2026, pp. 24–26)]]
 >
-> *International scientific collaboration was for the first time systematically placed within the framework of national security and technological competition... accelerating the shift of the social contract of science toward a strategic tool.*
+> *International scientific collaboration was for the first time systematically placed within the framework of national security and technological competition... accelerating the shift of the [[Social Contract|social contract]] of science toward a strategic tool.*
 
 > [!boundary]- 概念边界
 > - 不等于网络安全（Cybersecurity） — 网络安全侧重计算机系统、网络基础设施与数据库免遭黑客攻击和恶意破坏的技术防护；研究安全侧重研究合作网络、知识产权归属、外国赞助背景以及学者交流中的地缘政治与法律合规风险。

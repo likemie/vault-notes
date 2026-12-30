@@ -7,16 +7,17 @@ aliases:
 summary: "基于中庸天命率性修道传统创造性转化的当代小学教育理念，以基因未特化开放编码、脑可塑性与自然适应性为依据，统筹保护天性、尊重个性与培养社会性，并依托率性学校与归纳教学推动校本制度化。"
 type: concept
 domain: "educational-philosophy"
-related_count: 25
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 31
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - field/educational-philosophy
   - level/elementary
   - theme/childhood
   - theme/naturalism
 related_concepts:
+  - "[[The Doctrine of the Mean]]"
   - "[[Creativity]]"
   - "[[Perfectionism]]"
   - "[[Determinism]]"
@@ -25,19 +26,24 @@ related_concepts:
   - "[[Natural Education]]"
   - "[[Alienation]]"
   - "[[Champ]]"
+  - "[[Individual Variability]]"
   - "[[Learning Styles]]"
   - "[[Student Attitude]]"
   - "[[Inductive Teaching]]"
   - "[[Scientific Method]]"
+  - "[[Principle of Natural Adaptability]]"
   - "[[Zone of Proximal Development]]"
   - "[[Habitus]]"
   - "[[Paradigm]]"
   - "[[Individualised Instruction]]"
-related_theories: []
+  - "[[Veil of Ignorance]]"
+related_theories:
+  - "[[Utilitarianism]]"
 related_methods:
   - "[[Open Coding]]"
 related_instruments: []
 related_persons:
+  - "[[Yu Wei]]"
   - "[[Confucius]]"
   - "[[Lev Vygotsky]]"
   - "[[Zhu Xi]]"
@@ -51,17 +57,17 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-30
 ---
 
 ---
 
 > [!def] Free-spirited Education
-> **率性教育（Free-spirited Education）** 是由东北师范大学教授、东北师范大学附属小学校长于伟（Yu Wei）基于儒家经典《中庸》“天命之谓性，率性之谓道，修道之谓教”的文教传统[[Creativity|创造性]]转化而来的当代儿童教育理念。该理念遵循儿童身心发展的自然趋势、规律与特点，主张通过保护天性、尊重个性与培养社会性的有机统一，帮助儿童依据自身天性与个性找到适合的当行之道，实现顺应自然且面向未来的社会化发展。[[Argument_Yu_2017_EDR|(于伟, 2017)]]
+> **率性教育（Free-spirited Education）** 是由东北师范大学教授、东北师范大学附属小学校长[[Yu Wei|于伟]]（Yu Wei）基于儒家经典《[[The Doctrine of the Mean|中庸]]》“天命之谓性，率性之谓道，修道之谓教”的文教传统[[Creativity|创造性]]转化而来的当代儿童教育理念。该理念遵循儿童身心发展的自然趋势、规律与特点，主张通过保护天性、尊重个性与培养社会性的有机统一，帮助儿童依据自身天性与个性找到适合的当行之道，实现顺应自然且面向未来的社会化发展。[[Argument_Yu_2017_EDR|(于伟, 2017)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 从命—性—道—教的古典义理出发，把儿童期生物性天性、个体经验差异与现代公民社会性养成结合为一体。
-> - **用途** 用于审视并校正小学教育中忽视儿童发展规律的功利主义与一刀切[[Perfectionism|完美主义]]倾向，为学校制度、课堂教学与空间建设提供行动框架。
+> - **用途** 用于审视并校正小学教育中忽视儿童发展规律的[[Utilitarianism|功利主义]]与一刀切[[Perfectionism|完美主义]]倾向，为学校制度、课堂教学与空间建设提供行动框架。
 > - **边界** 重视生物性根基的同时反对唯生物[[Determinism|决定论]]，强调人作为社会性存在必须通过后天教化与文化介入完成社会化。
 
 > [!citation-card] 《中庸》“性—道—教”框架的当代转化
@@ -88,7 +94,7 @@ updated: 2026-12-18
 
 > [!feature] 核心要素
 > - **保护天性** 遵循儿童“性之自然趋势”，保护并放大其好奇、好问、好动、爱游戏、爱学习与喜创造的正向天性，同时引导转化消极倾向。
-> - **尊重个性** 承认我异故我在的个体差异现实，在课程开发、学科教学与学校活动中尊重[[Learning Styles|学习类型]]、进度、方式与起点差异，反对一刀切规范。
+> - **尊重个性** 承认我异故我在的[[Individual Variability|个体差异]]现实，在课程开发、学科教学与学校活动中尊重[[Learning Styles|学习类型]]、进度、方式与起点差异，反对一刀切规范。
 > - **培养社会性** 弥补传统儒家教育在现代公民意识方面的历史局限，经由知识习得与活动体验培养自主精神、合作[[Student Attitude|态度]]、规则意识与责任观念。
 > - **率性教学三原则** 在课堂层面落实有根源（知识线索、教学对象、教学方法三之根）、有过程（由特殊到一般的[[Inductive Teaching|归纳教学]]）与有个性（因材施教）的教学体系。[[Argument_Yu_2017_EDR|(于伟, 2017)]]
 
@@ -112,7 +118,7 @@ updated: 2026-12-18
 > **文化传统的创造性再造** 探究率性教育如何立足“经验科学与形而上学互喻”，打通古典人性论与当代儿童科学之间的解释通道。
 
 > [!claim] [[Argument_Yu_2017_EDR|于伟 (2017)]]
-> **基因开放编码与脑可塑性为保护天性和尊重个性提供生物学依据** 人类脱氧核糖核酸（Deoxyribonucleic Acid, DNA）编码中仅有少量特异封闭部分可遗传并对应共性天性，大量未特化开放部分需通过与环境互动完成编码并塑造个性；人脑先天具备的强烈可塑性恰与这一开放编码需求相匹配。6–12 岁小学阶段正值天性与个性增殖形塑的关键期，压制好奇心或标准化开放编码过程均违背人类生物本性，因此小学教育必须恪守学不躐等的自然适应性原则，并在[[Lev Vygotsky|维果茨基]]（Lev Vygotsky）[[Zone of Proximal Development|最近发展区]]（Zone of Proximal Development, ZPD）内支持儿童发展。[[Argument_Yu_2017_EDR|(于伟, 2017)]]
+> **基因开放编码与脑可塑性为保护天性和尊重个性提供生物学依据** 人类脱氧核糖核酸（Deoxyribonucleic Acid, DNA）编码中仅有少量特异封闭部分可遗传并对应共性天性，大量未特化开放部分需通过与环境互动完成编码并塑造个性；人脑先天具备的强烈可塑性恰与这一开放编码需求相匹配。6–12 岁小学阶段正值天性与个性增殖形塑的关键期，压制好奇心或标准化开放编码过程均违背人类生物本性，因此小学教育必须恪守[[Principle of Natural Adaptability|学不躐等]]的自然适应性原则，并在[[Lev Vygotsky|维果茨基]]（Lev Vygotsky）[[Zone of Proximal Development|最近发展区]]（Zone of Proximal Development, ZPD）内支持儿童发展。[[Argument_Yu_2017_EDR|(于伟, 2017)]]
 
 ---
 
@@ -141,7 +147,7 @@ updated: 2026-12-18
 
 > [!case] 东北师范大学附属小学的率性学校与五维[[Individualised Instruction|个性化教学]]实践
 > - **率性学校生态** 打破教室与走廊的物理隔断，营造允许课间涂鸦、打滚儿、自由奔跑的慢步调自由空间，并鼓励学生大胆假设、谨慎求证。
-> - **课堂教学三原则** 推行有根源、有过程、有个性的[[Inductive Teaching|归纳教学]]，围绕情境与具象、操作与体验、对话与省思三环节还原知识产生的原初状态。
+> - **课堂教学三原则** 推行有根源、有过程、有个性的[[Inductive Teaching|归纳教学]]，围绕情境与具象、操作与体验、对话与省思三环节还原知识产生的[[Veil of Ignorance|原初状态]]。
 > - **五种个性化模式** 针对学生起点、速度与认知风格差异，探索出**集体补充模式、学习进度模式、课题选择模式、学习起点模式与学习顺序模式**。
 > - **管理与师资保障** 以即时发展性评价替代单一完美标准，并依据有情怀、有功夫、有风格、有研究四项标准培育率性教师。[[Argument_Yu_2017_EDR|(于伟, 2017)]]
 

@@ -10,10 +10,10 @@ aliases:
 summary: "以最大化整体幸福与效用作为道德与立法最高准则的规范伦理理论，包含边沁的数量功利主义与密尔的质量修正，为分析公共政策与教育分配中的福利权衡、个体权利张力和价值通约难题提供框架。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 16
-theory_related_level: 1
-theory_related_stars: "⭐"
-theory_related_color: "#dbeafe"
+theory_related_count: 28
+theory_related_level: 2
+theory_related_stars: "⭐⭐"
+theory_related_color: "#e0e7ff"
 tags:
   - theory/utilitarianism
   - theme/justice
@@ -26,8 +26,16 @@ related_concepts:
   - "[[Research Question]]"
   - "[[Discourse]]"
   - "[[Commensuration]]"
+  - "[[Human Dignity]]"
   - "[[Total Society]]"
-related_theories: []
+  - "[[Alienation]]"
+  - "[[Commodification]]"
+  - "[[Commercial Surrogacy]]"
+  - "[[Economic Coercion]]"
+  - "[[Civic Obligation]]"
+related_theories:
+  - "[[Libertarianism]]"
+  - "[[Kantian Ethics]]"
 related_methods:
   - "[[Philosophical Analysis in Education]]"
   - "[[Cost-Benefit Analysis]]"
@@ -38,10 +46,14 @@ related_persons:
   - "[[Jeremy Bentham]]"
   - "[[John Stuart Mill]]"
   - "[[Michael Sandel]]"
+  - "[[Elizabeth Anderson]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch02]]"
   - "[[Argument_Sandel_2009_AllenLane]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch03]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch05]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch04]]"
 confidence: high
 status: active
 created: 2026-12-29
@@ -119,7 +131,7 @@ updated: 2026-12-30
 > |:---------|:---------------|:-----------------|:-----------------|
 > | 命题一与虚构团体构件 [[Argument_Sandel_2009_AllenLane_Ch02\|(Sandel, 2009, pp. 34–37)]] | **后果加总范围** 决策将哪些群体的收益与痛苦纳入计算，是否遗漏长期外溢或制度信任损失？ | 政策评估中的受益者清单、成本项分类与时间跨度设定。 | 扩大后果核算范围属于功利主义内部修正；若反对意见认为即便净收益为正仍不可为，则已超出功利框架。 |
 > | 命题二与[[Harm Principle\|伤害原则]] [[Argument_Sandel_2009_AllenLane_Ch02\|(Sandel, 2009, pp. 37–41, 49–52)]] | **个体权利边界** 方案是否为了多数人福利而侵犯无辜个体的基本尊严或同意权？ | 极端权衡案例、少数群体权益保障条款与反抗议理由。 | 若权利保护仅取决于长远社会收益，则在专制仍能维持稳定幸福的情境下将失去约束力。 |
-> | 命题三与共同价值尺度 [[Argument_Sandel_2009_AllenLane_Ch02\|(Sandel, 2009, pp. 41–48, 52–56)]] | **[[Commensuration\|价值通约]]与偏好评判** 方案是否将生命、荣誉、教育价值等折算为单一货币或满意度指标，又是否暗中对偏好作高低评判？ | [[Cost-Benefit Analysis\|成本效益分析]]中的生命定价、偏好调查表与政策价值排序。 | 当论证诉诸人的尊严、品格发展或高级官能来否决多数偏好时，实质上已引入独立于效用的规范理想。 |
+> | 命题三与共同价值尺度 [[Argument_Sandel_2009_AllenLane_Ch02\|(Sandel, 2009, pp. 41–48, 52–56)]] | **[[Commensuration\|价值通约]]与偏好评判** 方案是否将生命、荣誉、教育价值等折算为单一货币或满意度指标，又是否暗中对偏好作高低评判？ | [[Cost-Benefit Analysis\|成本效益分析]]中的生命定价、偏好调查表与政策价值排序。 | 当论证诉诸[[Human Dignity\|人的尊严]]、品格发展或高级官能来否决多数偏好时，实质上已引入独立于效用的规范理想。 |
 
 ---
 
@@ -140,7 +152,7 @@ updated: 2026-12-30
 > > - **[[Jeremy Bentham|边沁]]（1789）** 否认独立于效用的自然权利，认为一切义务与权利最终都必须回到最大幸福原则来辩护。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 34–35)]]
 > > - **[[John Stuart Mill|密尔]]（1859）** 试图以长远效用与社会进步为个人自由和[[Harm Principle|伤害原则]]奠定功利主义基础，并进一步诉诸个性与品格发展。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 49–52)]]
 > > - **[[Michael Sandel|桑德尔]]（2009）** 指出长远效用论证使权利受制于偶然经验，而密尔转向品格与人类繁荣理想实际上已背离边沁的功利前提。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 50–52)]]
-> > - **[[Libertarianism|自由至上主义]]（[[Robert Nozick|Nozick]], 1974）** 功利主义可据边际效用推导出罗宾汉式财富再分配（如向比尔·盖茨征税济贫，仅受限于高税率削弱工作与投资激励的内部权衡），但自由至上主义直接以个人财产权与自由权否决此类强制征税。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 59–60)]]
+> > - **[[Libertarianism|自由至上主义]]（Nozick, 1974）** 功利主义可据边际效用推导出罗宾汉式财富再分配（如向比尔·盖茨征税济贫，仅受限于高税率削弱工作与投资激励的内部权衡），但自由至上主义直接以个人财产权与自由权否决此类强制征税。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 59–60)]]
 > > - **[[Kantian Ethics|康德伦理学]]（Kant, 1785, 1793）** 经验欲望与偏好变动不居，无法支撑普遍人权；幸福计算只教人更擅长算计却毁损道德尊严，在政治上把多数派幸福观强加于人，正义宪法须协调各人自由并排除效用计算介入基本权利。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 105–108, 138–139)]]
 >
 > > [!axis] 所有道德价值能否折算为单一尺度
@@ -152,11 +164,11 @@ updated: 2026-12-30
 > > - **[[Michael Sandel|桑德尔]]（2009）** 借助福特平托、环保署老年折扣、圣安妮学院宿规及莎士比亚对比《辛普森一家》等案例指出，单一尺度会扭曲道德善，而密尔的高级快乐标准最终依赖独立于偏好的尊严理想。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 41–48, 54–56)]]
 > > - **[[Elizabeth Anderson|伊丽莎白·安德森]]（1990）** 主张不同物品适配质性高低有别的评价方式，按单一效用或货币尺度衡量儿童、怀孕与育儿会贬损儿童并使女性生育沦为[[Alienation|异化]]劳动（Anderson, 1990）。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, pp. 97–98)]]
 >
-> > [!axis] 互利市场交易能否证成兵役与代孕商品化
+> > [!axis] 互利市场交易能否证成兵役与代孕[[Commodification|商品化]]
 > > 功利主义主张无害于第三方的自愿交换必然增进总体福利，但付费参战与跨国代孕外包在带来显著福利增量的同时激发强烈道德反感。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, pp. 75, 79–81, 95, 100–101)]]
 > >
 > > - **功利主义市场辩护** 全志愿军优于南北战争代役制和强制征兵，因市场招募避免强迫带来的效用损失（纳税人开支增加的担忧无法成立，正如社会不会抽签强征警察或修路工）；[[Commercial Surrogacy|商业代孕]]及印度跨国孕母代孕亦显著提升双方福利。
-> > - **市场怀疑论反驳** 收入悬殊使低收入青年参军与贫困女性代孕受制于生计胁迫，且将[[Civic Obligation|公民义务]]与生育[[Commodification|商品化]]会侵蚀民主问责与高阶伦理规范。
+> > - **市场怀疑论反驳** 收入悬殊使低收入青年参军与贫困女性代孕受制于[[Economic Coercion|生计胁迫]]，且将[[Civic Obligation|公民义务]]与生育[[Commodification|商品化]]会侵蚀民主问责与高阶伦理规范。
 
 ---
 

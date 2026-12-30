@@ -11,7 +11,7 @@ aliases:
 summary: "指国家与公共机构不局限于事后修复既有市场失灵，是通过战略投资、需求侧公共采购、标准规制、制度化附加条件与前沿引领，依托公共动态能力主动构筑、从零创造并共同重塑新经济、社会与技术景观的公共政策范式。"
 type: concept
 domain: "science-policy"
-related_count: 54
+related_count: 56
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Public Dynamic Capabilities]]"
   - "[[Mission-Oriented Innovation Policy]]"
   - "[[Big Science]]"
+  - "[[Motivation Crowding-Out Effect]]"
   - "[[De-risking]]"
   - "[[Patient Capital]]"
   - "[[Apprenticeship]]"
@@ -39,6 +40,7 @@ related_concepts:
   - "[[Learning Economy]]"
   - "[[National Innovation System]]"
   - "[[Lead-and-Learn Paradigm]]"
+  - "[[Social Contract]]"
   - "[[Neoliberalism]]"
   - "[[Competitiveness]]"
   - "[[Reflexive Governance]]"
@@ -86,7 +88,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-12-08
+updated: 2026-12-30
 ---
 
 ---
@@ -123,7 +125,7 @@ updated: 2026-12-08
 > | **国家角色** | 修正外部性、提供公共品、弥补[[Market Failure\|市场失灵]]的事后“修补者”。 | 确立转型方向、承担早期风险、共创技术景观的“引领者”与规制协调者。 |
 > | **政策目标** | 追求配置效率（Allocative Efficiency），抚平短期市场摩擦。 | 追求动态效率（Dynamic Efficiency），开辟全新[[Technological Trajectories\|技术轨道]]与产业生态。 |
 > | **需求侧工具** | 将公共采购视为中性的行政物资买入过程。 | 将前沿公共采购与示范工程作为拉动技术外溢与供应链学习的核心引擎。 |
-> | **对私人投资影响** | 担忧国家投资会产生挤出效应（Crowding out）。 | 通过明确长期公共需求与增长空间产生挤入效应（Crowding in）。 |
+> | **对私人投资影响** | 担忧国家投资会产生[[Motivation Crowding-Out Effect\|挤出效应]]（Crowding out）。 | 通过明确长期公共需求与增长空间产生挤入效应（Crowding in）。 |
 > | **评估标准** | 静态[[Cost-Benefit Analysis\|成本收益分析]]（CBA）、净现值核算。 | 动态[[Public Value\|公共价值创造]]、系统溢出效应与反思性组织学习。 |
 > | **公私关系** | 简单的[[De-risking\|去风险]]（De-risking）与单向资金补贴。 | 风险共担、收益对等共享与嵌入附加条件（[[Policy Conditionalities\|Conditionalities]]）的社会契约伙伴关系。 |
 
@@ -197,7 +199,7 @@ updated: 2026-12-08
 > - **1980s–1990s — [[Evolutionary Economics|演化经济学]]与[[Systems of Innovation|创新系统]]崛起** 弗里曼（Freeman）、[[Bengt-Åke Lundvall|伦德瓦尔]]（Lundvall）与纳尔逊（Nelson）提出[[National Innovation System|国家创新系统]]理论，指出系统失灵（System Failures）与机构协同的重要性。
 > - **2013–2016 — 市场塑造与共创[[Paradigm|范式]]奠基** [[Mariana Mazzucato|玛丽安娜·马祖卡托]]系统阐发企业型国家理论，正式提出市场塑造与市场共创概念，倡导从被动修补转向主动创造。
 > - **2018 — 融入使命导向政策全流程与[[Public Dynamic Capabilities|公共动态能力]]综合** [[Argument_Mazzucato_2018_ICC|Mazzucato (2018)]]将市场塑造[[Operationalization|操作化]]为四层使命金字塔与风险收益对称工具；[[Argument_Kattel_Mazzucato_2018_ICC|Kattel and Mazzucato (2018)]]进一步将市场塑造确立为使命政策的两大支柱之一，并论证其依赖于国家政治合法性、政策协同组合与行政流动性三层公共动态能力以及[[Lead-and-Learn Paradigm|引领与学习范式]]。
-> - **2024 — 现代产业战略中的[[Policy Conditionalities|制度化附加条件]]与自适应契约治理** [[Argument_Reynolds_2024_JICT|Reynolds (2024)]] 将市场塑造落地为现代产业战略的具体实施准则，实证阐明了美国三大法案如何通过 [[Build America, Buy America Act|BABA]] 本土采购拉动、技术中立税收激励与托儿/[[Apprenticeship|学徒制]]/利润分享等制度化附加条件，将市场塑造从理论倡导转化为具法律约束力的公私社会契约。
+> - **2024 — 现代产业战略中的[[Policy Conditionalities|制度化附加条件]]与自适应契约治理** [[Argument_Reynolds_2024_JICT|Reynolds (2024)]] 将市场塑造落地为现代产业战略的具体实施准则，实证阐明了美国三大法案如何通过 [[Build America, Buy America Act|BABA]] 本土采购拉动、技术中立税收激励与托儿/[[Apprenticeship|学徒制]]/利润分享等制度化附加条件，将市场塑造从理论倡导转化为具法律约束力的公私[[Social Contract|社会契约]]。
 
 ---
 

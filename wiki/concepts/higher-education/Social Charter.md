@@ -7,7 +7,7 @@ aliases:
 summary: "Meyer 提出的概念，指大学与社会之间关于毕业生地位、资格和社会认可的不成文约定。"
 type: concept
 domain: "higher-education"
-related_count: 3
+related_count: 5
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -18,18 +18,20 @@ tags:
 - sociology-of-education
 - level/higher-ed
 related_concepts:
+  - "[[Social Contract]]"
   - "[[Research Universities]]"
   - "[[Global Universities Rankings]]"
 related_theories: []
 related_methods: []
 related_persons: []
-related_facts: []
+related_facts:
+  - "[[US News and World Report]]"
 related_arguments:
   - "[[Argument_Boyadjieva_2022_Springer]]"
 confidence: medium
 status: draft
 created: '2026-05-12'
-updated: 2026-10-30
+updated: 2026-12-30
 ---
 
 > [!info] 定义
@@ -41,7 +43,7 @@ updated: 2026-10-30
 ---
 
 > [!example] 概念辨析
-> - vs **社会契约（social contract）** 社会契约是公民与国家之间双向的权利义务约定，通常有正式的法律或政治载体；社会宪章是不成文的、非正式的，通过社会认知和期望而非法律强制来运作。
+> - vs **[[Social Contract|社会契约]]（social contract）** 社会契约是公民与国家之间双向的权利义务约定，通常有正式的法律或政治载体；社会宪章是不成文的、非正式的，通过社会认知和期望而非法律强制来运作。
 > - vs **大学使命声明（mission statement）** 使命声明是大学主动撰写和公开宣称的战略文本；社会宪章是社会对大学的隐性期望——大学可以声称它的使命是"服务社区"，但如果社会普遍认为它的文凭=精英通行证，那后者才是实际运作的社会宪章。
 > - vs **组织目标（organizational goal）** 组织目标是效率导向的、可测量的（如"提升毕业率"）；社会宪章是制度性的、不可直接测量的——它关乎的是"成为什么人"而非"产出什么成果"。
 
@@ -84,7 +86,7 @@ updated: 2026-10-30
 3. **排名因此推行了一种残缺的大学观** 它假设大学=生产毕业生和论文的工厂，忽略了大学作为社会地位分配者和文化规范塑造者的制度角色。
 
 > [!example|notitle]
-> 肯塔基大学案例 是这一关系的最佳例证：该大学的赠地使命（社会宪章=为弱势群体增加教育机会）与 USNWR 排名指标（惩罚招收低收入学生）直接冲突——大学必须在"履行社会宪章"和"追求高排名"之间二选一([[Argument_Boyadjieva_2022_Springer\|Boyadjieva, 2022, pp.125–126]])。
+> 肯塔基大学案例 是这一关系的最佳例证：该大学的赠地使命（社会宪章=为弱势群体增加教育机会）与 [[US News and World Report|USNWR]] 排名指标（惩罚招收低收入学生）直接冲突——大学必须在"履行社会宪章"和"追求高排名"之间二选一([[Argument_Boyadjieva_2022_Springer\|Boyadjieva, 2022, pp.125–126]])。
 
 ---
 

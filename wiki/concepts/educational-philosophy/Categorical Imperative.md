@@ -7,7 +7,7 @@ aliases:
 summary: "康德伦理学中无条件约束一切理性存在者的最高道德法则，以普遍法则公式与人性目的公式为核心表述，要求行动准则可普遍化且始终将人格视为目的本身。"
 type: concept
 domain: "educational-philosophy"
-related_count: 11
+related_count: 12
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -20,6 +20,7 @@ related_concepts:
   - "[[Phronesis]]"
   - "[[Instrumental Rationality]]"
   - "[[Commodification]]"
+  - "[[Duty of Truthfulness]]"
   - "[[Autonomy and Heteronomy]]"
   - "[[Self-Ownership]]"
 related_theories:
@@ -96,7 +97,7 @@ updated: 2026-12-30
 
 ---
 
-> [!concept-proposition] 命题三｜绝对命令禁止一切善意或自保性质的赤裸谎言，但允许字面为真而具误导性的陈述
+> [!concept-proposition] 命题三｜绝对命令禁止一切善意或自保性质的[[Duty of Truthfulness|赤裸谎言]]，但允许字面为真而具误导性的陈述
 > **诚实义务与策略性回避之辨** 面对向门前杀人犯隐瞒友人行踪的道德两难，绝对命令拒绝为好结果破例说谎，而经精心措辞的误导性真话则呈现出不同的动机结构。
 
 > [!claim] [[Michael Sandel|Sandel, M. J.]]

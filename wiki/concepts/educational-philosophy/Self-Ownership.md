@@ -6,7 +6,7 @@ aliases:
 summary: "自由至上主义的道德基石，主张个人对自身人格、身体、劳动与劳动成果享有专属产权，既用于反对再分配征税，也被延伸至生殖自由、器官买卖、协助自杀与自愿食人等伦理争论。"
 type: concept
 domain: "educational-philosophy"
-related_count: 14
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -18,6 +18,7 @@ tags:
 related_concepts:
   - "[[Assisted Suicide]]"
   - "[[Organ Markets]]"
+  - "[[Human Dignity]]"
   - "[[Minimal State]]"
   - "[[Trolley Problem]]"
   - "[[Autonomy and Heteronomy]]"
@@ -60,7 +61,7 @@ updated: 2026-12-30
 > [!boundary]- 概念边界
 > - 区别于以尊严与同情为依据的自主诉求 — 许多支持绝症协助自杀或救命性器官捐献的立场出于减轻痛苦与护生关怀，承认人对身体并无无限处置权，与彻底的自我所有权逻辑分道扬镳。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 71–73)]]
 > - 不同于[[Utilitarianism|功利主义]]后果权衡 — 自我所有权解释了人们为何不愿把胖子推下桥挡住失控电车或杀害救生艇孤儿水手，因为他人生命不属于施救者可供支配的财产。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, p. 69)]]
-> - 对立于[[Kantian Ethics|康德伦理学]]的人格尊严与自律原则 — [[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）明确否定人拥有自身，主张人属于目的本身，拒绝将身体视为可供任意支配的物件，因此禁止自杀、出卖牙齿、卖淫与随意性行为。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 104, 130–132)]]
+> - 对立于[[Kantian Ethics|康德伦理学]]的[[Human Dignity|人格尊严]]与自律原则 — [[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）明确否定人拥有自身，主张人属于目的本身，拒绝将身体视为可供任意支配的物件，因此禁止自杀、出卖牙齿、卖淫与随意性行为。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 104, 130–132)]]
 
 ---
 

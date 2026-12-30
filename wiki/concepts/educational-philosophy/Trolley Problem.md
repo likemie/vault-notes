@@ -7,24 +7,34 @@ aliases:
 summary: "由福特与汤姆森提出经典表述的假设思想实验；通过对比司机转向、桥上推人与活板门变体，剥离现实不确定性以检视数量原则、受害者同意、行动意图与心理厌恶之间的伦理冲突。"
 type: concept
 domain: "educational-philosophy"
-related_count: 3
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 13
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/ethics
   - theme/moral-reasoning
   - theme/political-philosophy
 related_concepts:
   - "[[Research Tool]]"
-related_theories: []
+  - "[[Self-Ownership]]"
+  - "[[Human Dignity]]"
+  - "[[Categorical Imperative]]"
+  - "[[Moral Reasoning]]"
+related_theories:
+  - "[[Kantian Ethics]]"
+  - "[[Utilitarianism]]"
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Immanuel Kant]]"
   - "[[Michael Sandel]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch01]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch03]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch05]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: medium
 status: draft
 created: 2026-12-29
@@ -57,8 +67,8 @@ updated: 2026-12-30
 > - **行动者的意图** 司机可能辩称转向的意图在于救出五人，侧轨工人的死亡只是可预见但非本意的结果；然而在推人挡车情形中，旁观者的目的同样只是拦截电车，若被推者能够拦停电车且侥幸生还，旁观者同样乐见其成。[[Argument_Sandel_2009_AllenLane_Ch01|(Sandel, 2009, pp. 22–23)]]
 > - **心理上的不忍** 若两种情形均包含“为避免更大伤亡而蓄意牺牲一名无辜者”，拒绝推人也可能源于徒手致死带来的生理厌恶与迟疑。活板门变体正是用来进一步检验这一心理假设。
 > - **原则的权重与情境** 道德困境往往源自相互冲突的道德原则：既要求尽可能挽救更多生命，又禁止杀害无辜者。面对此类冲突，人们需要重新权衡哪一项原则在特定处境下更具分量，并检查自身对具体个案的判断与一般原则是否一致。[[Argument_Sandel_2009_AllenLane_Ch01|(Sandel, 2009, p. 23)]]
-> - **自我所有权的权利边界** 从[[Self-Ownership|自我所有权]]视角看，人们抗拒将桥上男子推下铁轨挡车，源于承认他的生命归其本人所有：若该男子自愿跳下救人，旁人鲜有异议；但他人无权擅自取用不属于自己的生命，即便出于救人的善意。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, p. 69)]]
-> - **康德人格尊严与反工具化原则** 从[[Kantian Ethics|康德伦理学]]与[[Categorical Imperative|绝对命令]]视角看，把桥上男子推下轨道将其当作拦车手段，侵犯了人作为目的本身的内在尊严；即便改良功利主义者因担心路人日后害怕过桥的长期负效用而拒绝推人，放他活命若只为让他人安心过桥，依旧将其视作服务他人幸福的工具。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 110–111)]]
+> - **[[Self-Ownership|自我所有权]]的权利边界** 从[[Self-Ownership|自我所有权]]视角看，人们抗拒将桥上男子推下铁轨挡车，源于承认他的生命归其本人所有：若该男子自愿跳下救人，旁人鲜有异议；但他人无权擅自取用不属于自己的生命，即便出于救人的善意。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, p. 69)]]
+> - **[[Immanuel Kant|康德]][[Human Dignity|人格尊严]]与反工具化原则** 从[[Kantian Ethics|康德伦理学]]与[[Categorical Imperative|绝对命令]]视角看，把桥上男子推下轨道将其当作拦车手段，侵犯了人作为目的本身的内在尊严；即便改良[[Utilitarianism|功利主义]]者因担心路人日后害怕过桥的长期负效用而拒绝推人，放他活命若只为让他人安心过桥，依旧将其视作服务他人幸福的工具。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 110–111)]]
 
 ---
 

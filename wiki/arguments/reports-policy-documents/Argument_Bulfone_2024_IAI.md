@@ -23,7 +23,7 @@ title: "Argument_Bulfone_2024_IAI"
 argument_key: "Argument_Bulfone_2024_IAI"
 argument_display_title: "Adjusting to new geopolitical realities: Semiconductors industrial policy in the US and EU (IAI Papers 24 | 13)"
 argument_kind: "report"
-argument_related_count: 33
+argument_related_count: 34
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dcfce7"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Counterpart Funds]]"
   - "[[Reciprocal Control Mechanism]]"
   - "[[Geopolitics]]"
+  - "[[Social Contract]]"
   - "[[Alienation]]"
   - "[[Emergence]]"
 related_methods:
@@ -69,7 +70,7 @@ related_theories:
   - "[[Developmental State]]"
 status: draft
 created: 2026-10-06
-updated: 2026-12-19
+updated: 2026-12-30
 tags:
   - argument/report
   - industrial-policy
@@ -257,7 +258,7 @@ tags:
 > | 规制维度 | 美国集中式法定强约束模式 | 欧盟去中心化弱约束与危机激活模式 |
 > |---|---|---|
 > | **地缘安全护栏**<br>Geopolitical Guardrails | 设立长达 10 年的安全禁令：获得联邦资助的企业严禁在对美构成威胁的受关注国（针对中国）新建或扩建先进制程产能，违者全额退还补贴。 | 缺乏统一的[[Geopolitics\|地缘政治]]排他条款，未对受助企业的海外投资行为设立硬性禁令。 |
-> | **劳工与社会福利**<br>Labour & Social Standards | 强制要求受助企业必须支付当地法定的体面工资，且规模超过 1.5 亿美元的大型项目必须为产业工人提供价格可负担的优质托儿托育服务。 | 欧委会无权制定统一用工规范，完全交由各成员国依据本国劳动法自行处理，缺乏全欧统一的社会契约要求。 |
+> | **劳工与社会福利**<br>Labour & Social Standards | 强制要求受助企业必须支付当地法定的体面工资，且规模超过 1.5 亿美元的大型项目必须为产业工人提供价格可负担的优质托儿托育服务。 | 欧委会无权制定统一用工规范，完全交由各成员国依据本国劳动法自行处理，缺乏全欧统一的[[Social Contract\|社会契约]]要求。 |
 > | **资本再分配纪律**<br>Redistributive Conditions | 严禁企业将获得的补贴款用于股票回购或向股东发放分红；如果项目的商业利润超过最初预期，必须同联邦政府分享超额利润。 | 仅在跨国项目（IPCEI）中设立了利润回缴机制（Claw-back），但具体收回程序和比例由出资国政府自行掌控。 |
 > | **日常监督与干预权限**<br>Monitoring & Intervention | 联邦商务部与[[National Institute of Standards and Technology\|国家标准与技术研究院]]拥有日常实地审查、分批发放资金、随时叫停拨付与强制追讨的法定权力。 | 欧委会日常缺乏微观规制手段；仅在官方正式认定进入严重供应链断裂危机时，才有权指令企业通报产能并优先满足欧洲本土订单，违者处以罚款。（pp.14–16） |
 

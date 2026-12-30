@@ -11,7 +11,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 67
+fact_related_count: 68
 fact_related_level: 6
 fact_related_stars: "💎💎"
 fact_related_color: "#fecdd3"
@@ -47,6 +47,7 @@ related_concepts:
   - "[[Externalization]]"
   - "[[Discourse]]"
   - "[[Portfolio-Based Research Funding]]"
+  - "[[Motivation Crowding-Out Effect]]"
 related_theories:
   - "[[Social Contract of Science]]"
   - "[[Pasteur's Quadrant]]"
@@ -101,7 +102,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-02
-updated: 2026-12-19
+updated: 2026-12-30
 ---
 
 ---
@@ -236,7 +237,7 @@ updated: 2026-12-19
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Azoulay_2011_RJE|Azoulay et al. (2011)]] — 比较 NIH 传统项目制资助（R01）与 HHMI 长周期对人资助，实证揭示短期交付物问责对学术风险探索的挤出效应。
+> - [[Argument_Azoulay_2011_RJE|Azoulay et al. (2011)]] — 比较 NIH 传统项目制资助（R01）与 HHMI 长周期对人资助，实证揭示短期交付物问责对学术风险探索的[[Motivation Crowding-Out Effect|挤出效应]]。
 > - [[Argument_Fortunato_2018_Science|Fortunato et al. (2018)]] — 在《科学》封面综述中将 NIH 长期资助作为科学政策实证案例，揭示经费分配依赖往年拨款惯性而与疾病实际健康负担（DALYs）脱节的制度惯性机制。
 > - [[Argument_Block_2008_PS|Block (2008)]] — 以抗癌药紫杉醇（Taxol）为例，批判 NIH 资助模式下“公帑托底早期临床风险、私人药企独吞商业暴利”的双重付费弊端。
 > - [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]] — 白宫科技战略报告，高度评价 NIH 主任先锋奖在长周期对人资助上的倍增效应，剖析 [[Accelerating Medicines Partnership|AMP]] 公私伙伴平台与学者老龄化/行政羁绊，主张设立法定[[Metascience|元科学]]单元。

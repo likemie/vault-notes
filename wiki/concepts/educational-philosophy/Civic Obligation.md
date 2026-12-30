@@ -7,7 +7,7 @@ aliases:
 summary: "民主社会成员基于公民身份共同承担的公共责任，如兵役、国民服务与陪审团义务；在公民共和传统中，此类义务体现民主自治与共同牺牲，不应通过货币支付或劳动力市场外包。"
 type: concept
 domain: "educational-philosophy"
-related_count: 7
+related_count: 8
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -17,6 +17,7 @@ tags:
   - theme/citizenship
 related_concepts:
   - "[[Commodification]]"
+  - "[[Social Contract]]"
   - "[[Civic Virtue]]"
 related_theories:
   - "[[Utilitarianism]]"
@@ -63,7 +64,7 @@ updated: 2026-12-30
 > **外包公共责任的政治后果** 用税收雇佣少数群体或商业公司代为承担国防等公共义务，表面上尊重了多数人的免役偏好，实质上割裂了公民与公共决策后果之间的联系。
 
 > [!claim] Rousseau, J. J.
-> **亲身履责构成真正自由的要件** 在《社会契约论》（Rousseau, 1762）中，[[Jean-Jacques Rousseau|让-雅克·卢梭]]（Jean-Jacques Rousseau）颠覆了将国家强制等同于不自由、将市场交易等同于自由的常见预设，主张公民通过亲身参与公共事务来维系自由，花钱免除公民义务会加速政治共同体的衰败。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, p. 87)]]
+> **亲身履责构成真正自由的要件** 在《[[Social Contract|社会契约]]论》（Rousseau, 1762）中，[[Jean-Jacques Rousseau|让-雅克·卢梭]]（Jean-Jacques Rousseau）颠覆了将国家强制等同于不自由、将市场交易等同于自由的常见预设，主张公民通过亲身参与公共事务来维系自由，花钱免除公民义务会加速政治共同体的衰败。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, p. 87)]]
 
 > [!claim] Kennedy, D. M.
 > **专业志愿军带有雇佣军属性** 肯尼迪指出，当代美国武装力量在一定程度上脱离了其所代表的社会；绝大多数毫无服役风险的美国人实质上雇佣了处境最为不利的一小部分同胞去执行最危险的任务，使社会在发动战争时几乎感受不到切身代价。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, p. 86)]]

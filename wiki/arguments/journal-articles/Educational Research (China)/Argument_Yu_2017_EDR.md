@@ -37,6 +37,7 @@ related_concepts:
   - "[[Higher-Order Thinking Skills]]"
   - "[[Inductive Teaching]]"
   - "[[Aesthetic Contemplation]]"
+  - "[[Veil of Ignorance]]"
   - "[[Benevolence]]"
   - "[[Discourse]]"
 related_theories:
@@ -73,7 +74,7 @@ title: "Argument_Yu_2017_EDR"
 argument_key: "Argument_Yu_2017_EDR"
 argument_display_title: "“率性教育”：建构与探索"
 argument_kind: "journal-article"
-argument_related_count: 40
+argument_related_count: 41
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -220,7 +221,7 @@ issuing_organization: ""
 >     - **教学方法之根** 理解不同教学模式与组织形式的本质特征，依教学目的择法。
 > - **有过程的教学**
 >     - **五重智慧** 推行由特殊到一般的[[Inductive Teaching|归纳教学]]，涵养归纳过程、知识产生过程、探究推理、[[Aesthetic Contemplation|沉思]]自省与真正学习产生五重智慧，强调过程必须姓学并暴露学生学与思的过程。
->     - **三阶实践环节** 课堂落实情境与具象（还原知识原初状态）、操作与体验（亲身参与发现建构）及对话与省思（与自然、自我、他人、文本对话）。
+>     - **三阶实践环节** 课堂落实情境与具象（还原知识[[Veil of Ignorance|原初状态]]）、操作与体验（亲身参与发现建构）及对话与省思（与自然、自我、他人、文本对话）。
 > - **有个性的教学**
 >     - **差异维度** 充分回应社会文化、民族、性别、家庭以及兴趣、速度、适应性、起点与认知风格等学习差异。
 >     - **五种校本模式** 在不同学科探索出**集体补充模式、学习进度模式、课题选择模式、学习起点模式与学习顺序模式**。

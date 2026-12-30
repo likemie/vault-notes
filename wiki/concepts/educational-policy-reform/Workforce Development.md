@@ -9,7 +9,7 @@ aliases:
 summary: "指通过整合中高等职业教育、企业在职培训、学徒制通道、微凭证与公共就业服务，系统提升劳动者技能以匹配产业升级需求、促进高质量就业与区域经济转型的公共政策与制度体系；在现代战略产业中演进为与重大资本补贴前置绑定的法定附加条件，并依托“微凭证技术员—卓越本科—拔尖博士”三级梯队与高校组织专班构建国家战略人才蓄水池。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 42
+related_count: 43
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -40,6 +40,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Social Support]]"
   - "[[Technology-Oriented Social Contract]]"
+  - "[[National Strategic Sci-Tech Strength System]]"
   - "[[Community College Strategic Anchoring]]"
   - "[[Knowledge-Based Economy]]"
 related_theories:
@@ -72,7 +73,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-06
-updated: 2026-12-08
+updated: 2026-12-30
 ---
 
 ---
@@ -234,7 +235,7 @@ updated: 2026-12-08
 > - [[Argument_NIST_2023_NSTC|NIST (2023)]] — 阐释[[National Semiconductor Technology Center|国家半导体技术中心]]（[[National Science and Technology Council|NSTC]]）设立劳动力卓越中心（WCoE）以构建从 K-12、社区学院[[Apprenticeship|学徒制]]到大学洁净室实训的全美微电子人才生态战略。
 > - [[Argument_Reynolds_2024_JICT|Reynolds (2024)]] — 阐明拜登现代产业战略中劳动力发展计划与[[Apprenticeship|学徒制]]附加条件的设计逻辑，论证技能缺口对制造业落地的硬性制约。
 > - [[Argument_Zhuo_2026_ICE|卓泽林 (2026)]] — 系统剖析现代半导体体系中大学如何构建微凭证至拔尖博士三级人才蓄水池，并通过组织专班化解 6.7 万岗位短缺危机。
-> - [[Argument_Fan_2026_BCAS|樊春良 (2026)]] — 从[[Social Contract of Science|科学社会契约]]演进视角，系统阐释[[Technology-Oriented Social Contract|技术型社会契约]]下国家战略科技力量对工程与技术劳动力培养的重塑。
+> - [[Argument_Fan_2026_BCAS|樊春良 (2026)]] — 从[[Social Contract of Science|科学社会契约]]演进视角，系统阐释[[Technology-Oriented Social Contract|技术型社会契约]]下[[National Strategic Sci-Tech Strength System|国家战略科技力量]]对工程与技术劳动力培养的重塑。
 > - [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]] — 白宫科技政策办公室战略报告，提出重振在岗学徒制与[[Community College Strategic Anchoring|社区学院技能枢纽]]，弥合制造现场排障技艺短缺。
 > - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 从强[[Developmental State|发展型国家]]视角系统考察新加坡劳动力发展体系的演进，揭示人力规划如何贯穿从劳动密集生存期、技术密集效率期到创新驱动[[Knowledge-Based Economy|知识经济]]期的产业转型升级历程。
 

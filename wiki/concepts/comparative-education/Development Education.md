@@ -9,7 +9,7 @@ aliases:
 summary: "聚焦全球南方国家教育现代化、体制重塑与国际援助合作的专门学术研究与政策实务领域。二战后因去殖民化与冷战地缘博弈而兴起，长期与侧重理论建构的主流比较教育学保持建制分流；后伴随多边开发银行的主权借贷与结构调整，从学术系所分立转向以项目评估、信贷约束与政策咨询为主轴的实务运作，但面临设计端理念前沿与执行端官僚失能、资金拨付考核与实质学习成效脱节的深层制度张力。"
 type: concept
 domain: "comparative-education"
-related_count: 73
+related_count: 74
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -51,6 +51,7 @@ related_concepts:
   - "[[Learning Crisis]]"
   - "[[Heterogeneity]]"
   - "[[Return on Investment]]"
+  - "[[Human Dignity]]"
   - "[[Variable]]"
   - "[[Warehousing of Good Practices]]"
   - "[[Development Turn in Comparative Education]]"
@@ -103,7 +104,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-01
-updated: 2026-12-16
+updated: 2026-12-30
 ---
 
 ---
@@ -229,7 +230,7 @@ updated: 2026-12-16
 > > 围绕发展教育的核心宗旨是将人视为经济增长的劳动力投入，还是将人视为发展的根本目的展开讨论。
 > >
 > > - **世界银行经济主义范式（World Bank, 1995）** 将发展教育锚定于人力资本理论，主张教育必须适应经济结构，以[[Return on Investment|社会投资回报]]率与成本效益为评判准绳。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 346–347)]]
-> > - **联合国教科文组织人本主义取向（Mayor et al., 1997）** 反对将人类发展等同于单纯的人力资源开发，主张教育必须服务于人的尊严、和平与全面发展。
+> > - **联合国教科文组织人本主义取向（Mayor et al., 1997）** 反对将人类发展等同于单纯的人力资源开发，主张教育必须服务于[[Human Dignity|人的尊严]]、和平与全面发展。
 > > - **话语同构批判（[[Argument_Beech_2009_GlobalGarden|Beech, 2009b]]）** 揭示两大机构在表层哲学分歧之下共享了关于信息时代的深层预设，共同向南方国家推行以分权、[[School Autonomy|学校自主]]与能力本位为支柱的标准化框架。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 348–349)]]
 
 > [!citation-card] 卡斯特罗论发展教育实践中设计与执行的断裂

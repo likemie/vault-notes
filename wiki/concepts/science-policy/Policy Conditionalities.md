@@ -11,7 +11,7 @@ aliases:
 summary: "资助方或放贷方在提供公共资金、优惠贷款或产业补贴时，依法或依契约向受助方施加的前置准入门槛、合规义务与制度重构约束。在超国家开发治理中，表现为主权借贷捆绑的宏观紧缩与体制改革条款（如世行与IMF的结构调整条件），其实际成效取决于借款国本土政治意愿而非外源性强制（Castro, 2009）；在现代国家产业战略中，表现为主权政府向受补贴私营企业绑定的公共价值护栏（劳工技能、托儿保障、禁止股票回购、超额利润分享与国家安全限制），旨在防范资本寻租并重塑公私社会契约（Reynolds, 2024）。"
 type: concept
 domain: "science-policy"
-related_count: 60
+related_count: 61
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -27,6 +27,7 @@ tags:
 related_concepts:
   - "[[Public Value]]"
   - "[[Apprenticeship]]"
+  - "[[Social Contract]]"
   - "[[Paradigm]]"
   - "[[Workforce Development]]"
   - "[[Strategic Compliance]]"
@@ -94,13 +95,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-06
-updated: 2026-12-13
+updated: 2026-12-30
 ---
 
 ---
 
 > [!def] Policy Conditionalities
-> **政策附加条件（Policy Conditionalities / 制度化附加条件与护栏条款）** 指在公共财政资助或主权开发信贷中，资助方/放贷方为了确保特定政策目标达成、防范道德风险并重塑权利义务关系，向受资助企业或借款国政府设定的前置准入门槛、运营合规义务、体制重组约束与收益分享规则。该机制在当代公共治理中涵盖两大核心制度传统：一是**超国家多边开发金融传统**，表现为[[International Monetary Fund|国际货币基金组织]]（IMF）、[[World Bank|世界银行]]与区域开发银行在主权贷款中设立的宏观紧缩、机构重组与法规修订条件，其落地效能高度受制于借贷国内部政治可行性与领导意愿（[[Argument_Castro_2009_MultilateralBanks|Castro, 2009, pp. 464–467]]）；二是**现代主权国家产业战略传统**，表现为主权政府在提供芯片、绿色能源等巨额公共补贴时设立的[[Public Value|公共价值]]护栏，通过绑定[[Apprenticeship|注册学徒制]]、托儿福利、禁止股票回购、超额利润分享与地缘安全扩产限制，重塑国家与企业之间的社会契约（[[Argument_Reynolds_2024_JICT|Reynolds, 2024, pp. 4–6, 8–10]]）。
+> **政策附加条件（Policy Conditionalities / 制度化附加条件与护栏条款）** 指在公共财政资助或主权开发信贷中，资助方/放贷方为了确保特定政策目标达成、防范道德风险并重塑权利义务关系，向受资助企业或借款国政府设定的前置准入门槛、运营合规义务、体制重组约束与收益分享规则。该机制在当代公共治理中涵盖两大核心制度传统：一是**超国家多边开发金融传统**，表现为[[International Monetary Fund|国际货币基金组织]]（IMF）、[[World Bank|世界银行]]与区域开发银行在主权贷款中设立的宏观紧缩、机构重组与法规修订条件，其落地效能高度受制于借贷国内部政治可行性与领导意愿（[[Argument_Castro_2009_MultilateralBanks|Castro, 2009, pp. 464–467]]）；二是**现代主权国家产业战略传统**，表现为主权政府在提供芯片、绿色能源等巨额公共补贴时设立的[[Public Value|公共价值]]护栏，通过绑定[[Apprenticeship|注册学徒制]]、托儿福利、禁止股票回购、超额利润分享与地缘安全扩产限制，重塑国家与企业之间的[[Social Contract|社会契约]]（[[Argument_Reynolds_2024_JICT|Reynolds, 2024, pp. 4–6, 8–10]]）。
 
 > [!concept-lens] 概念透镜
 > - **含义** 确立了公共资金注入从“无条件赠予/兜底”向“双向责任绑定与价值共创”的契约[[Paradigm|范式]]转型。

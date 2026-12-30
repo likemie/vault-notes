@@ -9,7 +9,7 @@ aliases:
 summary: "康德区分真正自由与外在支配的核心二元概念：自律指理性主体依据自我赋予的道德法则为自身目的而行动，他律指受生理欲望、自然因果律、市场偏好或社会习俗等外在规定支配的行为。"
 type: concept
 domain: "educational-philosophy"
-related_count: 12
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -20,6 +20,7 @@ tags:
   - theory/kantian-ethics
 related_concepts:
   - "[[Phronesis]]"
+  - "[[Human Dignity]]"
   - "[[Categorical Imperative]]"
   - "[[Self-Ownership]]"
   - "[[Falsification]]"
@@ -50,7 +51,7 @@ updated: 2026-12-30
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 以意志的立法来源区分自由与受制：唯有自我立法才构成自由，顺从任何既定外部目的皆属他律。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 109–110, 117–118)]]
-> - **用途** 揭示市场消费选择与无约束个人同意未必等同于真正的自由，阐明人类尊严、道德责任以及“人格与物件之别”的哲学基础。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 106, 108–110, 130–132)]]
+> - **用途** 揭示市场消费选择与无约束个人同意未必等同于真正的自由，阐明[[Human Dignity|人类尊严]]、道德责任以及“人格与物件之别”的哲学基础。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 106, 108–110, 130–132)]]
 > - **边界** 康德式自律要求服从无条件的[[Categorical Imperative|绝对命令]]，因而对自我处置施加严格道德限制，有别于当代性伦理或[[Libertarianism|自由至上主义]]语境下“只要成年人同意即自由”的自主权观念。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 130–132)]]
 
 > [!citation-card|notitle] 康德论自我立法与人的尊严

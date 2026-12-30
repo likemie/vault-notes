@@ -6,15 +6,16 @@ aliases:
 summary: "斯宾诺莎主义哲学中的核心概念，指个体维持与保存自我存在的努力与挣扎；在教育中被阐发为指向主体内在情感与潜意识的学习驱动力。"
 type: concept
 domain: "educational-philosophy"
-related_count: 9
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 10
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/epistemology
   - subject/educational-philosophy
 related_concepts:
   - "[[Learner Autonomy]]"
+  - "[[Social Contract]]"
   - "[[Neoliberalism]]"
   - "[[Critical Pedagogy]]"
   - "[[Critical Thinking]]"
@@ -32,13 +33,13 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-07-13
-updated: 2026-11-19
+updated: 2026-12-30
 ---
 
 ---
 
 > [!def] Conatus
-> 欲力（conatus，常译为自我保存的努力、生机）是[[Baruch Spinoza\|斯宾诺莎]]主义哲学的核心概念，指实体或个体倾向于持续存在并保存自我（persist in being）的内在力量与挣扎。在教育哲学语境中，它被转译为一种指向学生内在无意识情感（unconscious affects）与主体欲望的[[Learner Autonomy\|自主学习]]驱动力。它主张真正的学习发生在内在情感变动之中，而非受到外部理性或社会契约的强制规训。[[Argument_Cole_2005_JRIE\|(Cole, 2005, p. 222)]]
+> 欲力（conatus，常译为自我保存的努力、生机）是[[Baruch Spinoza\|斯宾诺莎]]主义哲学的核心概念，指实体或个体倾向于持续存在并保存自我（persist in being）的内在力量与挣扎。在教育哲学语境中，它被转译为一种指向学生内在无意识情感（unconscious affects）与主体欲望的[[Learner Autonomy\|自主学习]]驱动力。它主张真正的学习发生在内在情感变动之中，而非受到外部理性或[[Social Contract|社会契约]]的强制规训。[[Argument_Cole_2005_JRIE\|(Cole, 2005, p. 222)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 这个概念指向个体维持自我生命力并持续生长的内在欲望与本源力量。

@@ -10,7 +10,7 @@ aliases:
 summary: "哈雷与塞科德在“人的科学”运动中提出的方法论模型，主张“为了科学的目的把人当作真正的人类对待”，赋予行动者能动性、意向性监控与生活叙事能力，以事件分析法取代行为主义机械模型。"
 type: concept
 domain: "educational-philosophy"
-related_count: 32
+related_count: 33
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Determinism]]"
   - "[[Interpretive Paradigm]]"
   - "[[Epistemology]]"
+  - "[[Human Dignity]]"
   - "[[Tacit Knowledge]]"
   - "[[Operationalization]]"
   - "[[Homework]]"
@@ -62,7 +63,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-09
-updated: 2026-11-11
+updated: 2026-12-30
 ---
 
 ---
@@ -121,7 +122,7 @@ updated: 2026-11-11
 > **人性观重塑与能动性奠基** 批判行为主义机械[[Determinism|决定论]]，阐明人类行动者内在的反思理性与意向性能力，为[[Interpretive Paradigm|诠释范式]]确立本体论基石。
 
 > [!claim] Harré & Secord (1972)
-> **反思能动性确立与机械模型解构** 二十世纪六七十年代，以[[B. F. Skinner|斯金纳]]（B. F. Skinner）为代表的操作性[[Behaviorism|行为主义]]在教育心理学与社会科学中占据统治地位，将学习过程简化为外在强化强加于被动有机体的机械链条。哈雷与塞科德出版《社会行为的解释》，向这种机械[[Determinism|决定论]]发起[[Epistemology|认识论]]反思。他们指出，社会心理学必须采纳拟人化模型，承认人类行动者天生具备反思能力与[[Intentionality|意向性]]能力。布勒与艾伦（Buhler & Allen, 1972）以及[[Carl Rogers|卡尔·罗杰斯]]的人本主义心理学同样强调关注作为有机整体的全人。将人类尊严与能动性注入科学研究，为自然主义与[[Interpretive Paradigm|诠释范式]]奠定了人性[[Ontology|本体论]]根基。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, Ch. 1, p. 18)]]
+> **反思能动性确立与机械模型解构** 二十世纪六七十年代，以[[B. F. Skinner|斯金纳]]（B. F. Skinner）为代表的操作性[[Behaviorism|行为主义]]在教育心理学与社会科学中占据统治地位，将学习过程简化为外在强化强加于被动有机体的机械链条。哈雷与塞科德出版《社会行为的解释》，向这种机械[[Determinism|决定论]]发起[[Epistemology|认识论]]反思。他们指出，社会心理学必须采纳拟人化模型，承认人类行动者天生具备反思能力与[[Intentionality|意向性]]能力。布勒与艾伦（Buhler & Allen, 1972）以及[[Carl Rogers|卡尔·罗杰斯]]的人本主义心理学同样强调关注作为有机整体的全人。将[[Human Dignity|人类尊严]]与能动性注入科学研究，为自然主义与[[Interpretive Paradigm|诠释范式]]奠定了人性[[Ontology|本体论]]根基。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, Ch. 1, p. 18)]]
 
 ---
 

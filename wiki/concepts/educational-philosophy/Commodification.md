@@ -17,13 +17,13 @@ tags:
   - theme/ethics
   - theme/markets
 related_concepts:
-  - "[[Conceptual, Instrumental, and Symbolic Use of Research]]"
   - "[[Civic Obligation]]"
   - "[[Commercial Surrogacy]]"
   - "[[Informed Consent]]"
   - "[[Commensuration]]"
   - "[[Alienation]]"
   - "[[Civic Virtue]]"
+  - "[[Economic Coercion]]"
 related_theories:
   - "[[Libertarianism]]"
   - "[[Utilitarianism]]"
@@ -106,4 +106,4 @@ updated: 2026-12-30
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — 在[[Argument_Sandel_2009_AllenLane_Ch04|第 4 章]]中借征兵与商业代孕两类争议，剖析自由市场的经济胁迫与高阶价值贬损两重道德边界（pp. 75–102）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — 在[[Argument_Sandel_2009_AllenLane_Ch04|第 4 章]]中借征兵与商业代孕两类争议，剖析自由市场的[[Economic Coercion|经济胁迫]]与高阶价值贬损两重道德边界（pp. 75–102）。

@@ -13,7 +13,7 @@ aliases:
 summary: "人机交互、认知心理学与人工智能伦理核心构念，指人类操作人员过度依赖自动化或人工智能决策支持系统的提示（或沉默），甚至在面对相左证据时仍放弃自主判断或忽视矛盾线索的系统性决策偏差。"
 type: concept
 domain: "educational-technology"
-related_count: 32
+related_count: 34
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -33,11 +33,13 @@ related_concepts:
   - "[[Epistemic Friction]]"
   - "[[Algorithmic Bias]]"
   - "[[Instrumental Rationality]]"
+  - "[[Proxy Indicator]]"
   - "[[Cognitive Bias]]"
   - "[[Cognitive Deskilling]]"
   - "[[Student Self-Assessment]]"
   - "[[Student Attitude]]"
   - "[[Meaningful Human Control]]"
+  - "[[Human Dignity]]"
   - "[[Defeater]]"
   - "[[AI Agent in Education]]"
   - "[[Necessary and Sufficient Conditions]]"
@@ -65,7 +67,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-22
-updated: 2026-12-13
+updated: 2026-12-30
 ---
 
 （[[Automaticity|自动化]]偏差 / 弱自动化偏差与强自动化偏差）
@@ -107,7 +109,7 @@ updated: 2026-12-13
 > [!feature] 自动化偏差的核心要素与表现形式
 > - **执行错误（Commission Errors）** 操作人员直接遵循系统给出的错误指令或误报警报（False Alarms），即使现场存在其他指示系统错误的物理读数或环境线索。[[Argument_Jovchevski_2026_PT|(Jovchevski et al., 2026, p. 4)]]
 > - **遗漏错误（Omission Errors）** 当真实危险或关键事件发生而自动化系统未发出警报时，操作人员因系统未提示而未能采取必要行动。[[Argument_Jovchevski_2026_PT|(Jovchevski et al., 2026, p. 5)]]
-> - **警觉性替代（Replacement of Vigilance）** 认知主体以系统状态作为判断环境的代理指标，终止自主多源交叉验证。
+> - **警觉性替代（Replacement of Vigilance）** 认知主体以系统状态作为判断环境的[[Proxy Indicator|代理指标]]，终止自主多源交叉验证。
 > - **[[Trust Calibration|信任失调]]与过度信任（Miscalibrated Overtrust）** 操作人员赋予系统的信任程度严重超出该系统在特定情境下的客观能力与适用极限。[[Argument_Jovchevski_2026_PT|(Jovchevski et al., 2026, pp. 6–9)]]
 
 > [!logic-map]- 自动化偏差的两类路径与伦理危害推导图
@@ -151,7 +153,7 @@ updated: 2026-12-13
 > **尊严关切与有意义人类控制的捍卫** 论证在高风险甚至关乎生死存亡的决策情境中，放弃人类独立道德判断构成了根本性的伦理失职。
 
 > [!claim] [[Argument_Jovchevski_2026_PT|Jovchevski et al. (2026)]]
-> **道德判断的不可让渡性与控制架空** 基于人类尊严的伦理立场，关乎人的生命安全与重大利益的决策必须包含对生命内在价值的道德审思与敬畏，而自动化与人工智能系统天然缺乏这种道德关切与理解能力。在自主武器系统、重症医疗诊断或司法风控中保留[[Meaningful Human Control|人在回路]]（Human-in-the-Loop, HITL），核心目的在于注入真实的人类道德能动性（Moral Agency）与[[Meaningful Human Control|有意义的人类控制]]；强自动化偏差使人类操作人员退化为被动的橡皮图章（Rubber Stamp），实质上将杀伤或处置裁决权全盘让渡给无道德能力的机器，造成了对人类尊严与道德受托义务的严重背弃。[[Argument_Jovchevski_2026_PT|(Jovchevski et al., 2026, pp. 17–20)]]
+> **道德判断的不可让渡性与控制架空** 基于[[Human Dignity|人类尊严]]的伦理立场，关乎人的生命安全与重大利益的决策必须包含对生命内在价值的道德审思与敬畏，而自动化与人工智能系统天然缺乏这种道德关切与理解能力。在自主武器系统、重症医疗诊断或司法风控中保留[[Meaningful Human Control|人在回路]]（Human-in-the-Loop, HITL），核心目的在于注入真实的人类道德能动性（Moral Agency）与[[Meaningful Human Control|有意义的人类控制]]；强自动化偏差使人类操作人员退化为被动的橡皮图章（Rubber Stamp），实质上将杀伤或处置裁决权全盘让渡给无道德能力的机器，造成了对人类尊严与道德受托义务的严重背弃。[[Argument_Jovchevski_2026_PT|(Jovchevski et al., 2026, pp. 17–20)]]
 
 ---
 

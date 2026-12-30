@@ -10,7 +10,7 @@ summary: "一种将公共政策、工程项目与投资方案的全部收益与�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 18
+method_related_count: 19
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#dcfce7"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Counterfactual]]"
   - "[[Paradigm]]"
   - "[[Mission-Oriented Innovation Policy]]"
+  - "[[Human Dignity]]"
   - "[[Commensuration]]"
 related_theories:
   - "[[Utilitarianism]]"
@@ -51,7 +52,7 @@ related_methods:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -107,7 +108,7 @@ updated: 2026-12-29
 > [!method-fit] 适用判断
 > - **适合使用** 边界清晰、概率分布相对可测、收益与成本均具备可靠市场价格或可比货币口径的微观工程项目与财政预算比较。
 > - **谨慎使用** 涉及长期生态红线、人类生命安全定价或跨部门技术外溢的公共政策，须辅以多准则评估与伦理审议。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 41–46)]]
-> - **不适合使用** 面临根本不确定性的前沿[[Mission-Oriented Innovation Policy|使命导向创新政策]]，以及道德善与人格尊严无法无损折算为货币的规范抉择。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 797–798)]]; [[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 41–48)]]
+> - **不适合使用** 面临根本不确定性的前沿[[Mission-Oriented Innovation Policy|使命导向创新政策]]，以及道德善与[[Human Dignity|人格尊严]]无法无损折算为货币的规范抉择。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 797–798)]]; [[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 41–48)]]
 
 ---
 

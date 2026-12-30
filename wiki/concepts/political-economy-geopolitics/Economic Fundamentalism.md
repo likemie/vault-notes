@@ -5,7 +5,7 @@ aliases:
 summary: "指将自由市场机制与经济效率上升为解释并裁决人类一切社会生活、制度安排与道德伦理的最高自明法则；在跨国教育政策中，将教育公平窄化为形式上的学校准入，将性别平权简化为盘活女性劳动力的减贫工具，将社会资本残余化为社会维稳手段，抽空了实质社会正义的批判核心。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 31
+related_count: 34
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Public Value]]"
   - "[[Return on Investment]]"
   - "[[Neoliberalism]]"
+  - "[[Social Contract]]"
   - "[[Paradigm]]"
   - "[[Quasi-market]]"
   - "[[Credential Inflation]]"
@@ -35,6 +36,7 @@ related_concepts:
   - "[[Student Attitude]]"
   - "[[Lifelong Learning]]"
   - "[[Competitiveness]]"
+  - "[[Aesthetic Semblance]]"
   - "[[Standardized Tests]]"
 related_theories:
   - "[[Human Capital Theory]]"
@@ -42,6 +44,7 @@ related_theories:
   - "[[Social Justice Theory]]"
   - "[[Governmentality]]"
   - "[[Hegemony]]"
+  - "[[Utilitarianism]]"
 related_methods: []
 related_instruments: []
 related_persons:
@@ -56,7 +59,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-14
-updated: 2026-12-18
+updated: 2026-12-30
 ---
 
 ---
@@ -76,7 +79,7 @@ updated: 2026-12-18
 
 > [!boundary]- 概念边界
 > - 不等于 [[Human Capital Theory]] — 人力资本理论侧重于在实证与经济学模型层面确立教育投资与生产率之间的因果联系；经济基要主义则是一种总体性意识形态，强行将所有社会伦理、文化生活与正义规范还原为经济效率法则。
-> - 不等于一般自由主义哲学 — 古典与当代自由主义政治哲学重视个体权利与社会契约的道德自足性；经济基要主义彻底抹杀了非经济维度的道德自足性，将一切价值还原为市场供求逻辑。
+> - 不等于一般自由主义哲学 — 古典与当代自由主义政治哲学重视个体权利与[[Social Contract|社会契约]]的道德自足性；经济基要主义彻底抹杀了非经济维度的道德自足性，将一切价值还原为市场供求逻辑。
 > - 不适用于结构性社会正义分析 — 经济基要主义视域严格回避对阶层固化、全球劳动分工不公等生产关系的制度性质疑，无法作为构建批判性[[Social Justice Theory|社会正义理论]]的规范基础。
 
 ---
@@ -137,7 +140,7 @@ updated: 2026-12-18
 > **全球服务经济中的弹性劳动剥削** 扬·阿尔特·肖尔特（Jan Aart Scholte, 2000）指出，全球化进程虽然为女性创造了更多受教育和参与有偿劳动的机会，但这些岗位被高度集中于全球信息、零售与金融等服务业底层，往往伴随着极度不稳定、低报酬与高弹性的劳动剥削条件，反而固化甚至加剧了性别层级秩序。
 
 > [!claim] Rizvi, F. & Lingard, B.
-> **性别议题的经济功利主义本质** 里兹维与林加德（[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi & Lingard, 2009]]）犀利批判经合组织将“投资于女性能直接减贫并提升资源配置效率”作为推进女性受教育权的核心论据；这种论证实质上具有隐性性别歧视倾向，因为它将女性视为达成宏观经济指标的工具性资产，而非拥有自主精神追求与文化参与权利的完整主体；若不彻底改造再生产性别不平等的教育与社会制度本身，单纯提高女童入学率绝不等于实现性别正义。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 449–450)]]
+> **性别议题的经济[[Utilitarianism|功利主义]]本质** 里兹维与林加德（[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi & Lingard, 2009]]）犀利批判经合组织将“投资于女性能直接减贫并提升资源配置效率”作为推进女性受教育权的核心论据；这种论证实质上具有隐性性别歧视倾向，因为它将女性视为达成宏观经济指标的工具性资产，而非拥有自主精神追求与文化参与权利的完整主体；若不彻底改造再生产性别不平等的教育与社会制度本身，单纯提高女童入学率绝不等于实现性别正义。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 449–450)]]
 
 ---
 
@@ -175,7 +178,7 @@ updated: 2026-12-18
 > > 争论教育的首要使命是服务于宏观经济增长与生产率提升，还是追求每个公民的完整人格成长与实质社会公平。
 > >
 > > - **新自由主义经济学家（1990s后）** 认为只有通过提升经济效率与全球[[Competitiveness|竞争力]]，国家才能创造足够财富来改善民众基础生存条件，因此教育必须优先服务于[[Human Capital Theory|人力资本]]积累。
-> > - **[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009)]]** 批判此种逻辑本末倒置，导致教育彻底丧失社会民主主义传统中的批判反思功能，使社会不公被形式平等的假象所合法化。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 448–450)]]
+> > - **[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009)]]** 批判此种逻辑本末倒置，导致教育彻底丧失社会民主主义传统中的批判反思功能，使社会不公被形式平等的[[Aesthetic Semblance|假象]]所合法化。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 448–450)]]
 >
 > > [!axis] 形式准入门槛平等 vs 结构性权力与文化再生产变革
 > > 争论实现教育正义是否仅需保障入学机会与[[Standardized Tests|标准化测试]]公平，还是必须触及课程知识选择与阶级性别权力关系的重构。

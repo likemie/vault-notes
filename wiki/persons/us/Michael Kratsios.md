@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: "us"
 person_region: "us"
-person_related_count: 41
+person_related_count: 42
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -55,6 +55,7 @@ related_facts:
   - "[[Science, The Endless Frontier 1945]]"
   - "[[Department of Defense]]"
   - "[[Department of Energy]]"
+  - "[[Chinese National Laboratories]]"
   - "[[National Science Foundation]]"
   - "[[Directorate for Technology, Innovation and Partnerships]]"
   - "[[Workforce Pell Grants 2025]]"
@@ -71,7 +72,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-10-05
-updated: 2026-12-12
+updated: 2026-12-30
 ---
 
 ---
@@ -100,7 +101,7 @@ updated: 2026-12-12
 > [!work-line] 主要著作与政策产出
 > - **2019 — *American [[Generative Artificial Intelligence|Artificial Intelligence]] Initiative*** 确立联邦优先投资、数据开放、监管松绑与国际规则制定的国家级 AI 四维推进[[Paradigm|范式]]。
 > - **2020 — *Industries of the Future*** 将人工智能、量子信息科学、5G 先进通信、先进制造和合成生物学确立为美国必须维持排他性优势的五大未来产业。
-> - **2025 — *American AI Action Plan & The [[Genesis Mission]]*** 依托跨部门垂直动员，整合能源部（[[Department of Energy]], DOE）国家实验室算力与商业模型生态，赋能科学假设生成与自主实验。
+> - **2025 — *American AI Action Plan & The [[Genesis Mission]]*** 依托跨部门垂直动员，整合能源部（[[Department of Energy]], DOE）[[Chinese National Laboratories|国家实验室]]算力与商业模型生态，赋能科学假设生成与自主实验。
 > - **2026年1月 — *Trump Administration Science & Technology Highlights*** 发布执政首年白皮书，宣告科技政策迈入以战略技术为中心的“再集中与再动员”新阶段。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1062)]]
 > - **2026年7月 — *Science: A New Golden Age*** 呈交总统的里程碑式国家科技体制重构报告。系统清算单向线性模型，提出重塑对人资助机制、将科学发现锚定于本土先进制造、重振学徒手艺与[[Process Knowledge|过程知识]]、在智能时代实现生成与核验同步扩大的四大政策支柱。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 1–86)]]
 

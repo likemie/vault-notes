@@ -11,7 +11,7 @@ title: "Argument_ONeill_2016_Report"
 argument_key: "Argument_ONeill_2016_Report"
 argument_display_title: "Charities, philanthropists, policy entrepreneurs, international companies and state schooling in Aotearoa New Zealand"
 argument_kind: "report"
-argument_related_count: 61
+argument_related_count: 62
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -55,6 +55,7 @@ related_concepts:
   - "[[Efficacy Framework]]"
   - "[[Return on Investment]]"
   - "[[Emergence]]"
+  - "[[Social Contract]]"
   - "[[Alienation]]"
   - "[[Recommendations for Practice]]"
   - "[[Presence]]"
@@ -96,7 +97,7 @@ related_instruments:
   - "[[Visible Classroom]]"
 status: active
 created: '2026-05-04'
-updated: 2026-12-20
+updated: 2026-12-30
 year: 2016
 doi: ""
 citation_aliases:
@@ -443,7 +444,7 @@ citation_aliases:
 
 ---
 
-> [!claim|step] 论证步骤四　教育管理组织的商业索取动摇了免费义务教育的社会契约
+> [!claim|step] 论证步骤四　教育管理组织的商业索取动摇了免费义务教育的[[Social Contract|社会契约]]
 > 必须在法理与实质经济学意义上严格区分从公费系统净抽取资金的机构与向学校纯投入资源的慈善机构；商业化教育管理组织从公立学校获取的预算，远高于其返还的服务与微量资助，实质上侵蚀了公费教育资源，背离了国家保障免费义务公立教育的社会契约。（pp.134–136）
 
 > [!sub-claim] 1. 营利型管理组织从公立学校净抽走资金

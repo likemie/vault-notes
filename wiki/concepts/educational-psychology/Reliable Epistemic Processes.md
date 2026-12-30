@@ -8,7 +8,7 @@ aliases:
 summary: "在认识论认知AIR模型中，用于生成可信、有效认识产出的因果性认识过程及其适用与保障条件。"
 type: concept
 domain: "educational-psychology"
-related_count: 44
+related_count: 45
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Scientific Reasoning]]"
   - "[[Epistemological Understanding]]"
+  - "[[Social Contract]]"
   - "[[Metacognition]]"
   - "[[Inquiry-Based Learning]]"
   - "[[Source Evaluation]]"
@@ -69,7 +70,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-09-10
-updated: 2026-12-12
+updated: 2026-12-30
 ---
 
 ---
@@ -138,7 +139,7 @@ updated: 2026-12-12
 > **可靠过程的社会性与机制理解维度** 考察可靠过程是机械教条还是包含因果机理与社会规范的理性实践。
 
 > [!claim] Duncan, R. G. & Chinn, C. A.
-> **社会协商与因果机理双重驱动** 可靠认识过程有别于孤立操作技巧的盲目执行，其可靠性是由科学共同体长期的规范协商与严格质询所确立的社会契约。掌握可靠过程不仅要求知晓操作规程，更要求在[[Metacognition\|元认知]]层面理解其因果机制（例如理解双[[Blinding\|盲法]]如何通过阻断主观期望与安慰剂效应保障客观性），并能根据研究对象的物理生态约束灵活调适，防范方法教条主义。[[Argument_Duncan_2025_CI\|(Duncan & Chinn, 2025, pp. 207–208, 222–223)]]
+> **社会协商与因果机理双重驱动** 可靠认识过程有别于孤立操作技巧的盲目执行，其可靠性是由科学共同体长期的规范协商与严格质询所确立的[[Social Contract|社会契约]]。掌握可靠过程不仅要求知晓操作规程，更要求在[[Metacognition\|元认知]]层面理解其因果机制（例如理解双[[Blinding\|盲法]]如何通过阻断主观期望与安慰剂效应保障客观性），并能根据研究对象的物理生态约束灵活调适，防范方法教条主义。[[Argument_Duncan_2025_CI\|(Duncan & Chinn, 2025, pp. 207–208, 222–223)]]
 
 ---
 

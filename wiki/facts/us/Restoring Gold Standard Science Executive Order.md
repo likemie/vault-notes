@@ -11,7 +11,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 26
+fact_related_count: 27
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -44,6 +44,7 @@ related_concepts:
 related_theories:
   - "[[Social Contract of Science]]"
 related_facts:
+  - "[[Chinese National Laboratories]]"
   - "[[National Science Foundation]]"
   - "[[National Institutes of Health]]"
   - "[[Office of Science and Technology Policy]]"
@@ -59,7 +60,7 @@ related_methods: []
 confidence: high
 status: active
 created: 2026-10-05
-updated: 2026-12-20
+updated: 2026-12-30
 ---
 
 ---
@@ -67,7 +68,7 @@ updated: 2026-12-20
 > [!policy-context] 政策背景与动因
 > - **发布主体与时间** 2025 年 5 月 23 日由美国总统签署发布。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1062)]]
 > - **[[Epistemology|认识论]]争论的政治借用** 2010 年代以来学术界关于“[[Reproducibility Crisis|可重复性危机]]”（Reproducibility Crisis）与科研诚信的内部方法论争论，被行政当局借用为推行外部行政干预与合规审计的正当化依据。
-> - **适用对象与管辖范围** 全美接受联邦研发资助的大学、独立科研机构、国家实验室，以及[[National Science Foundation|美国国家科学基金会]]（National Science Foundation, NSF）、[[National Institutes of Health|美国国家卫生研究院]]（National Institutes of Health, NIH）等联邦科学基金与卫生资助机构。
+> - **适用对象与管辖范围** 全美接受联邦研发资助的大学、独立科研机构、[[Chinese National Laboratories|国家实验室]]，以及[[National Science Foundation|美国国家科学基金会]]（National Science Foundation, NSF）、[[National Institutes of Health|美国国家卫生研究院]]（National Institutes of Health, NIH）等联邦科学基金与卫生资助机构。
 > - **争议议题与政治极化** 行政令重点针对气候变化、环境毒理、公共卫生（公共防疫、疫苗与流行病学评估）以及[[Diversity, Equity, and Inclusion|多样性、平等与包容]]（Diversity, Equity, and [[Inclusive Education|Inclusion]], DEI）相关社科研究，质疑其学术结论存在“党派偏见与方法缺陷”。
 > - **制度生态联动** 属于特朗普第二任期科技治理再集中与再动员的核心支柱，与[[Office of Science and Technology Policy|白宫科学技术政策办公室]]（Office of Science and Technology Policy, OSTP）发布的战略指南及削减非优先领域科研预算（Impoundment，扣留拨款）形成行政合力。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1060, 1062)]]
 

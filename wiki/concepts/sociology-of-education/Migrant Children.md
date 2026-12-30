@@ -9,10 +9,10 @@ aliases:
 summary: "指跟随进城务工父母从户籍所在地流向输入地城镇共同生活的学龄人口；在城乡二元户籍壁垒与城市公共品空间排斥中，其教育获得经历了从体制外自办学校到两为主纳编、积分制准入的制度演变与身份认同重塑。"
 type: concept
 domain: "sociology-of-education"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 21
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - concept/sociology-of-education
   - theme/migrant-education
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Cultural Capital]]"
   - "[[Document]]"
+  - "[[Social Contract]]"
   - "[[Migrant Education]]"
   - "[[Discourse]]"
   - "[[Sedentarism]]"
@@ -43,12 +44,13 @@ related_facts:
   - "[[Gaokao]]"
   - "[[Schools for Migrant Children]]"
   - "[[2014 Hukou Reform]]"
+  - "[[Zhongkao]]"
 related_arguments:
   - "[[Argument_Sobe_Fischer_2009_MobilityMigration]]"
 confidence: high
 status: draft
 created: 2026-10-10
-updated: 2026-11-15
+updated: 2026-12-30
 ---
 
 ---
@@ -72,7 +74,7 @@ updated: 2026-11-15
 > - **1998 年 首次确立政策合法性** 国家教育委员会发布《流动儿童少年就学暂行办法》，首次承认流动儿童就学问题，提出由流入地人民政府负责和全日制公办中小学为主接纳的政策导向雏形。
 > - **2001–2003 年 “两为主”法定原则确立** 国务院相继发布《关于基础教育改革与发展的决定》与做好农民工就业服务工作的意见，正式确立以“流入地政府为主、以公办学校为主”的“两为主”国家政策框架，标志着国家开始承担流动儿童的公立义务教育责任。Yuankai (2006)
 > - **2006 年 免费义务教育向流动群体延伸与规模峰值** 全国新修订《义务教育法》推行免免学杂费改革；全国进城务工随迁学龄儿童估计总量达到 **2000 万人**的高峰规模，但在京沪等特大城市，学校安全整顿与空间拆违导致非正规打工子弟学校遭到大面积取缔。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, p. 365)]]; French (2007)
-> - **2014 年至今 居住证与积分制准入（双向分流与中[[Gaokao|高考]]瓶颈）** 国务院出台《[[2014 Hukou Reform|关于进一步推进户籍制度改革的意见]]》（[[2014 Hukou Reform]]），推行以居住证为载体的基本公共服务均等化；中小学阶段公办率普遍提升至 85% 以上，但特大城市抬高“五证”与积分入学门槛，且随迁子女异地中考、异地高考的户籍限制依然成为制约其长远教育获得的制度瓶颈。
+> - **2014 年至今 居住证与积分制准入（双向分流与中[[Gaokao|高考]]瓶颈）** 国务院出台《[[2014 Hukou Reform|关于进一步推进户籍制度改革的意见]]》（[[2014 Hukou Reform]]），推行以居住证为载体的基本公共服务均等化；中小学阶段公办率普遍提升至 85% 以上，但特大城市抬高“五证”与积分入学门槛，且随迁子女异地[[Zhongkao|中考]]、异地高考的户籍限制依然成为制约其长远教育获得的制度瓶颈。
 
 ---
 
@@ -97,7 +99,7 @@ updated: 2026-11-15
 ---
 
 > [!concept-proposition] 命题一｜城乡二元[[Hukou System|户籍制度]]将居住权与公共品分配解绑，生产出具有空间准入壁垒的第二等教育公民身份
-> **[[Hukou System|户籍制度]]的公民权排斥** 现代民族国家的社会契约通常预设“常住居住即享有地方公共品”；而二元户籍制度将受教育权与出生地血缘严格绑定，造成劳动力贡献与公共品享有的制度脱节。
+> **[[Hukou System|户籍制度]]的公民权排斥** 现代民族国家的[[Social Contract|社会契约]]通常预设“常住居住即享有地方公共品”；而二元户籍制度将受教育权与出生地血缘严格绑定，造成劳动力贡献与公共品享有的制度脱节。
 
 > [!claim] [[Argument_Sobe_Fischer_2009_MobilityMigration|Sobe and Fischer (2009)]] & Liang and Chen (2007)
 > **二元户籍对流动儿童的教育剥夺** 索贝与菲舍尔（Noah W. Sobe & Trevor Fischer, 2009, p. 365）援引梁在与陈艳霞（Zai Liang & Yanxia Chen, 2007）以及邵庆与守礼（Shaoqing & Shouli, 2004）的考证指出，中国城乡二元户籍制度在本质上建立了一种领地化准入壁垒。尽管数以千万计的进城务工人员为城市繁荣贡献了充沛的人口红利，但其随迁子女却被城市公共教育管理体系界定为“非正规城市居民”（Non-formal Urban Residents），长期被剥夺平等享受地方公共财政资助的权利，使其在法律和制度上沦为第二等教育公民。

@@ -8,7 +8,7 @@ aliases:
 summary: "关于宇宙与人类行为根本特性的本体论假设，主张任何事件与行为均由先前条件与客观规律所决定，反对任性与偶然性；在现代科学与认识论演进中，经典钟表式因果决定论受到波普尔云状现实、刺猬与狐狸认知模型以及工程思维概率探索的深刻反思与超越。"
 type: concept
 domain: "educational-philosophy"
-related_count: 51
+related_count: 57
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -40,10 +40,13 @@ related_concepts:
   - "[[Document]]"
   - "[[Technological Republic]]"
   - "[[Variable]]"
+  - "[[Human Dignity]]"
+  - "[[Falsification]]"
   - "[[Double Hermeneutic]]"
   - "[[Learned Helplessness]]"
   - "[[Normative Paradigm]]"
   - "[[Context in Comparative Education]]"
+  - "[[Autonomy and Heteronomy]]"
   - "[[Scale in Higher Education]]"
 related_theories:
   - "[[Structural Functionalism]]"
@@ -66,6 +69,7 @@ related_persons:
   - "[[Keith Morrison]]"
   - "[[Philip Tetlock]]"
   - "[[B. F. Skinner]]"
+  - "[[Immanuel Kant]]"
   - "[[Alexander Karp]]"
 related_facts: []
 related_arguments:
@@ -73,8 +77,10 @@ related_arguments:
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch14]]"
   - "[[Argument_Vavrus_2006_CICE]]"
   - "[[Argument_Biesta_2010_SPE]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch05]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
   - "[[Argument_Gopinathan_2007_GSE]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: active
 created: 2026-09-09
@@ -198,8 +204,8 @@ updated: 2026-12-30
 > > 争论教育探究究竟应将学生视作受控[[Variable|变量]]的被动客体，还是具有[[Creativity|创造性]]意图的自由行动者。
 > >
 > > - **实证决定论阵营（Skinner, 1953; Watson, 1913）** 坚信唯有摒弃自由意志等概念，将行为还原为可测量的因果前因，教育学才能成为真正的科学。
-> > - **人本主义与质性学者（Rogers, 1969; Harré & Secord, 1972）** 批评决定论是对人类尊严的贬损，呼吁“把人当作真正的人类来对待”，主张行动由未来意图而非过去前因驱动。
-> > - **康德双重视角立场（Kant, 1785, 452–456; [[Argument_Sandel_2009_AllenLane_Ch05|Sandel, 2009, pp. 126–129]]）** 区分受自然因果律支配的感官界与自我立法的智思界，主张脑成像与认知神经科学仅在感官界内运作，既无法证实也无法证伪自由意志；人类若放弃自由行动者视角便无法理解道德责任。
+> > - **人本主义与质性学者（Rogers, 1969; Harré & Secord, 1972）** 批评决定论是对[[Human Dignity|人类尊严]]的贬损，呼吁“把人当作真正的人类来对待”，主张行动由未来意图而非过去前因驱动。
+> > - **[[Immanuel Kant|康德]]双重视角立场（Kant, 1785, 452–456; [[Argument_Sandel_2009_AllenLane_Ch05|Sandel, 2009, pp. 126–129]]）** 区分受自然因果律支配的感官界与自我立法的智思界，主张脑成像与认知神经科学仅在感官界内运作，既无法证实也无法[[Falsification|证伪]]自由意志；人类若放弃自由行动者视角便无法理解道德责任。
 >
 > > [!axis] 线性等比预测 vs 复杂[[Emergence|涌现]]与[[Reflexivity|反身性]]断裂
 > > 争论基于历史数据的决定论模型是否能有效指导面向未来的教育变革。

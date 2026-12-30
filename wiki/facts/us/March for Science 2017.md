@@ -10,9 +10,9 @@ subtype: event
 region: us
 fact_region: "us"
 fact_kind: "event"
-fact_related_count: 18
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 20
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
 tags:
   - fact/event
@@ -29,6 +29,8 @@ related_concepts:
   - "[[Cognitive Authority]]"
   - "[[Paradigm]]"
   - "[[Citizen Science]]"
+  - "[[Organizational Legitimacy]]"
+  - "[[Social Contract]]"
   - "[[Disciplina and Doctrina]]"
   - "[[Technology-Oriented Social Contract]]"
 related_theories:
@@ -45,7 +47,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-05
-updated: 2026-11-11
+updated: 2026-12-30
 ---
 
 ---
@@ -122,7 +124,7 @@ updated: 2026-11-11
 > > [!axis] 长期历史遗产的评价
 > > 各方对大游行究竟强化了科学界的政治组织力，还是加剧了科学体制的合法性危机存在分歧。
 > >
-> > - **[[Argument_Fan_2026_BCAS|樊春良 (2026)]]** 将其定性为[[Social Contract of Science|科学社会契约]]走向危机与重构期的关键标志，体现了科学共同体首次在公共领域为自身制度合法性展开集体辩护。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1061)]]
+> > - **[[Argument_Fan_2026_BCAS|樊春良 (2026)]]** 将其定性为[[Social Contract of Science|科学社会契约]]走向危机与重构期的关键标志，体现了科学共同体首次在公共领域为自身[[Organizational Legitimacy|制度合法性]]展开集体辩护。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1061)]]
 
 > [!citation-card] 代表性史学论著引言
 > 以 2017 年的“为科学而游行”（March for Science）为标志，科学共同体首次公开走上街头为自身的合法性进行集体辩护。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1061)]]
@@ -135,7 +137,7 @@ updated: 2026-11-11
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Social Contract of Science]] | Theory | 科学社会契约在 2016–2020 年间遭遇信任冲击的标志性历史注脚，显示契约各方由默契信任转为公开对质。 |
+> | [[Social Contract of Science]] | Theory | 科学[[Social Contract\|社会契约]]在 2016–2020 年间遭遇信任冲击的标志性历史注脚，显示契约各方由默契信任转为公开对质。 |
 > | [[Restoring Gold Standard Science Executive Order]] | Fact | 2025 年特朗普第二任期行政令，其通过行政可重复性审计[[Disciplina and Doctrina\|规训]]学术界，是 2017 年政治对立在新历史阶段的制度化反弹。 |
 > | [[Office of Science and Technology Policy]] | Fact | 游行抗议直接针对的联邦行政科技中枢，当时由于长期缺乏正式科学顾问任命而引发学界高度焦虑。 |
 > | [[Research Universities]] | Concept | 全美研究型大学教师、博士生与博士后构成了 2017 年大游行最核心的线下动员主力军。 |

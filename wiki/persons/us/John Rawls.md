@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 14
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 27
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "1921"
 died: "2002"
 lifespan: "1921–2002"
@@ -25,14 +25,26 @@ tags:
 related_concepts:
   - "[[Neoliberalism]]"
   - "[[Paradigm]]"
+  - "[[Veil of Ignorance]]"
   - "[[The Right and the Good]]"
   - "[[Overlapping Consensus]]"
+  - "[[Harm Principle]]"
+  - "[[Difference Principle]]"
+  - "[[Moral Arbitrariness]]"
+  - "[[Moral Desert]]"
+  - "[[Epistemic Inequality]]"
+  - "[[Social Contract]]"
+  - "[[Social Economy]]"
+  - "[[Home Environment]]"
   - "[[Buen Vivir]]"
   - "[[Discourse]]"
   - "[[Culture of Disbelief]]"
   - "[[Technological Agnosticism]]"
   - "[[The Sublime]]"
+  - "[[Visible Learning]]"
 related_theories:
+  - "[[Utilitarianism]]"
+  - "[[Justice as Fairness]]"
   - "[[Pluralism]]"
 related_methods: []
 related_instruments: []
@@ -41,6 +53,7 @@ related_persons:
 related_facts: []
 related_arguments:
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch06]]"
   - "[[Argument_Lim_2013_APJE]]"
   - "[[Argument_Peng_Wu_2026_JHE]]"
 confidence: high
@@ -53,8 +66,8 @@ updated: 2026-12-30
 
 > [!person-profile] 人物档案
 > - **身份位置** 美国当代著名哲学家、政治思想家，哈佛大学哲学系讲座教授（[[James B. Conant|James Bryant Conant]] University Professor），20 世纪[[Neoliberalism|新自由主义]]与契约论政治哲学的核心代表学者。
-> - **核心角色** 通过《正义论》终结了功利主义在规范伦理学长达一个多世纪的支配地位，开创了当代自由主义分配正义、公共理性与政治自由主义[[Paradigm|研究范式]]。
-> - **代表贡献** 提出作为公平的正义、无知之幕以及区分宪政基本权利原则与实质人生价值追求的[[The Right and the Good|正当与善]]理论。
+> - **核心角色** 通过《正义论》终结了[[Utilitarianism|功利主义]]在规范伦理学长达一个多世纪的支配地位，开创了当代自由主义分配正义、公共理性与政治自由主义[[Paradigm|研究范式]]。
+> - **代表贡献** 提出[[Justice as Fairness|作为公平的正义]]、[[Veil of Ignorance|无知之幕]]以及区分宪政基本权利原则与实质人生价值追求的[[The Right and the Good|正当与善]]理论。
 
 ---
 
@@ -70,7 +83,7 @@ updated: 2026-12-30
 ---
 
 > [!work-line] 主要著作
-> - **1971 — *A Theory of Justice*** 构建原初状态与无知之幕，确立平等自由原则与差异原则。
+> - **1971 — *A Theory of Justice*** 构建原初状态与无知之幕，确立平等[[Harm Principle|自由原则]]与[[Difference Principle|差异原则]]。
 > - **1988 — *The Priority of Right and Ideas of the Good*** 系统论述正当形式对多元善观念的优先性。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|(Karp & Zamiska, 2025, p. 80)]]
 > - **1993 — *Political Liberalism*** 探讨在合理[[Pluralism|多元主义]]条件下，自由民主宪政如何维持政治正当性与稳定性。
 > - **1999 — *The Law of Peoples*** 将正义原则拓展至国际社会与万民法体系。
@@ -85,8 +98,8 @@ updated: 2026-12-30
 > >
 > > *The priority of right over ideas of the good is a central feature of political liberalism, where 'the right' concerns fundamental requirements of justice, as opposed to 'the good,' that is, divergent views of the meaning, value, and purpose of human life.*
 
-> [!person-thesis] 主张二｜分配正义应以无知之幕下的平等契约与差异原则校正道德任意性，以正当期望资格取代道德应得
-> 在《正义论》（1971）中，罗尔斯通过[[Veil of Ignorance|无知之幕]]构想消除议价与知识不平等的假设性原初契约，推导出平等基本自由原则与[[Difference Principle|差异原则]]，将自然天赋分布视为共同资产，仅允许惠及最不利群体的社会经济不平等。结合独立于思想实验的[[Moral Arbitrariness|道德任意性]]论证，罗尔斯指出自然禀赋、早期家庭环境塑造的努力意愿以及特定社会珍视的技能均属偶然因素，因而分配正义的目标是满足制度规则确立后的正当期望资格，并拒斥以[[Moral Desert|道德应得]]作为分配依据。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 140–142, 151–166)]]
+> [!person-thesis] 主张二｜分配正义应以无知之幕下的平等契约与差异原则校正[[Moral Arbitrariness|道德任意性]]，以正当期望资格取代[[Moral Desert|道德应得]]
+> 在《正义论》（1971）中，罗尔斯通过[[Veil of Ignorance|无知之幕]]构想消除议价与[[Epistemic Inequality|知识不平等]]的假设性[[Social Contract|原初契约]]，推导出平等基本自由原则与[[Difference Principle|差异原则]]，将自然天赋分布视为共同资产，仅允许惠及最不利群体的[[Social Economy|社会经济]]不平等。结合独立于思想实验的[[Moral Arbitrariness|道德任意性]]论证，罗尔斯指出自然禀赋、早期[[Home Environment|家庭环境]]塑造的努力意愿以及特定社会珍视的技能均属偶然因素，因而分配正义的目标是满足制度规则确立后的正当期望资格，并拒斥以[[Moral Desert|道德应得]]作为分配依据。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 140–142, 151–166)]]
 >
 > > [!thesis-quote] 《正义论》（1971，第 17 节）
 > > 自然分布本身既无所谓正义也无所谓不正义，人们出生于社会特定位置同样无所谓不正义。这些只是自然事实。真正正义与不正义的，是社会制度处理这些事实的方式。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 165–166)]]
@@ -124,4 +137,4 @@ updated: 2026-12-30
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Sandel_2009_AllenLane_Ch06|Sandel (2009, Ch. 6)]] — 以专章剖析罗尔斯无知之幕、两条正义原则、道德任意性论证及拒斥道德应得主张，检视其平等主义契约论的论证结构与争议（pp. 140–166）。
 > - [[Argument_Lim_2013_APJE|Lim (2013)]] — 结合罗尔斯前程向才能开放原则剖析新加坡教育唯才制，揭示均等主义程序承诺与精英主义效能分选之间的结构性张力。
-> - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 在回应《可见的学习》规范目的争议时，指出读写与数学素养等基础目标构成罗尔斯意义上的[[Overlapping Consensus|重叠共识]]（Rawls, 1993），为有效性研究提供社会合法性基础（p. 103）。
+> - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 在回应《[[Visible Learning|可见的学习]]》规范目的争议时，指出读写与数学素养等基础目标构成罗尔斯意义上的[[Overlapping Consensus|重叠共识]]（Rawls, 1993），为有效性研究提供社会合法性基础（p. 103）。
