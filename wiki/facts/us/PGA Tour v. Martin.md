@@ -40,11 +40,11 @@ updated: 2026-12-31
 ---
 
 > [!claim] 核心定性
-> 美国职业高尔夫球协会诉马丁案（*PGA Tour v. Martin*, 532 U.S. 661, 2001）是美国最高法院依据《1990 年美国残疾人法案》（Americans with Disabilities Act, ADA）作出的标志性判例。该案表面上围绕残障球手使用高尔夫球车是否构成不公平竞争优势，实则迫使联邦最高法院直面步行是否为高尔夫球本质这一经典[[Teleological Reasoning|目的论推理]]难题，并折射出职业高尔夫球界维护体能竞技运动荣誉与社会承认的深层焦虑。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 203–207)]]
+> 美国职业高尔夫球协会诉马丁案（*PGA Tour v. Martin*, 532 U.S. 661, 2001）是美国最高法院依据《1990 年美国残疾人法案》（Americans with Disabilities Act, ADA）作出的标志性判例。该案围绕残障球手使用高尔夫球车是否构成不公平竞争优势展开，迫使联邦最高法院直面步行是否为高尔夫球本质这一经典[[Teleological Reasoning|目的论推理]]难题，并折射出职业高尔夫球界维护体能竞技运动荣誉与社会承认的深层焦虑。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 203–207)]]
 
 > [!event-context] 事件背景
 > - **时间跨度 / 空间地理** 1998 年至 2001 年，历时四年的联邦司法诉讼，最终由美国联邦最高法院作出终审判决。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 203–207, 285–286)]]
-> - **核心当事主体** 原告职业高尔夫球手凯西·马丁（Casey Martin，大学期间曾效力斯坦福大学冠军校队）、被告美国职业高尔夫球协会（Professional Golfers' Association, PGA）、出庭支持禁车规则的高尔夫名宿阿诺德·帕尔默（Arnold Palmer）、杰克·尼克劳斯（Jack Nicklaus）、肯·文图里（Ken Venturi）及撰文反对的资深球手汤姆·凯特（[[Theory of Mind|Tom]] Kite），以及美国最高法院大法官约翰·保罗·史蒂文斯（John Paul Stevens）与安东宁·斯卡利亚（Antonin Scalia）。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 203–207)]]
+> - **核心当事主体** 原告职业高尔夫球手凯西·马丁（Casey Martin，大学期间曾效力斯坦福大学冠军校队）、被告美国职业高尔夫球协会（Professional Golfers' Association, PGA）、出庭支持禁车规则的高尔夫名宿阿诺德·帕尔默（Arnold Palmer）、杰克·尼克劳斯（Jack Nicklaus）、肯·文图里（Ken Venturi）及撰文反对的资深球手汤姆·凯特（Tom Kite），以及美国最高法院大法官约翰·保罗·史蒂文斯（John Paul Stevens）与安东宁·斯卡利亚（Antonin Scalia）。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 203–207)]]
 > - **法律与制度背景** 1990 年颁布的《美国残疾人法案》要求为残障人士提供合理便利，前提是该调整不会“从根本上改变”相关活动的本质。PGA 在顶级职业巡回赛中长期实行禁止使用球车的步行规则。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, p. 204)]]
 > - **直接导火索** 马丁腿部患有循环系统疾病，步行打完全场球赛会引发剧烈疼痛，并伴随严重出血与骨折风险；他向 PGA 申请在巡回赛中使用球车遭拒，遂提起联邦诉讼。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 203–204)]]
 
