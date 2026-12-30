@@ -9,7 +9,7 @@ title: "Argument_Wiliam_2019_ERE"
 argument_key: "Argument_Wiliam_2019_ERE"
 argument_display_title: "Some reflections on the role of evidence in improving education"
 argument_kind: "journal-article"
-argument_related_count: 78
+argument_related_count: 79
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -88,6 +88,7 @@ related_persons:
   - "[[Lee J. Cronbach]]"
   - "[[Nancy Cartwright]]"
   - "[[Friedrich Hayek]]"
+  - "[[David Hume]]"
   - "[[Adrian Simpson]]"
   - "[[Nick Cowen]]"
   - "[[Tone Kvernbekk]]"
@@ -148,7 +149,7 @@ isbn: ""
 > | **特定时空的地方知识**<br>[[Local Knowledge in Evidence-Based Policy]] | 援引[[Friedrich Hayek\|弗里德里希·哈耶克]]（Friedrich Hayek）的命题，说明唯有掌握特定时间与地点实情的本地行动者才能判断改革是否可行（Hayek, 1945）。 |
 
 > [!warrant]- 理论如何支撑论证
-> 四项理论工具共同搭起从[[Epistemology|认识论]]批判走向[[Recommendations for Practice|实践建议]]的推理桥梁。休谟归纳难题与卡特赖特的支持因素框架揭示了 RCT 外推至未观察情境的结构性障碍；克隆巴赫与梅西克的效度观将检验重心从“试验设计是否达标”转向“因果推论能否排除替代解释”；高曼的区分理论进一步把“新替代解释的出现”转化为知识成立条件的变化，从而证明教育知识必然具有局部性与临时性；哈耶克的地方知识概念则为决策权回归本地[[Professional Judgment|专业判断]]提供了理论依据。
+> 四项理论工具共同搭起从[[Epistemology|认识论]]批判走向[[Recommendations for Practice|实践建议]]的推理桥梁。[[David Hume|休谟]]归纳难题与卡特赖特的支持因素框架揭示了 RCT 外推至未观察情境的结构性障碍；克隆巴赫与梅西克的效度观将检验重心从“试验设计是否达标”转向“因果推论能否排除替代解释”；高曼的区分理论进一步把“新替代解释的出现”转化为知识成立条件的变化，从而证明教育知识必然具有局部性与临时性；哈耶克的地方知识概念则为决策权回归本地[[Professional Judgment|专业判断]]提供了理论依据。
 
 ---
 

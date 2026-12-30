@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 38
+person_related_count: 39
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -58,6 +58,7 @@ related_methods:
   - "[[Coding in Qualitative Research]]"
   - "[[Critical Policy Analysis]]"
 related_persons:
+  - "[[David Hume]]"
   - "[[Ray Pawson]]"
   - "[[Terry Wrigley]]"
   - "[[Andrew Sayer]]"
@@ -70,7 +71,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-01'
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
@@ -104,7 +105,7 @@ updated: 2026-12-21
 ---
 
 > [!claim] 核心思想
-> 世界是由多重层级构成的开放系统，真正的科学探索聚焦于解释引发事件发生的深层因果机制与结构性力量，揭示经验可感知现象背后的生成机制。社会结构具有[[Emergence|涌现]]特征和因果力量，先于个体存在并依赖人类实践活动予以再生产或转化。[[Critical Realism|批判实在论]]为超越休谟式[[Positivism|实证主义]]还原论与后现代相对主义确立坚实的[[Ontology|本体论]]支点，为社会与教育政策的批判性评估提供因果解释与价值批判依据。
+> 世界是由多重层级构成的开放系统，真正的科学探索聚焦于解释引发事件发生的深层因果机制与结构性力量，揭示经验可感知现象背后的生成机制。社会结构具有[[Emergence|涌现]]特征和因果力量，先于个体存在并依赖人类实践活动予以再生产或转化。[[Critical Realism|批判实在论]]为超越[[David Hume|休谟]]式[[Positivism|实证主义]]还原论与后现代相对主义确立坚实的[[Ontology|本体论]]支点，为社会与教育政策的批判性评估提供因果解释与价值批判依据。
 
 > [!citation-card] 三层本体论与生成机制
 > 巴斯卡区分了本体论的三个层次：因果机制与结构所属的“实在域”（Real）、事件发生所处的“实际域”（Actual），以及主体感知所处的“经验域”（Empirical）。在开放的社会系统中，多重生成机制交织作用可能削弱或遮蔽某些力量，使得深层实在没有实际化，或者实际化而未被经验感知，因而单纯记录经验观察的规则性无法还原真实[[Causality|因果关系]]。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, p. 117)]]；另见[[Argument_Wrigley_2018_BERJ|(Wrigley, 2018, p. 8)]]

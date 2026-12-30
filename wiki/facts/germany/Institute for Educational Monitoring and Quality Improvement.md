@@ -11,7 +11,7 @@ subtype: organization
 region: germany
 fact_region: "germany"
 fact_kind: "organization"
-fact_related_count: 33
+fact_related_count: 36
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -35,11 +35,14 @@ related_concepts:
   - "[[Transnational Education]]"
   - "[[Commensuration]]"
   - "[[Socioeconomic Status]]"
+  - "[[Immigrant Status]]"
   - "[[Performance Indicators]]"
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Global Universities Rankings]]"
+  - "[[Distributive Justice]]"
   - "[[Neoliberalism]]"
   - "[[School Leadership]]"
+  - "[[Student Attitude]]"
   - "[[Performativity]]"
   - "[[Data Literacy]]"
   - "[[Academic Achievement]]"
@@ -66,7 +69,7 @@ related_methods: []
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-12-13
+updated: 2026-12-30
 ---
 
 ---
@@ -105,7 +108,7 @@ updated: 2026-12-13
 
 > [!finding-cards] 核心产品与业务矩阵
 > - **汉堡社会指数（Hamburger Sozialindex）**
->   主导研发并计算全州学校社会指数，依据生源家庭[[Socioeconomic Status|社会经济地位]]、移民背景与社区特征等指标对学校进行 1–6 级阶梯式归类。该指数不仅直接作为汉堡市政府按需配置补偿性教育财政与编制资源的依据，更在学业测评中用于计算“统计相似基准”，为学校提供校正生源差异后的“公平比较”（Fair Comparison）基准（[[Argument_Hartong_Forschler_2019_BDS\|Hartong & Förschler, 2019, p. 6]]）。
+>   主导研发并计算全州学校社会指数，依据生源家庭[[Socioeconomic Status|社会经济地位]]、[[Immigrant Status|移民背景]]与社区特征等指标对学校进行 1–6 级阶梯式归类。该指数不仅直接作为汉堡市政府按需配置补偿性教育财政与编制资源的依据，更在学业测评中用于计算“统计相似基准”，为学校提供校正生源差异后的“公平比较”（Fair Comparison）基准（[[Argument_Hartong_Forschler_2019_BDS\|Hartong & Förschler, 2019, p. 6]]）。
 > - **学校一览表仪表盘（Schule im Überblick, SchÜb）**
 >   开发面向校长与[[School Inspection\|学校督导]]人员的单页数字化概览工具（SchÜb），通过可视化图表与关键[[Performance Indicators\|绩效指标]]高度浓缩学校各年级测评表现与综合指标，防止基层学校陷入数据过载，推进行动导向的校本研讨（[[Argument_Hartong_Forschler_2019_BDS\|Hartong & Förschler, 2019, pp. 5–6]]）。
 > - **KERMIT / [[Vergleichsarbeiten\|VERA]] 系列能力诊断测试**
@@ -124,13 +127,13 @@ updated: 2026-12-13
 
 > [!indicators] 影响力维度与政策渗透
 > - **全州学校 100% 覆盖** IfBQ 的测评系统与社会指数算法全面覆盖汉堡全州数百所中小学，成为汉堡教育行政配置资源与评估质量不可或缺的基础基础设施。
-> - **再分配正义的制度化支撑** 通过社会指数 1–6 级的科学测算，汉堡市政府成功打破了“一刀切”财政拨款模式，使处于薄弱社区的学校获得多达 2–3 倍的编制倾斜与专项经费扶持。
+> - **再[[Distributive Justice|分配正义]]的制度化支撑** 通过社会指数 1–6 级的科学测算，汉堡市政府成功打破了“一刀切”财政拨款模式，使处于薄弱社区的学校获得多达 2–3 倍的编制倾斜与专项经费扶持。
 > - **抵御高利害问责的制度防线** 严格遵循去排名的假名化数据管理规程，有力抵制了[[Neoliberalism|新自由主义]]绩效排名的渗透，有效保护了教师群体的专业自主权与职业安全感。
 
 > [!finding-cards] 关键成效与实践形态
 > - **培育低利害形成性诊断文化** 与英格兰等高压问责体系形成鲜明对比，IfBQ 生产的数据不与校长免职、学校关停或公开羞辱挂钩。这种低利害环境使得[[School Leadership\|学校领导]]者无需采取防御性数据迎检策略，能够以坦诚的心态面对诊断结果（[[Argument_Kelly_2025_ROE\|Kelly et al., 2025, pp. 12–14]]）。
 > - **支持深层同侪案例会商（Kollegiale Fallberatung）** [[Argument_Kelly_2025_ROE\|Kelly et al. (2025)]]实证表明，汉堡校长主要将 IfBQ 数据作为校本反思的起点，与邦立研训院（LI）提供的研训手册（Reader）及同侪案例会商机制紧密结合，共同探讨教学症结，促进了实质性专业交互（交互性专长）。
-> - **阻断商业化包装方案的盲目涌入** 在去高利害威胁的治理环境下，汉堡学校没有形成对商业化现成循证方案的狂热采购需求；校长对外部带有商业包装的研究结论保持清醒的去魅态度，注重将证据置于本土校情中审慎审视（[[Argument_Kelly_2025_ROE\|Kelly et al., 2025, pp. 12–13]]）。
+> - **阻断商业化包装方案的盲目涌入** 在去高利害威胁的治理环境下，汉堡学校没有形成对商业化现成循证方案的狂热采购需求；校长对外部带有商业包装的研究结论保持清醒的去魅[[Student Attitude|态度]]，注重将证据置于本土校情中审慎审视（[[Argument_Kelly_2025_ROE\|Kelly et al., 2025, pp. 12–13]]）。
 
 ---
 

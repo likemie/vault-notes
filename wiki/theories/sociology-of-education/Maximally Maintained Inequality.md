@@ -9,7 +9,7 @@ aliases:
 summary: "拉夫特里与豪特提出的教育分层经典理论，主张在某一层级的教育供给达到优势阶层完全饱和之前，教育扩张带来的入学机会优先被优势阶层吸纳，阶层间的相对教育差距保持稳定；唯有在优势阶层达到饱和之后，进一步扩张方能带来阶层不平等的实质收缩。"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 13
+theory_related_count: 14
 theory_related_level: 1
 theory_related_stars: "⭐"
 theory_related_color: "#dbeafe"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Saturation]]"
   - "[[Cultural Capital]]"
   - "[[Research Question]]"
+  - "[[Equality of Opportunity]]"
   - "[[Determinism]]"
   - "[[Heterogeneity]]"
 related_theories:
@@ -42,7 +43,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-17
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
@@ -123,7 +124,7 @@ updated: 2026-12-21
 > [!debates] 理论争议
 >
 > > [!axis] 现代化扩张红利论 vs MMI 阶层优先垄断论
-> > 争论教育规模扩张能否自发实现阶层机会平等。
+> > 争论教育规模扩张能否自发实现阶层[[Equality of Opportunity|机会平等]]。
 > >
 > > - **现代化理论学派** 主张技术转型与经济增长推动高教扩张，扩招能够吸纳底层弱势群体并自发平抑阶层间升学差距。
 > > - **MMI 理论学派** 实证证实新增名额优先被经济文化资本丰裕的优势群体锁定，在富裕阶层完全饱和前，贫富绝对差距持续扩大。[[Argument_Phyo_2025_SocSci|(Phyo & Ilie, 2025, pp. 3, 10–13)]]

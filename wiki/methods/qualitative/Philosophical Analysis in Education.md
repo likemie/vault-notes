@@ -7,7 +7,7 @@ summary: "通过概念区分、逻辑推理和哲学论证分析教育政策与�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 37
+method_related_count: 39
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dbeafe"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Scientific Method]]"
   - "[[Open-Mindedness]]"
   - "[[Pragmatic Paradigm]]"
+  - "[[Lifeworld]]"
   - "[[Deficit Framing]]"
   - "[[Evidence-Based Education]]"
   - "[[Educational Reductionism]]"
@@ -52,7 +53,8 @@ related_theories:
 related_methods:
   - "[[Theoretical Sampling]]"
   - "[[Effect Size]]"
-related_persons: []
+related_persons:
+  - "[[David Hume]]"
 related_arguments:
   - "[[Argument_Biesta_2010_SPE]]"
   - "[[Argument_Grace_2010_NZJES]]"
@@ -65,7 +67,7 @@ related_facts: []
 confidence: medium
 status: draft
 created: '2026-05-01'
-updated: 2026-12-15
+updated: 2026-12-30
 ---
 
 ---
@@ -144,7 +146,7 @@ updated: 2026-12-15
 > |:---|:---|:---|
 > | [[Transactional Epistemology]] | 理论 | 为哲学分析提供非表象主义[[Epistemology\|认识论]]基础，强调行动与环境的具身交易。 |
 > | [[Pragmatic Paradigm]] | 理论 | 支撑反思行动与后果导向的规范探究哲学根基。 |
-> | [[Phenomenology]] | 理论 | 辅助开展具身经验与生活世界视角的概念澄清。 |
+> | [[Phenomenology]] | 理论 | 辅助开展具身经验与[[Lifeworld\|生活世界]]视角的概念澄清。 |
 > | [[Formative Epistemic Injustice]] | 理论 | 提供审视[[Epistemic Injustice\|认识论不正义]]与教育[[Discourse\|话语]]权力机制的规范标准。 |
 > | [[Category Mistake]] | 补充方法 | 识别概念层级混乱与范畴错置的关键逻辑分析工具。 |
 
@@ -156,5 +158,5 @@ updated: 2026-12-15
 > - [[Argument_Rømer_2018_EPT|Rømer (2018)]] — 对可见学习开展概念与哲学审视，建立五线批评揭示评价理论、[[Constructivist Instruction|建构主义教学]]论与认识论化简的前提缺陷。
 > - [[Argument_Schaffar_2024_CogentEdu|Schaffar and Wolff (2024)]] — 通过概念史、[[Phenomenology|现象学]]与 [[Bildung]]/[[Didaktik]] 传统，澄清芬兰现象式教学的哲学根源。
 > - [[Argument_Smith_2026_SPE|Smith (2026)]] — 运用教育哲学概念分析，建构“[[Formative Epistemic Injustice|成长性认识不正义]]”的三重检验判据并推导防御性教学规程。
-> - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 整合高曼[[Goldman's Discrimination Theory of Knowledge|知识区分理论]]、休谟归纳难题与效度推论观，解构循证教育“什么有效”预设并提出四项本地决策问题。
+> - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 整合高曼[[Goldman's Discrimination Theory of Knowledge|知识区分理论]]、[[David Hume|休谟]]归纳难题与效度推论观，解构循证教育“什么有效”预设并提出四项本地决策问题。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 运用科学哲学与概念分析辨析自然科学本体论层级与教育开放系统差异，揭示经验主义因果归因的逻辑鸿沟（pp. 112–118）。

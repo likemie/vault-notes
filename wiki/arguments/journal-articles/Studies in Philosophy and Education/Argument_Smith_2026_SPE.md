@@ -27,6 +27,7 @@ related_concepts:
   - "[[Reliability]]"
   - "[[Epistemic Malformation]]"
   - "[[Critical Pedagogy]]"
+  - "[[Distributive Justice]]"
   - "[[Paradigm]]"
   - "[[Cognitive Deskilling]]"
   - "[[Operationalization]]"
@@ -72,14 +73,14 @@ sources:
 part_of:
 status: active
 created: 2026-09-23
-updated: 2026-12-19
+updated: 2026-12-30
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Smith_2026_SPE"
 argument_key: "Argument_Smith_2026_SPE"
 argument_display_title: "Generative artificial intelligence, formative epistemic injustice, and educators’ solutions"
 argument_kind: "journal-article"
-argument_related_count: 41
+argument_related_count: 42
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -114,7 +115,7 @@ issuing_organization: ""
 
 > [!warrant]- 理论如何支撑论证
 > 本文的理论推进并非多门学说的机械拼贴，而是一条由浅入深、四层递进的逻辑链条：
-> 1. **破题与诊断盲区** 借助 Fricker 的经典[[Epistemic Injustice|认识不正义]]框架，揭示当前技术讨论的根本误区——人们之所以把大语言模型误判为中性计算器并呼吁普惠分配，是因为受限于成人社会的分配正义与诠释正义视阈，看不到技术对未成年求知者成长过程的侵蚀；
+> 1. **破题与诊断盲区** 借助 Fricker 的经典[[Epistemic Injustice|认识不正义]]框架，揭示当前技术讨论的根本误区——人们之所以把大语言模型误判为中性计算器并呼吁普惠分配，是因为受限于成人社会的[[Distributive Justice|分配正义]]与诠释正义视阈，看不到技术对未成年求知者成长过程的侵蚀；
 > 2. **[[Paradigm|范式]]转换确立标尺** 引入 Martin 与 Nikolaidis 的成长性认识不正义理论，完成批判尺度的关键转向——将衡量标准从已有的知识是否被公正对待，切换到成为求知者的发育通道是否被切断，正式确立以知识传递受阻、技能实践剥夺与[[Reliability|信度]]失真为核心的三重规范判据；
 > 3. **认知机制落地坐实** 仅有哲学定性尚不足以服人，研究进一步引入写作学的认知探究理论，将抽象的正义判据落地为微观心理机制——通过认知实证拆解构思、提纲与修改三大工序，证明思想必须在面对空白、梳理逻辑和自我评估的认知挣扎中才能真正生成，从而在实证因果链条上坐实了算法全流程代写必然导致[[Epistemic Malformation|认知畸变]]与[[Cognitive Deskilling|去技能化]]；
 > 4. **批判超越与行动重构** 批判的最终目的是改造教学。研究引入 Freire 的批判对话精神与异己智能视角，打破了对技术的拟人化迷信，将大模型重塑为供学生以人类经验进行对抗性审问的客体，顺理成章地推导出了思维步骤全外显与自我评估提问的防御性教学规程。

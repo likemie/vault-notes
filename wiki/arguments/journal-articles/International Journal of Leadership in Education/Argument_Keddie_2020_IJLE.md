@@ -16,9 +16,9 @@ title: "Argument_Keddie_2020_IJLE"
 argument_key: "Argument_Keddie_2020_IJLE"
 argument_display_title: "The constitution of school autonomy in Australian public education: areas of paradox for social justice"
 argument_kind: "journal-article"
-argument_related_count: 8
-argument_related_level: 0
-argument_related_stars: "☆"
+argument_related_count: 10
+argument_related_level: 1
+argument_related_stars: "⭐"
 argument_related_color: "#dbeafe"
 journal: International Journal of Leadership in Education
 citation: "Keddie, A., MacDonald, K., Blackmore, J., Wilkinson, J., Gobby, B., Niesche, R., Eacott, S., & Mahoney, C. (2020). The constitution of school autonomy in Australian public education: areas of paradox for social justice. *International Journal of Leadership in Education*. https://doi.org/10.1080/13603124.2020.1781934"
@@ -32,11 +32,13 @@ related_concepts:
   - "[[Research Question]]"
   - "[[Discourse]]"
   - "[[School Autonomy]]"
+  - "[[Distributive Justice]]"
   - "[[Problematisation]]"
   - "[[Alienation]]"
   - "[[Socioeconomic Status]]"
 related_theories: []
 related_methods:
+  - "[[Thematic Analysis]]"
   - "[[Analytic Framework]]"
 related_persons: []
 related_facts: []
@@ -47,7 +49,7 @@ sources:
 part_of: ''
 status: draft
 created: '2026-05-03'
-updated: 2026-11-15
+updated: 2026-12-30
 year: 2020
 doi: ""
 citation_aliases:
@@ -62,7 +64,7 @@ citation_aliases:
 > 3. 它们如何改变了公立教育为公共善（public good）的理念？
 
 > [!abstract] 理论框架
-> - **Fraser (2009) 的再分配正义（redistributive justice）** 将社会正义界定为"对学生的人力和物质资源的更公平分配"(IJLE, p.3, 5)
+> - **Fraser (2009) 的再[[Distributive Justice|分配正义]]（redistributive justice）** 将社会正义界定为"对学生的人力和物质资源的更公平分配"(IJLE, p.3, 5)
 > - **Dolan (2020) 的悖论分析（paradox analysis）** 将悖论理解为"由[[Discourse|话语]]的构成性实践所形成，而非作为冲突或复杂性的表征"——目的是"[[Problematisation|问题化]]并使主导当代学校教育的话语变得脆弱，揭示塑造和影响[[School Autonomy\|学校自主权]]的竞争性利益"(IJLE, p.5-6)
 
 > [!info] 研究方法
@@ -70,7 +72,7 @@ citation_aliases:
 > - **样本** 42 位教育利益相关者，包括：教育官僚机构代表（12）、政府（3）、家长组织（3）、校长协会（7）、校长（4）、专业组织（3）、学术界（4）和教师工会（6）(IJLE, p.5)
 > - **地域** 四个澳大利亚州 — Victoria（14人）、NSW（8人）、Queensland（8人）、WA（10人），另有2人代表全国性协会
 > - **数据收集** 2019 年由七人研究团队进行，每次访谈 60–90 分钟，两名研究者参与以保持一致，面谈或线上
-> - **数据分析** Nvivo 编码，主题分析，以"社会正义"和"公平"为分析主题，部署悖论语言来叙述对立政治
+> - **数据分析** Nvivo 编码，[[Thematic Analysis|主题分析]]，以"社会正义"和"公平"为分析主题，部署悖论语言来叙述对立政治
 > - **样本选择** 基于利益相关者在其各自组织/协会中的领导地位，及其对[[School Autonomy\|学校自主权]]改革的广泛知识和经验
 
 > [!example] 核心论证

@@ -4316,6 +4316,8 @@
     "Bronfenbrenner (2000)": "Bronfenbrenner, 2000",
     "Bronfenbrenner, 1979": "Bronfenbrenner, 1979",
     "Bronfenbrenner, 2000": "Bronfenbrenner, 2000",
+    "Bronner (1997)": "Bronner, 1997",
+    "Bronner, 1997": "Bronner, 1997",
     "Bronwyn H. Hall (2005)": "Bronwyn H. Hall, 2005",
     "Bronwyn H. Hall, 2005": "Bronwyn H. Hall, 2005",
     "Brookhart (2010)": "Brookhart, 2010",
@@ -14267,6 +14269,8 @@
     "Homans, 1950": "Homans, 1950",
     "Homer & Plass (2014)": "Homer & Plass, 2014",
     "Homer & Plass, 2014": "Homer & Plass, 2014",
+    "Honan (1997)": "Honan, 1997",
+    "Honan, 1997": "Honan, 1997",
     "Hong (1996)": "Hong, 1996",
     "Hong (2005)": "Hong, 2005",
     "Hong (2008a)": "Hong, 2008a",
@@ -32677,6 +32681,7 @@
     "Walker (1980)": "Walker, 1980",
     "Walker (1986)": "Walker, 1986",
     "Walker (1992)": "Walker, 1992",
+    "Walker (1997)": "Walker, 1997",
     "Walker (1998)": "Walker, 1998",
     "Walker (2000)": "Walker, 2000",
     "Walker (2004)": "Walker, 2004",
@@ -32690,6 +32695,7 @@
     "Walker, 1980": "Walker, 1980",
     "Walker, 1986": "Walker, 1986",
     "Walker, 1992": "Walker, 1992",
+    "Walker, 1997": "Walker, 1997",
     "Walker, 1998": "Walker, 1998",
     "Walker, 2000": "Walker, 2000",
     "Walker, 2004": "Walker, 2004",
@@ -42230,7 +42236,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md",
+        "wiki/concepts/educational-philosophy/Distributive Justice.md"
       ],
       "title": "Stardust Memories"
     },
@@ -48089,7 +48096,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md",
+        "wiki/concepts/educational-philosophy/Contractual Reciprocity.md"
       ],
       "title": "Bill for Clogged Toilet: ,000"
     },
@@ -48288,7 +48296,9 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md",
+        "wiki/concepts/educational-philosophy/Contractual Reciprocity.md",
+        "wiki/persons/uk/David Hume.md"
       ],
       "title": "The Rise and Fall of Freedom of Contract"
     },
@@ -68820,6 +68830,21 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Bulletin of National Natural Science Foundation of China/Argument_Mo_2026_BNSFC.md",
         "wiki/theories/educational-psychology/Ecological Systems Theory.md"
+      ],
+      "title": ""
+    },
+    "Bronner, 1997": {
+      "aliases": [
+        "Bronner, 1997",
+        "Bronner (1997)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bronner, 1997"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch07.md"
       ],
       "title": ""
     },
@@ -116186,7 +116211,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md",
+        "wiki/concepts/educational-philosophy/Contractual Reciprocity.md"
       ],
       "title": "Contract as Promise"
     },
@@ -142976,6 +143002,21 @@
       ],
       "title": ""
     },
+    "Honan, 1997": {
+      "aliases": [
+        "Honan, 1997",
+        "Honan (1997)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Honan, 1997"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch07.md"
+      ],
+      "title": ""
+    },
     "Hong et al., 2018": {
       "aliases": [
         "Hong et al., 2018",
@@ -145498,6 +145539,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md",
         "wiki/concepts/educational-philosophy/Social Contract.md",
+        "wiki/persons/uk/David Hume.md",
         "wiki/persons/uk/John Locke.md"
       ],
       "title": "Treatise of Human Nature"
@@ -199985,7 +200027,9 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md",
+        "wiki/concepts/educational-philosophy/Contractual Reciprocity.md",
+        "wiki/persons/uk/David Hume.md"
       ],
       "title": "Life of David Hume"
     },
@@ -201702,7 +201746,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md",
+        "wiki/concepts/educational-philosophy/Contractual Reciprocity.md"
       ],
       "title": "'Squeegees' Rank High on Next Police Commissioner's Priority List"
     },
@@ -226976,6 +227021,8 @@
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md",
         "wiki/arguments/journal-articles/Asia Pacific Journal of Education/Argument_Lim_2013_APJE.md",
         "wiki/concepts/educational-philosophy/Difference Principle.md",
+        "wiki/concepts/educational-philosophy/Distributive Justice.md",
+        "wiki/concepts/educational-philosophy/Equality of Opportunity.md",
         "wiki/concepts/educational-philosophy/Moral Arbitrariness.md",
         "wiki/concepts/educational-philosophy/Social Contract.md",
         "wiki/concepts/educational-philosophy/Veil of Ignorance.md",
@@ -227030,7 +227077,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md",
+        "wiki/concepts/educational-philosophy/Distributive Justice.md"
       ],
       "title": "A Theory of Justice (Revised Edition)"
     },
@@ -279025,6 +279073,21 @@
         "wiki/concepts/educational-policy-reform/Talent Diversity.md"
       ],
       "title": "Biodiversity and ecological redundancy"
+    },
+    "Walker, 1997": {
+      "aliases": [
+        "Walker, 1997",
+        "Walker (1997)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Walker, 1997"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch07.md"
+      ],
+      "title": ""
     },
     "Walker, 1998": {
       "aliases": [

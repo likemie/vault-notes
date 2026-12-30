@@ -9,7 +9,7 @@ aliases:
 summary: "政治与道德哲学中的核心范畴区分，探讨基于权利与规则的程序正义（正当/Right）与关于美好生活、终极价值和共同体目标的实质构想（善/Good）之间的张力与平衡。"
 type: concept
 domain: "educational-philosophy"
-related_count: 10
+related_count: 11
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -19,6 +19,7 @@ tags:
   - theme/ethics
   - theme/liberalism
 related_concepts:
+  - "[[Distributive Justice]]"
   - "[[Buen Vivir]]"
   - "[[The Sublime]]"
   - "[[Discourse]]"
@@ -38,13 +39,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-15
+updated: 2026-12-30
 ---
 
 ---
 
 > [!def] The Right and the Good
-> 正当与善（The Right and the Good）是政治哲学与伦理学中的基础概念对子：“正当”（The Right）指向规定个体基本权利、法律程序与分配正义的普遍规范与底线原则；“善”（The Good）则指向关于人生意义、德性卓越、[[Buen Vivir|美好生活]]（Good Life）与共同体终极价值的实质性构想。当代自由主义体制过度强调“正当优先于善”（The Priority of Right over Good），导致公共讨论与教育体系逐渐将一切对“善”的探索与价值决断驱逐出公共领域。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|(Karp & Zamiska, 2025, pp. 80–82)]]
+> 正当与善（The Right and the Good）是政治哲学与伦理学中的基础概念对子：“正当”（The Right）指向规定个体基本权利、法律程序与[[Distributive Justice|分配正义]]的普遍规范与底线原则；“善”（The Good）则指向关于人生意义、德性卓越、[[Buen Vivir|美好生活]]（Good Life）与共同体终极价值的实质性构想。当代自由主义体制过度强调“正当优先于善”（The Priority of Right over Good），导致公共讨论与教育体系逐渐将一切对“善”的探索与价值决断驱逐出公共领域。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|(Karp & Zamiska, 2025, pp. 80–82)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 揭示现代自由民主社会在确立程序公正与权利平等的同时，陷入无法对美好生活、国家使命与[[The Sublime|崇高]]美德做出肯定性判断的规范性困境。

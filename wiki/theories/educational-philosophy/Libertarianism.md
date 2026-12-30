@@ -7,10 +7,10 @@ aliases:
 summary: "以个人基本自由权与自我所有权为道德根基的规范政治哲学，主张仅保留保护契约与私有财产的最小国家，反对家长主义立法、道德立法以及出于再分配目的的征税。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 17
-theory_related_level: 1
-theory_related_stars: "⭐"
-theory_related_color: "#dbeafe"
+theory_related_count: 31
+theory_related_level: 3
+theory_related_stars: "💎"
+theory_related_color: "#ede9fe"
 tags:
   - theory/libertarianism
   - theme/justice
@@ -20,10 +20,19 @@ related_concepts:
   - "[[Minimal State]]"
   - "[[Self-Ownership]]"
   - "[[Discourse]]"
+  - "[[Distributive Justice]]"
   - "[[Research Question]]"
   - "[[Organ Markets]]"
   - "[[Assisted Suicide]]"
   - "[[Moral Desert]]"
+  - "[[Veil of Ignorance]]"
+  - "[[Moral Arbitrariness]]"
+  - "[[Equality of Opportunity]]"
+  - "[[Autonomy and Heteronomy]]"
+  - "[[Commercial Surrogacy]]"
+  - "[[Civic Obligation]]"
+  - "[[Economic Coercion]]"
+  - "[[Commodification]]"
 related_theories:
   - "[[Utilitarianism]]"
   - "[[Varieties of Capitalism]]"
@@ -34,11 +43,16 @@ related_persons:
   - "[[Milton Friedman]]"
   - "[[Robert Nozick]]"
   - "[[Michael Sandel]]"
+  - "[[John Rawls]]"
+  - "[[Immanuel Kant]]"
 related_facts:
   - "[[United States Congress]]"
   - "[[Rotenburg Cannibalism Case]]"
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch03]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch06]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch05]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch04]]"
   - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: active
@@ -90,7 +104,7 @@ updated: 2026-12-30
 > [!example|notitle]
 > [[Milton Friedman|弗里德曼]]（Friedman, 1962）以社会保障与职业许可为例指出：若有人明知后果却选择当下享乐、老年清贫，国家无权强迫其储蓄养老；若理发师或未经认证的医生愿意提供廉价服务且顾客自愿承担风险，国家应交由《消费者报告》等民间评级机构提供信息，禁止市场交易即侵犯自愿契约自由。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 61–62)]]
 
-> [!theory-proposition] 命题二｜分配正义取决于初始持有与自愿转让的程序合法性，任何模式化分配都会被自由打破
+> [!theory-proposition] 命题二｜[[Distributive Justice|分配正义]]取决于初始持有与自愿转让的程序合法性，任何模式化分配都会被自由打破
 > [[Robert Nozick|诺齐克]]（Nozick, 1974）反对依据收入均等、效用均等或基本需求均等这类结果模式来评判贫富差距，主张只要初始资产取得合法且后续财富来自自由市场交易或自愿赠与，由此产生的任何不平等分配皆属正当。由于个体的自愿选择必然持续改变既有财富分布，维持某种既定平等模式就迫使国家反复干预自由市场并推翻自愿交易。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 62–65)]]
 
 > [!example|notitle]
@@ -136,20 +150,20 @@ updated: 2026-12-30
 > >
 > > - **自由至上主义立场（Nozick, 1974）** 征税剥夺工作与休闲选择权如同窃贼入室；穷人需求不能创造强制索取他人肾脏或财产的权利；队友与工作人员已获市场报酬；民主多数同意不能构成剥夺少数人财产与言论自由的空白支票；否定天赋归属将把公民所有权交给政治共同体。
 > > - **再分配支持者反驳** 征税允许少工作少交税从而轻于强迫劳动；穷人边际需求更迫切；球星成功依赖队友与社会协作；公民通过民主程序参与税法制定；最核心的是天赋及社会对某项才能的厚赏均属运气，受益者难以主张道德上独占全部市场回报。
-> - **[[Justice as Fairness|罗尔斯平等主义]]批判（Rawls, 1971）** 在[[Veil of Ignorance|无知之幕]]后，理性各方为避免沦为赤贫无助者会拒斥放任市场；从[[Moral Arbitrariness|道德任意性]]看，自由至上主义虽以形式机会平等取代封建世袭，却放任家庭背景与教育起点悬殊左右分配份额，面对[[Milton Friedman|弗里德曼]]夫妇（Friedman & Friedman, 1980）“人生本不公平”的让步辩护，罗尔斯强调自然与社会分布只是中性事实，制度如何处理这些事实才决定正义。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 142, 153–154, 164–166)]]
+> - **[[John Rawls|罗尔斯]]平等主义批判（Rawls, 1971）** 在[[Veil of Ignorance|无知之幕]]后，理性各方为避免沦为赤贫无助者会拒斥放任市场；从[[Moral Arbitrariness|道德任意性]]看，自由至上主义虽以[[Equality of Opportunity|形式机会平等]]取代封建世袭，却放任家庭背景与教育起点悬殊左右分配份额，面对[[Milton Friedman|弗里德曼]]夫妇（Friedman & Friedman, 1980）“人生本不公平”的让步辩护，罗尔斯强调自然与社会分布只是中性事实，制度如何处理这些事实才决定正义。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 142, 153–154, 164–166)]]
 >
 > > [!axis] 彻底贯彻自我所有权的极端道德后果
 > > 检验个人对自身身体与生命享有无限产权这一核心前提能否在非经济领域自圆其说。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 70–74)]]
 > >
 > > - **自由至上主义推论（Nozick, 1974）** 既然拥有身体与生命，成年人在自愿前提下有权出于任何目的出卖肾脏（包括卖给艺术品商人作摆件，或为供子女上大学卖掉第二颗肾脏而丧命），也有权参与协助自杀乃至德国罗滕堡案中的自愿食人。
 > > - **尊严与护生批评视角** 多数器官市场支持者只愿允许救命且不危及卖方性命的交易，多数协助自杀倡导者立足减轻绝症痛苦与同情；[[Rotenburg Cannibalism Case|罗滕堡自愿食人案]]剥离同情与绝症因素，直观暴露无限自我所有权难以被社会接受。
-> > - **[[Kantian Ethics|康德式自律]]与尊严反驳（Kant, 1785, 1981）** 康德直指市场消费选择受制于未经选择的偏好而沦为[[Autonomy and Heteronomy|他律]]，同时否定人拥有自身财产，主张人属于目的本身，禁止自愿卖牙、卖淫与随意自我处置。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 105–106, 108–110, 130–132)]]
+> > - **[[Autonomy and Heteronomy|康德式自律]]与尊严反驳（Kant, 1785, 1981）** [[Immanuel Kant|康德]]直指市场消费选择受制于未经选择的偏好而沦为[[Autonomy and Heteronomy|他律]]，同时否定人拥有自身财产，主张人属于目的本身，禁止自愿卖牙、卖淫与随意自我处置。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 105–106, 108–110, 130–132)]]
 >
-> > [!axis] 自由市场扩展至兵役与商业代孕的道德边界
-> > 围绕自由至上主义将自愿交换推向全志愿兵役制与商业代孕契约的主张，市场怀疑论者提出背景平等条件与公民义务两重质疑。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, pp. 75, 79, 81–88, 95–96)]]
+> > [!axis] 自由市场扩展至兵役与[[Commercial Surrogacy|商业代孕]]的道德边界
+> > 围绕自由至上主义将自愿交换推向全志愿兵役制与商业代孕契约的主张，市场怀疑论者提出背景平等条件与[[Civic Obligation|公民义务]]两重质疑。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, pp. 75, 79, 81–88, 95–96)]]
 > >
 > > - **自由至上主义市场立场（Paul, 2007）** 强制征兵等同于宪法第十三修正案禁止的奴役，全志愿军与[[Commercial Surrogacy|商业代孕]]契约尊重成年人自愿选择，法律干预市场即侵犯个人自由。
-> > - **公平条件与公民义务反驳** 当社会存在显著机会不平等或产前信息盲区时，贫困青年参军与低收入女性代孕受制于生计胁迫与受损同意；同时，兵役属共享的[[Civic Obligation|公民义务]]，[[Commodification|商品化]]会腐蚀民主问责与高阶社会规范。
+> > - **公平条件与公民义务反驳** 当社会存在显著机会不平等或产前信息盲区时，贫困青年参军与低收入女性代孕受制于[[Economic Coercion|生计胁迫]]与受损同意；同时，兵役属共享的[[Civic Obligation|公民义务]]，[[Commodification|商品化]]会腐蚀民主问责与高阶社会规范。
 
 ---
 

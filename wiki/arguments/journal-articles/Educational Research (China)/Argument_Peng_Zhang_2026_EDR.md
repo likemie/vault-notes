@@ -62,9 +62,11 @@ related_persons:
   - "[[Immanuel Kant]]"
   - "[[Karl Popper]]"
   - "[[Martin Heidegger]]"
+  - "[[David Hume]]"
   - "[[René Descartes]]"
   - "[[Aristotle]]"
   - "[[Francis Bacon]]"
+  - "[[John Stuart Mill]]"
   - "[[Plato]]"
   - "[[John Locke]]"
   - "[[Johann Gottlieb Fichte]]"
@@ -87,14 +89,14 @@ sources:
 part_of:
 status: active
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-30
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Peng_Zhang_2026_EDR"
 argument_key: "Argument_Peng_Zhang_2026_EDR"
 argument_display_title: "全球科技中心周期性迁移的哲学驱动与时空印鉴"
 argument_kind: "journal-article"
-argument_related_count: 55
+argument_related_count: 57
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -129,7 +131,7 @@ issuing_organization: ""
 > | **现代技术座架批判**<br>[[Martin Heidegger]] | 援引[[Martin Heidegger\|马丁·海德格尔（Martin Heidegger）]]关于现代技术作为“座架”将自然与人纳入“持存物”的批判（海德格尔, 2018, pp. 20–23），瓦解科学自主性幻象。 |
 
 > [!warrant]- 理论如何支撑论证
-> 通过先将认知法则置于科学范式之上，模型将经济、制度与文化归入框架内协同力量，从而把零散的国别科技史纳入统一的因果链条；随后引入休谟怀疑论、波普尔证伪主义、逻辑[[Positivism|实证主义]]反思与海德格尔技术批判，从本体、方法、价值与自主性四个维度封堵科学自足的反驳路径，使历史归纳上升为逻辑必然性论证。
+> 通过先将认知法则置于科学范式之上，模型将经济、制度与文化归入框架内协同力量，从而把零散的国别科技史纳入统一的因果链条；随后引入[[David Hume|休谟]]怀疑论、波普尔证伪主义、逻辑[[Positivism|实证主义]]反思与海德格尔技术批判，从本体、方法、价值与自主性四个维度封堵科学自足的反驳路径，使历史归纳上升为逻辑必然性论证。
 
 ---
 
@@ -195,7 +197,7 @@ issuing_organization: ""
 > - **本体论预设：提供认知基底、设定疆域**
 >   界定存在什么与世界本质如何。古希腊“宇宙是理性的、可理解的”信念构成西方科学逻辑起点（亚里士多德, 1995, pp. 11–12）；[[René Descartes|勒内·笛卡尔]]（René Descartes）的心物二元论与机械论自然观（笛卡尔, 1986, pp. 76–94）将自然彻底客体化，为数理实验扫清障碍；相反，将世界视为不可拆解神意的神秘主义传统难以孕育近代实验科学。
 > - **方法论支撑：确立思维架构、制定规则**
->   决定何种[[Ways of Knowing|认知方式]]有效。[[Aristotle|亚里士多德]]（Aristotle）《工具论》系统化演绎逻辑、欧几里得（Euclid）《几何原本》彰显公理化思想、[[Francis Bacon|弗朗西斯·培根]]（Francis Bacon）《新工具》倡导归纳与实验哲学，以及约翰·斯图亚特·密尔（John Stuart Mill）系统化的归纳五法，为观察、推理、证实与证伪确立了制度化规范。
+>   决定何种[[Ways of Knowing|认知方式]]有效。[[Aristotle|亚里士多德]]（Aristotle）《工具论》系统化演绎逻辑、欧几里得（Euclid）《几何原本》彰显公理化思想、[[Francis Bacon|弗朗西斯·培根]]（Francis Bacon）《新工具》倡导归纳与实验哲学，以及[[John Stuart Mill|约翰·斯图亚特·密尔]]（John Stuart Mill）系统化的归纳五法，为观察、推理、证实与证伪确立了制度化规范。
 > - **价值论引领：赋予意义导向、注入动力**
 >   回答为何求知。[[Plato|柏拉图]]（Plato）将求知视为灵魂对理念的回忆，亚里士多德认为求知源于人本性并服务闲暇的高贵运用（亚里士多德, 1995, p. 1），近代早期科学家将探索自然视为颂扬上帝智慧，共同塑造了为真理而真理的精神气质；过度强调[[Instrumental Rationality|工具理性]]则会削弱基础科学的内在动力。
 

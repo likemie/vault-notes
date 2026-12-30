@@ -10,7 +10,7 @@ aliases:
 summary: "20世纪经典比较教育学中由汉斯集大成的核心分析范式，通过自然、宗教与世俗三维恒久力量解释民族国家教育制度的相貌生成与精神特质"
 type: concept
 domain: "comparative-education"
-related_count: 53
+related_count: 54
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Unit of Analysis]]"
   - "[[Reflective Thinking]]"
   - "[[Student Attitude]]"
+  - "[[Equality of Opportunity]]"
   - "[[Ontology]]"
   - "[[Document]]"
   - "[[Transnational Education]]"
@@ -82,7 +83,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-07
-updated: 2026-12-09
+updated: 2026-12-30
 ---
 
 ## 定义
@@ -156,7 +157,7 @@ updated: 2026-12-09
 > - **世俗因素的启蒙理性与意识形态重构（Secular Factors: Humanism, Socialism, [[Nationalism]]）**
 >   全面剖析近现代瓦解或重塑宗教主导的三大世俗思想运动。人文主义承袭文艺复兴博雅学统，确立古典博雅学科在精英中学的支配地位；社会主义直面工业化阶级压迫与教育不平等，主张教育与生产劳动相结合，推动国家包办免费义务教育；民族主义作为最具穿透力的现代世俗动因，打破普世教会壁垒，将学校体系全面塑造成民族国家建构与国民凝聚的核心熔炉。（Hans, 1949, pp. 215–234）
 > - **民主与教育的终极评价基准（Democracy and Education as Normative Benchmark）**
->   汉斯在框架终章专设“民主与教育”，将其确立为衡量所有因素运作与制度形态的最高伦理尺度。现代教育体系必须接受民主准绳的终极检验：能否在捍卫文化思想自由的同时，实现实质性的受教育机会平等（True equality of educational opportunity）。（Hans, 1949, pp. 236–237）
+>   汉斯在框架终章专设“民主与教育”，将其确立为衡量所有因素运作与制度形态的最高伦理尺度。现代教育体系必须接受民主准绳的终极检验：能否在捍卫文化思想自由的同时，实现实质性的受教育[[Equality of Opportunity|机会平等]]（True equality of educational opportunity）。（Hans, 1949, pp. 236–237）
 > - **双重比较研究使命（Dual Comparative Missions）**
 >   第一使命在于历史溯源与要素分离，即从繁复的现象中准确识别出决定该国相貌的核心因素；第二使命在于横向功能比较，即考察这些因素如何发生交互碰撞，以及各国如何探索具体的制度方案以化解因素冲突带来的现实危机。（Hans, 1949, pp. 10–11）
 

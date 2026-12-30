@@ -5,7 +5,7 @@ aliases:
 summary: "建立在并超越女性主义与同性恋研究的批判理论视角；将身份界定为相对于主导规范的反对性位置性而非先验本质，通过解构正常与越轨的权力分类体系，直接质询制度化规范并关注阶级、族裔与残障交织的差异政治。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 22
+theory_related_count: 23
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Reflexivity]]"
   - "[[Operationalization]]"
   - "[[Variable]]"
+  - "[[Distributive Justice]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Paradigm]]"
 related_theories:
@@ -51,7 +52,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-17
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -128,7 +129,7 @@ updated: 2026-12-29
 > - **成立条件** 研究者具备高度[[Reflexivity|反思性]]，能够解构自身的研究语言与预设范畴。
 > - **解释不足** 过度强调流动态与去范畴化，容易削弱集体政治行动的组织动员基础；在推进具体法律权益与资源分配政策时面临[[Operationalization|操作化]]困难。
 > - **转化困难** “无本质的位置性”构念高度抽象，在量化实证研究中极难直接转化为具有信效度的标准化测量[[Variable|变量]]。
-> - **不能直接推出** 解构主导规范并不倡导毫无公共秩序的极端虚无主义，亦不能直接替代对宏观经济分配正义的制度建构。
+> - **不能直接推出** 解构主导规范并不倡导毫无公共秩序的极端虚无主义，亦不能直接替代对宏观经济[[Distributive Justice|分配正义]]的制度建构。
 
 ---
 

@@ -10,7 +10,7 @@ title: "Argument_Sandel_2009_AllenLane_Ch04"
 argument_key: "Argument_Sandel_2009_AllenLane_Ch04"
 argument_display_title: "Justice: What’s the right thing to do? Allen Lane"
 argument_kind: "book-chapter"
-argument_related_count: 17
+argument_related_count: 18
 argument_related_level: 1
 argument_related_stars: "⭐"
 argument_related_color: "#fef3c7"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Commodification]]"
   - "[[Civic Obligation]]"
   - "[[Alienation]]"
+  - "[[Equality of Opportunity]]"
   - "[[Social Contract]]"
 related_theories:
   - "[[Libertarianism]]"
@@ -152,7 +153,7 @@ updated: 2026-12-30
 
 > [!case] 桥洞露宿者类比与两类强制手段的区分（pp. 81–82）
 > - **处境决定选择是否自由** 一个睡在桥洞下的无家可归者在某种字面意义上或许选择了露宿，但旁人既无法据此认定他的选择真正自由，也无权推断他偏好露天过夜胜过住公寓；要辨明这是出于偏好还是无力租房，必须考察其背景处境。
-> - **法律强制 vs. 经济必需压力** 评判全志愿军是否公正，同样绕不开社会背景条件：社会是否存在合理程度的起点机会平等，还是对部分青年而言参军是负担大学学费的唯一出路？一旦贫困与经济劣势普遍存在，部分志愿兵其实和未参军者一样抗拒打仗，只因缺乏体面出路才被生计变相征召入伍。在此情形下，强制征兵与全志愿军的区别落在了强制方式上：前者靠法律强征，后者靠生计逼迫。唯有当公民拥有合理范围的体面就业选项时，付费服役才真正反映个人偏好。
+> - **法律强制 vs. 经济必需压力** 评判全志愿军是否公正，同样绕不开社会背景条件：社会是否存在合理程度的起点[[Equality of Opportunity|机会平等]]，还是对部分青年而言参军是负担大学学费的唯一出路？一旦贫困与经济劣势普遍存在，部分志愿兵其实和未参军者一样抗拒打仗，只因缺乏体面出路才被生计变相征召入伍。在此情形下，强制征兵与全志愿军的区别落在了强制方式上：前者靠法律强征，后者靠生计逼迫。唯有当公民拥有合理范围的体面就业选项时，付费服役才真正反映个人偏好。
 
 > [!stat-cards]- 当代美国全志愿军的阶层、教育与精英缺席指标（2004–2008，pp. 82–83, 277–278）
 > - **$30,850–$57,836** 现役陆军新兵比例偏高的中低收入社区家庭中位收入区间；最贫困 10%（多因学历技能不足）与最富裕 20%（家庭中位收入 66,329 美元及以上）比例最低（National Priorities Project, 2008；传统基金会研究 Watkins & Sherk, 2008 提出部分反证，指出军官群体更多来自较富裕邮编区）。

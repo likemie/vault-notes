@@ -8,7 +8,7 @@ aliases:
 summary: "约翰·罗尔斯分配正义理论中的核心规范概念，指个体无法自主选择或归功于自身的出身、社会经济境遇、自然天赋、由早期环境塑造的努力意愿以及特定社会恰好珍视的技能偏好；收入与机会分配不应建立在此类偶然因素之上。"
 type: concept
 domain: "educational-philosophy"
-related_count: 10
+related_count: 12
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -19,7 +19,9 @@ tags:
 related_concepts:
   - "[[Difference Principle]]"
   - "[[Veil of Ignorance]]"
+  - "[[Equality of Opportunity]]"
   - "[[Home Environment]]"
+  - "[[Distributive Justice]]"
   - "[[Moral Desert]]"
 related_theories:
   - "[[Libertarianism]]"
@@ -61,7 +63,7 @@ updated: 2026-12-30
 
 > [!feature] 四重道德任意性来源
 > - **出身偶然** 封建贵族制或种姓制按出生门第固定分配权力与财富，贵族与农奴的处境皆非本人作为。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, p. 153)]]
-> - **社会与家庭境遇** 自由至上主义虽提供法律上的形式机会平等，但出身富裕和睦家庭并享有优质教育者与贫困家庭子女起点悬殊，起跑线不等使竞赛难言公平。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 153–154)]]
+> - **社会与家庭境遇** 自由至上主义虽提供法律上的[[Equality of Opportunity|形式机会平等]]，但出身富裕和睦家庭并享有优质教育者与贫困家庭子女起点悬殊，起跑线不等使竞赛难言公平。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 153–154)]]
 > - **自然天赋与努力倾向** 即使公平唯才制通过启蒙计划、儿童营养医疗与教育培训将所有人拉回同一起跑线，跑得最快的人仍因自然彩票获胜；连努力拼搏的意愿也受早期[[Home Environment|家庭环境]]、自然能力及出生顺序等偶然因素塑造。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 154–155, 158–159)]]
 > - **社会供需与价值偏好偶然** 一种才能能换取多少回报，取决于所处时代与社会的偶然需求。中世纪托斯卡纳看重湿壁画画家，21 世纪加利福尼亚看重程序员；现代社会中，美国中学教师平均年薪约 4.3 万美元而脱口秀主持人戴维·莱特曼（David Letterman）年入 3100 万美元，美国最高法院首席大法官约翰·罗伯茨（John Roberts）年薪 21.74 万美元而真人秀法官朱迪（Judge Judy）年入 2500 万美元，皆反映社会偶然偏好而非个人内在德性高低。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 162–164)]]
 
@@ -75,7 +77,7 @@ updated: 2026-12-30
 
 ---
 
-> [!concept-proposition] 命题二｜双重道德任意性使分配正义无法建立在个人[[Moral Desert|道德应得]]之上
+> [!concept-proposition] 命题二｜双重道德任意性使[[Distributive Justice|分配正义]]无法建立在个人[[Moral Desert|道德应得]]之上
 > **天赋偶然与社会偏好偶然的叠加** 市场成功不仅依赖非本人创造的天赋，还依赖恰好生逢珍视该类天赋的社会结构。
 
 > [!claim] [[Michael Sandel|Sandel, M. J.]]

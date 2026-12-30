@@ -14,7 +14,7 @@ aliases:
 summary: "由 Ray Pawson 与 Nick Tilley 创立并经 Bonell 等人发展的科学实在论评估理论与实验范式，主张干预通过在特定背景中向受试者提供资源并激活其推理而产生非线性结果，倡导以多臂析因设计与过程评估打破因果黑箱，并将评估核心拓展至观察者制度位置与时间尺度对变迁定性的深层制约。"
 type: theory
 theory_field: "research-methodology"
-theory_related_count: 52
+theory_related_count: 53
 theory_related_level: 5
 theory_related_stars: "💎⭐⭐"
 theory_related_color: "#ffedd5"
@@ -66,6 +66,7 @@ related_methods:
   - "[[Process Tracing]]"
   - "[[Black Box RCTs]]"
 related_persons:
+  - "[[David Hume]]"
   - "[[Ray Pawson]]"
   - "[[Roy Bhaskar]]"
 related_facts:
@@ -83,14 +84,14 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-06-19'
-updated: 2026-12-07
+updated: 2026-12-30
 ---
 
 ---
 
 > [!theory-position] 理论定位
 > - **解释对象** 社会政策、教育干预及制度变革项目在复杂社会生态系统中的因果实现机制与成效演变。
-> - **理论问题** 批判[[Positivism|实证主义]]将评估等同于单纯测量干预是否有效的扁平化经验规律（休谟恒常相继因果观），回应“什么在什么情境中对谁有效，为什么，以及如何有效”的深层评估需求，以及破解政策变迁定性在激进与渐进之间的假性二元对立。
+> - **理论问题** 批判[[Positivism|实证主义]]将评估等同于单纯测量干预是否有效的扁平化经验规律（[[David Hume|休谟]]恒常相继因果观），回应“什么在什么情境中对谁有效，为什么，以及如何有效”的深层评估需求，以及破解政策变迁定性在激进与渐进之间的假性二元对立。
 > - **理论类型** 科学实在论评估理论、中层解释框架与前沿[[Experimental Research|实验设计]][[Paradigm|范式]]。
 > - **知识位置** 由英国学者[[Ray Pawson|雷·波森]]（Ray Pawson）与尼克·蒂利（Nick Tilley, 1997, 2006）奠定理论基石，哲学渊源为[[Roy Bhaskar|罗伊·巴斯卡]]（Roy Bhaskar）的[[Critical Realism|批判实在论]]；后经克里斯·博内尔（Chris Bonell et al., 2012）等学者发展为结合定量试验的“现实主义试验”（Realist Trials）前沿范式（[[Argument_Edovald_Nevill_2021_ECNUROE|Edovald & Nevill, 2021, pp. 53–54]]）；并在政策与制度变迁研究中被拓展为多维时空观察透镜（[[Argument_VanDerHeijden_2011_Politics|Van der Heijden, 2011, p. 10]]）。
 

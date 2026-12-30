@@ -9,7 +9,7 @@ aliases:
 summary: "教育包容与排斥的双重问题式是托马斯·S·波普科维茨与斯韦克·林德布拉德提出的教育社会学批判分析框架，区隔了聚焦入学机会、资源分配与国家制度代表性的“公平-参与问题式”，以及聚焦思维理性系统、文化分类图式与主体资格筛选的“知识问题式”；在比较教育学中，空间治理实践被视作沟通并统一这两大问题式的关键纽带。"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 34
+theory_related_count: 35
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Multiculturalism]]"
   - "[[Cultural Capital]]"
   - "[[Operationalization]]"
+  - "[[Distributive Justice]]"
   - "[[Unit of Analysis]]"
   - "[[Disciplina and Doctrina]]"
   - "[[Language Skills]]"
@@ -63,7 +64,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-10
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -115,7 +116,7 @@ graph TD
 > [!contrast-table] 两大问题式分析[[Operationalization|操作化]]对比表
 > | 比较维度 | 公平-[[Methexis\|参与问题]]式（Equity-Participation Problematic） | [[Knowledge Questions\|知识问题]]式（Problematic of Knowledge） |
 > |---|---|---|
-> | **理论源流** | 自由主义政治哲学、再分配正义、韦伯国家社会学 | 福柯知识-权力学说、社会认识论、文化社会学 |
+> | **理论源流** | 自由主义政治哲学、再[[Distributive Justice\|分配正义]]、韦伯国家社会学 | 福柯知识-权力学说、社会认识论、文化社会学 |
 > | **国家定位** | 利益协调者、资源再分配与公民权利的实体行政保障者 | 生产真理体系、界定“正常/异常”主体资格的理性治理装置 |
 > | **[[Unit of Analysis\|分析单位]]** | 法律条文、财政预算、入学率、师生比、人口学亚群 | 推理系统（Systems of Reasoning）、评价标准、心理学分类图式 |
 > | **排斥机制** | 物理准入门槛、歧视性法律法规、学区隔离、经济剥夺 | 象征贬抑、赤字病理化编码、资格驱逐（Abjection） |

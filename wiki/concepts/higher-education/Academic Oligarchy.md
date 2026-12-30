@@ -8,10 +8,10 @@ aliases:
 summary: "源自 Clark (1983) 三角协调模型中专业寡头一极并经当代高等教育政治经济学拓展的组织与权力范式，揭示市场化竞争与准市场评估未催生开放平等的学术市场，反而在卓越话语包装下加速了少数精英大学与资深学者对资源分配、价值定义与评估规则的寡头式垄断控制。"
 type: concept
 domain: "higher-education"
-related_count: 28
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - concept
   - academic-oligarchy
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Technology Transfer Office]]"
   - "[[Technology Transfer]]"
   - "[[Natural Order]]"
+  - "[[Equality of Opportunity]]"
   - "[[Global Universities Rankings]]"
   - "[[Research Universities]]"
   - "[[De-coupled Bureaucracy]]"
@@ -50,6 +51,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Burton R. Clark]]"
+  - "[[Simon Marginson]]"
   - "[[Theodore Schultz]]"
   - "[[Ben Levin]]"
 related_facts: []
@@ -59,7 +61,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-01
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
@@ -119,7 +121,7 @@ updated: 2026-12-21
 > **竞争性制度设计与马太效应** 探讨准市场绩效评价与资源竞争如何通过非线性声望累积放大既有优势，确立精英大学对学术资源的垄断支配。
 >
 > > [!claim] [[Argument_Schulze-Cleven_2017_HE|Schulze-Cleven et al. (2017)]]
-> > **竞争加速寡头化与制度化马太效应** 在高等教育政治经济学转型中，市场竞争不仅未能促进机会平等，反而加速了资源的寡头集聚。赢家通吃逻辑使排名前列的高校捕获绝大多数优质资源，而以引用量和[[Journal Impact Factor|期刊影响因子]]为核心的评估指标在设计上偏向精英机构；这种机制将原本微小的质量差异放大为绝对的声望壁垒，使资源分配呈现极端的马太效应。[[Argument_Schulze-Cleven_2017_HE|(Schulze-Cleven et al., 2017, pp. 798–799, 802–804)]]
+> > **竞争加速寡头化与制度化马太效应** 在高等教育政治经济学转型中，市场竞争不仅未能促进[[Equality of Opportunity|机会平等]]，反而加速了资源的寡头集聚。赢家通吃逻辑使排名前列的高校捕获绝大多数优质资源，而以引用量和[[Journal Impact Factor|期刊影响因子]]为核心的评估指标在设计上偏向精英机构；这种机制将原本微小的质量差异放大为绝对的声望壁垒，使资源分配呈现极端的马太效应。[[Argument_Schulze-Cleven_2017_HE|(Schulze-Cleven et al., 2017, pp. 798–799, 802–804)]]
 
 ---
 
@@ -154,7 +156,7 @@ updated: 2026-12-21
 > [!dev-timeline] 概念演变
 > - **1983 — 三角协调模型与专业寡头提出** 伯顿·克拉克在《高等教育系统》中提出国家权威、市场与专业寡头三角协调框架，确立教授行会作为独立协调机制的分析地位。
 > - **1995 — 赢家通吃动力学理论化** 弗兰克与库克（Frank & Cook）提炼出赢家通吃市场机制，为解释学术声誉指数级极化提供微观经济学基础。
-> - **2006–2009 — 排名的声望再生产批判** 马金森（Simon Marginson）揭示全球大学排名如何巩固高等教育声望不平等并完成意识形态合法化。
+> - **2006–2009 — 排名的声望再生产批判** 马金森（[[Simon Marginson]]）揭示全球大学排名如何巩固高等教育声望不平等并完成意识形态合法化。
 > - **2017 — 新政治经济学重构学术寡头概念** [[Theodore Schultz|舒尔茨]]-克[[Ben Levin|莱文]]等（Schulze-Cleven et al.）重构学术寡头概念，系统阐述新公共管理与准市场机制如何固化精英高校对资源分配与规则制定的垄断支配。
 > - **2019 — 内部治理科层化与专业自主脱钩** 马森与斯滕萨克（Maassen & Stensaker）考察大学治理变革，揭示学术专业群体在抵制自上而下行政管控中促成行政专门化与学术核心脱钩的组织格局。
 

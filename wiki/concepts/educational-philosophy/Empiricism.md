@@ -12,7 +12,7 @@ aliases:
 summary: "科学探究四大基本假设之一，主张可靠知识源自感官观察与直接经验，理论必须依托经验证据支撑，奠定了实证科学方法、Mouly 经验演化五步进程以及现代软件工程即兴经验科学的认识论基石。"
 type: concept
 domain: "educational-philosophy"
-related_count: 61
+related_count: 63
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -42,16 +42,17 @@ related_concepts:
   - "[[Technological Republic]]"
   - "[[Subjectivism]]"
   - "[[Research Tool]]"
+  - "[[Lifeworld]]"
   - "[[Causality]]"
-  - "[[Evidence Standards]]"
-  - "[[Operationalization]]"
-  - "[[Evidence-Based Teaching]]"
   - "[[Engineering Mindset]]"
   - "[[Protean Episteme]]"
   - "[[Humanistic Episteme]]"
   - "[[Determinism]]"
   - "[[Principle of Parsimony]]"
   - "[[Postpositivism]]"
+  - "[[Evidence Standards]]"
+  - "[[Operationalization]]"
+  - "[[Evidence-Based Teaching]]"
 related_persons:
   - "[[Francis Bacon]]"
   - "[[René Descartes]]"
@@ -63,6 +64,7 @@ related_persons:
   - "[[Nicholas Zamiska]]"
   - "[[John Locke]]"
   - "[[George Berkeley]]"
+  - "[[David Hume]]"
   - "[[Karl Popper]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
@@ -87,7 +89,7 @@ related_facts:
 confidence: high
 status: completed
 created: 2026-09-09
-updated: 2026-12-24
+updated: 2026-12-30
 ---
 
 ---
@@ -185,7 +187,7 @@ updated: 2026-12-24
 > [!concept-proposition] 命题四｜方法论经验主义将经验探究窄化为去情境化实证量化规训，遮蔽了人文学科与批判解释维度
 > **学科认识论与唯方法论主义批判维度** 探讨经验主义在社会科学与教育研究中的异化形态。卡扎米亚斯揭示了方法论经验主义对学科历史深度与[[Geisteswissenschaften|精神科学]]身份的削蔽。
 
-> [!claim] Kazamias, A. M. & Schwartz, K.
+> [!claim] [[Andreas Kazamias|Kazamias, A.]] M. & Schwartz, K.
 > **方法论经验主义与唯方法论主义批判判定** 20 世纪 1960–1970 年代战后实证[[Scientism|科学主义]]运动将教育研究推向以诺亚（[[Harold Noah]]）、埃克斯坦（[[Max Eckstein]]）及芝加哥学派[[Human Capital Theory|人力资本理论]]家萨查洛普洛斯（[[George Psacharopoulos]]）为代表的方法论经验主义（methodological empiricism）乃至唯方法论主义（methodologism）。该范式秉持科学一元论假定，试图将学科改造为完全等同于自然科学的去情境化假设检验、[[Variable|变量]]控制与大[[Sample Size Determination|样本量]]化分析体系（如[[IEA|国际教育成就评价协会]]（IEA）早期跨国数学成就测试）。卡扎米亚斯强调，比较教育学是深植于德语精神科学（*Geisteswissenschaften*）传统的阐释性、解释学与批判性人文科学，有别于狭隘的经验社会科学（empirical social science）；将经验探究等同于量化方法论主义，不仅导致学科陷入无历史性（ahistorical）的学术失忆症，更使量化指标沦为官僚统治与外部资助机构推行既定政策的[[Social Science as Legitimation Alibi|合法化借口]]。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias & Schwartz, 1977; Kazamias, 2009a, pp. 143, 147–149)]]
 
 ---
@@ -211,7 +213,7 @@ updated: 2026-12-24
 
 > [!dev-timeline] 概念演变
 > - **17 世纪 — 培根经验归纳法革命** [[Francis Bacon|弗朗西斯·培根]]（Francis Bacon）发表《新工具》，猛烈抨击经院三段论，确立以实验和经验归纳为核心的近代科学基础。
-> - **17–18 世纪 — 英国古典经验主义鼎盛** 洛克（[[John Locke]]）、[[George Berkeley|贝克莱]]与休谟（David Hume）系统构建白板说与经验论体系，休谟揭示归纳问题的哲学危机。
+> - **17–18 世纪 — 英国古典经验主义鼎盛** 洛克（[[John Locke]]）、[[George Berkeley|贝克莱]]与[[David Hume|休谟]]（David Hume）系统构建白板说与经验论体系，休谟揭示归纳问题的哲学危机。
 > - **1930s — 逻辑经验主义与证实原则** 维也纳学派将经验主义推至顶峰，主张只有能够被经验证实的陈述才具备认知意义。
 > - **1960s 至今 — 后实证修正与多元经验论** 波普尔揭示观察渗透理论，[[Pragmatic Paradigm|实用主义]]与[[Mixed Methods Research|混合方法]]将经验主义改造为面向解决现实问题的工具主义与实践经验论。
 > - **1970s — 比较教育方法论经验主义批判与[[Geisteswissenschaften|精神科学]]反思** 卡扎米亚斯与施瓦茨（Kazamias & Schwartz, 1977）、巴伯（Barber, 1972）揭示并批判诺亚、埃克斯坦等实证派所确立的方法论经验主义与唯方法论主义，重申比较教育深植于精神科学的人文阐释与批判反思传统（[[Argument_Kazamias_2009_HistoricalReflections|Kazamias, 2009a]]）。
@@ -227,7 +229,7 @@ updated: 2026-12-24
 > > - **传统经验主义阵营** 坚信客观感官证据具有独立裁判地位，是抵御[[Subjectivism|主观主义]]偏见的基石。
 > > - **后实证与[[Critical Realism|批判实在论]]学者** 指责素朴经验主义混淆了经验表象与深层生成机制，忽视了数据早已被[[Research Tool|研究工具]]与测量理论深度塑形。
 >
-> > [!axis] 量化崇拜 vs 质性生活世界经验
+> > [!axis] 量化崇拜 vs 质性[[Lifeworld|生活世界]]经验
 > > 争论教育探究中的经验是否应狭隘局限于可量化、可统计的指标数据。
 > >
 > > - **量化经验学派** 坚持科学经验必须具备高精度的度量与可重复性。

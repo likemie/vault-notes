@@ -8,22 +8,35 @@ aliases:
 summary: "在机会不平等与贫困普遍存在的社会背景下，个体因缺乏体面替代选项而被生计压力推入表面自愿的高风险市场交易；构成检验全志愿兵役制与跨国商业代孕是否真正自由的核心规范概念。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 13
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/justice
   - theme/political-philosophy
   - theme/markets
   - theme/liberty
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Commercial Surrogacy]]"
+  - "[[Equality of Opportunity]]"
+  - "[[Social Economy]]"
+  - "[[Commodification]]"
+  - "[[Civic Obligation]]"
+related_theories:
+  - "[[Libertarianism]]"
+  - "[[Utilitarianism]]"
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Michael Sandel]]"
+  - "[[Immanuel Kant]]"
+  - "[[John Rawls]]"
+related_facts:
+  - "[[In re Baby M]]"
+related_arguments:
+  - "[[Argument_Sandel_2009_AllenLane_Ch04]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: draft
 created: 2026-12-30
@@ -33,7 +46,7 @@ updated: 2026-12-30
 ---
 
 > [!def] Economic Coercion
-> 经济胁迫（Economic Coercion）指在存在显著贫富悬殊与机会不平等的社会背景中，处于经济劣势的个体因缺乏体面替代出路，被迫接受表面自愿的高风险或低尊严市场交易（如为换取大学学费而参军，或为摆脱极端贫困而承接商业代孕）。该概念揭示，缺少公平背景条件时，自由市场中的契约同意可能沦为受经济必需驱动的变相征召。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, pp. 81–84, 95–96, 101)]]
+> 经济胁迫（Economic Coercion）指在存在显著贫富悬殊与机会不平等的社会背景中，处于经济劣势的个体因缺乏体面替代出路，被迫接受表面自愿的高风险或低尊严市场交易（如为换取大学学费而参军，或为摆脱极端贫困而承接[[Commercial Surrogacy|商业代孕]]）。该概念揭示，缺少公平背景条件时，自由市场中的契约同意可能沦为受经济必需驱动的变相征召。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, pp. 81–84, 95–96, 101)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 由贫困、教育机会不均与就业选项匮乏所施加的结构性压力，使形式上自愿的市场交换丧失实质自由。
@@ -52,7 +65,7 @@ updated: 2026-12-30
 > | **强制来源** | 贫困、教育机会不均与体面就业替代项匮乏 | 国家制定法、抽签征召令与司法惩戒 |
 > | **表面形态** | 表现为成年人自愿签约与有偿交易 | 表现为公民必须服从的法定强制义务 |
 > | **典型例证** | 低收入青年为入伍奖金与助学福利参军；印度贫女为生计承接跨国代孕 | 一战、二战与越战时期的强制征兵制 |
-> | **消解路径** | 改善背景机会平等与社会经济分配格局 | 废除强制性法律条款并改行市场招募 |
+> | **消解路径** | 改善背景[[Equality of Opportunity\|机会平等]]与[[Social Economy\|社会经济]]分配格局 | 废除强制性法律条款并改行市场招募 |
 
 ---
 
@@ -75,10 +88,10 @@ updated: 2026-12-30
 > **自由阵营的内部争执** 围绕契约同意在何种经济与信息条件下方具道德效力，自由至上主义与平等主义自由论者走向分岔。
 
 > [!claim] Wilentz, R.
-> **贫富不对称与受迫同意** 在[[In re Baby M|M 婴儿案]]终审中，新泽西州最高法院首席大法官罗伯特·威伦茨（Robert Wilentz）除指出产前缺乏知情外，更点出经济需求决定了低收入不孕夫妇几乎不可能找到高收入代孕者，加上产后面临诉讼威胁与 1 万美元报酬的诱因，使生母的同意丧失完全自愿性（*Matter of Baby M*, 1988）。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, p. 94)]]
+> **贫富不对称与受迫同意** 在M 婴儿案终审中，新泽西州最高法院首席大法官罗伯特·威伦茨（Robert Wilentz）除指出产前缺乏知情外，更点出经济需求决定了低收入不孕夫妇几乎不可能找到高收入代孕者，加上产后面临诉讼威胁与 1 万美元报酬的诱因，使生母的同意丧失完全自愿性（*Matter of Baby M*, 1988）。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, p. 94)]]
 
 > [!claim] [[Michael Sandel|Sandel, M. J.]]
-> **引向康德与罗尔斯的根本追问** 围绕志愿军与商业代孕背景条件的争论本质上属于正义即尊重自由阵营内部的家务争执：[[Libertarianism|自由至上主义]]要求无条件尊重一切不侵权的选择，而[[John Rawls|约翰·罗尔斯]]（John Rawls）等学者则对选择成立的背景平等与知情条件施加规范约束。追问究竟需要多大程度的平等才能保证自由市场真正自由，直接将正义探讨引向[[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）与罗尔斯的政治哲学。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, pp. 84, 95–96)]]
+> **引向[[Immanuel Kant|康德]]与[[John Rawls|罗尔斯]]的根本追问** 围绕志愿军与商业代孕背景条件的争论本质上属于正义即尊重自由阵营内部的家务争执：[[Libertarianism|自由至上主义]]要求无条件尊重一切不侵权的选择，而[[John Rawls|约翰·罗尔斯]]（John Rawls）等学者则对选择成立的背景平等与知情条件施加规范约束。追问究竟需要多大程度的平等才能保证自由市场真正自由，直接将正义探讨引向[[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）与罗尔斯的政治哲学。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, pp. 84, 95–96)]]
 
 ---
 

@@ -7,7 +7,7 @@ aliases:
 summary: "罗伯特·诺齐克在《无政府、国家与乌托邦》中提出的程序性分配正义理论，拒绝以结果平等或基本需求满足为判准，主张分配正当性取决于初始持有正义、自愿转让正义与历史不正义矫正。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 11
+theory_related_count: 12
 theory_related_level: 1
 theory_related_stars: "⭐"
 theory_related_color: "#dbeafe"
@@ -17,6 +17,7 @@ tags:
   - theme/political-philosophy
   - theme/liberty
 related_concepts:
+  - "[[Distributive Justice]]"
   - "[[Self-Ownership]]"
   - "[[Minimal State]]"
   - "[[Research Question]]"
@@ -44,7 +45,7 @@ updated: 2026-12-30
 
 > [!theory-position] 理论定位
 > - **解释对象** 社会收入与财富分配的道德正当性标准，以及国家通过征税干预市场分配结果的合法边界。
-> - **理论问题** 挑战以收入均等、效用均等或基本需求满足为核心的传统模式化分配正义观，追问悬殊贫富差距在何种条件下完全正当。
+> - **理论问题** 挑战以收入均等、效用均等或基本需求满足为核心的传统模式化[[Distributive Justice|分配正义]]观，追问悬殊贫富差距在何种条件下完全正当。
 > - **理论类型** 历史程序型规范正义理论，属于[[Libertarianism|自由至上主义]]政治哲学的核心分支。
 > - **知识位置** 由[[Robert Nozick|罗伯特·诺齐克]]（Robert Nozick）于 1974 年系统建构，直接对立于以结果福利最大化为导向的[[Utilitarianism|功利主义]]及一切追求预设分配模式的平等主义正义理论。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 62–65)]]
 

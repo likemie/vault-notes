@@ -11,7 +11,7 @@ title: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04"
 argument_key: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04"
 argument_display_title: "Research Methods in Education · Ch04"
 argument_kind: "book-chapter"
-argument_related_count: 57
+argument_related_count: 59
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -61,6 +61,7 @@ related_concepts:
   - "[[Cultural Capital]]"
   - "[[Social Class]]"
   - "[[Student Attitude]]"
+  - "[[Social Reproduction]]"
   - "[[Alternative Hypothesis]]"
 related_theories:
   - "[[Complexity Theory]]"
@@ -85,6 +86,7 @@ related_methods:
   - "[[Ex Post Facto Research]]"
   - "[[Mixed Methods Research]]"
 related_persons:
+  - "[[David Hume]]"
   - "[[Karl Marx]]"
 related_facts:
   - "[[Stanford Prison Experiment]]"
@@ -94,7 +96,7 @@ sources:
 part_of: "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
 status: draft
 created: 2026-06-17
-updated: 2026-12-14
+updated: 2026-12-30
 ---
 > [!logic-map]- 全章论证结构
 > ```mermaid
@@ -215,7 +217,7 @@ updated: 2026-12-14
 
 #### 休谟的因果四准则及其局限
 
-休谟（Hume, 2000）提出了决定论因果性的经典框架（p.58）：
+[[David Hume|休谟]]（Hume, 2000）提出了决定论因果性的经典框架（p.58）：
 
 > [!frames-ref] 休谟的因果四准则
 > 1. **时空邻近性（contiguity of space and time）** 原因与效果在时空上邻近。
@@ -721,7 +723,7 @@ Goldthorpe（2007, p. 34）的核心假设是：阶级差异在教育获得中�
 > | # | 前提 | 机制 |
 > |---|------|------|
 > | 1 | 收入差异持续甚至扩大 | 体力劳动者收入在子女义务教育结束时已达峰值，而专业人员收入仍在上升，教育成本对前者相对负担更重（p.35） |
-> | 2 | 阶级位置条件化教育决策 | 不同阶级位置影响对教育成本和收益的不同评估，这些评估具有社会再生产性 |
+> | 2 | 阶级位置条件化教育决策 | 不同阶级位置影响对教育成本和收益的不同评估，这些评估具有[[Social Reproduction\|社会再生产]]性 |
 > | 3 | 风险规避是阶级决策的核心机制 | 不同阶级成员的主要关切是最小化向下阶级流动的风险和最大化向上流动或维持现有位置的机会（p.37） |
 > | 4 | 优势阶级的更高维护成本 | 优势阶级（如薪俸阶级 salariat）子女需要完成高等教育才能保持代际阶级稳定，维护成本高于维持劣势位置 |
 > | 5 | 劣势阶级的多重放弃成本 | 接受高等教育涉及失去社会团结、更高的相对失败成本、失去追求更可能成功的职业路线的机会（pp.85–87） |

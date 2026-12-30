@@ -9,7 +9,7 @@ aliases:
 summary: "一种主张真正知识唯独建立在感官经验、观察与实验基础之上的认识论立场，预设自然与社会遵循同质客观法则；在启蒙发轫期曾从属于全人道德教化与社会改良，而在20世纪演化为追求价值中立与法则概括的统治性实证范式。"
 type: concept
 domain: "educational-philosophy"
-related_count: 181
+related_count: 182
 related_level: 18
 related_stars: "💎💎💎💎💎💎"
 related_color: "#ddd6fe"
@@ -162,6 +162,7 @@ related_persons:
   - "[[Theodor Adorno]]"
   - "[[Karl Marx]]"
   - "[[Crane Brinton]]"
+  - "[[David Hume]]"
   - "[[Ursula Springer]]"
   - "[[Niklas Luhmann]]"
   - "[[Friedrich Nietzsche]]"
@@ -209,7 +210,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-13
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 > [!def] Positivism
@@ -460,7 +461,7 @@ updated: 2026-12-29
 > - **国际机构统计文化中的实证主义还原偏差（Motivans, 2006; [[Argument_Vavrus_2006_CICE|Vavrus & Bartlett, 2006]]）** 国际组织统计界长期推崇实证主义统计文化，偏好去情境化的宏观量化汇总，将复杂的地方教育现实还原为孤立指标，在机构制度文化层面构成了重视微观情境的深层认识论障碍（p. 97）。
 
 > [!warning|limits] 适用局限
-> 实证主义无法跨越逻辑上的休谟鸿沟——绝不能从“实然数据”直接推导“应然价值”；对于教育公平、人性尊严与道德选择等涉及终极关怀的命题，实证主义方法在原则上不具备判定权力。
+> 实证主义无法跨越逻辑上的[[David Hume|休谟]]鸿沟——绝不能从“实然数据”直接推导“应然价值”；对于教育公平、人性尊严与道德选择等涉及终极关怀的命题，实证主义方法在原则上不具备判定权力。
 
 ---
 

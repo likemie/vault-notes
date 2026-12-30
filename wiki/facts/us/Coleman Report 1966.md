@@ -9,7 +9,7 @@ subtype: event
 region: us
 fact_region: "us"
 fact_kind: "event"
-fact_related_count: 36
+fact_related_count: 38
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#fef3c7"
@@ -20,6 +20,7 @@ tags:
 - region/us
 - level/k12
 related_concepts:
+  - "[[Equality of Opportunity]]"
   - "[[Socioeconomic Status]]"
   - "[[Academic Achievement]]"
   - "[[Standardized Tests]]"
@@ -28,6 +29,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Scale of Measurement]]"
   - "[[Summer Vacation Length]]"
+  - "[[Family Structure and Achievement]]"
   - "[[Social Economy]]"
   - "[[Visible Learning]]"
   - "[[Charter Schools]]"
@@ -64,13 +66,13 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-05-04'
-updated: 2026-12-18
+updated: 2026-12-30
 ---
 
 ---
 
 > [!claim] 核心定性
-> 1966 年《教育机会平等》（*Equality of Educational Opportunity*，简称 EEO）是由[[United States Department of Education|美国教育部]]委托、[[James S. Coleman]]领导完成的里程碑式联邦调查报告（调查逾 650,000 名学生与 4,000 所学校），得出家庭[[Socioeconomic Status|社会经济地位]]与同伴构成比可测量学校物质资源更能解释[[Academic Achievement|学业成就]]差距的结论，开启了关注非学校因素的教育社会学传统，并在五十年后引发关于学校补偿性作用与不平等测量误差的重估。[[Argument_Downey_2016_SoE|(Downey & Condron, 2016, pp. 1–2, 10)]][[Argument_Peng_2015_RED|(彭正梅, 2015, p. 1)]]
+> 1966 年《教育[[Equality of Opportunity|机会平等]]》（*Equality of Educational Opportunity*，简称 EEO）是由[[United States Department of Education|美国教育部]]委托、[[James S. Coleman]]领导完成的里程碑式联邦调查报告（调查逾 650,000 名学生与 4,000 所学校），得出家庭[[Socioeconomic Status|社会经济地位]]与同伴构成比可测量学校物质资源更能解释[[Academic Achievement|学业成就]]差距的结论，开启了关注非学校因素的教育社会学传统，并在五十年后引发关于学校补偿性作用与不平等测量误差的重估。[[Argument_Downey_2016_SoE|(Downey & Condron, 2016, pp. 1–2, 10)]][[Argument_Peng_2015_RED|(彭正梅, 2015, p. 1)]]
 
 > [!event-context] 事件背景
 > - **时间跨度 / 空间地理** 1964 年获国会立法授权，1966 年正式发布，样本覆盖全美 4,000 余所学校与 650,000 余名学生。
@@ -106,7 +108,7 @@ updated: 2026-12-18
 > | 入学前后差距对比（ECLS-K 与加拿大对照） | 幼儿园至八年级 SES 阅读差距仅增约 **12%**（数学差距缩小）；加拿大 4–5 岁儿童 PPVT 阅读分数领先美国同龄人 **.31 SD**，与 15–16 岁 [[PISA]] 差距 **.30 SD** 相近 | [[Argument_Downey_2016_SoE\|Downey and Condron (2016, pp. 8, 10)]] |
 
 > [!finding-cards] 关键历史后果
-> - **核心实证发现** 学生阅读与数学成绩差异主要由家庭社会经济地位、种族与家庭结构等非学校因素解释；生均支出、校舍条件与教科书新旧等可测量学校特征与成绩关联微弱（hardly at all）；同学群体的[[Social Economy|社会经济]]构成比物质资源对个人成绩影响更大，反映出种族与社会经济隔离本身的机制性作用。[[Argument_Downey_2016_SoE|(Downey & Condron, 2016, pp. 1–2)]]
+> - **核心实证发现** 学生阅读与数学成绩差异主要由家庭社会经济地位、种族与[[Family Structure and Achievement|家庭结构]]等非学校因素解释；生均支出、校舍条件与教科书新旧等可测量学校特征与成绩关联微弱（hardly at all）；同学群体的[[Social Economy|社会经济]]构成比物质资源对个人成绩影响更大，反映出种族与社会经济隔离本身的机制性作用。[[Argument_Downey_2016_SoE|(Downey & Condron, 2016, pp. 1–2)]]
 > - **开创非学校因素传统与误读澄清** 报告将分析焦点从学校内部过程转向家庭资源、邻里环境、同伴网络与[[Summer Vacation Length|暑期]]经历等非学校来源；学界常将 Coleman 与 Jencks 误读为“学校不重要”，而准确命题是“学校在塑造成就差距方面起次要作用”，须区分学校对个体学习的绝对影响与对群体间差距的相对影响。[[Argument_Downey_2016_SoE|(Downey & Condron, 2016, p. 2)]]
 > - **实证教育研究史坐标** 与 Jencks（1972）、Downey et al.（2008）等构成校外因素实证基准脉络，并在后续教育实证研究史中被视为[[John Hattie|哈蒂]]《[[Visible Learning|可见的学习]]》（2009）大规模二阶综合之前的关键历史前驱。[[Argument_Peng_2015_RED|(彭正梅, 2015, p. 1)]]
 > - **当代政策启示与政治障碍** [[Argument_Downey_2016_SoE|Downey and Condron (2016, pp. 8–11)]] 指出：（1）若学校具有补偿性，延长学年应成为优先选项，但“学校质量差”叙事削弱了增加学校暴露时间的政治支持；（2）差距主要形成于入学前，学校改革未必是缩小差距的最佳策略；（3）仅靠将低 SES 学校提升至高 SES 学校水平不足以缩小差距，须为弱势儿童创设显著更优的学校环境（如 Harlem Children's Zone 与 KIPP [[Charter Schools|特许学校]]通过[[Extending School Time|延长在校时间]]与高质师资实现），而仅向低 SES 儿童提供此类资源面临巨大政治障碍。

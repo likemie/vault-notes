@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 12
+person_related_count: 13
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Knowledge Production]]"
   - "[[Reflexivity]]"
+  - "[[Distributive Justice]]"
   - "[[Reliability]]"
   - "[[Knowledge Exchange]]"
   - "[[Paradigm]]"
@@ -45,7 +46,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-23
-updated: 2026-10-22
+updated: 2026-12-30
 ---
 
 ---
@@ -69,7 +70,7 @@ updated: 2026-10-22
 > - **1966** 出生于英国，后在牛津大学获得哲学博士学位。
 > - **1990–2000 年代** 任教于伦敦大学伯贝克学院（Birkbeck, University of London），致力于沟通英美分析哲学、[[Virtue Epistemology|德性认识论]]与欧洲[[Critical Theory|批判理论]]。
 > - **2007** 出版划时代专著《[[Epistemic Injustice|认识不正义]]：权力与求知的伦理学》（*Epistemic Injustice: Power and the Ethics of Knowing*），正式奠定该领域的理论基石。Fricker (2007)
-> - **2013** 发表《作为政治自由条件的认识正义》（*Epistemic justice as a condition of political freedom?*），将认识正义拓展至分配正义与制度自由维度。Fricker (2013)
+> - **2013** 发表《作为政治自由条件的认识正义》（*Epistemic justice as a condition of political freedom?*），将认识正义拓展至[[Distributive Justice|分配正义]]与制度自由维度。Fricker (2013)
 > - **2016–2020** 担任纽约市立大学研究生中心（CUNY Graduate Center）杰出哲学教授。
 > - **2020** 当选英国国家学术院院士（FBA）。
 > - **2022 至今** 获聘为牛津大学哲学系教授，持续引领全球社会[[Epistemology|认识论]]研究网络。

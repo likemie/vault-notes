@@ -9,30 +9,37 @@ aliases:
 summary: "政治哲学中论证合法政府与公共法律正当性的核心概念，涵盖洛克诉诸历史同意的传统路径与康德将其重构为理性理念、以全体国民联合意志检验公共立法的想象性原初契约转向。"
 type: concept
 domain: "educational-philosophy"
-related_count: 9
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 16
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/justice
   - theme/political-philosophy
   - theme/liberty
   - theory/kantian-ethics
-related_concepts: []
+related_concepts:
+  - "[[Veil of Ignorance]]"
+  - "[[Difference Principle]]"
+  - "[[Epistemic Inequality]]"
+  - "[[Harm Principle]]"
 related_theories:
   - "[[Utilitarianism]]"
   - "[[Kantian Ethics]]"
-  - "[[Social Contract of Science]]"
   - "[[Justice as Fairness]]"
+  - "[[Social Contract of Science]]"
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[John Locke]]"
   - "[[Immanuel Kant]]"
   - "[[John Rawls]]"
+  - "[[Michael Sandel]]"
+  - "[[David Hume]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch05]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch06]]"
   - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: active
@@ -62,7 +69,7 @@ updated: 2026-12-30
 ---
 
 > [!contrast-table|notitle] 洛克、康德与罗尔斯三种社会契约进路辨析（[[Argument_Sandel_2009_AllenLane_Ch05\|Sandel, 2009, p. 139]]; [[Argument_Sandel_2009_AllenLane_Ch06\|pp. 140–151]]）
-> | 维度 | 洛克式历史与默示契约 | 康德式想象性原初契约 | 罗尔斯式无知之幕假设契约 |
+> | 维度 | 洛克式历史与默示契约 | 康德式想象性原初契约 | 罗尔斯式[[Veil of Ignorance\|无知之幕]]假设契约 |
 > |------|----------------------|----------------------|--------------------------|
 > | 存在性质 | 历史上真实订立的协议或享受政府便利（如通行公路）构成的默示同意（Locke, 1690, sec. 119） | 理性理念（非历史事实，但具实践约束力） | 在[[Veil of Ignorance\|无知之幕]]屏蔽特殊身份的原初状态中达成的纯粹假设协议（Rawls, 1971, sec. 24） |
 > | 面临困境 | 遥远历史难以证实；大卫·休谟（David Hume）斥其为哲学虚构（Hume, 1978）；路过城镇在道德上难以等同于批准宪法 | 未进一步阐明想象契约的具体构造与实质分配原则 | 批评者质疑原初状态中的参与者是否必然厌恶风险、拒绝押注不平等社会 |
@@ -79,10 +86,10 @@ updated: 2026-12-30
 ---
 
 > [!concept-proposition] 命题二｜实际契约受制于谈判与信息落差，无知之幕下的假设契约才是具备自足公平效力的纯粹形态
-> **实际契约的道德限度与假设契约的纯粹化** 实际契约的道德分量依托自律与互惠两项理想，但现实中各方权力与知识不平等使同意既不足以单独担保公平，也无法涵盖全部互惠义务；消除这些偶然落差的假设性契约反而具备更强的规范效力。
+> **实际契约的道德限度与假设契约的纯粹化** 实际契约的道德分量依托自律与互惠两项理想，但现实中各方权力与[[Epistemic Inequality|知识不平等]]使同意既不足以单独担保公平，也无法涵盖全部互惠义务；消除这些偶然落差的假设性契约反而具备更强的规范效力。
 
 > [!claim] [[John Rawls|Rawls, J.]] / [[Michael Sandel|Sandel, M. J.]]
-> **纯粹假设契约超越实际协议的局限** 现实中任何实际契约（包括经批准却容忍奴隶制的 1787 年美国宪法）都必须接受独立公平标准的审问；现实案例（如棒球卡交换、5 万美元修马桶案、休谟爱丁堡修房案与萨姆流动修车厢）显示，自愿同意既无法单独确保互惠公平，也无法替代独立成立的互惠义务。当罗尔斯通过[[Veil of Ignorance|无知之幕]]屏蔽一切阶层、性别、种族、信仰与天赋信息，使各方在权力与知识严格对等的原初状态中商定共同生活原则时，胁迫、欺诈与议价优势失去立足之地，假设性社会契约由此成为实际契约的纯粹形态，其产出的原则仅凭协议程序本身即具正义性（Rawls, 1971, sec. 24）。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 142–151)]]
+> **纯粹假设契约超越实际协议的局限** 现实中任何实际契约（包括经批准却容忍奴隶制的 1787 年美国宪法）都必须接受独立公平标准的审问；现实案例（如棒球卡交换、5 万美元修马桶案、[[David Hume|休谟]]爱丁堡修房案与萨姆流动修车厢）显示，自愿同意既无法单独确保互惠公平，也无法替代独立成立的互惠义务。当罗尔斯通过[[Veil of Ignorance|无知之幕]]屏蔽一切阶层、性别、种族、信仰与天赋信息，使各方在权力与知识严格对等的原初状态中商定共同生活原则时，胁迫、欺诈与议价优势失去立足之地，假设性社会契约由此成为实际契约的纯粹形态，其产出的原则仅凭协议程序本身即具正义性（Rawls, 1971, sec. 24）。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 142–151)]]
 
 ---
 
@@ -90,7 +97,7 @@ updated: 2026-12-30
 > - **1690 — 洛克历史与默示社会契约论** 洛克在《政府论》下篇主张合法政府源于历史自愿契约，并提出享受政府便利即构成默示同意（Locke, 1690, sec. 119）。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, p. 140)]]
 > - **1739–1740 — 休谟对契约论的经验批判** 大卫·休谟在《人性论》中抨击洛克社会契约论为毫无现实性的哲学虚构（Hume, 1978）。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, p. 146)]]
 > - **1793 — 康德的想象性原初契约转向** 康德在《论俗语》中将原初契约重构为具有实践约束力的理性理念，将其确立为检验公共法律正当性的标准。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 138–139)]]
-> - **1971 — 罗尔斯的无知之幕现代契约论** 罗尔斯在《正义论》中承接康德构想，以无知之幕构建平等原初状态，使假设性社会契约成为比实际契约更纯粹的规范工具，并由此导出平等基本自由原则与[[Difference Principle|差异原则]]（Rawls, 1971）。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 140–142, 150–152)]]
+> - **1971 — 罗尔斯的无知之幕现代契约论** 罗尔斯在《正义论》中承接康德构想，以无知之幕构建平等原初状态，使假设性社会契约成为比实际契约更纯粹的规范工具，并由此导出平等基本[[Harm Principle|自由原则]]与[[Difference Principle|差异原则]]（Rawls, 1971）。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 140–142, 150–152)]]
 
 ---
 

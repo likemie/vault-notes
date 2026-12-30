@@ -26,6 +26,7 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Formative Assessment]]"
   - "[[Academic Achievement]]"
+  - "[[Equality of Opportunity]]"
   - "[[Operationalization]]"
   - "[[Creativity]]"
   - "[[International Baccalaureate]]"
@@ -41,6 +42,7 @@ related_concepts:
 related_theories:
   - "[[Bernstein's Theory of Pedagogic Codes]]"
   - "[[Critical Theory]]"
+  - "[[Utilitarianism]]"
 related_methods:
   - "[[Critical Policy Analysis]]"
 related_instruments: []
@@ -61,20 +63,21 @@ related_facts:
   - "[[Direct School Admission]]"
   - "[[Singapore National Education]]"
   - "[[Cram Schools]]"
+  - "[[New Math]]"
 related_arguments: []
 sources:
   - "[[sources/Lim_2013_APJE|Lim_2013_APJE]]"
 part_of:
 status: draft
 created: 2026-11-18
-updated: 2026-12-15
+updated: 2026-12-30
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Lim_2013_APJE"
 argument_key: "Argument_Lim_2013_APJE"
 argument_display_title: "Meritocracy, elitism, and egalitarianism: A preliminary and provisional assessment of Singapore’s primary education review"
 argument_kind: "journal-article"
-argument_related_count: 36
+argument_related_count: 39
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -144,14 +147,14 @@ issuing_organization: ""
 
 ---
 
-> [!claim|step] 论证步骤一　以才取人的选拔制度表面许诺机会平等，实际沦为保护精英特权的工具
+> [!claim|step] 论证步骤一　以才取人的选拔制度表面许诺[[Equality of Opportunity|机会平等]]，实际沦为保护精英特权的工具
 > 唯才制度在理论上标榜程序公平与人人均等，但在功利选拔逻辑下演变为挑选领导精英的工具。在缺乏公平起跑线的前提下，形式上的考试公平掩盖了家庭背景差异，使资源向富裕阶层倾斜获得了正当性外衣。
 
 > [!sub-claim] 1. 凭才能分配与挑精英治国两种目标自相矛盾
 
 > [!critique-logic] 唯才分配准则的内在矛盾：程序平等与功利分选的逻辑脱节
 > - **均等维度的程序承诺** 罗尔斯式前程向才能开放原则与非歧视要求（Rawls, 1971; Satz, 2007），主张有限职位与教育资源必须严格依据个人才干（merit，[[Operationalization|操作化]]为智力才能与努力付出）公开分配，向全社会承诺机会均等（Swift, 2003）。
-> - **功利维度的效能分拣** 功利主义将制度定位于挑选管理者的高效工具，试图通过严酷竞争逼出个体潜能以最大化集体福祉（Cavanagh, 2002; Jencks, 1988; K. P. Tan, 2008）。当上一代经济与文化资本转化为下一代学业优势时（Bourdieu, 1984; Lareau, 2003），效能分拣彻底驱逐了均等承诺，使不平等的资源占有获得正当化辩护。
+> - **功利维度的效能分拣** [[Utilitarianism|功利主义]]将制度定位于挑选管理者的高效工具，试图通过严酷竞争逼出个体潜能以最大化集体福祉（Cavanagh, 2002; Jencks, 1988; K. P. Tan, 2008）。当上一代经济与文化资本转化为下一代学业优势时（Bourdieu, 1984; Lareau, 2003），效能分拣彻底驱逐了均等承诺，使不平等的资源占有获得正当化辩护。
 
 > [!tension] 唯才是用制内部的双重面向张力
 >
@@ -292,7 +295,7 @@ issuing_organization: ""
 > *Meritocracy, as the rule of merit, may be understood broadly as the rewarding of individual merit with social rank, job positions, higher incomes, general recognition and prestige, and, in the education system, greater educational resources... Meritocracy, in its egalitarian moment, by focusing on "careers open to talents", signals merit as the rule or principle that governs how limited resources and rewards in a society are to be distributed... From this utilitarian perspective, meritocracy functions as an efficient system that sorts individuals for positions of leadership in order to maximize the average level of well-being in a society... Given, however, the ways in which the economic and cultural capital of one generation may be converted into the educational capital of the next, such a focus on efficiency and competition can as well displace the egalitarian aspects of meritocracy and lead to the legitimization of an unequal distribution of resources both within and beyond the education system.*
 
 > [!citation-card] 伯恩斯坦论前沿教学法对家长的再社会化门槛
-> 新型教学法蕴含着一套截然不同的传播理论，将家长自发的非正式教学或教育观念视作无关紧要乃至有害的干扰。新的阅读方案、取代算术的新数学以及对认知过程的关注，取代了以往对知识既有状态的强调。正如伯恩斯坦（Bernstein, 1977, p. 139）所言：“父母若想提供协助，就必须接受再社会化，或者彻底退避一旁。”若是前者，他们将不得不受制于复杂的儿童发展心理学理论。
+> 新型教学法蕴含着一套截然不同的传播理论，将家长自发的非正式教学或教育观念视作无关紧要乃至有害的干扰。新的阅读方案、取代算术的[[New Math|新数学]]以及对认知过程的关注，取代了以往对知识既有状态的强调。正如伯恩斯坦（Bernstein, 1977, p. 139）所言：“父母若想提供协助，就必须接受再社会化，或者彻底退避一旁。”若是前者，他们将不得不受制于复杂的儿童发展心理学理论。
 >
 > *Perhaps of a more detrimental consequence, the theories and principles that underpin and render sensible these pedagogies may not be known or understood by most working-class parents who themselves have not enjoyed high levels of education and, as it is, can ill-afford time off from making ends meet. To be sure, these pedagogies contain a different theory of transmission that views the parents' own informal teaching, where it occurs, or their pedagogical values, as irrelevant if not downright harmful... As Bernstein puts it, "[i]f the [parents are] to be helpful, [they] must be re-socialized or be kept out of the way." If the former, they may well find themselves at the mercy of complex psychological theories of child development.*
 

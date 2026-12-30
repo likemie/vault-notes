@@ -6,10 +6,10 @@ aliases:
 summary: "由戴安·斯通、奥斯曼尼·波尔图·德奥利维拉与莱斯利·帕尔在发展合作与政策转移研究中界定的替代性专业知识形态，指合法性源于本土扎根经验、发展情境感知以及对边缘或受压迫群体的道义认同，用以制衡与补充传统全球北方技术官僚专长的治理知识。"
 type: concept
 domain: "comparative-education"
-related_count: 17
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - concept/epistemic-form
   - theme/development-cooperation
@@ -21,8 +21,10 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Document]]"
   - "[[Value Neutrality]]"
+  - "[[Knowledge Legitimacy]]"
   - "[[Tacit Knowledge]]"
   - "[[Liberation Theology]]"
+  - "[[Distributive Justice]]"
   - "[[Critical Pedagogy]]"
   - "[[Epistemological Vigilance]]"
   - "[[Discourse]]"
@@ -31,6 +33,7 @@ related_concepts:
   - "[[Policy Science in Comparative Education]]"
   - "[[Positivism]]"
   - "[[Alienation]]"
+  - "[[Technical Rationality]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -42,7 +45,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-10-23
-updated: 2026-11-24
+updated: 2026-12-30
 ---
 
 ---
@@ -61,7 +64,7 @@ updated: 2026-11-24
 > *In the development cooperation context, we would argue that there are some unacknowledged but powerful ‘markers’ of expertise that shade off from the purely technocratic into what we might term ‘representational knowledge.’ One example is location or rootedness... This extends to another example of representational knowledge – solidarity with the oppressed, a solidarity that may come from evident moral conviction, life experiences that would have educated the expert to the reality, or an expertise filtered through an emancipatory ideology like Marxism.*
 
 > [!boundary]- 概念边界
-> - 不等于 技术官僚专长（Technocratic Expertise） — 技术官僚专长依赖公认的科学学科训练、量化计量模型与标准化评估规程，强调[[Value Neutrality|价值中立]]与程序理性；代表性知识将实践者的政治立场、价值承诺与本土生存感知视作知识合法性的核心来源。
+> - 不等于 技术官僚专长（Technocratic Expertise） — 技术官僚专长依赖公认的科学学科训练、量化计量模型与标准化评估规程，强调[[Value Neutrality|价值中立]]与程序理性；代表性知识将实践者的政治立场、价值承诺与本土生存感知视作[[Knowledge Legitimacy|知识合法性]]的核心来源。
 > - 不等于 [[Tacit Knowledge|默会知识]]（Tacit Knowledge） — 默会知识侧重于个体在科层或社群中难以用言语编码的操作性技巧；代表性知识强调公共代表功能与道义动员力，服务于公共政策改革议程的政治辩护。
 
 ---
@@ -77,7 +80,7 @@ updated: 2026-11-24
 
 > [!feature] 核心要素
 > - **发展现场的扎根性（Rootedness）** 知识权威建立在对特定发展中国家或区域制度、文化与历史脉络的长时期亲身体验之上，以此抵御外部专家脱离实际的抽象指导。[[Argument_Stone_2020_PolSoc|(Stone et al., 2020, pp. 6–7)]]
-> - **与边缘受压迫群体的道义团结（Solidarity with the Oppressed）** 专长内嵌了明确的解放性价值承诺与分配正义诉求（如[[Paulo Freire|保罗·弗莱雷]]的[[Critical Pedagogy|批判教育学]]与解放神学），将政策设计重心置于底层福祉。[[Argument_Stone_2020_PolSoc|(Stone et al., 2020, p. 7)]]
+> - **与边缘受压迫群体的道义团结（Solidarity with the Oppressed）** 专长内嵌了明确的解放性价值承诺与[[Distributive Justice|分配正义]]诉求（如[[Paulo Freire|保罗·弗莱雷]]的[[Critical Pedagogy|批判教育学]]与解放神学），将政策设计重心置于底层福祉。[[Argument_Stone_2020_PolSoc|(Stone et al., 2020, p. 7)]]
 > - **对技术中立论的[[Epistemological Vigilance|认识论警觉]]** 拒绝将跨国政策转移窄化为中立的方案借鉴，坚持将权力再分配、阶级利益与殖民依附结构置于政策评估的核心。[[Argument_Stone_2020_PolSoc|(Stone et al., 2020, pp. 5, 10)]]
 
 > [!logic-map]- 要素关系
@@ -140,7 +143,7 @@ updated: 2026-11-24
 > |:-----|:-----|:-----|
 > | [[Phronesis]] | 概念 | 扎根于具体情境与伦理关怀的实践智慧，构成代表性知识的哲学基础。 |
 > | [[Tacit Knowledge]] | 概念 | 本土实践者难以形式化编码的经验知晓，与代表性知识的生活阅历相通。 |
-> | [[Epistemological Vigilance]] | 概念 | 保持对全球北方技术理性与中立论偏见的警惕，维护本土知识合法性。 |
+> | [[Epistemological Vigilance]] | 概念 | 保持对全球北方[[Technical Rationality\|技术理性]]与中立论偏见的警惕，维护本土知识合法性。 |
 > | [[Conscientization]] | 概念 | 弗莱雷提出的被压迫者意识化觉醒，代表性知识的核心思想渊源。 |
 > | [[Critical Pedagogy]] | 概念 | 扎根底层抗争经验的批判性教育学，代表性知识在教育领域的典型形态。 |
 > | [[Paulo Freire]] | 人物 | 批判教育学与意识化理论开创者，其扫盲经验是代表性知识的经典范例。 |

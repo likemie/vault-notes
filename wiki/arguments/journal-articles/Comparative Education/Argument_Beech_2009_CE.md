@@ -48,6 +48,7 @@ related_concepts:
   - "[[Transnational Education]]"
   - "[[Neoliberalism]]"
   - "[[Washington Consensus]]"
+  - "[[Equality of Opportunity]]"
   - "[[Social Economy]]"
   - "[[Geopolitics]]"
   - "[[Symbolic Boundary]]"
@@ -69,6 +70,7 @@ related_methods:
 related_persons:
   - "[[Manuel Castells]]"
   - "[[Jean-François Lyotard]]"
+  - "[[Milton Friedman]]"
 related_facts:
   - "[[OECD]]"
   - "[[World Bank]]"
@@ -86,16 +88,16 @@ sources:
 part_of:
 status: draft
 created: 2026-06-08
-updated: 2026-12-17
+updated: 2026-12-30
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Beech_2009_CE"
 argument_key: "Argument_Beech_2009_CE"
 argument_display_title: "Policy spaces, mobile discourses, and the definition of educated identities"
 argument_kind: "journal-article"
-argument_related_count: 58
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
+argument_related_count: 60
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 journal: Comparative Education
 book_title: ""
@@ -269,7 +271,7 @@ Castells 据此区分了两种空间逻辑：
 > - **国际多边机构**[[OECD]]、[[World Bank\|世界银行]]、[[UNESCO]]、[[International Monetary Fund|国际货币基金组织]]（International Monetary Fund，IMF）等。它们之间有悠久的协作历史，但竞争和势力范围的划分同样显著(Jones & Coleman, 2005, 引自 p.351)。
 > - **[[Global Citizenship\|全球公民]]社会与非政府组织（Non-Governmental Organization，NGO）** 多边组织越来越多地与被视作新兴"全球公民社会"代表的 NGO 协作，形成跨国倡导联盟(Mundy & Murphy, 2001, p.86, 引自 p.351)。
 > - **[[Transnational Education|跨国教育]]服务企业** 以 剑桥教育（Cambridge Education） 为代表的私营公司，向泰国、中国省级政府、美国各州及孟加拉国、柬埔寨等地直接出售“教育政策方案”(Ball, 2009)。
-> - **智库与亲市场基金会** 如 [[Fraser Institute|弗雷泽研究所]]（Fraser Institute）、邓普顿基金会（John Templeton Foundation，Templeton Foundation）、卡托研究所（Cato Institute）和 弗里德曼基金会（Friedman Foundation），为跨国企业在各地的政策咨询和公共服务角色提供理论与合法性支持(Ball, 2007, 2009)。
+> - **智库与亲市场基金会** 如 [[Fraser Institute|弗雷泽研究所]]（Fraser Institute）、邓普顿基金会（John Templeton Foundation，Templeton Foundation）、卡托研究所（Cato Institute）和 [[Milton Friedman|弗里德曼]]基金会（Friedman Foundation），为跨国企业在各地的政策咨询和公共服务角色提供理论与合法性支持(Ball, 2007, 2009)。
 
 > [!exegesis]- 同一个行动者，不同的网络，不同的角色
 > 这些行动者基于特定项目连接到特定网络中，项目一旦完成就切换到另一个网络。这意味着同一对机构之间可以同时存在协作与竞争关系。在这个项目中是合作伙伴，在下一个项目中就可能是竞争对手。这就像一群自由职业者，这周合作做一个项目，下周各自竞标同一个合同。网络的边界是流动的，由当前项目的目标来定义。
@@ -283,7 +285,7 @@ Castells 据此区分了两种空间逻辑：
 > - **竞争性多元网络（操演性政治主导）** Beech 指出，随着基础设施的普及，流动空间已演变为竞争性的、有争议的多元网络。在操演性与实用主义驱动下，行动者跨越意识形态进行临时合作(Castells, 2000b; |Beech, 2009)。
 
 > [!case] [[Education International]] 的悖论性联盟
-> Education International 是一个覆盖 172 个国家和地区的全球教师工会网络，拥有 401 个成员组织。它的公开修辞强调保护和促进公共免费教育及机会平等，总体持反新自由主义立场。然而，它的全球合作伙伴名单中包括了 IMF 和世界银行，这两个通常被认为是亲市场改革典范的机构(www.ei-ie.org)。
+> Education International 是一个覆盖 172 个国家和地区的全球教师工会网络，拥有 401 个成员组织。它的公开修辞强调保护和促进公共免费教育及[[Equality of Opportunity|机会平等]]，总体持反新自由主义立场。然而，它的全球合作伙伴名单中包括了 IMF 和世界银行，这两个通常被认为是亲市场改革典范的机构(www.ei-ie.org)。
 >
 > 这个事实说明：**流动空间中的政治不由意识形态原则主导**。实际情况呈现为一个复杂的、根据项目目标不断重组的合作、竞争、联盟和争议的多元网络，超越了新自由主义精英与草根运动的两极对立图景。
 

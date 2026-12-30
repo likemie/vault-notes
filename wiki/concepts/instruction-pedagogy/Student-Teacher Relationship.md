@@ -7,7 +7,7 @@ aliases:
 summary: "学生与教师在教育实践与微观课堂互动中建构的情感支持、道德信任与指导性交往联结。它既是学习参与、心理安全感与学业投入的关键生态条件，也是承载不同文化学习信念与社会资本转化的核心关系中介。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 82
+related_count: 87
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -48,6 +48,7 @@ related_concepts:
   - "[[Humility]]"
   - "[[Champ]]"
   - "[[Cultural Capital]]"
+  - "[[Social Reproduction]]"
   - "[[First-Generation College Student]]"
   - "[[Habitus]]"
   - "[[Study Abroad]]"
@@ -77,6 +78,7 @@ related_methods:
   - "[[Meta-analysis]]"
   - "[[Multiple Regression]]"
   - "[[Questionnaire]]"
+  - "[[Ordinary Least Squares]]"
   - "[[Cluster Analysis]]"
 related_instruments: []
 related_persons:
@@ -88,6 +90,7 @@ related_persons:
   - "[[Yajun Zheng]]"
   - "[[Pierre Bourdieu]]"
   - "[[Alec Peterson]]"
+  - "[[David Hume]]"
   - "[[Hilbert Meyer]]"
 related_facts:
   - "[[Recommendation-Based Graduate Admission System]]"
@@ -104,14 +107,16 @@ related_arguments:
   - "[[Argument_Eacott_2017_SLM]]"
   - "[[Argument_Rømer_2018_EPT]]"
   - "[[Argument_Meyer_2014_InterpretingData]]"
+  - "[[Argument_Qian_Cao_2026_EDR]]"
   - "[[Argument_Qvortrup_2015_Paideia]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
   - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
+  - "[[Argument_Wu_2021_OER]]"
 confidence: high
 status: active
 created: '2026-05-06'
-updated: 2026-12-20
+updated: 2026-12-30
 ---
 
 > [!def] Student-Teacher Relationship
@@ -185,7 +190,7 @@ updated: 2026-12-20
 ---
 
 > [!concept-proposition] 命题四｜微观师生互动在高等教育[[Champ|场域]]中作为社会资本与[[Cultural Capital|文化资本]]转化的核心中介
-> **社会再生产与空间制度化** 探讨师生关系如何通过日常接触、情感距离与制度化空间，促成或阻碍弱势学生的阶层流动与学术融入。
+> **[[Social Reproduction|社会再生产]]与空间制度化** 探讨师生关系如何通过日常接触、情感距离与制度化空间，促成或阻碍弱势学生的阶层流动与学术融入。
 
 > [!claim] [[Argument_Zheng_2023_ShanghaiSanlian|郑雅君 (2023)]]
 > **大学融入与校园社会资本的具身化载体** [[Yajun Zheng|郑雅君]]（Zheng, 2023）在针对名校大学生出路转化的质性追踪中，依托 Tinto 社交融入模型与[[Pierre Bourdieu|布迪厄]][[Cultural Capital|文化资本]]理论指出，师生关系是衡量校园社会资本与具身文化资本转化的敏感触角。[[First-Generation College Student|第一代大学生]]或工薪家庭子弟因缺乏文化[[Habitus|惯习]]（Habitus）对齐，在面对大学教授时常感到“不自在”（out of place），倾向于刻意回避深层师生互动；而优势家庭学生则能熟练激活[[Culture as Toolkit|文化工具箱]]，将课后交流与导师指导转化为关键的信息“地图”与[[Recommendation-Based Graduate Admission System|保研]]/[[Study Abroad|留学]]阶梯，致使师生交往在不经意间成为强化社会不平等的隐形机制。[[Argument_Zheng_2023_ShanghaiSanlian|(郑雅君, 2023, pp. 679, 719)]]
@@ -211,7 +216,7 @@ updated: 2026-12-20
 > > 探讨将师生关系作为标准化技术指标还是复杂人际生态的分歧。
 > >
 > > - **绩效与标准化取向** 主张将师生关系作为可操作、可评级与可标准化的干预[[Independent Variable|自变量]]，通过教师培训量化提升师生互动行为指标。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, p. 235)]]
-> > - **[[Critical Realism|批判实在论]]与制度反思取向** [[Argument_Wrigley_2018_BERJ|Wrigley (2018)]] 与 [[Argument_Eacott_2017_SLM|Eacott (2017)]] 指出，师生关系深嵌于复杂的开放系统与微观文化脉络之中，休谟式的恒常因果观无法涵盖其深层机制；在[[Neoliberalism|新自由主义]]绩效管理与自上而下的技术官僚规训下，强行将师生交往指标化容易导致教学劳动[[Deprofessionalisation|去专业化]]、师生情感[[Alienation|异化]]与学校[[Cultural Disembedding|文化脱嵌]]。[[Argument_Wrigley_2018_BERJ|(Wrigley, 2018, p. 193)]]; [[Argument_Eacott_2017_SLM|(Eacott, 2017, p. 216)]]
+> > - **[[Critical Realism|批判实在论]]与制度反思取向** [[Argument_Wrigley_2018_BERJ|Wrigley (2018)]] 与 [[Argument_Eacott_2017_SLM|Eacott (2017)]] 指出，师生关系深嵌于复杂的开放系统与微观文化脉络之中，[[David Hume|休谟]]式的恒常因果观无法涵盖其深层机制；在[[Neoliberalism|新自由主义]]绩效管理与自上而下的技术官僚规训下，强行将师生交往指标化容易导致教学劳动[[Deprofessionalisation|去专业化]]、师生情感[[Alienation|异化]]与学校[[Cultural Disembedding|文化脱嵌]]。[[Argument_Wrigley_2018_BERJ|(Wrigley, 2018, p. 193)]]; [[Argument_Eacott_2017_SLM|(Eacott, 2017, p. 216)]]
 
 > [!critique|notitle] 外部批评
 > - **评价[[Paradigm|范式]]对教育交往本体的降维** [[Argument_Rømer_2018_EPT|Rømer (2018)]] 从[[Didaktik|欧陆教学论]]与教化传统出发，批判可见学习将师生关系降维为提升[[Effect Size|效应量]]的输入工具；在[[Pure Evaluation|纯粹评价]]逻辑下，教师退化为依据学生反馈调控自身效果的技术员，学生则被格式化为自我监控的操作员，致使师生间作为文化世代传承与主体间相遇的实质伦理纽带被技术指标全面消解。[[Argument_Rømer_2018_EPT|(Rømer, 2018, pp. 3–4, 6–8)]]
@@ -260,7 +265,7 @@ updated: 2026-12-20
 > | 研究 | 样本与情境 | 研究设计 | 变量或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
 > | [[Argument_Li_2012_Cambridge\|Li (2012)]] | 欧裔美国大学生 vs 中国大学生 | 自由联想、词汇归类与多维聚类树分析 | “学习”概念网络中的教师与师生关系归属集群 | 中国样本中“师生关系”占可取方式词汇总量的 11%，独立于“方法”与“资源”并在求知维度下聚类；欧美样本无独立师生关系集群（教师仅作为外部资源） | 聚类拓扑距离高度汇合 | 认知语言学与文化心理学设计；证实师生关系在中国心智模型中具有本体性的结构位置 |
-> | [[Argument_Qian_Cao_2026_EDR\|钱佳和曹义兰 (2026)]] | $N = 2{,}871$ 名中国某省小四、初二、高一学生（43 校 131 班） | 问卷匹配数据中心化 OLS 交互项调节回归 | 科学教师单题项自评师生关系（1–5 赋值，$M = 4.206, SD = 0.695$）及其与科学成绩的交互项 | 师生关系主效应 $= 1.062$；科学成绩 × 师生关系交互项 $= 0.043$（$R^2 = 0.206$） | 主效应 $SE = 0.567, p < 0.10$；交互项 $SE = 0.026, p < 0.10$ | 仅采用科学教师单题项自评，缺乏学生视角交叉验证；提示融洽关系在 10% 水平上正向调节科学成绩向创新能力的转化 |
+> | [[Argument_Qian_Cao_2026_EDR\|钱佳和曹义兰 (2026)]] | $N = 2{,}871$ 名中国某省小四、初二、高一学生（43 校 131 班） | 问卷匹配数据中心化 [[Ordinary Least Squares\|OLS]] 交互项调节回归 | 科学教师单题项自评师生关系（1–5 赋值，$M = 4.206, SD = 0.695$）及其与科学成绩的交互项 | 师生关系主效应 $= 1.062$；科学成绩 × 师生关系交互项 $= 0.043$（$R^2 = 0.206$） | 主效应 $SE = 0.567, p < 0.10$；交互项 $SE = 0.026, p < 0.10$ | 仅采用科学教师单题项自评，缺乏学生视角交叉验证；提示融洽关系在 10% 水平上正向调节科学成绩向创新能力的转化 |
 
 ---
 

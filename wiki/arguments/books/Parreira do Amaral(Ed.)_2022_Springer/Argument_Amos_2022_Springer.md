@@ -9,7 +9,7 @@ title: "Argument_Amos_2022_Springer"
 argument_key: "Argument_Amos_2022_Springer"
 argument_display_title: "Which vision of education for late modernity? In M"
 argument_kind: "book"
-argument_related_count: 64
+argument_related_count: 65
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Response-ability]]"
   - "[[Pedagogical Relation]]"
   - "[[Sympoiesis]]"
+  - "[[Equality of Opportunity]]"
   - "[[International Education]]"
   - "[[School Autonomy]]"
   - "[[Competitiveness]]"
@@ -98,7 +99,7 @@ sources:
 part_of: "[[Argument_Parreira do Amaral_2022_Springer]]"
 status: draft
 created: 2026-05-08
-updated: 2026-12-17
+updated: 2026-12-30
 year: 2022
 doi: ""
 citation_aliases:
@@ -143,7 +144,7 @@ citation_aliases:
 > 建立了"国家中心教育"的基线后，Amos 引入 [[Robert Cowen]] (1996) 的双轴模型来可视化转型。想象一个十字坐标系：
 >
 > **现代教育模型：**
-> - 纵轴上端：polis-driven（城邦驱动）→ 教育机会平等
+> - 纵轴上端：polis-driven（城邦驱动）→ 教育[[Equality of Opportunity|机会平等]]
 > - 纵轴下端：国家文化认同
 > - 横轴左端：[[International Education\|国际教育]]关系
 > - 横轴右端：经济增长

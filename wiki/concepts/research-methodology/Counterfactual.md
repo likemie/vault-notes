@@ -10,7 +10,7 @@ aliases:
 summary: "因果推断中通过构建与设想原因不存在时的潜在结果以识别真实因果效应的核心推理机制，在实证研究中依托控制组与随机分配构建无偏反事实代理"
 type: concept
 domain: "research-methodology"
-related_count: 73
+related_count: 74
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -71,6 +71,7 @@ related_methods:
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"
 related_persons:
+  - "[[David Hume]]"
   - "[[Pierre Azoulay]]"
   - "[[Robert Slavin]]"
   - "[[Santo Fortunato]]"
@@ -102,7 +103,7 @@ related_instruments:
 confidence: high
 status: draft
 created: 2026-06-17
-updated: 2026-12-18
+updated: 2026-12-30
 ---
 
 ---
@@ -176,7 +177,7 @@ updated: 2026-12-18
 ---
 
 > [!concept-proposition] 命题一｜反事实对照是区分真实[[Causality|因果推断]]与单纯时间伴随的核心标志
-> **因果识别的[[Epistemology\|认识论]]判准** 探讨如何超越休谟的经典时间先后性，以“无原因则无结果”的逆向反事实检验确立因果必然性与因果权重。
+> **因果识别的[[Epistemology\|认识论]]判准** 探讨如何超越[[David Hume|休谟]]的经典时间先后性，以“无原因则无结果”的逆向反事实检验确立因果必然性与因果权重。
 
 > [!claim] Mackie, J. L.
 > **反事实作为因果存在的决定性标志** 区分[[Causality\|因果关系]]是否发生的本质标志是反事实的存在——即确定假设原因 $X$ 的缺失会导致效果 $Y$ 的缺失。单纯的时间先后发生（休谟的优先性原则）仅仅是因果关系的[[Necessary and Sufficient Conditions\|必要条件]]而非充分条件；只有当通过理性设想或实证对照排除了“即使没有 $X$，$Y$ 仍会发生”的可能性时，才能判定 $X$ 是引发 $Y$ 的实质原因。（Mackie, 1993）

@@ -7,7 +7,7 @@ aliases:
 summary: "批判实在论的核心认识论命题与规范批判工具。由 Roy Bhaskar 提出并经 Andrew Collier 系统化，主张打破事实与价值、实然与应然的二元对立；当科学因果解释成功揭示出某种虚假信念或意识形态表象是由特定社会结构的客观机制所系统性生产与维系时，这项因果解释本身就在逻辑上构成了对该虚假信念及其背后压迫性结构的规范性批判与去合法化实践。"
 type: concept
 domain: "educational-philosophy"
-related_count: 35
+related_count: 36
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -51,6 +51,7 @@ related_instruments: []
 related_persons:
   - "[[Roy Bhaskar]]"
   - "[[Norman Fairclough]]"
+  - "[[David Hume]]"
   - "[[Georg Wilhelm Friedrich Hegel]]"
 related_facts:
   - "[[Belt and Road Initiative]]"
@@ -61,13 +62,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-19
-updated: 2026-11-19
+updated: 2026-12-30
 ---
 
 ---
 
 > [!def] Explanatory Critique
-> **解释性批判（Explanatory Critique）** 是[[Critical Realism|批判实在论]]（Critical Realism）哲学的基石性[[Epistemology|认识论]]概念与规范批判方法。由英国哲学家[[Roy Bhaskar|罗伊·巴斯卡]]（Roy Bhaskar, 1979, 1986）系统奠定，并经安德鲁·科利尔（Andrew Collier, 1994, 1999）与[[Critical Discourse Analysis|批判话语分析]]奠基人[[Norman Fairclough|诺曼·费尔克拉夫]]（Norman Fairclough, 2013）深化发展。它主张打破休谟式的“实然与应然（Is/Ought）”二元割裂以及传统[[Positivism|实证主义]]的“[[Value Neutrality|价值中立]]”教条；当社会科学研究通过揭示深层生成机制，成功阐明某种虚假信念、意识形态偏见或扭曲[[Discourse|话语]]是由特定的社会制度结构所系统性生产与维系时，这项科学因果解释本身在逻辑上必然通向对该错误信念及其背后支配性结构的否定性规范评价，从而为社会解放实践提供客观的批判理据。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 680–682)]]
+> **解释性批判（Explanatory Critique）** 是[[Critical Realism|批判实在论]]（Critical Realism）哲学的基石性[[Epistemology|认识论]]概念与规范批判方法。由英国哲学家[[Roy Bhaskar|罗伊·巴斯卡]]（Roy Bhaskar, 1979, 1986）系统奠定，并经安德鲁·科利尔（Andrew Collier, 1994, 1999）与[[Critical Discourse Analysis|批判话语分析]]奠基人[[Norman Fairclough|诺曼·费尔克拉夫]]（Norman Fairclough, 2013）深化发展。它主张打破[[David Hume|休谟]]式的“实然与应然（Is/Ought）”二元割裂以及传统[[Positivism|实证主义]]的“[[Value Neutrality|价值中立]]”教条；当社会科学研究通过揭示深层生成机制，成功阐明某种虚假信念、意识形态偏见或扭曲[[Discourse|话语]]是由特定的社会制度结构所系统性生产与维系时，这项科学因果解释本身在逻辑上必然通向对该错误信念及其背后支配性结构的否定性规范评价，从而为社会解放实践提供客观的批判理据。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 680–682)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向一种从“客观因果解释”直接推导“价值规范批判”的认识论机制，确认事实阐明与价值批判的内在贯通。

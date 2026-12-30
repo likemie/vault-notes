@@ -9,7 +9,7 @@ aliases:
 summary: "指具有跨周期长远投资视野、高风险耐受力且不以短期流动性套利为目的的战略性金融资本；多由公共开发银行与国家使命机构供给，是支撑深度科技跨越死亡之谷、三代使命演化与实现重大社会转型突破的核心金融支柱"
 type: concept
 domain: "economics"
-related_count: 60
+related_count: 61
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Public Dynamic Capabilities]]"
   - "[[Dynamic Assessment]]"
   - "[[Market Failure]]"
+  - "[[Distributive Justice]]"
   - "[[New Public Management]]"
   - "[[Paradigm]]"
   - "[[Wicked Problem]]"
@@ -88,7 +89,7 @@ related_methods:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
@@ -177,7 +178,7 @@ updated: 2026-12-21
 ---
 
 > [!concept-proposition] 命题四｜耐心资本的可持续性要求建立公私对等的风险共担与收益共享机制
-> **制度对称性与分配正义** 如果公共耐心资本在早期承担了极高的投资风险，但技术商业化突破后的超额暴利却被私营股东独占，将导致公共财政的持续失血与纳税人“双重付费”的不公。
+> **制度对称性与[[Distributive Justice|分配正义]]** 如果公共耐心资本在早期承担了极高的投资风险，但技术商业化突破后的超额暴利却被私营股东独占，将导致公共财政的持续失血与纳税人“双重付费”的不公。
 
 > [!claim] [[Argument_Mazzucato_2018_ICC|Mazzucato (2018)]]
 > **风险收益对称共享命题** 构建涵盖认股权证、黄金股、特许权使用费提成与价格上限管制的收益共享契约，是确保耐心资本实现自我造血与长期良性循环的制度基石。政府应将商业成功的经济红利反哺公共创新基金，维护纳税人权益并促进包容性增长。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 809–810)]]

@@ -14,7 +14,7 @@ aliases:
 summary: "衡量教育、研发、社会创新或组织协同投入与所产生综合收益之间比率的核心经济学与治理构念。在宏观层面被建构为跨国放贷与远处治理的自指性指标帝国；在中观风险慈善层面演化为以商业纪律与因果量规重塑公共教育再分配的意识形态手段；在微观产学合作层面则通过各方对回报定义的结构性分歧驱动复合创新。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 81
+related_count: 82
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -61,6 +61,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Commodification]]"
   - "[[Paradigm]]"
+  - "[[Equality of Opportunity]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Social Imaginary]]"
   - "[[Variable]]"
@@ -239,7 +240,7 @@ updated: 2026-12-30
 > **全球治理[[Epistemology|认识论]]转型：生产率经济主义对民主公共善的置换** 探讨[[OECD|经合组织]]如何将教育系统效率的评判准则从二战后保障机会均等与社会流动，重构为追求可衡量的投资回报率与生产率增长，揭示教育公私混合[[Commodification|商品化]]过程中的民主赤字。
 
 > [!claim] [[Fazal Rizvi|Rizvi, F.]] & [[Bob Lingard|Lingard, B.]]
-> **系统效率向投资回报率的[[Paradigm|范式]]位移与民主公共性剥离** 里兹维与林加德指出，冷战后经合组织教育政策发生了根本性的规范转型：在战后[[Tim Cain|凯恩]]斯主义时期，教育被界定为民主意义上的公共物品（public good in the democratic sense），教育系统的效率标准取决于其能否保障受教育机会平等并促进社会流动与凝聚力；而在20世纪90年代中期[[Knowledge-Based Economy|知识经济]][[Social Imaginary|社会想象]]确立后，教育系统效率被彻底重构为“能否产生充分的投资回报率（adequate return on investment, ROI），且严格依凭其对生产率增长的贡献予以评估”（Table 28.1）。在此框架下，教育不再是公民基本权利，而被重塑为兼具公共投资与个人[[Human Capital Theory|人力资本]]积累属性的公私混合商品；公共与私人经费的分担被机械校准于各自的预期收益率，公民审议、批判反思与社会平等追求被降格为从属于经济产出的工具[[Variable|变量]]。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 442, 449–451)]]
+> **系统效率向投资回报率的[[Paradigm|范式]]位移与民主公共性剥离** 里兹维与林加德指出，冷战后经合组织教育政策发生了根本性的规范转型：在战后[[Tim Cain|凯恩]]斯主义时期，教育被界定为民主意义上的公共物品（public good in the democratic sense），教育系统的效率标准取决于其能否保障受教育[[Equality of Opportunity|机会平等]]并促进社会流动与凝聚力；而在20世纪90年代中期[[Knowledge-Based Economy|知识经济]][[Social Imaginary|社会想象]]确立后，教育系统效率被彻底重构为“能否产生充分的投资回报率（adequate return on investment, ROI），且严格依凭其对生产率增长的贡献予以评估”（Table 28.1）。在此框架下，教育不再是公民基本权利，而被重塑为兼具公共投资与个人[[Human Capital Theory|人力资本]]积累属性的公私混合商品；公共与私人经费的分担被机械校准于各自的预期收益率，公民审议、批判反思与社会平等追求被降格为从属于经济产出的工具[[Variable|变量]]。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 442, 449–451)]]
 
 ---
 

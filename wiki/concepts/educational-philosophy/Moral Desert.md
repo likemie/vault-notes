@@ -7,7 +7,7 @@ aliases:
 summary: "判断个体或群体依据德性、牺牲、过错或结果成因应当获得何种荣誉、报酬或惩罚的核心规范概念；揭示灾后暴利、军事勋章与危机高薪等分配争议中难以回避的品格判断与责任归属。"
 type: concept
 domain: "educational-philosophy"
-related_count: 12
+related_count: 17
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -19,6 +19,8 @@ related_concepts:
   - "[[Public Value]]"
   - "[[Price Gouging]]"
   - "[[Moral Arbitrariness]]"
+  - "[[Distributive Justice]]"
+  - "[[Affirmative Action in Higher Education]]"
   - "[[Difference Principle]]"
 related_theories:
   - "[[Justice as Fairness]]"
@@ -28,11 +30,14 @@ related_persons:
   - "[[John Rawls]]"
   - "[[Aristotle]]"
   - "[[Michael Sandel]]"
+  - "[[Ronald Dworkin]]"
   - "[[Immanuel Kant]]"
-related_facts: []
+related_facts:
+  - "[[Hopwood v. Texas]]"
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch01]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch06]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch07]]"
   - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: medium
 status: draft
@@ -89,7 +94,7 @@ updated: 2026-12-30
 
 ---
 
-> [!concept-proposition] 命题二｜双重[[Moral Arbitrariness|道德任意性]]使分配正义须与道德应得脱钩并转向正当期望的资格
+> [!concept-proposition] 命题二｜双重[[Moral Arbitrariness|道德任意性]]使[[Distributive Justice|分配正义]]须与道德应得脱钩并转向正当期望的资格
 > **平等主义契约论对道德应得的系统拒斥** 在[[Justice as Fairness|作为公平的正义]]框架下，自然禀赋与社会偏好结构的双重偶然性切断了市场回报与内在道德德性之间的必然联系。
 
 > [!claim] [[John Rawls|Rawls, J.]]

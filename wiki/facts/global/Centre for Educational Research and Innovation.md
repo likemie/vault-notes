@@ -11,9 +11,9 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 59
-fact_related_level: 5
-fact_related_stars: "💎⭐⭐"
+fact_related_count: 60
+fact_related_level: 6
+fact_related_stars: "💎💎"
 fact_related_color: "#fecdd3"
 org_type: "international-organization"
 headquarters: "法国巴黎（Paris, France）"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[New Public Management]]"
   - "[[Output-Oriented Governance]]"
   - "[[Research Utilization]]"
+  - "[[Equality of Opportunity]]"
   - "[[Epistemology]]"
   - "[[Discourse]]"
   - "[[Creativity]]"
@@ -95,7 +96,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-11
-updated: 2026-12-15
+updated: 2026-12-30
 ---
 
 ---
@@ -141,7 +142,7 @@ updated: 2026-12-15
 > - **教育[[Epistemic Governance\|知识治理]]与研发网络系列专著** 连续出版探讨教育知识管理、循证政策与[[Research Utilization\|研究利用]]生态的旗舰学术专著：涵盖《Evidence in Education》（2007）、《The Nature of Learning》（2010）、教师知识调查（TKS）丛书及《Who Cares about Using Education Research in Policy and Practice?》（2022），构建跨国证据生态政策诊断工具与 7 大群体全景论辩矩阵。[[Argument_Revai_2022_ChangingLandscape\|(Révai, 2022, pp. 16–27)]]; [[Argument_Bangs_2022_PerspectivesOnResearch\|(Bangs et al., 2022, pp. 200–234)]]
 
 > [!citation-card] 里兹维与林加德论 CERI 创立与经合组织教育工作的定性转向
-> 1968 年经合组织设立教育研究与[[Innovation Hub|创新中心]]（CERI），标志着组织内部深刻意识到经济增长不仅关乎数量扩张，更有其定性维度，教育应当成为改善人类生存境况与生活质量的重要工具。到 1970 年，经合组织已然承认教育所肩负的广泛社会与文化使命，在促进经济发展的同时将教育机会平等与民主化置于核心位置，构建起尊重各成员国制度自主权与多元意识形态立场的宽容治理生态。（p. 439）
+> 1968 年经合组织设立教育研究与[[Innovation Hub|创新中心]]（CERI），标志着组织内部深刻意识到经济增长不仅关乎数量扩张，更有其定性维度，教育应当成为改善人类生存境况与生活质量的重要工具。到 1970 年，经合组织已然承认教育所肩负的广泛社会与文化使命，在促进经济发展的同时将教育[[Equality of Opportunity|机会平等]]与民主化置于核心位置，构建起尊重各成员国制度自主权与多元意识形态立场的宽容治理生态。（p. 439）
 >
 > *The establishment of CERI in 1968 reflected an awareness within the OECD that economic growth was not only quantitative, but had qualitative aspects, with education seen as 'an instrument for creating better conditions of life'... By 1970, the OECD had acknowledged that education had a fuller range of objectives than the earlier economic view had allowed, with its focus on economic growth tempered by a concern for educational equality and democratisation.*
 

@@ -16,7 +16,7 @@ title: "Argument_Keddie_2020_JEAH"
 argument_key: "Argument_Keddie_2020_JEAH"
 argument_display_title: "School autonomy, marketisation and social justice: the plight of principals and schools"
 argument_kind: "journal-article"
-argument_related_count: 13
+argument_related_count: 14
 argument_related_level: 1
 argument_related_stars: "⭐"
 argument_related_color: "#dbeafe"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Standardized Tests]]"
   - "[[System-Wide Improvement]]"
   - "[[Socioeconomic Status]]"
+  - "[[Distributive Justice]]"
 related_theories: []
 related_methods:
   - "[[Qualitative Interview]]"
@@ -53,7 +54,7 @@ sources:
 part_of: ''
 status: draft
 created: '2026-05-02'
-updated: 2026-12-18
+updated: 2026-12-30
 year: 2020
 doi: ""
 citation_aliases:
@@ -122,7 +123,7 @@ citation_aliases:
 > - 呈现的观点是部分的——将在项目第二年通过后续[[Case Study\|案例研究]]进一步探索
 > - Qld 数据未包含在本次分析中（因为该州的 [[Independent Public Schools Western Australia\|IPS]] 计划在评估后被暂停）
 > - 42 位受访者的[[Convenience Sampling\|便利抽样]]不能声称具有统计代表性
-> - 焦点集中在"公平和分配正义"（Fraser 框架中的经济维度），对承认和代表权维度的分析较少
+> - 焦点集中在"公平和[[Distributive Justice|分配正义]]"（Fraser 框架中的经济维度），对承认和代表权维度的分析较少
 
 ## 来源
 

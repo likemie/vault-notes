@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 21
+person_related_count: 25
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Social Contract]]"
   - "[[Self-Ownership]]"
+  - "[[Veil of Ignorance]]"
   - "[[Enlightenment]]"
   - "[[Humility]]"
   - "[[Student Attitude]]"
@@ -47,13 +48,16 @@ related_persons:
   - "[[Anthony Ashley-Cooper]]"
   - "[[Michael Sandel]]"
   - "[[George Berkeley]]"
+  - "[[David Hume]]"
   - "[[Francis Bacon]]"
   - "[[Immanuel Kant]]"
+  - "[[John Rawls]]"
   - "[[Jean-Jacques Rousseau]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Li_2012_Cambridge]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch05]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch06]]"
 confidence: medium
 status: active
 created: 2026-05-22
@@ -108,8 +112,8 @@ updated: 2026-12-30
 ---
 
 > [!influence-path] 影响路径
-> - **认识论与经验传统** 开启对心智本质与经验认知运作的替代性探究，直接启发[[George Berkeley|贝克莱]]与大卫·休谟（David Hume）进一步推进经验论；在知识确定性演变中，洛克是继[[Francis Bacon|培根]]之后以更可行方法重振求知道路的代表人物。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 25–26, 29–30)]]
-> - **宪政民主与权利理论** 其自然权利与社会契约论深刻塑造现代宪政民主，美国《独立宣言》的“生命、自由和追求幸福”直接脱胎于洛克“生命、自由和财产”的表述；大卫·休谟（David Hume）在《人性论》中痛批洛克社会契约论为毫无现实性的哲学虚构（Hume, 1978），[[Immanuel Kant|康德]]与[[John Rawls|罗尔斯]]亦分别以想象原初契约与无知之幕假设契约取代其历史契约与单薄的默示同意。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 104, 139)]]; [[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 140, 146)]]
+> - **认识论与经验传统** 开启对心智本质与经验认知运作的替代性探究，直接启发[[George Berkeley|贝克莱]]与[[David Hume|大卫·休谟]]（David Hume）进一步推进经验论；在知识确定性演变中，洛克是继[[Francis Bacon|培根]]之后以更可行方法重振求知道路的代表人物。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 25–26, 29–30)]]
+> - **宪政民主与权利理论** 其自然权利与社会契约论深刻塑造现代宪政民主，美国《独立宣言》的“生命、自由和追求幸福”直接脱胎于洛克“生命、自由和财产”的表述；大卫·休谟（David Hume）在《人性论》中痛批洛克社会契约论为毫无现实性的哲学虚构（Hume, 1978），[[Immanuel Kant|康德]]与[[John Rawls|罗尔斯]]亦分别以想象原初契约与[[Veil of Ignorance|无知之幕]]假设契约取代其历史契约与单薄的默示同意。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 104, 139)]]; [[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 140, 146)]]
 > - **教育思想与启蒙影响** 《教育漫话》与[[Immanuel Kant|康德]]的教育论著在西方教育史中并列受引，其经由经验、习惯与榜样施教的务实渐进风格成为英美教育思想的重要资源；[[Enlightenment|启蒙运动]]思想家伏尔泰亦盛赞洛克以[[Humility|谦逊]][[Student Attitude|态度]]写出了“灵魂的历史”（待核）。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 35)]]
 
 ---

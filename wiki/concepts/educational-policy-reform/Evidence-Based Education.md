@@ -9,7 +9,7 @@ aliases:
 summary: "主张教育实践与政策决策应建立在严格的因果识别研究证据之上的政策与实践运动，核心争议在于实验因果识别、知识可迁移性、专业判断与地方语境之间如何平衡"
 type: concept
 domain: "educational-policy-reform"
-related_count: 197
+related_count: 198
 related_level: 19
 related_stars: "💎💎💎💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -137,6 +137,7 @@ related_persons:
   - "[[Ewald Terhart]]"
   - "[[John Hattie]]"
   - "[[Gert Biesta]]"
+  - "[[David Hume]]"
   - "[[Grover Whitehurst]]"
   - "[[John Dewey]]"
   - "[[Nancy Cartwright]]"
@@ -227,7 +228,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-01'
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -279,7 +280,7 @@ updated: 2026-12-29
 
 > [!feature] 核心构成要素
 > - **因果证据体系与实验分级门槛** 确立[[Randomised Controlled Trials|随机对照试验]]为因果证据黄金标准；要求干预方案本身经过独立实验检验，以此超越宽泛的科学原则修辞；通过分层拨款将证据等级与政策准入硬性绑定。
-> - **四重深层[[Epistemology|认识论假设]]与哲学解构** 隐含休谟因果恒常观、机械干预隐喻、线性科学应用假定以及单向知识供给假设，构成批判性教育哲学与实在论解构的核心靶标。
+> - **四重深层[[Epistemology|认识论假设]]与哲学解构** 隐含[[David Hume|休谟]]因果恒常观、机械干预隐喻、线性科学应用假定以及单向知识供给假设，构成批判性教育哲学与实在论解构的核心靶标。
 > - **多维转译机制与中介基础设施** 涵盖线性、多流与混战三种政策交互轨迹，依赖研究资助升降螺旋驱动，并通过实践指南、[[Research Schools Network|研究学校网络]]与[[Boundary Spanner|证据经纪人]]突破课堂转译瓶颈。
 > - **实践规范论争与强弱版本分野** 包含 Fitz-Gibbon 提出的循证三个必要性论证，展现了强版本（证据排他规训）与弱版本（证据知情整合）关于教师专业属性的技术化对立。
 

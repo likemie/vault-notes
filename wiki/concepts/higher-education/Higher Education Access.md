@@ -8,7 +8,7 @@ aliases:
 summary: "适龄个体越过中等教育筛选并进入高等教育机构参与学习的初始机会门槛；受家庭财富、性别与城乡空间区位多重维度的结构性塑造，是检验高等教育系统扩张公平性与社会阶层流动的基础构念。"
 type: concept
 domain: "higher-education"
-related_count: 24
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -19,6 +19,7 @@ tags:
 related_concepts:
   - "[[Construct]]"
   - "[[Horizontal Stratification in Higher Education]]"
+  - "[[Equality of Opportunity]]"
   - "[[Hidden Curriculum]]"
   - "[[Academic Achievement]]"
   - "[[Cultural Capital]]"
@@ -50,7 +51,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-30
 ---
 
 ---
@@ -66,7 +67,7 @@ updated: 2026-11-19
 > [!citation-card|notitle] 关键表述
 > 在教育公平视域下，机会不平等体现为高等教育参与机会受个体无法控制的先赋性背景因素所塑造；由阶层、性别与区位交叉构成的结构性障碍违背了机会均等原则。[[Argument_Phyo_2025_SocSci|(Phyo & Ilie, 2025, pp. 2–3)]]
 >
-> *In this paper, inequity reflects a lack of “equality of opportunity” to access higher education regardless of one’s individual background. This perspective allows for inequalities in access to higher education as long as they are predicated on individuals’ non-constrained choices, i.e., only driven by factors within their control. But any differences in how people access higher education based on the intersection of personal and structural factors are deemed inherently unfair.*
+> *In this paper, inequity reflects a lack of “[[Equality of Opportunity|equality of opportunity]]” to access higher education regardless of one’s individual background. This perspective allows for inequalities in access to higher education as long as they are predicated on individuals’ non-constrained choices, i.e., only driven by factors within their control. But any differences in how people access higher education based on the intersection of personal and structural factors are deemed inherently unfair.*
 
 > [!boundary]- 概念边界
 > - 不等于 [[Horizontal Stratification in Higher Education|高等教育横向分层]]：机会获得侧重能否迈入大学门槛的数量维度，横向分层侧重进入哪类等级院校或高回报专业的地位维度。

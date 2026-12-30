@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 29
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 30
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: 1712
 died: 1778
 lifespan: "1712–1778"
@@ -54,6 +54,7 @@ related_persons:
   - "[[Jin Li]]"
   - "[[Socrates]]"
   - "[[Francis Bacon]]"
+  - "[[David Hume]]"
   - "[[John Dewey]]"
   - "[[Jean Piaget]]"
   - "[[Immanuel Kant]]"
@@ -92,7 +93,7 @@ updated: 2026-12-30
 > - **1755** 出版《论人类不平等的起源与基础》，系统论证自然状态假设与私有财产引发的社会不平等。
 > - **1761** 出版书信体小说《新爱洛漪丝》，引领欧洲浪漫主义文学风潮。
 > - **1762** 同年出版政治哲学著作《社会契约论》与教育哲学著作《爱弥儿》；因宗教异见遭巴黎高等法院通缉并焚毁书籍，被迫流亡瑞士与英国。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 33–34)]]
-> - **1766–1767** 应大卫·休谟（David Hume）邀请避难英国。
+> - **1766–1767** 应[[David Hume|大卫·休谟]]（David Hume）邀请避难英国。
 > - **1770** 返回巴黎隐居，在贫困中完成自传名作《忏悔录》。
 > - **1778** 逝世于法国埃默农维尔；1794 年法国大革命期间其遗骸被隆重迁入巴黎先贤祠。
 

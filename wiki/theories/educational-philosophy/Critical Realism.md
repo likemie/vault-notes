@@ -5,7 +5,7 @@ aliases:
 summary: "罗伊·巴斯卡（Roy Bhaskar）创立的科学哲学与社会科学方法论框架。主张实在界、实际界与经验界的分层本体论，将因果关系确立为开放系统中潜在因果机制的激活或阻断；在教育研究与政策分析中，既用于解构循证教育与随机对照试验的均值黑箱，又通过“解释性批判”穿透表层修辞、揭示教育作为大国地缘博弈与意识形态推进工具的深层因果机制。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 64
+theory_related_count: 66
 theory_related_level: 6
 theory_related_stars: "💎💎"
 theory_related_color: "#fef3c7"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Empiricism]]"
   - "[[Epistemology]]"
   - "[[Cultural Capital]]"
+  - "[[Family Structure and Achievement]]"
   - "[[Interaction Effect]]"
   - "[[Class Size]]"
   - "[[Student Attitude]]"
@@ -69,6 +70,7 @@ related_methods:
   - "[[Implementation and Process Evaluation]]"
   - "[[Discourse Analysis]]"
 related_persons:
+  - "[[David Hume]]"
   - "[[Roy Bhaskar]]"
   - "[[Andrew Sayer]]"
   - "[[Ray Pawson]]"
@@ -90,14 +92,14 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-05-01'
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
 
 > [!theory-position] 理论定位
 > - **解释对象** 自然与社会系统（特别是教育等复杂开放系统）中的[[Causality|因果关系]]、深层生成机制、结构[[Emergence|涌现]]以及政策[[Discourse|话语]]背后的权力结构。
-> - **理论问题** 回应[[Positivism|实证主义]]将因果关系窄化为经验观察常态规则（休谟因果观）的还原论困境，同时克服极端的[[Constructivist Paradigm|社会建构主义]]完全否定客观实在与因果解释的相对主义倾向。
+> - **理论问题** 回应[[Positivism|实证主义]]将因果关系窄化为经验观察常态规则（[[David Hume|休谟]]因果观）的还原论困境，同时克服极端的[[Constructivist Paradigm|社会建构主义]]完全否定客观实在与因果解释的相对主义倾向。
 > - **理论类型** 科学哲学基础体系、社会[[Scientific Method|科学方法]]论与[[Ideology Critique|意识形态批判]][[Analytic Framework|分析框架]]。
 > - **知识位置** 由英国哲学家[[Roy Bhaskar|罗伊·巴斯卡]]（Roy Bhaskar）于 20 世纪 70 年代中后期创立，后经[[Andrew Sayer|安德鲁·塞耶]]（Andrew Sayer）、玛格丽特·阿彻（Margaret Archer）拓展至社会学与实在论社会科学，并由[[Ray Pawson|雷·波森]]（Ray Pawson）、特里·里格利（[[Terry Wrigley]]）与禹钟晸（Jung Ji Woo）等学者分别引申至循证政策批判、复杂教育评估与跨国政策话语的深层因果解构。
 
@@ -139,7 +141,7 @@ updated: 2026-12-21
 > 批判实在论拒绝[[Empiricism|经验主义]]将“实在”等同于“可观察到的现象”的[[Epistemology|认识论]]谬误（Epistemic Fallacy）。经验界仅包含被主体主观观察或测量到的感知与数据；实际界包含不论是否被观测均客观发生的事件与状态；而实在界则是包含深层社会结构、权力关系与生成性因果机制的客观根源。实在界深层机制的因果力始终存在，即便其受阻未能转化为实际事件，或发生后未进入实证测量视线，其本体论实在性依然完备。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, p. 117)]]; [[Argument_Wrigley_2018_BERJ|(Wrigley, 2018, p. 8)]]
 
 > [!example|notitle]
-> 在教育研究中，学生在测验中的量化分数仅属于“经验界”数据；教学互动中的特定问答事件属于“实际界”；而学生所属阶层[[Cultural Capital|文化资本]]、家庭结构以及学校管理控制制度等驱动学习行为的深层因果结构则属于“实在界”。若仅统计测验均值，研究将彻底遗失深层机制。
+> 在教育研究中，学生在测验中的量化分数仅属于“经验界”数据；教学互动中的特定问答事件属于“实际界”；而学生所属阶层[[Cultural Capital|文化资本]]、[[Family Structure and Achievement|家庭结构]]以及学校管理控制制度等驱动学习行为的深层因果结构则属于“实在界”。若仅统计测验均值，研究将彻底遗失深层机制。
 
 > [!theory-proposition] 命题二｜社会世界是由异质因果机制相互竞争与阻断的复杂开放系统
 > 自然科学实验室通过人为封闭（Closure）隔绝外部干扰以制造恒常因果规则；然而社会世界与教育环境是典型的“开放系统”，其中存在无数并发运作且往往相互拮抗的因果力量。任何特定政策干预或教学法所蕴含的因果倾向，在落地时必须与现场特定情境（如学校文化、师生信任度、社区经济水平）发生[[Interaction Effect|交互作用]]；机制可能被环境充分触发并促成期望结果，亦可能被恶劣环境完全阻断或抵消。[[Argument_Wrigley_2018_BERJ|(Wrigley, 2018, pp. 7, 12)]]; [[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, p. 117)]]

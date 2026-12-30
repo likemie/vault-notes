@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 7
+person_related_count: 8
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -23,6 +23,7 @@ tags:
   - theme/political-philosophy
   - theory/libertarianism
 related_concepts:
+  - "[[Distributive Justice]]"
   - "[[Self-Ownership]]"
   - "[[Minimal State]]"
   - "[[Organ Markets]]"
@@ -46,7 +47,7 @@ updated: 2026-12-30
 
 > [!person-profile] 人物档案
 > - **身份位置** 当代美国政治哲学家，[[Libertarianism|自由至上主义]]哲学辩护的核心代表人物。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, p. 62)]]
-> - **核心角色** 系统挑战以结果平等或基本需求满足为准绳的传统分配正义观念，将个人权利、自愿交换与[[Self-Ownership|自我所有权]]推至政治哲学辩论中心。
+> - **核心角色** 系统挑战以结果平等或基本需求满足为准绳的传统[[Distributive Justice|分配正义]]观念，将个人权利、自愿交换与[[Self-Ownership|自我所有权]]推至政治哲学辩论中心。
 > - **代表贡献** 提出[[Minimal State|最小国家]]的权利论辩护、初始持有正义与转让正义两项分配原则、威尔特·张伯伦（Wilt Chamberlain）思想实验，以及“对劳动所得征税等同于强迫劳动”的著名论断。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 62–66)]]
 
 ---

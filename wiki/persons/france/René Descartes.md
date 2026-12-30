@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 29
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 35
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1596"
 died: "1650"
 lifespan: "1596–1650"
@@ -31,16 +31,21 @@ tags:
 related_concepts:
   - "[[Epistemology]]"
   - "[[Meno]]"
+  - "[[Aesthetic Contemplation]]"
   - "[[Discourse]]"
+  - "[[Judgment of Taste]]"
+  - "[[Scientific Method]]"
   - "[[Paradigm]]"
   - "[[Critical Thinking]]"
   - "[[Mind and Its Wonders]]"
+  - "[[Sensual Cognition]]"
   - "[[Creativity]]"
   - "[[Empiricism]]"
+  - "[[Philosophical Aesthetics]]"
+  - "[[Aesthetic Truth]]"
   - "[[Reliability]]"
   - "[[Ontology]]"
-  - "[[Sensual Cognition]]"
-  - "[[Philosophical Aesthetics]]"
+  - "[[Aesthetic Autonomy]]"
   - "[[Reflexivity]]"
   - "[[Metacognition]]"
   - "[[Truth-Language]]"
@@ -49,15 +54,16 @@ related_theories:
 related_methods: []
 related_instruments: []
 related_persons:
-  - "[[René Descartes]]"
   - "[[Jin Li]]"
   - "[[Socrates]]"
   - "[[Plato]]"
   - "[[Baruch Spinoza]]"
   - "[[Gottfried Wilhelm Leibniz]]"
+  - "[[David Hume]]"
   - "[[Immanuel Kant]]"
-  - "[[Otto Neurath]]"
   - "[[Alexander Gottlieb Baumgarten]]"
+  - "[[Otto Neurath]]"
+  - "[[Michael Rutter]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Li_2012_Cambridge]]"
@@ -67,7 +73,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-22
-updated: 2026-12-07
+updated: 2026-12-30
 ---
 
 ---
@@ -88,7 +94,7 @@ updated: 2026-12-07
 > - **1596** 出生于法国图赖讷地区拉艾，就读于拉弗莱什耶稣会学院，接受严格的经院哲学、文学与数学训练。
 > - **1618** 前往荷兰加入拿骚莫里斯亲王的军队，结识科学家贝克曼（Isaac Beeckman），激发以数学统一物理学的学术抱负。
 > - **1619** 在多瑙河畔乌尔姆冬季驻地构想普遍科学（Mathesis Universalis）的宏大哲学计划。
-> - **1628** 定居荷兰，在宽松的学术环境中专注于哲学沉思与科学著述达二十年。
+> - **1628** 定居荷兰，在宽松的学术环境中专注于哲学[[Aesthetic Contemplation|沉思]]与科学著述达二十年。
 > - **1637** 匿名出版《谈谈方法》（*[[Discourse]] on Method*），附有《屈光学》《气象学》《几何学》三篇专论，创立解析几何。
 > - **1641** 出版拉丁文著作《第一哲学沉思集》（*Meditations on First Philosophy*），系统论证怀疑方法、上帝存在与心物二元论。
 > - **1649** 应瑞典女王克里斯蒂娜邀请前往斯德哥尔摩担任哲学导师，同年出版最后一部著作《论灵魂的激情》。
@@ -112,7 +118,7 @@ updated: 2026-12-07
 > >
 > > *Je pense, donc je suis.*
 
-> [!person-thesis] 主张二｜将严格知识局限于数学化的清晰且分明观念，将感官对象与审美判断排除出科学方法
+> [!person-thesis] 主张二｜将严格知识局限于数学化的清晰且分明观念，将感官对象与[[Judgment of Taste|审美判断]]排除出[[Scientific Method|科学方法]]
 > 笛卡尔复兴了柏拉图对感官对象的贬抑，将严格认知限定在能够进行数学推理与逻辑演绎的清晰且分明观念（*ideae clarae et distinctae*）；将鉴赏与审美判断判定为缺乏普遍方法论根基的主观评价，从而将无法上升为公理的感官经验证据排除在科学方法之外。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. 4)]]
 >
 > > [!thesis-quote] 《第一哲学沉思集》（1641）
@@ -123,22 +129,22 @@ updated: 2026-12-07
 ---
 
 > [!influence-path] 影响路径
-> - **哲学认识论路径** 将认识论确立为西方哲学的首要领域，深刻规定了[[Baruch Spinoza|斯宾诺莎]]、[[Gottfried Wilhelm Leibniz|莱布尼茨]]、洛克、休谟与[[Immanuel Kant|康德]]的思想议程。
+> - **哲学认识论路径** 将认识论确立为西方哲学的首要领域，深刻规定了[[Baruch Spinoza|斯宾诺莎]]、[[Gottfried Wilhelm Leibniz|莱布尼茨]]、洛克、[[David Hume|休谟]]与[[Immanuel Kant|康德]]的思想议程。
 > - **自然科学路径** 解析几何促成代数与几何学的贯通，机械论自然观为牛顿经典力学与近代物理科学确立了数学化[[Paradigm|范式]]。
 > - **教育与反思路径** 其方法性怀疑深刻影响了现代[[Critical Thinking|批判性思维]]训练；在跨文化比较中，其理智崇奉被李瑾界定为西方“[[Mind and Its Wonders|心智及其惊奇]]”学习传统的重要支柱。
 > - **历史通用语变迁映射** 安德森在《[[Imagined Community|想象的共同体]]》第二章指出，笛卡尔与帕斯卡时代仍大量使用拉丁文通信，而伏尔泰时代则完全转向法语，生动见证了欧洲跨国拉丁语学术共同体向世俗民族语言的深刻历史退缩。[[Argument_Anderson_2016_Verso_Ch02|(Anderson, 2016, pp. 18–19)]]
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Li_2012_Cambridge|Li (2012)]] — 梳理苏格拉底—柏拉图回忆说到笛卡尔我思的先天论演进，将笛卡尔怀疑定位为西方心智及其惊奇学习传统的哲学顶峰（p. 28）。
-> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 析笛卡尔数学化理性主义对感官与鉴赏的排斥，及其作为鲍姆加登创立感性认识科学对质面的思想史功能（p. 4）。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 析笛卡尔数学化理性主义对感官与鉴赏的排斥，及其作为[[Alexander Gottlieb Baumgarten|鲍姆加登]]创立[[Sensual Cognition|感性认识]]科学对质面的思想史功能（p. 4）。
 
 ---
 
 > [!person-network] 关系网络
 > - **思想前驱** [[Socrates]]、[[Plato]] — 笛卡尔的理性观念论被视为古典理性主义在近代认识论框架下的[[Creativity|创造性]]复兴。
-> - **学术论敌与批判者** [[Otto Neurath]] — 纽拉特以“海上修船”隐喻直接批判笛卡尔的绝对基础主义，提出整体主义反基础主义。
+> - **学术论敌与批判者** [[Otto Neurath]] — 纽[[Michael Rutter|拉特]]以“海上修船”隐喻直接批判笛卡尔的绝对基础主义，提出整体主义反基础主义。
 > - **哲学继承与对话者** [[Baruch Spinoza]]、[[Immanuel Kant]] — 斯宾诺莎以一元论改造其心物体系，康德以批判哲学综合理性主义与[[Empiricism|经验主义]]。
-> - **美学思想对质面** [[Alexander Gottlieb Baumgarten|亚历山大·戈特利布·鲍姆加登]] — 针对笛卡尔将感官经验排除出科学方法的倾向，创立感性认识科学为艺术与审美真理辩护。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. 4)]]
+> - **[[Philosophical Aesthetics|美学]]思想对质面** [[Alexander Gottlieb Baumgarten|亚历山大·戈特利布·鲍姆加登]] — 针对笛卡尔将感官经验排除出科学方法的倾向，创立感性认识科学为艺术与[[Aesthetic Truth|审美真理]]辩护。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. 4)]]
 
 ---
 
@@ -163,7 +169,7 @@ updated: 2026-12-07
 > | [[Epistemology]] | 概念 | 将认识论确立为近代哲学的首要论题，取代古代经院哲学的[[Ontology\|本体论]]优先。 |
 > | [[Ontology]] | 概念 | 确立思维实体与广延实体的心物二元论形而上学构型。 |
 > | [[Sensual Cognition\|感性认识]] | 概念 | 笛卡尔对感官认识的排斥构成感性认识理论建立的反向推动力。 |
-> | [[Philosophical Aesthetics\|哲学美学]] | 概念 | 笛卡尔将鉴赏归为主观价值判断，成为后世确立审美自律的论争焦点。 |
+> | [[Philosophical Aesthetics\|哲学美学]] | 概念 | 笛卡尔将鉴赏归为主观价值判断，成为后世确立[[Aesthetic Autonomy\|审美自律]]的论争焦点。 |
 > | [[Critical Thinking]] | 概念 | 笛卡尔方法性怀疑为现代批判性思维与[[Reflexivity\|反思性]]求证提供方法论源泉。 |
 > | [[Metacognition]] | 概念 | 将人类存在的最终确证归结为主体对自身思维的元认知监控意识。 |
 > | [[Mind and Its Wonders]] | 概念 | 李瑾界定的西方学习传统核心主题，笛卡尔我思构成了该传统的理性主义顶峰。 |

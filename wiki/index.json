@@ -6445,6 +6445,19 @@
     ]
   },
   {
+    "title": "Contractual Reciprocity",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Contractual Reciprocity.md",
+    "aliases": [
+      "互惠义务",
+      "受益义务",
+      "契约互惠",
+      "基于受益的义务",
+      "Benefit-Based Obligation",
+      "Reciprocity Obligation"
+    ]
+  },
+  {
     "title": "Critical Educational Science",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Critical Educational Science.md",
@@ -6645,6 +6658,14 @@
       "Billigungsvermögen",
       "faculty of approbation",
       "interesseloses Wohlgefallen"
+    ]
+  },
+  {
+    "title": "Distributive Justice",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Distributive Justice.md",
+    "aliases": [
+      "分配正义"
     ]
   },
   {
@@ -6934,6 +6955,18 @@
       "现象学还原",
       "括弧化",
       "悬搁"
+    ]
+  },
+  {
+    "title": "Equality of Opportunity",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Equality of Opportunity.md",
+    "aliases": [
+      "机会平等",
+      "形式机会平等",
+      "公平机会平等",
+      "Formal Equality of Opportunity",
+      "Fair Equality of Opportunity"
     ]
   },
   {
@@ -41680,6 +41713,16 @@
     "aliases": [
       "戴维·赫尔德",
       "Held, D."
+    ]
+  },
+  {
+    "title": "David Hume",
+    "type": "person",
+    "path": "wiki/persons/uk/David Hume.md",
+    "aliases": [
+      "大卫·休谟",
+      "休谟",
+      "Hume, D."
     ]
   },
   {

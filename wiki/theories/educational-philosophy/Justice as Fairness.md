@@ -8,7 +8,7 @@ aliases:
 summary: "约翰·罗尔斯在《正义论》中提出的自由主义平等主义分配正义理论，以无知之幕下的假设性社会契约和道德任意性论证为双支柱，确立平等基本自由原则与差异原则，并以正当期望的资格取代道德应得作为分配基准。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 20
+theory_related_count: 22
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -19,12 +19,14 @@ tags:
   - theme/equality
 related_concepts:
   - "[[Social Contract]]"
+  - "[[Distributive Justice]]"
   - "[[Veil of Ignorance]]"
   - "[[Difference Principle]]"
   - "[[Moral Desert]]"
   - "[[Moral Arbitrariness]]"
   - "[[Harm Principle]]"
   - "[[Epistemic Inequality]]"
+  - "[[Equality of Opportunity]]"
   - "[[Home Environment]]"
   - "[[Research Question]]"
   - "[[Discourse]]"
@@ -55,7 +57,7 @@ updated: 2026-12-30
 > [!theory-position] 理论定位
 > - **解释对象** 社会基本结构如何公正分配公民的基本权利、义务、收入、财富、权力与机会。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 140, 152)]]
 > - **理论问题** 回应实际[[Social Contract|社会契约]]缺少自足公平标准、[[Utilitarianism|功利主义]]可能牺牲少数群体基本权利，以及[[Libertarianism|自由至上主义]]与精英唯才制放任道德任意因素主宰分配份额的困境。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 141–143, 151–155)]]
-> - **理论类型** 规范政治哲学理论与社会契约论分配正义框架。
+> - **理论类型** 规范政治哲学理论与社会契约论[[Distributive Justice|分配正义]]框架。
 > - **知识位置** 承接[[John Locke|约翰·洛克]]（John Locke）与[[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）的社会契约传统，构筑当代美国政治哲学中极具代表性的平等主义正义体系，与功利主义、自由至上主义及唯才主义形成直接竞争。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 140, 157, 166)]]
 
 > [!claim] 核心判断
@@ -96,7 +98,7 @@ updated: 2026-12-30
 > 医疗薪酬差异的制度检验：若给予医生高于公交司机的薪酬能够增加贫困农村地区（如阿巴拉契亚山区）的优质医疗供给，该薪酬差距符合差异原则；若高薪仅催生比佛利山庄更多的整容医生而未改善弱势群体就医条件，则难以获得正当性。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, p. 152)]]
 
 > [!theory-proposition] 命题三｜分配正义应消除出身、社会境遇与自然天赋的道德任意性，且以正当期望的资格取代道德应得
-> 封建世袭制受出身偶然支配，[[Libertarianism|自由至上主义]]仅提供形式机会平等而听任家庭与教育优势主导起点，公平唯才制虽通过启蒙计划与教育补偿拉齐起跑线却仍听任自然彩票主宰胜负。[[Difference Principle|差异原则]]鼓励天赋者施展才能而不人为削弱其能力，同时将市场回报纳入惠及最不利者的制度安排；由于自然天赋、由早期[[Home Environment|家庭环境]]塑造的努力意愿以及特定社会恰好珍视哪些技能均属道德任意因素，分配正义的目标是兑现制度规则确立后的正当期望资格，而非按内在德性兑现[[Moral Desert|道德应得]]。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 153–164)]]
+> 封建世袭制受出身偶然支配，[[Libertarianism|自由至上主义]]仅提供[[Equality of Opportunity|形式机会平等]]而听任家庭与教育优势主导起点，公平唯才制虽通过启蒙计划与教育补偿拉齐起跑线却仍听任自然彩票主宰胜负。[[Difference Principle|差异原则]]鼓励天赋者施展才能而不人为削弱其能力，同时将市场回报纳入惠及最不利者的制度安排；由于自然天赋、由早期[[Home Environment|家庭环境]]塑造的努力意愿以及特定社会恰好珍视哪些技能均属道德任意因素，分配正义的目标是兑现制度规则确立后的正当期望资格，而非按内在德性兑现[[Moral Desert|道德应得]]。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 153–164)]]
 
 > [!example|notitle]
 > 高校招生与税制争论：围绕大学招生纳入族裔多元化考量或提高富人税率的争论，往往在道德应得与正当期望资格之间拉锯；按罗尔斯框架，高分申请者或高收入者只有在招生标准或税收制度规则先行确立后，才对规则所承诺的录取或税后收入享有正当资格，不能以道德应得反过来决定制度规则本身。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 160–162)]]

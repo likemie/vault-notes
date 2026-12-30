@@ -7,7 +7,7 @@ aliases:
 summary: "约翰·罗尔斯正义论中的第二正义原则，规定只有能够改善社会最不利成员处境的社会与经济不平等才具有正当性；将自然天赋分布视为共同资产，在不削弱才能发挥的前提下通过制度安排共享收益。"
 type: concept
 domain: "educational-philosophy"
-related_count: 12
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -17,7 +17,9 @@ tags:
   - theme/equality
 related_concepts:
   - "[[Social Economy]]"
+  - "[[Distributive Justice]]"
   - "[[Student Attitude]]"
+  - "[[Equality of Opportunity]]"
   - "[[Moral Arbitrariness]]"
   - "[[Moral Desert]]"
   - "[[Veil of Ignorance]]"
@@ -61,11 +63,11 @@ updated: 2026-12-30
 
 ---
 
-> [!contrast-table|notitle] 四种分配正义理论中的差异原则定位
+> [!contrast-table|notitle] 四种[[Distributive Justice|分配正义]]理论中的差异原则定位
 > | 分配正义理论 | 核心制度特征 | 对道德任意因素的[[Student Attitude\|态度]] |
 > |---|---|---|
 > | **封建或种姓制度** | 基于出身的固定等级秩序 | 直接由出身偶然决定收入、权力与机会 |
-> | **[[Libertarianism\|自由至上主义]]** | 自由市场配合形式机会平等 | 消除法定身份壁垒，听任家庭财富与教育差距左右起点 |
+> | **[[Libertarianism\|自由至上主义]]** | 自由市场配合[[Equality of Opportunity\|形式机会平等]] | 消除法定身份壁垒，听任家庭财富与教育差距左右起点 |
 > | **公平唯才制** | 自由市场配合公平机会平等（如[[Head Start\|启蒙计划]]与教育补偿） | 试图矫正社会经济劣势，仍听任自然天赋抽签主宰结果 |
 > | **平等主义（差异原则）** | 社会基本结构将自然天赋分布视为共同资产 | 避免出身、社会境遇与自然天赋决定分配份额，仅允许惠及最不利者的差异 |
 

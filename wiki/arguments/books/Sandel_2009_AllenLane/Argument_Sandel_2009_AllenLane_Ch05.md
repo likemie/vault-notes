@@ -10,7 +10,7 @@ title: "Argument_Sandel_2009_AllenLane_Ch05"
 argument_key: "Argument_Sandel_2009_AllenLane_Ch05"
 argument_display_title: "Justice: What’s the right thing to do? Allen Lane"
 argument_kind: "book-chapter"
-argument_related_count: 26
+argument_related_count: 27
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#fef3c7"
@@ -57,6 +57,7 @@ related_persons:
   - "[[Immanuel Kant]]"
   - "[[John Rawls]]"
   - "[[John Locke]]"
+  - "[[David Hume]]"
   - "[[Jeremy Bentham]]"
   - "[[Aristotle]]"
   - "[[John Stuart Mill]]"
@@ -140,7 +141,7 @@ updated: 2026-12-30
 > - **1724** 出生于东普鲁士柯尼斯堡清贫马具匠家庭，双亲信仰强调内在宗教生活与行善的[[Protestant Pietism|虔敬派]]，终生未离故乡。
 > - **1740** 十六岁进入柯尼斯堡大学，毕业后曾任家庭教师。
 > - **1755** 三十一岁获聘按听课人数计酬的无薪讲师，每周讲授约二十堂课，涵盖形而上学、逻辑学、伦理学、法学、地理学与人类学。
-> - **1781** 五十七岁出版首部巨著《纯粹理性批判》，挑战大卫·休谟（David Hume）与洛克的[[Empiricism|经验论]]知识观。
+> - **1781** 五十七岁出版首部巨著《纯粹理性批判》，挑战[[David Hume|大卫·休谟]]（David Hume）与洛克的[[Empiricism|经验论]]知识观。
 > - **1785** 晚于[[Jeremy Bentham|杰里米·边沁]]《道德与立法原理导论》五年（Bentham, 1780）发表《道德形而上学原理》，介于美国革命（1776）与法国大革命（1789）之间，拒斥功利主义与[[Aristotle|亚里士多德]]（Aristotle）式德性进路，为普遍人权确立严苛的自由根基。
 
 > [!critique] 康德反驳功利主义的三重理由（pp. 106–108）

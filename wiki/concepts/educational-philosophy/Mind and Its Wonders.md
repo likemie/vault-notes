@@ -6,7 +6,7 @@ aliases:
 summary: "文化心理学与教育哲学概念，李瑾界定的西方学习传统四大基石之一；指涉西方文化将人类理智、心智与认知能力确立为探究核心的传统，涵盖先天论、经验论与批判哲学的持久论辩，并在现代认知科学与发展心理学中延续为对范畴分类与理性思维机制的系统探究。"
 type: concept
 domain: "educational-philosophy"
-related_count: 25
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -26,9 +26,11 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Theory of Knowledge]]"
   - "[[Meno]]"
+  - "[[Platonic Ideas]]"
   - "[[Epistemology]]"
   - "[[Western Learner]]"
   - "[[Examined Life]]"
+  - "[[Student Attitude]]"
   - "[[Source of Knowledge]]"
   - "[[Causality]]"
   - "[[Language Skills]]"
@@ -41,6 +43,7 @@ related_persons:
   - "[[Socrates]]"
   - "[[Plato]]"
   - "[[René Descartes]]"
+  - "[[David Hume]]"
   - "[[Noam Chomsky]]"
   - "[[George Berkeley]]"
   - "[[Immanuel Kant]]"
@@ -50,7 +53,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-22
-updated: 2026-11-20
+updated: 2026-12-30
 ---
 
 ---
@@ -86,7 +89,7 @@ updated: 2026-11-20
 
 > [!feature] 核心要素
 > - **认知官能的优先性** 将理智（intellect）与心智置于感官经验之上，视其为人类遵循逻辑、分析概括与保持理性的独有禀赋。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 27–28, 37)]]
-> - **跨越学派的共同焦点** 无论先天论（[[Socrates|苏格拉底]]、[[Plato|柏拉图]]、[[René Descartes|笛卡尔]]）与[[Empiricism|经验论]]（洛克、休谟）在知识起源上存在何种争论，双方均将心智自身运作机制置于哲学的核心地位。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 27–30, 40)]]
+> - **跨越学派的共同焦点** 无论先天论（[[Socrates|苏格拉底]]、[[Plato|柏拉图]]、[[René Descartes|笛卡尔]]）与[[Empiricism|经验论]]（洛克、[[David Hume|休谟]]）在知识起源上存在何种争论，双方均将心智自身运作机制置于哲学的核心地位。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 27–30, 40)]]
 > - **现代科学的[[Paradigm|范式]]承继** 现代认知科学与实验心理学对范畴分类、[[Metacognition|元认知]]意识与神经回路的探究，构成了西方心智探索传统的当代实证延展。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 30, 39–40)]]
 
 > [!logic-map]- 西方学习模型中因果系统与心智定位
@@ -125,7 +128,7 @@ updated: 2026-11-20
 ---
 
 > [!dev-timeline] 概念演变
-> - **古典哲学源流（公元前5–4世纪）** 苏格拉底[[Meno|回忆说]]与柏拉图理念论确立心智与普遍概念优于感官表象的理性主义基石。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 27–28, 37–38)]]
+> - **古典哲学源流（公元前5–4世纪）** 苏格拉底[[Meno|回忆说]]与[[Platonic Ideas|柏拉图理念]]论确立心智与普遍概念优于感官表象的理性主义基石。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 27–28, 37–38)]]
 > - **近代[[Epistemology|认识论]]分化与融合（17–18世纪）** 笛卡尔以“我思”确立元认知怀疑主体；洛克白板说、休谟印象论与[[George Berkeley|贝克莱]]心智实在论展开经验论论战；[[Immanuel Kant|康德]]以先验范畴调和先天论与经验论。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 28–30, 39–40)]]
 > - **现代认知革命与语言学突破（20世纪中叶）** 乔姆斯基提出先天生成语法；认知心理学将心智操作化为信息加工系统。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 28–29, 39)]]
 > - **2012 — 文化心理学学习信念模型确立** 李瑾出版《文化学习模型》（*Cultural Foundations of Learning*），系统提炼“心智及其惊奇”作为西方学习传统四大基石之一，与东亚儒家修身模型形成文化对比。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 26–41)]]
@@ -157,7 +160,7 @@ updated: 2026-11-20
 > |:-----|:-----|:-----|
 > | [[Western Learner]] | 概念 | 西方学习者的核心特质体现为拥有健全心智并善于运用其认知官能。 |
 > | [[Certainty of Knowledge]] | 概念 | 知识的确定性是西方学习模型的目标，心智及其运作是达成该目标的手段。 |
-> | [[Examined Life]] | 概念 | 审视反思态度推动心智突破权威盲从并开展持续的批判性探究。 |
+> | [[Examined Life]] | 概念 | 审视反思[[Student Attitude\|态度]]推动心智突破权威盲从并开展持续的批判性探究。 |
 > | [[Self-Cultivation]] | 概念 | 东亚儒家文化对应的核心学习模型，强调德性修养与整全人格建构。 |
 > | [[Metacognition]] | 概念 | 笛卡尔“我思”展示的心智对自我思维过程的反思与监控能力。 |
 > | [[Empiricism]] | 概念 | 围绕心智[[Source of Knowledge\|知识来源]]与先天论展开长达两个世纪理论论战的经验论立场。 |

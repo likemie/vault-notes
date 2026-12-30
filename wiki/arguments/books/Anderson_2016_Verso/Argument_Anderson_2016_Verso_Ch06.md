@@ -10,7 +10,7 @@ title: "Argument_Anderson_2016_Verso_Ch06"
 argument_key: "Argument_Anderson_2016_Verso_Ch06"
 argument_display_title: "Imagined Communities: Reflections on the Origin and Spread of Nationalism · Ch06"
 argument_kind: "book-chapter"
-argument_related_count: 32
+argument_related_count: 33
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#fef3c7"
@@ -54,6 +54,7 @@ related_persons:
   - "[[Vajiravudh]]"
   - "[[Bipin Chandra Pal]]"
   - "[[Hugh Seton-Watson]]"
+  - "[[David Hume]]"
   - "[[Thomas Jefferson]]"
   - "[[Benjamin Franklin]]"
   - "[[Eric Hobsbawm]]"
@@ -67,7 +68,7 @@ related_facts:
   - "[[Russification of Finland]]"
 status: draft
 created: 2026-11-12
-updated: 2026-11-15
+updated: 2026-12-30
 ---
 
 ---
@@ -180,7 +181,7 @@ updated: 2026-11-15
 > [!sub-claim] 2. 苏格兰因仕途畅通融入英国，反映出早期海外殖民的前民族性质
 
 > [!warrant]- 纳恩之谜与畅通无阻的行政仕途
-> 汤姆·纳恩在《不列颠的破裂》中提出疑问：18世纪末苏格兰拥有崛起的资产阶级与杰出的启蒙学者（如大卫·休谟、亚当·斯密），为何没有出现苏格兰民族独立运动？安德森指出，这不能简单归因于时代尚未成熟，因为北美起草独立宣言的[[Thomas Jefferson|杰斐逊]]与[[Benjamin Franklin|富兰克林]]深受苏格兰启蒙学者影响。真正原因在于语言同化与仕途畅通：苏格兰低地消灭了高地盖尔语文化，苏格兰精英畅通无阻地进入伦敦议会、帝国文官系统与全球商贸网络，分享了帝国的统治红利（pp. 90–92）。
+> 汤姆·纳恩在《不列颠的破裂》中提出疑问：18世纪末苏格兰拥有崛起的资产阶级与杰出的启蒙学者（如[[David Hume|大卫·休谟]]、亚当·斯密），为何没有出现苏格兰民族独立运动？安德森指出，这不能简单归因于时代尚未成熟，因为北美起草独立宣言的[[Thomas Jefferson|杰斐逊]]与[[Benjamin Franklin|富兰克林]]深受苏格兰启蒙学者影响。真正原因在于语言同化与仕途畅通：苏格兰低地消灭了高地盖尔语文化，苏格兰精英畅通无阻地进入伦敦议会、帝国文官系统与全球商贸网络，分享了帝国的统治红利（pp. 90–92）。
 
 > [!tension] 苏格兰未出现独立运动的两种解释
 > - **时代错置论（[[Eric Hobsbawm|霍布斯鲍姆]]）** 认为18世纪末谈论苏格兰民族主义属于时代错置，将经济与思想繁荣同民族运动割裂开来。（p. 91）

@@ -9,7 +9,7 @@ aliases:
 summary: "以经验观察、受控检验与假设证伪为基础的系统性探究程序；传统实证主义将其预设为贯通自然与社会的普适法则，当代科学哲学与科学教育将其重构为多元情境化的社会认识论实践，而在跨国治理中其亦被超国家机构包装为客观中立的科学决策品牌以推行去政治化协调。"
 type: concept
 domain: "educational-philosophy"
-related_count: 131
+related_count: 133
 related_level: 13
 related_stars: "💎💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -125,12 +125,14 @@ related_persons:
   - "[[Sotiria Grek]]"
   - "[[Michael Kratsios]]"
   - "[[Francis Bacon]]"
+  - "[[John Stuart Mill]]"
   - "[[Karl Popper]]"
   - "[[Hans-Georg Gadamer]]"
   - "[[Immanuel Kant]]"
   - "[[Dashun Wang]]"
   - "[[Albert-László Barabási]]"
   - "[[Christof Wecker]]"
+  - "[[David Hume]]"
   - "[[John Hattie]]"
   - "[[Frankfurt School]]"
 related_facts:
@@ -160,7 +162,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-13
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -314,7 +316,7 @@ updated: 2026-12-29
 > [!dev-timeline] 概念演变
 > - **17 世纪 — [[Francis Bacon|培根]]经验归纳法奠定近代科学基础** [[Francis Bacon|弗朗西斯·培根]]提出经验归纳法，主张通过系统观察与实验事实积累发现自然规律，奠定了实验科学的方法论先导。
 > - **1810–1830 年代 — 启蒙现代性与跨国社会科学改良构想** 朱利安与孔德将科学方法外推至人类社会事务，主张通过分析式[[Questionnaire|问卷]]与系统观察表采集经验事实服务于全人教化。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|(Kaloyannaki & Kazamias, 2009)]]
-> - **19 世纪中后期 — [[Positivism|实证主义]]法典化与社会学独立学科确立** 孔德与密尔系统确立实证[[Epistemology|认识论]]阶梯与经验因果归纳法则，奠定了现代统计与[[Survey Research|调查研究]]的实证根基。[[Argument_Cohen_Manion_Morrison_2011_Routledge|(Cohen et al., 2011)]]
+> - **19 世纪中后期 — [[Positivism|实证主义]]法典化与社会学独立学科确立** 孔德与[[John Stuart Mill|密尔]]系统确立实证[[Epistemology|认识论]]阶梯与经验因果归纳法则，奠定了现代统计与[[Survey Research|调查研究]]的实证根基。[[Argument_Cohen_Manion_Morrison_2011_Routledge|(Cohen et al., 2011)]]
 > - **20 世纪前半叶 — 逻辑实证主义鼎盛与波普尔[[Falsification|证伪主义]]确立** 维也纳学派追求完全经验证实，波普尔（[[Karl Popper]]）提出证伪主义标准，确立检验与潜在反驳的核心标尺。
 > - **1960 — [[Hans-Georg Gadamer|伽达默尔]]《[[Truth and Method|真理与方法]]》批判人文学科效仿自然科学方法论** [[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）指出，[[Immanuel Kant|康德]]主观化[[Philosophical Aesthetics|美学]]贬损了自然科学之外的一切认知观念，迫使人文学科效仿自然科学方法论操作，反而导致艺术等对象的真理迷失；他论证世上并无现成方法论足以敞开[[Aesthetic Truth|艺术真理]]，须以[[Philosophical Hermeneutics|哲学诠释学]]重建艺术的认知地位。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 189–190)]]
 > - **20 世纪 60–80 年代 — 库恩[[Paradigm|范式]]革命与[[Interpretive Paradigm|反实证主义]]哲学高涨** 库恩揭示常规科学与范式转换的历史社会嵌入性，科学方法纯粹客观中立的神话被打破；诠释学派与[[Critical Theory|批判理论]]崛起。
@@ -352,7 +354,7 @@ updated: 2026-12-29
 > - **僵化学生的[[Epistemological Beliefs|认识论信念]]** 中小学科学教育长期将科学方法教条化为“一步步执行的实验室步骤”。这导致学生发展出了极为幼稚的[[Formal Epistemology|形式认识论]]——他们误以为做实验就是“为了证明预设是正确的”，把理论视为“不需要证据的猜测”，完全忽视了科学方法背后的[[Creativity|创造性]]、暂定性与模型建构的复杂本质。[[Argument_Sandoval_2005_SE|(Sandoval, 2005, p. 642)]]; [[Argument_Kelly_Licona_2018_EpistemicPractices|(Kelly & Licona, 2018, pp. 144–145)]]
 > - **[[Evidence-Based Teaching|循证教学]]的“[[Folk-View of Science|民间科学观]]”误读** 循证教学倡导者将科学方法简化为受控实验确证阶段，忽视观察、建模、猜想与直觉在天文学、气象学、流行病学及重[[Big Science|大科学]]发现中的核心作用，并将无理论支撑的五步实验公式强加于开放教育系统。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, pp. 110–112, 117–118)]]
 
-> [!warning|limits] 适用局限与休谟鸿沟
+> [!warning|limits] 适用局限与[[David Hume|休谟]]鸿沟
 > 科学方法擅长揭示现象之间的经验相关与因果机制，但无法跨越逻辑上的“休谟鸿沟”（自然主义谬误）——实然经验数据无法直接推导出应然伦理价值判断；若将教育政策的价值取向完全交由所谓“实证数据”裁决，必然滑向技术统治论与价值虚无主义。
 
 ---

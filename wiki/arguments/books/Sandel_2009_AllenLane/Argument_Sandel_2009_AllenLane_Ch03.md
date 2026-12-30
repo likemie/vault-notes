@@ -10,7 +10,7 @@ title: "Argument_Sandel_2009_AllenLane_Ch03"
 argument_key: "Argument_Sandel_2009_AllenLane_Ch03"
 argument_display_title: "Justice: What’s the right thing to do? Allen Lane"
 argument_kind: "book-chapter"
-argument_related_count: 16
+argument_related_count: 17
 argument_related_level: 1
 argument_related_stars: "⭐"
 argument_related_color: "#fef3c7"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Assisted Suicide]]"
   - "[[Minimal State]]"
   - "[[Commodification]]"
+  - "[[Distributive Justice]]"
   - "[[Trolley Problem]]"
   - "[[Organ Markets]]"
 related_theories:
@@ -151,7 +152,7 @@ updated: 2026-12-30
 > [!claim|step] 论证步骤二　自由交换必然打破平等模式，对劳动所得征税等同于强迫劳动
 > [[Robert Nozick|罗伯特·诺齐克]]在《无政府、国家与乌托邦》（Nozick, 1974）中以初始持有正义和转让正义取代结果平等模式，借篮球巨星票房案例揭示自由选择必然打破任何预设分配模式，并依托[[Self-Ownership|自我所有权]]将征税与强迫劳动、奴役连成同一道德连续体。（pp. 62–66）
 
-> [!sub-claim] 1. 分配正义取决于初始持有与自愿转让，仅历史掠夺允许矫正
+> [!sub-claim] 1. [[Distributive Justice|分配正义]]取决于初始持有与自愿转让，仅历史掠夺允许矫正
 
 > [!feature] 诺齐克持有正义的程序原则与历史矫正条款（Nozick, 1974）
 > - **强权利起点与最小国家结论** 诺齐克开篇指出，个人权利强大而深远，足以让人反问国家究竟还有什么可做；由此推导出唯有负责履行契约、防范暴力盗窃与欺诈的[[Minimal State|最小国家]]才具正当性。任何职能更广泛的国家都会强迫公民行善（如向富人征税济贫），进而侵犯个人自由处置财产的权利。（p. 62）

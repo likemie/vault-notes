@@ -10,7 +10,7 @@ title: "Argument_Wrigley_2019_ERE"
 argument_key: "Argument_Wrigley_2019_ERE"
 argument_display_title: "Evidence-based teaching: a simple view of 'science'"
 argument_kind: "journal-article"
-argument_related_count: 82
+argument_related_count: 86
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -46,9 +46,11 @@ related_concepts:
   - "[[Professional Judgment]]"
   - "[[Alienation]]"
   - "[[Intentionality]]"
+  - "[[Proxy Indicator]]"
   - "[[Academic Achievement]]"
   - "[[Construct Validity]]"
   - "[[Causality]]"
+  - "[[Contextual Variability]]"
   - "[[Hawthorne Effect]]"
   - "[[Effective Teaching]]"
   - "[[Independent Variable]]"
@@ -67,6 +69,7 @@ related_concepts:
   - "[[Bildung]]"
   - "[[Research Literacy]]"
   - "[[Primary and Secondary Documents]]"
+  - "[[Curriculum Narrowing]]"
   - "[[Hypothesis]]"
   - "[[Enlightenment]]"
 related_theories:
@@ -99,6 +102,7 @@ related_persons:
   - "[[Steven Rose]]"
   - "[[B. F. Skinner]]"
   - "[[Lev Vygotsky]]"
+  - "[[David Hume]]"
   - "[[Stephen Gorard]]"
   - "[[Tom Bennett]]"
   - "[[Adrian Simpson]]"
@@ -120,7 +124,7 @@ sources:
 part_of: ""
 status: draft
 created: '2026-05-01'
-updated: 2026-12-15
+updated: 2026-12-30
 year: 2019
 doi: "10.1080/13803611.2019.1617992"
 citation_aliases:
@@ -204,13 +208,13 @@ isbn: ""
 
 > [!feature] 还原论在教育实践中的后果
 > - **[[Alienation|异化]]学习与控制技术** 忽视能动性、[[Intentionality|意向性]]与反思会重演泰勒制科学管理（通过时间动作研究设定量化指标并将工序拆解为重复动作以压制工人创造力，Umney, 2018, p. 66），以及巴甫洛夫与[[B. F. Skinner|斯金纳]][[Behaviorism|行为主义]]把圈养动物学习等同于自由人类、以机械奖惩替代[[Lev Vygotsky|维果茨基]]式语言与文化工具中介的路径，最终生产出[[Alienation|异化]]学习。
-> - **学生被简化为代理指标** 教学互动的动态过程被切分为离散的干预措施，学生成为平均学习接收者；[[Academic Achievement|学业成就]]不同于物理体积，进步也不同于长度或加速度，只能经由代理指标进入计算，引发[[Construct Validity|构念效度]]缺陷与可重复性困境，限定了研究能够提出的问题范围。
+> - **学生被简化为[[Proxy Indicator|代理指标]]** 教学互动的动态过程被切分为离散的干预措施，学生成为平均学习接收者；[[Academic Achievement|学业成就]]不同于物理体积，进步也不同于长度或加速度，只能经由代理指标进入计算，引发[[Construct Validity|构念效度]]缺陷与可重复性困境，限定了研究能够提出的问题范围。
 > - **削弱教师的理论反思** 排斥理论需求的单维研究模式使科学研究话语具有强迫性，抑制教师结合特定学生处境与教育理论反思阻滞学习进步的因素。
 
 ---
 
 > [!claim|step] 论证步骤二　药物试验的规则在课堂里行不通，统计相关也推不出[[Causality|因果性]]
-> 教育领域直接移植药物试验的制度模板，却忽略了人的能动性、班级预成结构与干预情境差异，同时将经验层面的统计关联误作因果解释。
+> 教育领域直接移植药物试验的制度模板，却忽略了人的能动性、班级预成结构与干预[[Contextual Variability|情境差异]]，同时将经验层面的统计关联误作因果解释。
 
 > [!sub-claim] 1. 教育试验做不到双盲、去干扰抽样与空白对照
 
@@ -231,7 +235,7 @@ isbn: ""
 > [!sub-claim] 3. 只测干预前后的分数变化、不追问内在机制，无法确立因果
 
 > [!warrant] 为何相关与高发生率不足以建立因果
-> 许多 EEF 资助的试验（如 Gorard et al., 2016 对 11–12 岁学生读写补救项目 [[Fresh Start]] 的评估）从不追问读写困难究竟由何引起，报告摘要与技术附录亦隐去因果讨论。大卫·休谟（David Hume, 1748/1975, section VII）早已指出重复出现无法确立因果性，[[Stephen Gorard|斯蒂芬·戈拉德]]（Stephen Gorard）及其合著研究（Gorard & See, 2013, p. 22）亦批评期刊充斥着不假思索的因果论（Abbot, 1998, p. 149），研究者常把[[Hierarchical Linear Model|多层线性模型]]、结构方程模型或路径分析所得的复杂相关随意表述为因果。批判实在论则进一步指出实在层、实际层与经验层的错位：深层因果力在开放系统中可能未被触发，或因环境及其他力量而受阻（Bhaskar, 1978; Sayer, 2000, pp. 10–19），因而需要[[Qualitative Observation|质性观察]]参与假说形成与概念界定（Lingenfelter, 2016, p. 114）。
+> 许多 EEF 资助的试验（如 Gorard et al., 2016 对 11–12 岁学生读写补救项目 [[Fresh Start]] 的评估）从不追问读写困难究竟由何引起，报告摘要与技术附录亦隐去因果讨论。[[David Hume|大卫·休谟]]（David Hume, 1748/1975, section VII）早已指出重复出现无法确立因果性，[[Stephen Gorard|斯蒂芬·戈拉德]]（Stephen Gorard）及其合著研究（Gorard & See, 2013, p. 22）亦批评期刊充斥着不假思索的因果论（Abbot, 1998, p. 149），研究者常把[[Hierarchical Linear Model|多层线性模型]]、结构方程模型或路径分析所得的复杂相关随意表述为因果。批判实在论则进一步指出实在层、实际层与经验层的错位：深层因果力在开放系统中可能未被触发，或因环境及其他力量而受阻（Bhaskar, 1978; Sayer, 2000, pp. 10–19），因而需要[[Qualitative Observation|质性观察]]参与假说形成与概念界定（Lingenfelter, 2016, p. 114）。
 
 > [!feature] 建立可行因果模型的四项条件（Gorard, 2013; cited in Gorard & See, 2013, p. 4）
 > - **重复关联** 关联必须强、清晰可观察、可复制，且特定指向[[Independent Variable|自变量]] X 与[[Dependent Variable|因变量]] Y。
@@ -306,7 +310,7 @@ isbn: ""
 > 1. **民间科学观的修辞错位** EBT 倡导者将科学等同于确证阶段的受控实验，忽略了观察、建模、猜想与直觉在自然科学中的基础地位，并借助科学与迷信二分话语排斥其他教育研究范式。
 > 2. **开放系统与本体论不可还原性** 教育属于概率运作的开放系统、自我反馈的递归系统与意义交换的符号系统，无法满足药物试验的双盲、同质去干扰抽样与安慰剂对照前提，经验层面的统计规则也不能取代深层因果机制解释。
 > 3. **四级溯源揭示信息剔除** 追踪 EEF 工具包体育参与条目显示，从原始情境项目（[[Playing for Success]]）到元分析再到工具包均值（0.17），每一步简化都在过滤自我选择偏差、失焦纳入研究与[[Primary and Secondary Documents|原始文献]]的无因果警告。
-> 4. **课程窄化与替代路径** 将证据限定为数值效应量会服务于新自由主义竞争治理并边缘化教育的多重人文目的；真正科学的研究素养应以理论与相关性为基准开展解释性综合，追问“正在发生什么”。
+> 4. **[[Curriculum Narrowing|课程窄化]]与替代路径** 将证据限定为数值效应量会服务于新自由主义竞争治理并边缘化教育的多重人文目的；真正科学的研究素养应以理论与相关性为基准开展解释性综合，追问“正在发生什么”。
 
 > [!stat-cards]- 核心数据
 > - **0.17** EEF 工具包体育参与条目的汇总效应量，对应宣称的 +2 个月额外进步。

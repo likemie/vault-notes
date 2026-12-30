@@ -6,7 +6,7 @@ aliases:
 summary: "由玛丽安娜·马祖卡托提出的使命导向创新政策分析框架，涵盖战略路径与方向（Routes）、探索型组织能力（Organizations）、公共价值动态评估（Assessment）以及风险收益对称共享（Risks and Rewards）四大核心维度"
 type: theory
 theory_field: "science-policy"
-theory_related_count: 27
+theory_related_count: 29
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -28,7 +28,9 @@ related_concepts:
   - "[[Market Shaping and Creating]]"
   - "[[Picking the Willing]]"
   - "[[Reflexivity]]"
+  - "[[Distributive Justice]]"
   - "[[Research Question]]"
+  - "[[Horizontal Coordination]]"
   - "[[Strategic Autonomy]]"
   - "[[Geopolitics]]"
 related_theories:
@@ -52,7 +54,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-03
-updated: 2026-11-11
+updated: 2026-12-30
 ---
 
 ---
@@ -106,7 +108,7 @@ updated: 2026-11-11
 > 评估公共广播机构（如英国广播公司 BBC）或公共科研资助机构时，不能仅看其是否挤出商业公司，而应动态衡量其是否通过设立高标准内容和技术前沿引领了整个数字媒介与创意产业生态的升级。
 
 > [!theory-proposition] 命题四｜公私合作协议必须实现风险承担与收益分配的结构性对称
-> 当公共资本在早期基础研发与高风险中试阶段投入了巨额资源时，若放任最终商业化暴利完全归于私人资本，将破坏公共财政的可持续性与社会分配正义。公共部门应采用保留知识产权黄金股、收益特许权分成、与收入挂钩的贷款偿还或终端公共品价格管制等机制，实现公私利益真正共享。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 809–810)]]
+> 当公共资本在早期基础研发与高风险中试阶段投入了巨额资源时，若放任最终商业化暴利完全归于私人资本，将破坏公共财政的可持续性与社会[[Distributive Justice|分配正义]]。公共部门应采用保留知识产权黄金股、收益特许权分成、与收入挂钩的贷款偿还或终端公共品价格管制等机制，实现公私利益真正共享。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 809–810)]]
 
 > [!example|notitle]
 > 在公共资助研发的重磅生物医药产品中，政府可通过设定医保采购价格上限或获取特许权使用费，防止受纳税人资金资助开发的新药反过来对公众收取难以承受的高昂垄断价格；巴西国家经济社会发展银行（BNDES）通过科技基金（FUNTEC）向企业注入资金并明确要求商业化成功后返还特许权使用费以反哺后续科研。
@@ -123,7 +125,7 @@ updated: 2026-11-11
 >
 > | 理论依据 | 分析维度与提问 | 可观察线索与材料 | 判读规则与边界 |
 > |:---------|:---------------|:-----------------|:-----------------|
-> | **路径与方向（R）**<br>[[Argument_Mazzucato_2018_ICC\|Mazzucato (2018)]] | 政策是否设定了清晰、具挑战性且可衡量的长期转型目标？是否激发了跨部门协同？ | 战略白皮书、使命清单、多利益相关方审议机制记录。 | 仅设定宽泛愿景而无明确时间与指标限定者不属于有效方向；仅限于单一垂直行业者属于传统产业政策。 |
+> | **路径与方向（R）**<br>[[Argument_Mazzucato_2018_ICC\|Mazzucato (2018)]] | 政策是否设定了清晰、具挑战性且可衡量的长期转型目标？是否激发了[[Horizontal Coordination\|跨部门协同]]？ | 战略白皮书、使命清单、多利益相关方审议机制记录。 | 仅设定宽泛愿景而无明确时间与指标限定者不属于有效方向；仅限于单一垂直行业者属于传统产业政策。 |
 > | **组织能力（O）**<br>[[Argument_Mazzucato_2018_ICC\|Mazzucato (2018)]] | 公共机构是否具备探索型自主权与组合管理能力？是否允许试错与动态调整？ | 机构人事编制与薪酬灵活性、项目组合终止与追加投资机制、内部技术判断能力。 | 严苛惩罚失败、将核心战略分析外包给商业咨询公司的层级官僚机构无法支撑使命实施。 |
 > | **动态评估（A）**<br>[[Argument_Mazzucato_2018_ICC\|Mazzucato (2018)]] | 评价标准是否超越了静态[[Cost-Benefit Analysis\|成本收益分析]]与简单的“去风险”指标？ | 动态监测指标体系、溢出效应追踪机制、全产业链转型评估报告。 | 单纯依赖短期财务回报率或项目合规审计无法反映系统性[[Public Value\|公共价值创造]]。 |
 > | **风险与收益（R）**<br>[[Argument_Mazzucato_2018_ICC\|Mazzucato (2018)]] | 公私合作中是否存在对等的风险承担与收益分配机制？ | 资助合同知识产权条款、股权/特许权分成协议、终端产品定价规则。 | 若公共资金承担全部损失而无任何收益分享或价格约束，表明存在严重分配失衡。 |

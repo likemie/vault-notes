@@ -11,7 +11,7 @@ subtype: program
 region: "chile"
 fact_region: "chile"
 fact_kind: "program"
-fact_related_count: 17
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Socioeconomic Status]]"
   - "[[School Choice]]"
   - "[[Social Economy]]"
+  - "[[Equality of Opportunity]]"
   - "[[Grade Retention]]"
   - "[[New Public Management]]"
   - "[[Neoliberalism]]"
@@ -49,7 +50,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-12-18
+updated: 2026-12-30
 ---
 
 ---
@@ -95,7 +96,7 @@ updated: 2026-12-18
 > - **商业服务供应商** 敏锐捕捉到学校争夺奖金的功利诉求，向学校提供有偿提分咨询、定制教学教辅及模拟考测试软件。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 259)]]
 
 > [!pathways] 实施路径与管理
-> - **六维指数构成** 评价体系包括“学业有效性”（[[SIMCE]] 得分，占 37%）、“学业进步度”（历年增值幅度，占 28%）、“能力创新度”（教改项目与组织创新，占 5%）、“工作条件改善”（师资合规与设施完善，占 2%）、“机会平等度”（防流失与[[Grade Retention|留级]]控制，占 22%）以及“利益相关者融入”（家长教师会建设，占 6%）。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 257)]]
+> - **六维指数构成** 评价体系包括“学业有效性”（[[SIMCE]] 得分，占 37%）、“学业进步度”（历年增值幅度，占 28%）、“能力创新度”（教改项目与组织创新，占 5%）、“工作条件改善”（师资合规与设施完善，占 2%）、“[[Equality of Opportunity|机会平等]]度”（防流失与[[Grade Retention|留级]]控制，占 22%）以及“利益相关者融入”（家长教师会建设，占 6%）。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 257)]]
 > - **集体分配原则** 专项奖金总额的 90% 必须严格按照每位教师的法定周授课学时数平均分配，仅保留 10% 由校内管理委员会裁量奖励个别杰出贡献者，有效防范了个体间恶性竞争导致校内协作瓦解。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 257)]]
 
 ---

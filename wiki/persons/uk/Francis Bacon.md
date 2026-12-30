@@ -12,10 +12,10 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 2
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 15
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1561"
 died: "1626"
 lifespan: "1561–1626"
@@ -27,10 +27,27 @@ tags:
 related_arguments:
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit07]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
+related_concepts:
+  - "[[Empiricism]]"
+  - "[[Scientific Method]]"
+  - "[[Epistemology]]"
+  - "[[Natural Order]]"
+  - "[[Positivism]]"
+  - "[[Falsification]]"
+related_methods:
+  - "[[Experimental Research]]"
+related_persons:
+  - "[[Aristotle]]"
+  - "[[John Locke]]"
+  - "[[David Hume]]"
+  - "[[Karl Popper]]"
+related_facts:
+  - "[[Reach]]"
+  - "[[The Royal Society]]"
 confidence: high
 status: active
 created: '2026-06-13'
-updated: 2026-12-09
+updated: 2026-12-30
 ---
 
 > [!person-profile] 人物档案
@@ -64,7 +81,7 @@ updated: 2026-12-09
 
 ---
 
-> [!person-thesis] 主张一｜科学探究须从自然事实的观察与排除归纳上升至公理，并以服从自然法则实现知识与力量的统一
+> [!person-thesis] 主张一｜科学探究须从自然事实的观察与排除归纳上升至公理，并以服从[[Natural Order|自然法则]]实现知识与力量的统一
 > 培根主张科学探究必须从收集与观察具体自然事实出发，经由系统的比较、排除与递进归纳逐步上升至普遍原理与公理，再通过新的演绎推论指导进一步实验。人类知识与人类力量合一，对自然的掌控以服从自然法则为前提；同时，重大科技发现属于时代知识基础累积成熟的产物，需要依靠有组织的集体协同与制度化支持推进（[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|Wang & Barabási, 2021, p. 166]]）。
 >
 > > [!thesis-quote] 《新工具》（1620）
@@ -96,7 +113,7 @@ updated: 2026-12-09
 > > [!axis] 纯粹经验归纳的局限性 vs 假说演绎模型的补充
 > > 科学哲学界对培根归纳法的充分性存在长期讨论。后世逻辑[[Positivism|实证主义]]与[[Falsification|证伪主义]]学者指出，纯粹无预设的观察难以自动生成规律，理论先导与假说演绎在科学探究中扮演着不可或缺的定向角色。
 > >
-> > - **大卫·休谟（David Hume）** 提出归纳怀疑论，指出从有限经验观察无法在逻辑上必然推导全称判断的真理性。
+> > - **[[David Hume|大卫·休谟]]（David Hume）** 提出归纳怀疑论，指出从有限经验观察无法在逻辑上必然推导全称判断的真理性。
 > > - **[[Karl Popper|卡尔·波普尔]]（Karl Popper）** 主张科学通过提出大胆猜想并寻求反驳证伪推进，反对将科学起源单纯归结为机械归纳积累。
 
 ---

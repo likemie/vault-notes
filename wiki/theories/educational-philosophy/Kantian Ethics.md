@@ -8,7 +8,7 @@ aliases:
 summary: "以理性存在者的尊严、意志自律与无条件绝对命令为根基的义务论伦理与正义理论，拒绝以福利最大化、自我所有权或德性培育界定道德法则，主张通过纯粹实践理性确立普遍人权与理念性的社会契约。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 27
+theory_related_count: 28
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -46,6 +46,7 @@ related_persons:
   - "[[John Rawls]]"
   - "[[Immanuel Kant]]"
   - "[[Jeremy Bentham]]"
+  - "[[David Hume]]"
   - "[[Michael Sandel]]"
   - "[[John Stuart Mill]]"
 related_facts: []
@@ -73,7 +74,7 @@ updated: 2026-12-30
 
 > [!theory-origin] 提出者如何形成理论
 > - **提出者与原始文本** [[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）于 1785 年出版《道德形而上学原理》（*Groundwork for the Metaphysics of Morals*），系统追问道德的最高原则与自由的含义；随后在《论俗语：这在理论上可能是正确的，但在实践上是行不通的》（1793）、《论出于[[Benevolence|仁爱]]而说谎的所谓权利》（1799）及《伦理学讲演录》（1784–1785 讲课笔记）中将这套原则延伸至性伦理、说谎义务与政治契约领域。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 105, 119, 129–139)]]
-> - **原初问题** 继[[Jeremy Bentham|杰里米·边沁]]（Jeremy Bentham）1780 年出版《道德与立法原理导论》后，功利主义企图以快乐和痛苦的经验计算建立道德与立法基础；同时大卫·休谟（David Hume）与洛克等[[Empiricism|经验论]]者将理性压缩为服务欲望的工具，使普遍必然的道德法则失去立足点。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 104–108, 118)]]
+> - **原初问题** 继[[Jeremy Bentham|杰里米·边沁]]（Jeremy Bentham）1780 年出版《道德与立法原理导论》后，功利主义企图以快乐和痛苦的经验计算建立道德与立法基础；同时[[David Hume|大卫·休谟]]（David Hume）与洛克等[[Empiricism|经验论]]者将理性压缩为服务欲望的工具，使普遍必然的道德法则失去立足点。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 104–108, 118)]]
 > - **理论资源与材料** 在思想对话上批判经验论、功利主义与霍布斯—休谟式的[[Instrumental Rationality|工具理性]]观，并回应本雅明·贡斯当（Benjamin Constant）对绝对[[Duty of Truthfulness|诚实义务]]的质疑；在论证材料上依托日常道德直觉与思想案例（如精明店主、厌世自保者、冷漠助人者、虚假许诺、自杀、门前杀人犯与普鲁士审查官）。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 112–115, 120–123, 132–134)]]
 > - **形成路径** 康德先以“义务对倾向”“自律对[[Autonomy and Heteronomy|他律]]”“绝对命令对假言命令”“智思界对感官界”四组平行二元划分剥离经验欲望与外在后果，再经由纯粹实践理性确立不依附任何特定目的的绝对命令，并将同一理性立法逻辑推广至公共法律的理念性[[Social Contract|社会契约]]检验。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 116–129, 138–139)]]
 

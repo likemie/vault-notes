@@ -10,10 +10,10 @@ aliases:
 summary: "国家或高校在招生录取与资源分配中为处于社会经济、族群、地域或性别劣势的特定弱势群体设立法定保留名额、降分录取或优先资助的制度化纠偏机制，旨在补偿历史累积不平等并拓展处境不利学生的升学通道。"
 type: concept
 domain: "higher-education"
-related_count: 18
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 29
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - concept
   - theme/higher-education
@@ -21,29 +21,40 @@ tags:
   - theme/stratification
 related_concepts:
   - "[[Social Economy]]"
+  - "[[Equality of Opportunity]]"
   - "[[Alienation]]"
   - "[[Study Abroad]]"
   - "[[Regionness]]"
   - "[[Credential Inflation]]"
+  - "[[Standardized Tests]]"
   - "[[Academic Achievement]]"
   - "[[Cultural Capital]]"
   - "[[Mentorship]]"
+  - "[[Moral Desert]]"
+  - "[[Distributive Justice]]"
   - "[[Habitus]]"
   - "[[Higher Education Access]]"
   - "[[Household Wealth Index]]"
+  - "[[Proxy Indicator]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Maximally Maintained Inequality]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Ronald Dworkin]]"
+  - "[[Michael Sandel]]"
 related_facts:
   - "[[ADIK Papua 3T Program]]"
   - "[[Bidikmisi Scholarship Program]]"
+  - "[[SAT]]"
+  - "[[Hopwood v. Texas]]"
   - "[[Autonomous Admissions Reform Pilot]]"
   - "[[Indonesian Law No. 12 of 2012]]"
 related_arguments:
   - "[[Argument_Phyo_2025_SocSci]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch07]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: medium
 status: draft
 created: 2026-11-19
@@ -66,7 +77,7 @@ updated: 2026-12-30
 > *Missing in these affirmative action initiatives which are grounded in a meritocratic approach is the acknowledgment of how disparities in the quality and accessibility of prior schooling means that the target groups do not enter university on an equal footing.*
 
 > [!boundary]- 概念边界
-> - 不等于形式机会均等（Formal Equality of Opportunity）：形式均等仅保障所有申请者面对相同的考试标准与录取规则，平权行动则通过差[[Alienation|异化]]准入门槛实现补偿性实质正义。
+> - 不等于形式机会均等（[[Equality of Opportunity|Formal Equality of Opportunity]]）：形式均等仅保障所有申请者面对相同的考试标准与录取规则，平权行动则通过差[[Alienation|异化]]准入门槛实现补偿性实质正义。
 > - 不等于普惠式免费高等教育（Universal Free Higher Education）：普惠免学费向全体学生免收学费，往往被优质基础教育培育出的优势家庭优先占有；平权行动针对明确的目标受助阶层实行精准学额锁定。
 > - 不适用于解释自发市场调节驱动下的高等教育自发大众化现象。
 
@@ -115,7 +126,7 @@ updated: 2026-12-30
 ---
 
 > [!concept-proposition] 命题三｜平权招生的道德辩护从测验纠偏与历史补偿转向共同善多样性，却仍受制于大学的固有目的与荣誉面向
-> **规范理据演进与目的论约束** 政治哲学将支持高校平权招生的理据区分为三类：纠正标准化测验偏差（结合家庭、社会与教育背景解读[[SAT]]或研究生入学考试分数）、补偿历史歧视不公（面临受益者与代偿者错位及集体责任难题）以及促进校园学习与公共领导力的多样性共同善。权利导向法哲学家[[Ronald Dworkin|罗纳德·德沃金]]（Ronald Dworkin）进而主张，高校使命先行界定相关才绩，只要招生不把种族当作劣等标志，便未侵犯落选者权利；但[[Michael Sandel|迈克尔·桑德尔]]（Michael J. Sandel）以拍卖 10% 新生席位与校友子女优先录取、捐赠录取为反例，指出大学受制于教学与研究服务的学术及公民善，出售入学资格构成对大学宗旨的腐化，录取正义难以脱离荣誉与机构目的的争论。
+> **规范理据演进与目的论约束** 政治哲学将支持高校平权招生的理据区分为三类：纠正[[Standardized Tests|标准化测验]]偏差（结合家庭、社会与教育背景解读[[SAT]]或研究生入学考试分数）、补偿历史歧视不公（面临受益者与代偿者错位及集体责任难题）以及促进校园学习与公共领导力的多样性共同善。权利导向法哲学家[[Ronald Dworkin|罗纳德·德沃金]]（Ronald Dworkin）进而主张，高校使命先行界定相关才绩，只要招生不把种族当作劣等标志，便未侵犯落选者权利；但[[Michael Sandel|迈克尔·桑德尔]]（Michael J. Sandel）以拍卖 10% 新生席位与校友子女优先录取、捐赠录取为反例，指出大学受制于教学与研究服务的学术及公民善，出售入学资格构成对大学宗旨的腐化，录取正义难以脱离荣誉与机构目的的争论。
 >
 > > [!claim] [[Argument_Sandel_2009_AllenLane_Ch07|Sandel (2009)]]
 > > **从权利中立辩护走向大学目的之争** 在[[Hopwood v. Texas|霍普伍德案]]、巴克案（*Bakke*）与斯塔雷特城（Starrett City）住房配额案的对照中，德沃金的无轻蔑偏见标准虽可区隔种族隔离排斥与平权包容，却因允许高校自由界定使命而难以从原则上否定高价拍卖入学名额；平权招生之争最终触及大学究竟应如何平衡学术卓越与公民公益，以及何种德性配得大学授予的荣誉。（[[Argument_Sandel_2009_AllenLane_Ch07|Sandel, 2009, pp. 169–183]]）
@@ -156,7 +167,7 @@ updated: 2026-12-30
 > > 高校能否完全自主界定办学使命并据此剥离[[Moral Desert|道德应得]]，还是必须受制于大学固有的学术与公民目的。
 > >
 > > - **使命界定才绩立场（德沃金）** 认为无人享有单凭学业成绩获录的先在权利；只要高校不以种族作为劣等污名，按自定多样性使命配置席位即未侵犯落选者权利。（[[Argument_Sandel_2009_AllenLane_Ch07|Sandel, 2009, pp. 173–177]]）
-> > - **目的论与荣誉立场（桑德尔）** 指出大学承担教学、研究与公民培育等独特善，若放任使命任意扩张便无从谴责高价拍卖席位，分配正义难以彻底切割荣誉与德性判断。（[[Argument_Sandel_2009_AllenLane_Ch07|Sandel, 2009, pp. 178–183]]）
+> > - **目的论与荣誉立场（桑德尔）** 指出大学承担教学、研究与公民培育等独特善，若放任使命任意扩张便无从谴责高价拍卖席位，[[Distributive Justice|分配正义]]难以彻底切割荣誉与德性判断。（[[Argument_Sandel_2009_AllenLane_Ch07|Sandel, 2009, pp. 178–183]]）
 
 > [!warning|limits] 适用局限
 > 高等教育平权政策通常作用于公立与政府资助系统的高等院校入口端，难以直接约束私立营利性大学的[[Autonomous Admissions Reform Pilot|自主招生]]行为；同时该政策无法自动消除劳动力市场中基于社会关系网络、名校标签与阶层[[Habitus|惯习]]的就业歧视。（[[Argument_Phyo_2025_SocSci|Phyo & Ilie, 2025, pp. 6, 19]]）
@@ -168,7 +179,7 @@ updated: 2026-12-30
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Higher Education Access]] | 概念 | 本概念是促进高等教育机会均等与包容性获得的核心制度工具。 |
-> | [[Household Wealth Index]] | 概念 | 家庭财富指数是平权行动中识别弱势受益阶层的关键计量代理指标。 |
+> | [[Household Wealth Index]] | 概念 | 家庭财富指数是平权行动中识别弱势受益阶层的关键计量[[Proxy Indicator\|代理指标]]。 |
 > | [[Moral Desert]] | 概念 | 高校平权招生之争集中检验分配正义能否彻底剥离道德应得与荣誉维度。（[[Argument_Sandel_2009_AllenLane_Ch07\|Sandel, 2009, pp. 173–183]]） |
 > | [[Maximally Maintained Inequality]] | 理论 | 平权行动力图通过国家干预限制优势阶层对新增高等教育名额的独占。 |
 > | [[Ronald Dworkin]] | 人物 | 提出高校使命界定才绩与无污名社会有用特质辩护，回应种族偏好侵犯权利的质疑。（[[Argument_Sandel_2009_AllenLane_Ch07\|Sandel, 2009, pp. 173–177]]） |

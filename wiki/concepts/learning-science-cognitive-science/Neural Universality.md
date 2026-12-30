@@ -5,7 +5,7 @@ aliases:
 summary: "指人类大脑认知架构在跨个体层面具有高度共通性，群体表现差异主要受文化脚本、教育机会与社会期待塑造，进而否定学习风格匹配与技术重构大脑论"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 21
+related_count: 22
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -18,6 +18,7 @@ related_concepts:
   - "[[Neuroplasticity]]"
   - "[[Mimesis]]"
   - "[[Learning Styles]]"
+  - "[[Equality of Opportunity]]"
   - "[[STEM Education]]"
   - "[[Social Brain]]"
   - "[[Differentiated Instruction]]"
@@ -43,7 +44,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-12
-updated: 2026-12-12
+updated: 2026-12-30
 ---
 
 ---
@@ -59,7 +60,7 @@ updated: 2026-12-12
 ---
 
 > [!feature] 核心要素
-> - **性别与群体差异的社会成因** 教育机会平等化促使女性在科学、技术、工程和数学（Science, Technology, Engineering, and Mathematics, [[STEM Education|STEM]]）等领域的表现持续提升并出现“性别差异逆转”，表明群体差距与文化刻板印象内化及资源分配密切相关，无法还原为先天基因差异。[[Argument_Wu_Peng_2025_RED|(伍绍杨和彭正梅, 2025)]]
+> - **性别与群体差异的社会成因** 教育[[Equality of Opportunity|机会平等]]化促使女性在科学、技术、工程和数学（Science, Technology, Engineering, and Mathematics, [[STEM Education|STEM]]）等领域的表现持续提升并出现“性别差异逆转”，表明群体差距与文化刻板印象内化及资源分配密切相关，无法还原为先天基因差异。[[Argument_Wu_Peng_2025_RED|(伍绍杨和彭正梅, 2025)]]
 > - **跨模态神经可塑性** 任何健康大脑均可通过训练发展视觉、听觉或动觉信息处理能力；将短期情境偏好误判为固定神经特质的“学习风格匹配”不仅缺乏实证优势，还会掩盖目标模糊或反馈缺失等真实教学问题。[[Argument_Wu_Peng_2025_RED|(伍绍杨和彭正梅, 2025)]]
 > - **技术与认知机制的稳定边界** 数字工具扩展了人类的文化工具库与知识获取方式，但工作记忆有限性及[[Social Brain|社会脑]]模仿本能等由进化形成的神经回路并未发生本质改变，所谓“互联网重构认知”缺乏实证依据。[[Argument_Wu_Peng_2025_RED|(伍绍杨和彭正梅, 2025)]]
 

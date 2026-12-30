@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 10
+person_related_count: 12
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -36,8 +36,10 @@ related_theories: []
 related_methods: []
 related_persons:
   - "[[René Descartes]]"
+  - "[[Edmund Burke]]"
   - "[[Plato]]"
   - "[[John Locke]]"
+  - "[[David Hume]]"
   - "[[Immanuel Kant]]"
 related_facts: []
 related_arguments:
@@ -45,7 +47,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-22
-updated: 2026-10-22
+updated: 2026-12-30
 ---
 
 > [!person-profile] 人物档案
@@ -57,10 +59,10 @@ updated: 2026-10-22
 > - **1685** — 出生于爱尔兰基尔肯尼（Kilkenny）的一个英格兰裔新教徒家庭
 > - **1700–1707** — 就读于都柏林三一学院（Trinity College Dublin），学习洛克、[[René Descartes\|笛卡尔]]和牛顿哲学
 > - **1707–1713** — 在三一学院任研究员，期间出版《视觉新论》（1709）和《人类知识原理》（1710），提出其唯心论哲学的核心论点
-> - **1713** — 出版《海拉斯与斐洛努斯的三篇对话》（*Three Dialogues between Hylas and Philonous*），以对话形式生动阐述其哲学。Li 在第 2 章中引用了此文本([[Argument_Li_2012_Cambridge\|Li, 2012, p.30 脚注 26]])
+> - **1713** — 出版《海拉斯与斐洛努斯的三篇对话》（*Three Dialogues between Hylas and Philonous*），以对话形式生动阐述其哲学。Li 在第 2 章中引用了此文本([[Argument_Li_2012_Cambridge\|Li, 2012, p.30]])
 > - **1713–1721** — 两次访问欧洲大陆，结交欧洲学者
 > - **1724** — 被任命为德瑞（Derry）教长
-> - **1728–1731** — 前往北美，计划在百慕大创办学院以教育美洲原住民和殖民者。英国政府承诺的拨款从未兑现，计划失败后返回英国。加州大学伯克利分校即以其姓氏命名
+> - **1728–1731** — 前往北美，计划在百慕大创办学院以教育美洲原住民和殖民者。英国政府承诺的拨款从未兑现，计划失败后返回英国。加州大学[[Edmund Burke|伯克]]利分校即以其姓氏命名
 > - **1734** — 被任命为爱尔兰克洛因（Cloyne）主教，此后专注于教区事务和写作
 > - **1753** — 在牛津逝世
 
@@ -69,7 +71,7 @@ updated: 2026-10-22
 > [!abstract] 主要著作
 > - Berkeley, G. (1709). *An Essay Towards a New Theory of Vision*. — 论证我们所"看见的"不是外部物体的属性，而是我们习得的视觉标记，为其唯心论奠定经验基础（待核）
 > - Berkeley, G. (1710). *A Treatise Concerning the Principles of Human Knowledge*. — 系统阐述其形而上学核心论题——物质实体不存在，存在即被感知（待核）
-> - Berkeley, G. (1713/2006). *Three Dialogues between Hylas and Philonous*. Prentice Hall. — 以[[Plato\|柏拉图]]式对话的形式向普通读者辩护其唯心论。Li 在第 2 章中引用此文本([[Argument_Li_2012_Cambridge\|Li, 2012, p.30 脚注 26]])
+> - Berkeley, G. (1713/2006). *Three Dialogues between Hylas and Philonous*. Prentice Hall. — 以[[Plato\|柏拉图]]式对话的形式向普通读者辩护其唯心论。Li 在第 2 章中引用此文本([[Argument_Li_2012_Cambridge\|Li, 2012, p.30]])
 > - Berkeley, G. (1744). *Siris: A Chain of Philosophical Reflexions and Inquiries*. — 晚期著作，讨论松脂水（tar-water）的药用价值，同时包含其成熟的形而上学思辨（待核）
 
 ---
@@ -88,7 +90,7 @@ Li 引述贝克莱的具体论证："热和冷只是存在于我们心智中的�
 ---
 
 > [!success] 影响
-> - **对[[Empiricism\|经验论]]传统** 在 Li 的 西方心智传统追溯中，贝克莱与 [[John Locke]]、Hume 构成了经验论脉络从"客观实在"到"心智构造"的递进论证链([[Argument_Li_2012_Cambridge\|Li, 2012, pp.29-30]])。洛克说一切知识来自经验，贝克莱说那么被经验的"外部世界"本身也在心智中，休谟说那么[[Causality\|因果关系]]和自我的统一也只是心智的习惯——经验论从温和走向激进，贝克莱是关键的"中间一项"
+> - **对[[Empiricism\|经验论]]传统** 在 Li 的 西方心智传统追溯中，贝克莱与 [[John Locke]]、Hume 构成了经验论脉络从"客观实在"到"心智构造"的递进论证链([[Argument_Li_2012_Cambridge\|Li, 2012, pp.29-30]])。洛克说一切知识来自经验，贝克莱说那么被经验的"外部世界"本身也在心智中，[[David Hume|休谟]]说那么[[Causality\|因果关系]]和自我的统一也只是心智的习惯——经验论从温和走向激进，贝克莱是关键的"中间一项"
 > - **对现象主义与唯心论** 贝克莱将经验论的逻辑推到极致——如果一切知识来自感觉经验，所谓的"外部世界"不过就是感觉的组合。这为休谟、[[Immanuel Kant\|康德]]以及 19-20 世纪的现象主义（phenomenalism）传统开辟了道路
 > - **对后世哲学** 贝克莱思想中"物质实体无法被经验证实"的论证被 20 世纪的逻辑[[Positivism\|实证主义]]和现象主义继承并改造。罗素曾评论：贝克莱"提出了此后全部唯心论哲学的论据"（待核）
 

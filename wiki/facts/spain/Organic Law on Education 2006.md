@@ -12,7 +12,7 @@ subtype: policy
 region: spain
 fact_region: "spain"
 fact_kind: "policy"
-fact_related_count: 16
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[State Educational Sovereignty]]"
   - "[[Educational Space]]"
   - "[[Discourse]]"
+  - "[[Equality of Opportunity]]"
   - "[[Curriculum Alignment]]"
   - "[[Commensuration]]"
   - "[[Educational Decentralization]]"
@@ -46,7 +47,7 @@ related_persons:
 confidence: high
 status: completed
 created: 2026-10-11
-updated: 2026-12-14
+updated: 2026-12-30
 ---
 
 ---
@@ -116,7 +117,7 @@ updated: 2026-12-14
 > |:---|:---|:---|
 > | 核心行动者 | 工人社会党、加泰罗尼亚共和左翼、巴斯克民族主义党 | 人民党、部分国家宪政学者、传统学术精英 |
 > | 资源基础 | 国会执政多数、区域政治控制权、多元文化主义[[Discourse\|话语]] | 宪法国家统一原则、国际质量排名危机焦虑、传统主流媒体 |
-> | 利益框架 | 主张分权是民主深化，综合制是机会平等的唯一途径。 | 强调过度分权导致体系分立，单一综合制造成学力平庸。 |
+> | 利益框架 | 主张分权是民主深化，综合制是[[Equality of Opportunity\|机会平等]]的唯一途径。 | 强调过度分权导致体系分立，单一综合制造成学力平庸。 |
 > | 主要策略 | 通过 LOE 确立超高比例地方课程，废止外部统考。 | 呼吁重建国家教育部统筹权，建立全国统一核心课标。 |
 >
 > **关键分歧** 联盟之间在国家教育统一空间维系与次国家自治区课程自主权、综合单轨制平权与学力分流把关上的核心争议。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 325–329)]]

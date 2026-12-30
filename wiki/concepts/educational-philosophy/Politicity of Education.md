@@ -9,7 +9,7 @@ aliases:
 summary: "批判教育学揭示的教育本质属性，拒绝技术官僚主义的价值中立虚构，主张教育在认识论、分析与伦理维度上天然内嵌于权力关系、国家意志与意识形态对抗之中，学校教育本质上是多元社会政治经济方案博弈的争鸣场域"
 type: concept
 domain: "educational-philosophy"
-related_count: 43
+related_count: 44
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Cultural Capital]]"
   - "[[Banking Model of Education]]"
   - "[[Compensatory Legitimation]]"
+  - "[[Distributive Justice]]"
   - "[[Knowledge Production]]"
   - "[[Popular Education]]"
   - "[[Financial-Intellectual Complex]]"
@@ -72,7 +73,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-28
-updated: 2026-12-14
+updated: 2026-12-30
 ---
 
 ---
@@ -134,7 +135,7 @@ updated: 2026-12-14
 > **教育问题诊断内生于隐蔽的国家理论假定** 马丁·卡诺伊与托雷斯指出，界定教育的真实问题及适宜解法，根本上取决于支撑该诊断的国家理论。大多数教育政策研究自诩中立，却从未明确审视其理论前提；一旦将国家还原为资本积累与政治统治的工具，便可发现诸如“办学效率低下”、“教师问责不力”等危机诊断，本质上是国家为了削减公共开支、转移积累危机而推行的阶级[[Discourse|话语]]。[[Argument_Olmos_Torres_2009_StateTheories|Olmos and Torres (2009, pp. 73, 77–78)]]
 
 > [!claim] [[Liliana Esther Olmos|Olmos, L. E.]] & [[Carlos Alberto Torres|Torres, C. A.]]
-> **外围[[Conditioned State Theory|受限国家]]教育扩张的[[Compensatory Legitimation|补偿性合法化]]功能** 在第三世界依附性资本主义国家中，教育系统的膨胀是国家在积累能力匮乏与外部债务约束下推行的[[Compensatory Legitimation|补偿性合法化]]策略，有别于源于纯粹的技术发展需求；国家通过增发边缘教育文凭来缓和底层社会的阶级矛盾，掩盖分配正义的缺位。[[Argument_Olmos_Torres_2009_StateTheories|Olmos and Torres (2009, pp. 81–82)]]
+> **外围[[Conditioned State Theory|受限国家]]教育扩张的[[Compensatory Legitimation|补偿性合法化]]功能** 在第三世界依附性资本主义国家中，教育系统的膨胀是国家在积累能力匮乏与外部债务约束下推行的[[Compensatory Legitimation|补偿性合法化]]策略，有别于源于纯粹的技术发展需求；国家通过增发边缘教育文凭来缓和底层社会的阶级矛盾，掩盖[[Distributive Justice|分配正义]]的缺位。[[Argument_Olmos_Torres_2009_StateTheories|Olmos and Torres (2009, pp. 81–82)]]
 
 ---
 

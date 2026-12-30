@@ -8,7 +8,7 @@ aliases:
 summary: "批判实在论的核心认识论推理逻辑与反事实反思策略。由 Roy Bhaskar 提出并由 Andrew Sayer 与 Berth Danermark 系统化，旨在超越经验归纳与形式演绎的局限；通过反向追问‘某一可观测经验现象得以成立，实在界必须具备何种深层结构与生成性因果机制’，借助思想实验与反事实分析穿透偶然的经验表象，重构并检验潜藏在深层实在中的客观因果机制。"
 type: concept
 domain: "research-methodology"
-related_count: 30
+related_count: 31
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -48,6 +48,7 @@ related_instruments: []
 related_persons:
   - "[[Roy Bhaskar]]"
   - "[[Andrew Sayer]]"
+  - "[[David Hume]]"
   - "[[Immanuel Kant]]"
 related_facts:
   - "[[Belt and Road Initiative]]"
@@ -57,7 +58,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-19
-updated: 2026-12-08
+updated: 2026-12-30
 ---
 
 ---
@@ -138,7 +139,7 @@ updated: 2026-12-08
 ---
 
 > [!dev-timeline] 概念演变
-> - **1975–1979 年 — 哲学奠定阶段** [[Roy Bhaskar|罗伊·巴斯卡]]在《实在论的科学论》与《社会科学的可能》中，批判休谟与[[Immanuel Kant|康德]]的因果观，将逆推溯因确立为探索自然界与社会界深层机制的核心[[Epistemology|认识论]]手段。
+> - **1975–1979 年 — 哲学奠定阶段** [[Roy Bhaskar|罗伊·巴斯卡]]在《实在论的科学论》与《社会科学的可能》中，批判[[David Hume|休谟]]与[[Immanuel Kant|康德]]的因果观，将逆推溯因确立为探索自然界与社会界深层机制的核心[[Epistemology|认识论]]手段。
 > - **1992 年 — 社会[[Scientific Method|科学方法]]论转化** 安德鲁·萨耶尔出版《社会科学中的方法》，系统将逆推溯因阐释为解释具体社会事件的生成性推断工具。
 > - **2002 年 — 步骤化操作体系成型** 贝特·丹纳马克等出版《解释社会：[[Critical Realism|批判实在论]]社会科学导论》，系统提出包含分析性分解、[[Counterfactual|反事实]]追问与竞争性模型比较的五步操作规程。
 > - **2023 年 — 批判教育政策[[Discourse|话语]]实证实操** 吴（Etienne Woo）将逆推溯因引入[[Geopolitics of Higher Education|高等教育地缘政治]]政策分析，示范了如何从部委文本反向推导国家治理模式的宏观生成机制。[[Argument_Woo_2023_HEP|(Woo, 2023, p. 687)]]

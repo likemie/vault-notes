@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 27
+person_related_count: 28
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -24,6 +24,7 @@ tags:
   - theme/liberalism
 related_concepts:
   - "[[Neoliberalism]]"
+  - "[[Distributive Justice]]"
   - "[[Paradigm]]"
   - "[[Veil of Ignorance]]"
   - "[[The Right and the Good]]"
@@ -66,7 +67,7 @@ updated: 2026-12-30
 
 > [!person-profile] 人物档案
 > - **身份位置** 美国当代著名哲学家、政治思想家，哈佛大学哲学系讲座教授（[[James B. Conant|James Bryant Conant]] University Professor），20 世纪[[Neoliberalism|新自由主义]]与契约论政治哲学的核心代表学者。
-> - **核心角色** 通过《正义论》终结了[[Utilitarianism|功利主义]]在规范伦理学长达一个多世纪的支配地位，开创了当代自由主义分配正义、公共理性与政治自由主义[[Paradigm|研究范式]]。
+> - **核心角色** 通过《正义论》终结了[[Utilitarianism|功利主义]]在规范伦理学长达一个多世纪的支配地位，开创了当代自由主义[[Distributive Justice|分配正义]]、公共理性与政治自由主义[[Paradigm|研究范式]]。
 > - **代表贡献** 提出[[Justice as Fairness|作为公平的正义]]、[[Veil of Ignorance|无知之幕]]以及区分宪政基本权利原则与实质人生价值追求的[[The Right and the Good|正当与善]]理论。
 
 ---

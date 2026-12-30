@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 0
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 11
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1931"
 died: "2013"
 lifespan: "1931–2013"
@@ -22,13 +22,24 @@ tags:
   - theme/justice
   - theme/political-philosophy
   - theme/higher-education
-related_concepts: []
+related_concepts:
+  - "[[Affirmative Action in Higher Education]]"
+  - "[[Moral Desert]]"
+  - "[[Standardized Tests]]"
+  - "[[Academic Achievement]]"
+  - "[[Extracurricular Activities]]"
+  - "[[Distributive Justice]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[John Rawls]]"
+  - "[[Michael Sandel]]"
+related_facts:
+  - "[[Hopwood v. Texas]]"
+related_arguments:
+  - "[[Argument_Sandel_2009_AllenLane_Ch07]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: medium
 status: draft
 created: 2026-12-30
@@ -50,9 +61,9 @@ updated: 2026-12-30
 ---
 
 > [!person-thesis] 主张一｜大学录取正义由院校使命与正当期望界定，申请者不享有单凭学业标准获录的先在权利
-> 面对白人申请者控诉种族偏好侵犯个体权利的质疑，罗纳德·德沃金（Ronald Dworkin）指出，大多数传统大学招生标准（如出身地域、体育特长、音乐天赋乃至标准化测验禀赋）均包含个人无法控制的因素，因此申请者既无权要求仅凭可控因素接受评判，也无权要求高校将纯学业成绩作为唯一录取尺度。高校有权自主界定自身办学使命并据此制定招生标准；一旦使命与标准确立，在学业潜力、族裔与地域多样性、体育才能、课外活动及社区服务等综合标准下名列前茅者即享有被录取的正当期望资格，将其排除才构成不公。录取正当性取决于该申请者能否推进大学所服务的社会目的，高校使命先行决定何种特质构成相关才绩。（[[Argument_Sandel_2009_AllenLane_Ch07|Sandel, 2009, pp. 173–175]]）
+> 面对白人申请者控诉种族偏好侵犯个体权利的质疑，罗纳德·德沃金（Ronald Dworkin）指出，大多数传统大学招生标准（如出身地域、体育特长、音乐天赋乃至[[Standardized Tests|标准化测验]]禀赋）均包含个人无法控制的因素，因此申请者既无权要求仅凭可控因素接受评判，也无权要求高校将纯[[Academic Achievement|学业成绩]]作为唯一录取尺度。高校有权自主界定自身办学使命并据此制定招生标准；一旦使命与标准确立，在学业潜力、族裔与地域多样性、体育才能、[[Extracurricular Activities|课外活动]]及社区服务等综合标准下名列前茅者即享有被录取的正当期望资格，将其排除才构成不公。录取正当性取决于该申请者能否推进大学所服务的社会目的，高校使命先行决定何种特质构成相关才绩。（[[Argument_Sandel_2009_AllenLane_Ch07|Sandel, 2009, pp. 173–175]]）
 >
-> > [!thesis-quote] 德沃金《为何巴克败诉有理》（1977）与桑德尔转述
+> > [!thesis-quote] 德沃金《为何巴克败诉有理》（1977）与[[Michael Sandel|桑德尔]]转述
 > > 录取正义关乎高校先确立办学使命，再据此界定分配新生席位的公平标准；使命决定了什么算作相关才绩，任何人都没有先在权利去要求高校把某一套特定特质置于首位。（[[Argument_Sandel_2009_AllenLane_Ch07|Sandel, 2009, pp. 174–175]]）
 > >
 > > *Dworkin’s point is that justice in admissions is not a matter of rewarding merit or virtue; we can know what counts as a fair way of allocating seats in the freshman class only once the university defines its mission. The mission defines the relevant merits, not the other way around.*
@@ -74,7 +85,7 @@ updated: 2026-12-30
 ---
 
 > [!critique] 批评索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — 在[[Argument_Sandel_2009_AllenLane_Ch07|第 7 章]]中以[[Hopwood v. Texas|霍普伍德案]]与拍卖大学席位设想检验德沃金的使命才绩观，指出仅靠“无轻蔑偏见且符合院校自定使命”这一标准过于宽松，无法解释出售入学名额为何构成对大学宗旨的腐化，也难以回应分配正义固有的荣誉与德性维度。（pp. 178–183）
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — 在[[Argument_Sandel_2009_AllenLane_Ch07|第 7 章]]中以[[Hopwood v. Texas|霍普伍德案]]与拍卖大学席位设想检验德沃金的使命才绩观，指出仅靠“无轻蔑偏见且符合院校自定使命”这一标准过于宽松，无法解释出售入学名额为何构成对大学宗旨的腐化，也难以回应[[Distributive Justice|分配正义]]固有的荣誉与德性维度。（pp. 178–183）
 
 ---
 

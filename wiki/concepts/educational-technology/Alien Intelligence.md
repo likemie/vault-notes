@@ -8,10 +8,10 @@ aliases:
 summary: "由 Braun & Meacham (2024) 提出并由 Smith (2026) 引入教育哲学的非拟人化技术本体论概念，指具备强大模式识别与符号输出能力但缺乏人类具身生活经验、情感共鸣与伦理关怀的非人类认知实体；在读写教学中作为打破算法权威、防范成长性认识不正义并引导批判性反思审问的核心教学防御防线。"
 type: concept
 domain: "educational-technology"
-related_count: 18
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - educational-technology
   - educational-philosophy
@@ -27,8 +27,10 @@ related_concepts:
   - "[[Generative Artificial Intelligence]]"
   - "[[Artificial General Intelligence]]"
   - "[[Paradigm]]"
+  - "[[Lifeworld]]"
   - "[[Feedback]]"
   - "[[Cognitive Deskilling]]"
+  - "[[Distributive Justice]]"
   - "[[Reflexivity]]"
   - "[[Reliability]]"
   - "[[Metacognition]]"
@@ -47,7 +49,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-23
-updated: 2026-12-24
+updated: 2026-12-30
 ---
 
 ---
@@ -75,10 +77,10 @@ updated: 2026-12-24
 > [!contrast-table] 异己智能与相关技术[[Paradigm|范式]]的对比
 > | 比较维度 | 异己智能（Alien Intelligence） | 拟人化数字导师（Anthropomorphic Tutor） | 中性计算工具（Neutral Calculator） |
 > |---|---|---|---|
-> | **[[Ontology\|本体论假设]]** | 非具身、非人类的统计模式拼接体，无真实生活世界经验 | 模拟人类认知与共情，具备自适应教学能力的拟主体 | 纯粹服从输入指令的客观工具，放大既有计算效率 |
+> | **[[Ontology\|本体论假设]]** | 非具身、非人类的统计模式拼接体，无真实[[Lifeworld\|生活世界]]经验 | 模拟人类认知与共情，具备自适应教学能力的拟主体 | 纯粹服从输入指令的客观工具，放大既有计算效率 |
 > | **权威属性** | **去权威化** 其输出仅作为接受人类审视与核查的陌生反应 | **权威化** 容易诱发学习者的盲目信赖与技术依赖 | **中立化** 掩盖了算法输出背后的语言与文化偏见 |
 > | **互动模式** | 对抗性审问、反向修辞推敲与交叉事实核验 | 倾听建议、接受辅导与遵从[[Feedback\|教学反馈]] | 单向使用、机械计算与快速输出结果 |
-> | **正义风险** | 防范[[Formative Epistemic Injustice\|成长性认识不正义]]的核心防御武器 | 易诱发[[Cognitive Deskilling\|认知去技能化]]与自加信度赤字 | 局限于分配正义（设备普及），忽视心智剥夺 |
+> | **正义风险** | 防范[[Formative Epistemic Injustice\|成长性认识不正义]]的核心防御武器 | 易诱发[[Cognitive Deskilling\|认知去技能化]]与自加信度赤字 | 局限于[[Distributive Justice\|分配正义]]（设备普及），忽视心智剥夺 |
 
 ---
 

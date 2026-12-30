@@ -5,7 +5,7 @@ aliases:
 summary: "对科学方法和科学权威的过度美化与神化，将其排他性外推至原本不适用的人类精神与社会探究领域的认识论倾向。科学主义将实证科学视为唯一合法的求真法则，以工具理性和概念数学化扼杀价值伦理辩论，在当代教育治理中表现为量化霸权与对多元认知方式的系统规训。"
 type: concept
 domain: "educational-philosophy"
-related_count: 92
+related_count: 93
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -95,6 +95,7 @@ related_persons:
   - "[[John Dewey]]"
   - "[[Karl Popper]]"
   - "[[Ernst Cassirer]]"
+  - "[[David Hume]]"
 related_facts:
   - "[[European Education]]"
   - "[[The Origin of the Work of Art]]"
@@ -326,4 +327,4 @@ updated: 2026-12-30
 > - [[Argument_Schulte_2009_EncuentrosEducacion|Schulte (2009)]] — 阐明科学主义批判的高度情境依赖性，揭示科学在不同地缘文明与历史时期的权力[[Heterogeneity|异质性]]。
 > - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]揭尼采排斥自然美与 19 世纪科学主义共享支配逻辑；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]析[[Ernst Cassirer|卡西尔]]以艺术制衡科学主义；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]析海德格尔区分本源真理与科学正确性及后经验主义修正。
 > - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 论证人类世气候紧急状况削弱了科学对[[Knowledge Production|知识生产]]的独占地位，并推动跨学科认知协同（pp. 437–438, 452）。
-> - [[Argument_Peng_Zhang_2026_EDR|彭道林和张雨瑶 (2026)]] — 借休谟怀疑论与哲学本体论立宪驳斥斯宾塞“科学自足论”，论证科学无法自证自然齐一性等形而上学前提。
+> - [[Argument_Peng_Zhang_2026_EDR|彭道林和张雨瑶 (2026)]] — 借[[David Hume|休谟]]怀疑论与哲学本体论立宪驳斥斯宾塞“科学自足论”，论证科学无法自证自然齐一性等形而上学前提。

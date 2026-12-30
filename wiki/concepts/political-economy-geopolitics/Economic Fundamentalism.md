@@ -5,7 +5,7 @@ aliases:
 summary: "指将自由市场机制与经济效率上升为解释并裁决人类一切社会生活、制度安排与道德伦理的最高自明法则；在跨国教育政策中，将教育公平窄化为形式上的学校准入，将性别平权简化为盘活女性劳动力的减贫工具，将社会资本残余化为社会维稳手段，抽空了实质社会正义的批判核心。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 34
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Aesthetic Semblance]]"
   - "[[Standardized Tests]]"
+  - "[[Equality of Opportunity]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Social Capital Theory]]"
@@ -183,7 +184,7 @@ updated: 2026-12-30
 > > [!axis] 形式准入门槛平等 vs 结构性权力与文化再生产变革
 > > 争论实现教育正义是否仅需保障入学机会与[[Standardized Tests|标准化测试]]公平，还是必须触及课程知识选择与阶级性别权力关系的重构。
 > >
-> > - **技术官僚与政策评估派（2000s）** 主张基于客观数据的形式机会平等等指标具有可操作性与跨国推广性，是推进公平的切实路径。
+> > - **技术官僚与政策评估派（2000s）** 主张基于客观数据的[[Equality of Opportunity|形式机会平等]]等指标具有可操作性与跨国推广性，是推进公平的切实路径。
 > > - **Berliner（2007）** 强调脱离了反贫困和再分配机制的形式准入不过是掩人耳目的技术修辞，完全无法消解深层的教育不公。
 
 ---

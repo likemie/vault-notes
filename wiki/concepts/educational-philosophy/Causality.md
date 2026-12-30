@@ -9,9 +9,9 @@ aliases:
 summary: "教育与社会科学中建立原因与效果之间关系的推理体系，涵盖概率因果、反事实潜在结果模型、因果识别设计层级（RCT/QED/RDD/SCD）以及生成性因果机制与筛选隔离逻辑。"
 type: concept
 domain: "educational-philosophy"
-related_count: 119
-related_level: 11
-related_stars: "💎💎💎⭐⭐"
+related_count: 126
+related_level: 12
+related_stars: "💎💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - causality
@@ -61,12 +61,16 @@ related_concepts:
   - "[[Implementation Fidelity]]"
   - "[[Open-Mindedness]]"
   - "[[Emergence]]"
+  - "[[Side Effects]]"
+  - "[[Talent Diversity]]"
+  - "[[Creativity]]"
   - "[[Heterogeneity]]"
   - "[[Alienation]]"
   - "[[Nomothetic]]"
   - "[[Idiographic]]"
   - "[[National Character]]"
   - "[[Visible Learning]]"
+  - "[[Aesthetic Semblance]]"
   - "[[Evidence-Based Teaching]]"
   - "[[Policy Translation]]"
   - "[[External Validity]]"
@@ -100,6 +104,7 @@ related_methods:
   - "[[Gating Procedure]]"
   - "[[Single-Case Design]]"
   - "[[Intent-to-Treat Analysis]]"
+  - "[[Longitudinal Study]]"
   - "[[Statistical Significance]]"
   - "[[Meta-analysis]]"
   - "[[Instrumental Variables]]"
@@ -109,6 +114,7 @@ related_instruments: []
 related_persons:
   - "[[Brian Holmes]]"
   - "[[Karl Popper]]"
+  - "[[David Hume]]"
   - "[[Santo Fortunato]]"
   - "[[Lars Qvortrup]]"
   - "[[Niklas Luhmann]]"
@@ -141,6 +147,7 @@ related_arguments:
   - "[[Argument_Eisenhart_Towne_2003_ER]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit11]]"
   - "[[Argument_Benner_2024_JECNUES]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
   - "[[Argument_Golovchin_2019_ESC]]"
   - "[[Argument_Wrigley_2019_ERE]]"
   - "[[Argument_Azoulay_2011_RJE]]"
@@ -149,7 +156,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-31
-updated: 2026-12-19
+updated: 2026-12-30
 ---
 
 ---
@@ -185,7 +192,7 @@ updated: 2026-12-19
 > | 比较维度 | [[Determinism\|决定论]]因果 (Deterministic) | 概率因果 (Probabilistic) | [[Counterfactual\|反事实]]潜在结果模型 (Counterfactual) | 机制生成论因果 (Generative) |
 > |:---|:---|:---|:---|:---|
 > | **核心本体主张** | 若 $X$ 发生，则 $Y$ 必然发生（$100\%$ 必然性） | $X$ 的出现系统性提高 $Y$ 发生的概率 | 因果效应为个体接受处理与未接受处理的潜在结果之差 | 因果是行动者在特定情境脉络下通过能动性转化的动态过程 |
-> | **代表传统与学者** | 经典物理学、休谟恒常联结 | Suppes (1970), Mellor (1995) | Neyman (1923), Rubin (1974), Holland (1986) | Salmon (1998), Pawson and Tilley (1997), Morrison (2009) |
+> | **代表传统与学者** | 经典物理学、[[David Hume\|休谟]]恒常联结 | Suppes (1970), Mellor (1995) | Neyman (1923), Rubin (1974), Holland (1986) | Salmon (1998), Pawson and Tilley (1997), Morrison (2009) |
 > | **核心推断挑战** | 无法容纳社会系统的随机扰动与复杂互动 | 统计关联可能受隐性混杂[[Variable\|变量]]污染 | 因果推断基本问题（单一个体反事实不可直接观测） | 质性叙事的[[Multiplicity\|多重性]]（[[Rashomon Effect\|罗生门效应]]）与主观意图黑箱 |
 > | **主要应对方法** | 封闭实验室极限控制 | [[Multiple Regression\|多元回归]]、倾向得分匹配（PSM） | [[Randomised Controlled Trials\|随机对照试验]]（RCT）、工具变量（IV）、断点回归（RDD） | 质性过程追踪、[[Realist Evaluation\|现实主义评估]]、[[Action Narratives\|行动叙事]] |
 
@@ -321,7 +328,7 @@ updated: 2026-12-19
 > >
 > > - **实验方法学派** 坚守内部效度优先原则，强调因果关系不清的研究无法提供任何有效实践指导([[Argument_Hitchcock_2015_JBE|Hitchcock et al., 2015, p. 461]])。
 > > - **复杂系统学派** 批评社会系统具有[[Open-Mindedness|开放性]]与[[Emergence|涌现]]性（Emergence），过度隔离混杂可能脱离真实情境脉络([[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|Cohen et al., 2011, Ch. 16, p. 319]])。
-> > - **系统层面副作用取证视角** 国家教育体系层面的长期副作用（如东亚应试体制对自信、身心福祉、人才多样性与创造力的损害）缺乏大规模随机对照实验或直接纵向研究确立严格因果；此类情形下学者转而整合跨国相关、历史比较与机制研究形成初步假说，同时明确区分体系内个体正相关与跨国系统负相关，保留因果待验限定。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 93–95, 97, 101)]]
+> > - **系统层面[[Side Effects|副作用]]取证视角** 国家教育体系层面的长期副作用（如东亚应试体制对自信、身心福祉、[[Talent Diversity|人才多样性]]与[[Creativity|创造力]]的损害）缺乏大规模随机对照实验或直接[[Longitudinal Study|纵向研究]]确立严格因果；此类情形下学者转而整合跨国相关、历史比较与机制研究形成初步假说，同时明确区分体系内个体正相关与跨国系统负相关，保留因果待验限定。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 93–95, 97, 101)]]
 >
 > > [!axis] 平均处理效应（ATE） vs [[Heterogeneity|异质性]]因果效应（HTE）
 > > 争论宏观平均[[Effect Size|效应量]]是否会掩盖弱势群体中的差[[Alienation|异化]]因果反应（如高能力与低能力学生的完全相反表现）。
@@ -336,7 +343,7 @@ updated: 2026-12-19
 > [!critique|notitle] 常见因果推断误用
 > - **以[[Statistical Significance|统计显著性]]不当替代真实因果关联** 戈洛夫钦（[[Argument_Golovchin_2019_ESC|Golovchin, 2019, p. 237]]）在梳理《[[Visible Learning|可见的学习]]》国际方法论批判谱系时指出，将大规模[[Meta-analysis|元分析]]聚合后的统计显著性（Statistical Significance）机械等同于因果效应是严重的因果混淆；正如其引用批评所言，效应量“本身不能构成因果（cannot be causal）”，基于统计相关与均值排位的宏观推断往往掩盖了具体课堂情境中复杂的因果机制。
 > - **把相关性直接解读为因果结论** 在回归模型中控制若干[[Variable|变量]]后便轻率得出“政策导致提分”的结论。
-> - **以单组前[[Pre-test and Post-test|后测]]声称因果成效** 忽略时间推移带来的自然成熟与均值回归假象。
+> - **以单组前[[Pre-test and Post-test|后测]]声称因果成效** 忽略时间推移带来的自然成熟与均值回归[[Aesthetic Semblance|假象]]。
 > - **混淆局部处理效应（LATE）与全局平均效应（ATE）** 将[[Regression Discontinuity Design|断点回归]]或[[Instrumental Variables|工具变量]]识别出的局域因果效应盲目推广至全样本。
 > - **以经验规律掩盖因果机制缺失** [[Evidence-Based Teaching|循证教学]]试验与工具包摘要常只报告“什么有效”的平均效应量，却隐去因果机制与实在层—实际层—经验层错位，将多层统计相关误作因果。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, pp. 116–118, 122)]]
 

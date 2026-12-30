@@ -8,7 +8,7 @@ aliases:
 summary: "指将理性活动限定于计算和优化达成既定目标的有效手段，而悬置对目标本身合理性与伦理价值进行反思的认知取向；在课程与教育中将思维活动降格为服务于劳动力市场与绩效考核的封闭解题技能，维系既有社会分层与权力再生产"
 type: concept
 domain: "educational-philosophy"
-related_count: 40
+related_count: 48
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -30,6 +30,9 @@ related_concepts:
   - "[[Philosophical Aesthetics]]"
   - "[[Lifeworld]]"
   - "[[Reliability]]"
+  - "[[Empiricism]]"
+  - "[[Phronesis]]"
+  - "[[Categorical Imperative]]"
   - "[[Ontology]]"
   - "[[Alienation]]"
   - "[[Epistemological Understanding]]"
@@ -42,12 +45,15 @@ related_concepts:
   - "[[World and Earth]]"
   - "[[Top-Notch Innovative Talent]]"
 related_theories:
+  - "[[Utilitarianism]]"
   - "[[Bernstein's Theory of Pedagogic Codes]]"
   - "[[Critical Theory of Technology]]"
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Martin Heidegger]]"
+  - "[[Immanuel Kant]]"
+  - "[[David Hume]]"
   - "[[Max Weber]]"
   - "[[Frankfurt School]]"
   - "[[Max Horkheimer]]"
@@ -63,12 +69,14 @@ related_arguments:
   - "[[Argument_Lim_2015_CurricInq]]"
   - "[[Argument_Vavrus_2006_CICE]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch09]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch05]]"
   - "[[Argument_Dang_2017_ORE]]"
   - "[[Argument_Zhao_2026_EDR]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: draft
 created: 2026-11-19
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -146,7 +154,7 @@ updated: 2026-12-29
 ---
 
 > [!dev-timeline] 概念演变
-> - **17–18 世纪 — 经验论与功利主义的工具理性观及康德批判** 托马斯·霍布斯（Thomas Hobbes）将理性称作欲望的侦察兵，大卫·休谟（David Hume）将其称作激情的奴隶，功利主义者亦仅视理性为计算效用最大化手段的工具；[[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）据此将依赖工具理性的假言命令与无条件立法的纯粹实践理性及[[Categorical Imperative|绝对命令]]严格区分。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 118–119)]]
+> - **17–18 世纪 — [[Empiricism|经验论]]与[[Utilitarianism|功利主义]]的工具理性观及[[Immanuel Kant|康德]]批判** 托马斯·霍布斯（Thomas Hobbes）将理性称作欲望的侦察兵，[[David Hume|大卫·休谟]]（David Hume）将其称作激情的奴隶，功利主义者亦仅视理性为计算效用最大化手段的工具；[[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）据此将依赖工具理性的假言命令与无条件立法的纯粹[[Phronesis|实践理性]]及[[Categorical Imperative|绝对命令]]严格区分。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 118–119)]]
 > - **1920s — 社会学理论确立** [[Max Weber|马克斯·韦伯]]系统界定目的理性与价值理性，揭示现代官僚科层体制中手段计算对实质价值的压制。
 > - **1935–1950 — 海德格尔对技术计算与“持存物”的[[Ontology|本体论]]批判** 海德格尔在《[[The Origin of the Work of Art|艺术作品的本源]]》中批判传统美学与工具理性合流，将艺术降格为任人支配的“持存物”（*Bestand*），并视现代科学为将生活世界量化对象化的工具理性历史显现。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 178, 182–183, 186–187)]]
 > - **1947 — [[Frankfurt School|法兰克福学派]]批判** [[Max Horkheimer|霍克海默]]出版《理性的蚀变》，深刻剖析启蒙理性退化为征服自然与控制人群的工具理性过程。

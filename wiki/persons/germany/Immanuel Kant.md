@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 72
+person_related_count: 73
 person_related_level: 7
 person_related_stars: "💎💎⭐"
 person_related_color: "#fef3c7"
@@ -79,6 +79,7 @@ related_instruments: []
 related_persons:
   - "[[Gottfried Wilhelm Leibniz]]"
   - "[[Christian Wolff]]"
+  - "[[David Hume]]"
   - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Martin Heidegger]]"
   - "[[Hans-Georg Gadamer]]"
@@ -146,7 +147,7 @@ updated: 2026-12-30
 > - **1755–1770 — 前批判时期（自然科学假说与经验形而上学）** 致力于牛顿物理学哲学基础与宇宙天体演化机制探究，突破机械唯物论与旧经院神学藩篱。
 >   - **代表著作** 《自然通史与天体理论》（1755）、《试将负数概念引入哲学》（1763）。
 >   - **关键概念／方法** 太阳系星云假说、引力与斥力平衡、经验形而上学。
->   - **阶段转向** 受到休谟经验怀疑论的启发，深感经验论无法提供确定性知识基石，决心重构理性心智的合法权利界限。
+>   - **阶段转向** 受到[[David Hume|休谟]]经验怀疑论的启发，深感经验论无法提供确定性知识基石，决心重构理性心智的合法权利界限。
 > - **1781–1790 — 批判哲学确立时期（三大批判体系建构）** 集中回应知、行、望三大哲学终极问题。
 >   - **代表著作** 《纯粹理性批判》（1781/1787）、《道德形而上学奠基》（1785）、《实践理性批判》（1788）、《判断力批判》（1790）。
 >   - **关键概念／方法** 哥白尼式革命、先天综合判断、先验感性形式、知性范畴、[[Thing-in-Itself|物自体]]、定言律令、意志自律、[[Judgment of Taste|鉴赏判断]]、无利害的快感、[[Purposiveness without Purpose|无目的的合目的性]]、[[Aesthetic Idea|审美理念]]、[[The Sublime|崇高]]、天才。[[Argument_Li_2012_Cambridge|Li (2012, pp. 25–26, 30)]]；[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 27–39)]]
