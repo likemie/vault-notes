@@ -234,7 +234,7 @@ updated: 2026-12-30
 > > - **清除批判思考的麻醉效应** 受众本意自寻娱乐，这种娱乐归根结底却在清除批判思考，正如《启蒙辩证法》所言“娱乐意味着同意”（*Vergnügtsein heißt Einverstandensein*），让人在廉价欢笑中无声顺从现存秩序（p. 200）。
 >
 > > [!case] [[Regression of Listening|听觉的退化]]与公民幼童化的政治后果（p. 200, 242 n.14–15）
-> > - **从完整结构退化为零星刺激** 在《论音乐的拜物教特征与听觉的退化》（1938）中，阿多诺痛斥本雅明奉为典范的消遣式分心消费：分心的聆听让人再也无法领会作品浑然一体的整体感，注意力只停留在交响乐里几段好记的主题旋律上，最终导致受众的幼童化（*infantilization*）。这种原始蒙昧源于人在文化工业逼迫下的病态退化，与未开化者的[[Veil of Ignorance|原初状态]]截然不同。
+> > - **从完整结构退化为零星刺激** 在《论音乐的拜物教特征与听觉的退化》（1938）中，阿多诺痛斥本雅明奉为典范的消遣式分心消费：分心的聆听让人再也无法领会作品浑然一体的整体感，注意力只停留在交响乐里几段好记的主题旋律上，最终导致受众的幼童化（*infantilization*）。这种原始蒙昧源于人在文化工业逼迫下的病态退化，与未开化者的原初状态截然不同。
 > > - **民主根基的瓦解** 在《文化工业述要》（1963）中，阿多诺呼应康德的启蒙界定，指出文化工业妨碍了自主、明智且能够独立决断的个体得以养成，而民主社会唯有依托心智成熟的启蒙之人（*in Mündigen*）方能展开并维系自身。由此，消费文化工业商品就在根本上动摇了民主根基，本雅明的分心消费论在客观后果上与大众娱乐制造商的图谋实无二致。
 >
 > > [!critique] 全盘拒斥流行文化的隐患与爵士乐批判之偏颇（pp. 200–201, 242–243 n.16–17）
@@ -347,7 +347,7 @@ updated: 2026-12-30
 > *Philosophy’s true interest at this historical moment lies where Hegel, agreeing with tradition, demonstrated his disinterest: with the concept-less, singular and specific. . . . The system is stomach become spirit, anger the signature of all idealism. . . . Only the [[Romantic Fragment|fragment]] as the form of philosophy would bring into their own the monads that were conceptualized in an illusionary way by idealism.*
 
 > [!citation-card] 阿多诺论“娱乐意味着同意”与[[Regression of Listening|听觉的退化]]
-> 娱乐意味着同意……分心的听众是幼稚的：他们的原始蒙昧，并非未开化者的[[Veil of Ignorance|原初状态]]，而是人被迫退化所致的病态……[[Culture Industry|文化工业]]妨碍了自主、明智且能够独立决断的个体得以养成。而这样的个体恰恰是民主社会的先决条件，因为民主社会唯有依托心智成熟的启蒙之人（*in Mündigen*），方能展开并维系自身。（p. 200）
+> 娱乐意味着同意……分心的听众是幼稚的：他们的原始蒙昧，并非未开化者的原初状态，而是人被迫退化所致的病态……[[Culture Industry|文化工业]]妨碍了自主、明智且能够独立决断的个体得以养成。而这样的个体恰恰是民主社会的先决条件，因为民主社会唯有依托心智成熟的启蒙之人（*in Mündigen*），方能展开并维系自身。（p. 200）
 >
 > *Vergnügtsein heißt Einverstandensein – amusement means agreement. . . . Distracted listeners are infantile: their primitivism is not that of the undeveloped, but of the man forced into regression. . . . The culture industry disables the development of autonomous, judicious individuals capable of independent decisions. Yet those would be the prerequisites for a democratic society that can only unfold and sustain itself through enlightened persons [in Mündigen].*
 

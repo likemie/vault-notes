@@ -136,6 +136,7 @@ updated: 2026-12-30
 > >
 > > - **自由至上主义立场（Nozick, 1974）** 征税剥夺工作与休闲选择权如同窃贼入室；穷人需求不能创造强制索取他人肾脏或财产的权利；队友与工作人员已获市场报酬；民主多数同意不能构成剥夺少数人财产与言论自由的空白支票；否定天赋归属将把公民所有权交给政治共同体。
 > > - **再分配支持者反驳** 征税允许少工作少交税从而轻于强迫劳动；穷人边际需求更迫切；球星成功依赖队友与社会协作；公民通过民主程序参与税法制定；最核心的是天赋及社会对某项才能的厚赏均属运气，受益者难以主张道德上独占全部市场回报。
+> - **[[Justice as Fairness|罗尔斯平等主义]]批判（Rawls, 1971）** 在[[Veil of Ignorance|无知之幕]]后，理性各方为避免沦为赤贫无助者会拒斥放任市场；从[[Moral Arbitrariness|道德任意性]]看，自由至上主义虽以形式机会平等取代封建世袭，却放任家庭背景与教育起点悬殊左右分配份额，面对[[Milton Friedman|弗里德曼]]夫妇（Friedman & Friedman, 1980）“人生本不公平”的让步辩护，罗尔斯强调自然与社会分布只是中性事实，制度如何处理这些事实才决定正义。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 142, 153–154, 164–166)]]
 >
 > > [!axis] 彻底贯彻自我所有权的极端道德后果
 > > 检验个人对自身身体与生命享有无限产权这一核心前提能否在非经济领域自圆其说。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 70–74)]]
@@ -153,4 +154,4 @@ updated: 2026-12-30
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch03|第 3]]、[[Argument_Sandel_2009_AllenLane_Ch04|4 章]]剖析最小国家、自我所有权与市场边界，[[Argument_Sandel_2009_AllenLane_Ch05|第 5 章]]以康德自律与尊严论批判市场自由与自我产权。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch03|第 3]]、[[Argument_Sandel_2009_AllenLane_Ch04|4 章]]剖析最小国家、自我所有权与市场边界，[[Argument_Sandel_2009_AllenLane_Ch05|第 5]]、[[Argument_Sandel_2009_AllenLane_Ch06|6 章]]分别以康德自律尊严论与罗尔斯道德任意性论证批判放任市场。

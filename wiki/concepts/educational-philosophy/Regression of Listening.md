@@ -65,7 +65,7 @@ updated: 2026-12-30
 > - **边界** 专指文化工业逼迫下形成的病态退化，区别于未开化者的原初蒙昧状态，亦不适用于生理性听力减退。
 
 > [!citation-card|notitle] 阿多诺论分心听众的幼童化与民主根基
-> 分心的听众是幼稚的：他们的原始蒙昧，并非未开化者的[[Veil of Ignorance|原初状态]]，而是人被迫退化所致的病态……文化工业妨碍了自主、明智且能够独立决断的个体得以养成。而这样的个体恰恰是民主社会的先决条件，因为民主社会唯有依托心智成熟的启蒙之人（*in Mündigen*），方能展开并维系自身。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, p. 200)]]
+> 分心的听众是幼稚的：他们的原始蒙昧，并非未开化者的原初状态，而是人被迫退化所致的病态……文化工业妨碍了自主、明智且能够独立决断的个体得以养成。而这样的个体恰恰是民主社会的先决条件，因为民主社会唯有依托心智成熟的启蒙之人（*in Mündigen*），方能展开并维系自身。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, p. 200)]]
 >
 > *Distracted listeners are infantile: their primitivism is not that of the undeveloped, but of the man forced into regression. . . . The culture industry disables the development of autonomous, judicious individuals capable of independent decisions. Yet those would be the prerequisites for a democratic society that can only unfold and sustain itself through enlightened persons [in Mündigen].*
 

@@ -4820,5 +4820,31 @@
       "sentence": "**追问四：脑成像与认知神经科学能否证伪自由意志？",
       "target": "wiki/concepts/educational-philosophy/Falsification.md"
     }
+  ],
+  "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md": [
+    {
+      "sentence": "其一，现实契约虽依托自律与互惠两项理想，却受制于谈判筹码与信息不对称，同意既不足以单独担保交易公平，也非产生互惠义务的必要条件；在无知之幕屏蔽一切特殊身份与处境的原初状态中，假设性协议成为实际契约的纯粹形态，理性各方由此一致选择优先于总体福利的平等基本自由原则与惠及最不利群体的差异原则。",
+      "target": "wiki/concepts/educational-philosophy/Harm Principle.md"
+    },
+    {
+      "sentence": "推导显示，各方会同时否决功利主义与自由至上主义，确立优先于总体福利的平等基本自由原则，并以差异原则约束社会基本结构中的经济不平等。",
+      "target": "wiki/concepts/educational-philosophy/Harm Principle.md"
+    },
+    {
+      "sentence": "**两条正义原则与道德任意性四重批判** 原初状态中的理性各方为防范宗教迫害与赤贫无助，确立优先于总体福利的平等基本自由原则与面向社会基本结构的差异原则；独立的道德任意性论证逐层否决封建世袭、自由至上主义与公平唯才制，并借自然天赋共同资产观避开《哈里森·伯杰龙》式的致残拉平困境。",
+      "target": "wiki/concepts/educational-philosophy/Harm Principle.md"
+    },
+    {
+      "sentence": "罗尔斯通过无知之幕屏蔽当事人的阶层、性别、种族、族裔、政治观点、宗教信仰、健康状况、教育水平及家庭和睦与否，使各方立于平等的原初状态（思想实验中各方作为理性自利者悬置自身道德与宗教信念，但罗尔斯并不假设人们在现实中只受自利驱动）。",
+      "target": "wiki/concepts/educational-philosophy/Epoché.md"
+    },
+    {
+      "sentence": "因此，各方会一致确立保障全体公民言论、宗教、良心与思想自由的平等基本自由原则，并坚持该原则绝对优先于社会效用与总体福利最大化，绝不用基本权利换取社会经济利益。",
+      "target": "wiki/concepts/economics/Social Economy.md"
+    },
+    {
+      "sentence": "136–137）** 1980 年罗纳德·里根（Ronald Reagan）竞选美国总统之际，弗里德曼夫妇出版畅销书《自由选择》，成为里根时代自由市场经济的教科书与赞歌。",
+      "target": "wiki/theories/political-economy-geopolitics/Varieties of Capitalism.md"
+    }
   ]
 }

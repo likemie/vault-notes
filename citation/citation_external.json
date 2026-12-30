@@ -116232,8 +116232,11 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md",
+        "wiki/concepts/educational-philosophy/Moral Arbitrariness.md",
         "wiki/facts/us/National Science Foundation.md",
-        "wiki/persons/us/Milton Friedman.md"
+        "wiki/persons/us/Milton Friedman.md",
+        "wiki/theories/educational-philosophy/Justice as Fairness.md",
+        "wiki/theories/educational-philosophy/Libertarianism.md"
       ],
       "title": "Free to Choose"
     },
@@ -145472,7 +145475,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md",
+        "wiki/concepts/educational-philosophy/Social Contract.md"
       ],
       "title": "Treatise of Human Nature"
     },
@@ -226921,9 +226925,12 @@
         "wiki/arguments/journal-articles/Asia Pacific Journal of Education/Argument_Lim_2013_APJE.md",
         "wiki/concepts/educational-philosophy/Difference Principle.md",
         "wiki/concepts/educational-philosophy/Moral Arbitrariness.md",
+        "wiki/concepts/educational-philosophy/Social Contract.md",
         "wiki/concepts/educational-philosophy/Veil of Ignorance.md",
         "wiki/persons/us/Milton Friedman.md",
-        "wiki/theories/educational-philosophy/Justice as Fairness.md"
+        "wiki/theories/educational-philosophy/Justice as Fairness.md",
+        "wiki/theories/educational-philosophy/Libertarianism.md",
+        "wiki/theories/educational-philosophy/Utilitarianism.md"
       ],
       "title": "A Theory of Justice"
     },
