@@ -8,7 +8,7 @@ aliases:
 summary: "20世纪80年代兴起的当代自由主义批判传统，反对无涉自我与正当优先于善的中立政治，主张以叙事自我观、团结义务与共同体善观念重塑正义与公共审议。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 25
+theory_related_count: 23
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -25,13 +25,11 @@ related_concepts:
   - "[[Obligations of Solidarity]]"
   - "[[Eudaimonia]]"
   - "[[Value Neutrality]]"
-  - "[[Personal Myth]]"
   - "[[Discourse]]"
   - "[[Research Question]]"
   - "[[Moral Reasoning]]"
   - "[[Patriotic Education]]"
   - "[[Contractual Reciprocity]]"
-  - "[[Reflexivity]]"
   - "[[Cultural Relativism]]"
 related_theories:
   - "[[Justice as Fairness]]"
@@ -89,7 +87,7 @@ updated: 2026-12-31
 
 ---
 
-> [!theory-proposition] 命题一｜人的道德主体性根植于社会历史叙事，道德审议是对[[Personal Myth|生命故事]]的诠释而超越单纯意志选择
+> [!theory-proposition] 命题一｜人的道德主体性根植于社会历史叙事，道德审议是对人生故事的诠释而超越单纯意志选择
 > 麦金太尔在《追寻美德》中提出，人类是讲故事的存在者，回答“我应当做什么”必须先回答“我发现自己身处何种故事之中”。每个人都以子女、公民、职业成员或民族一员的身份进入道德处境，从家庭、城市与民族的过去继承债务、遗产、正当期待与义务，构成生命的道德起点。道德选择仍会发生，但它产生于对生命整体连贯性的诠释，且他人有时比当事人更能看清哪条路径契合其人生弧线。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 221–223)]]
 
 > [!example|notitle]
@@ -129,7 +127,7 @@ updated: 2026-12-31
 > - **适合分析** 历史正义与集体道歉、爱国主义与公民教育、移民与福利国家边界、多重忠诚冲突等涉及身份归属与共享历史的规范议题。
 > - **成立条件** 需要分析对象中存在真实可辨认的共同体历史叙事、持续性社会实践或成员身份结构。
 > - **解释不足** 桑德尔自述，社群主义批评者本身对该标签深感不安，因为它容易被理解为正义仅仅等于特定共同体所定义的一切的相对主义立场；在面对全球贫富悬殊下的移民正义以及忠诚与反奴隶制等普遍原则正面冲突时，社群归属本身不能自动给出唯一裁决。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 221, 230–232, 236–240)]]
-> - **转化困难** 现实共同体往往内部多元且边界流动，共享故事的诠释权存在竞争，实证研究中难以将[[Reflexivity|反思性]]的团结义务与狭隘排外的情感偏袒做简单二分。
+> - **转化困难** 现实共同体往往内部多元且边界流动，共享故事的诠释权存在竞争，实证研究中难以将自觉反思的团结义务与狭隘排外的情感偏袒做简单二分。
 > - **不能直接推出** 承认共同体负载的道德分量，不能直接推出共同体传统必然正当或个体必须无条件服从权威；历史上种姓、等级与习俗曾长期构成压迫性束缚，自由主义自由观正是对此的解毒剂。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, p. 221)]]
 
 ---

@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 28
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 36
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1921"
 died: "2002"
 lifespan: "1921–2002"
@@ -23,7 +23,6 @@ tags:
   - theme/justice
   - theme/liberalism
 related_concepts:
-  - "[[Neoliberalism]]"
   - "[[Distributive Justice]]"
   - "[[Paradigm]]"
   - "[[Veil of Ignorance]]"
@@ -42,19 +41,28 @@ related_concepts:
   - "[[Culture of Disbelief]]"
   - "[[Technological Agnosticism]]"
   - "[[The Sublime]]"
+  - "[[Obligations of Solidarity]]"
+  - "[[Moral Individualism]]"
   - "[[Visible Learning]]"
 related_theories:
   - "[[Utilitarianism]]"
   - "[[Justice as Fairness]]"
   - "[[Pluralism]]"
+  - "[[Communitarianism]]"
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[James B. Conant]]"
+  - "[[Ronald Dworkin]]"
+  - "[[Aristotle]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch09]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch06]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch07]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch08]]"
   - "[[Argument_Lim_2013_APJE]]"
   - "[[Argument_Peng_Wu_2026_JHE]]"
 confidence: high
@@ -66,7 +74,7 @@ updated: 2026-12-31
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美国当代著名哲学家、政治思想家，哈佛大学哲学系讲座教授（[[James B. Conant|James Bryant Conant]] University Professor），20 世纪[[Neoliberalism|新自由主义]]与契约论政治哲学的核心代表学者。
+> - **身份位置** 美国当代著名哲学家、政治思想家，哈佛大学哲学系讲座教授（[[James B. Conant|James Bryant Conant]] University Professor），20 世纪平等主义自由派与契约论政治哲学的核心代表学者。
 > - **核心角色** 通过《正义论》终结了[[Utilitarianism|功利主义]]在规范伦理学长达一个多世纪的支配地位，开创了当代自由主义[[Distributive Justice|分配正义]]、公共理性与政治自由主义[[Paradigm|研究范式]]。
 > - **代表贡献** 提出[[Justice as Fairness|作为公平的正义]]、[[Veil of Ignorance|无知之幕]]以及区分宪政基本权利原则与实质人生价值追求的[[The Right and the Good|正当与善]]理论。
 
@@ -92,7 +100,7 @@ updated: 2026-12-31
 ---
 
 > [!person-thesis] 主张一｜正义的民主社会必须确立正当优先于善的原则，以中立宪政保障公民平等自由
-> 约翰·罗尔斯（John Rawls）主张，一个正义的民主社会必须确立[[The Right and the Good|正当优先于善]]的基本原则。国家与制度的基本框架应保持道德中立，优先保障公民平等的政治与个人自由（正当），而将对生命意义、精神追求与何为美德生活的定义（善）留给公民个体与社群自由探索。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|(Karp & Zamiska, 2025, p. 80)]]
+> 约翰·罗尔斯（John Rawls）主张，一个正义的民主社会必须确立[[The Right and the Good|正当优先于善]]的基本原则。国家与制度的基本框架应保持道德中立，优先保障公民平等的政治与个人自由（正当），而将对生命意义、精神追求与何为美德生活的定义（善）留给公民个体与社群自由探索。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|(Karp & Zamiska, 2025, p. 80)]] 在《正义论》（1971）中，罗尔斯明确提出自我先于其所确认的目的，拒斥将公民平等自由建立在目的论善观念之上，并把道德责任划分为普遍自然职责与自愿契约义务两类，不承认独立于同意的特殊共同体义务。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 215–218, 224–225)]]
 >
 > > [!thesis-quote] 《正当的优先性与善的观念》（1988）
 > > 正当与善的优先性构成了自由主义正义观念的基本特征。正当关涉最基本的正义要求与公民平等自由，而善则关涉人类生活意义、价值与目的的多样化构想。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|(Karp & Zamiska, 2025, p. 80)]]
@@ -117,6 +125,7 @@ updated: 2026-12-31
 > > - **Rawls (1988)** 坚持[[The Right and the Good|正当优先于善]]，以确保[[Pluralism|多元主义]]社会中公民平等的权利保障与国家中立。
 > > - **Heller (1987)** 批评指出“正义是骨架，美好生活则是血肉”，缺乏实质善追求的制度只是一具冰冷空洞的骨架。
 > > - **[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|Karp & Zamiska (2025)]]** 进一步批评指出，战后精英过度偏执于罗尔斯式的抽象程序正义，导致公共[[Discourse|话语]]无菌化，诱发了统治阶层的[[Culture of Disbelief|不信文化]]与[[Technological Agnosticism|技术不可知论]]，使社会丧失了维系共同体存续的[[The Sublime|崇高]]道德担当。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|(Karp & Zamiska, 2025, p. 80)]]
+> > - **[[Communitarianism|社群主义]]批评者（MacIntyre, 1981; Walzer, 1983; [[Argument_Sandel_2009_AllenLane|Sandel, 2009]]）** 指出罗尔斯的无涉自我与二元义务观难以解释跨代历史道歉、爱国主义与亲友忠诚等[[Obligations of Solidarity|团结义务]]，要求公民进入公共领域时搁置道德与宗教信念亦会掏空公共生活。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 220–225, 241–243)]]
 >
 > > [!axis] 分配正义能否彻底剥离道德应得与机构目的
 > > 围绕罗尔斯以正当期望资格取代道德应得的路径能否完整适用于高校招生等具体制度展开交锋。
@@ -136,12 +145,14 @@ updated: 2026-12-31
 > | [[Difference Principle]] | 概念 | 确立仅允许惠及社会最不利成员之社会经济不平等的第二正义原则（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 151–152, 156–157]]）。 |
 > | [[Moral Arbitrariness]] | 概念 | 论证出身、社会境遇、自然天赋与社会偏好皆具道德任意性，为差异原则提供独立支撑（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 153–157, 162–163]]）。 |
 > | [[Moral Desert]] | 概念 | 拒斥道德应得作为分配正义的规范基础，主张以制度规则确立后的正当期望资格取而代之（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 160–164]]）。 |
+> | [[Moral Individualism]] | 概念 | 以“自我先于其所确认的目的”确立现代自由主义无涉自我观的经典表述（[[Argument_Sandel_2009_AllenLane_Ch09\|Sandel, 2009, pp. 214–218]]）。 |
+> | [[Obligations of Solidarity]] | 概念 | 其自然职责与自愿义务二元划分排除了非同意性成员责任，成为社群主义批评的直接靶点（[[Argument_Sandel_2009_AllenLane_Ch09\|Sandel, 2009, pp. 224–225]]）。 |
 > | [[Technological Agnosticism]] | 概念 | 其程序中立构想被批判为技术精英道德避险的理论源头。 |
 > | [[Buen Vivir]] | 概念 | 与实质美好生活理论构成程序与实质维度的对比参照。 |
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch06|第 6 章]]剖析无知之幕、差异原则与道德任意性（pp. 140–166）；[[Argument_Sandel_2009_AllenLane_Ch07|第 7 章]]检验高校招生去应得规划（pp. 173–183）；[[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]以鸡肉流水线对照其选择伦理与亚里士多德契合伦理（pp. 200–203）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch06|第 6]]–[[Argument_Sandel_2009_AllenLane_Ch08|8 章]]析无知之幕、差异原则、招生去应得与选择伦理，[[Argument_Sandel_2009_AllenLane_Ch09|第 9 章]]剖析其无涉自我、正当优先于善与二元义务观遭遇的社群主义批判（pp. 140–203, 214–225）。
 > - [[Argument_Lim_2013_APJE|Lim (2013)]] — 结合罗尔斯前程向才能开放原则剖析新加坡教育唯才制，揭示均等主义程序承诺与精英主义效能分选之间的结构性张力。
 > - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 在回应《[[Visible Learning|可见的学习]]》规范目的争议时，指出读写与数学素养等基础目标构成罗尔斯意义上的[[Overlapping Consensus|重叠共识]]（Rawls, 1993），为有效性研究提供社会合法性基础（p. 103）。

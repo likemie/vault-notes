@@ -7,7 +7,7 @@ aliases:
 summary: "以个人基本自由权与自我所有权为道德根基的规范政治哲学，主张仅保留保护契约与私有财产的最小国家，反对家长主义立法、道德立法以及出于再分配目的的征税。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 31
+theory_related_count: 36
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -28,6 +28,8 @@ related_concepts:
   - "[[Veil of Ignorance]]"
   - "[[Moral Arbitrariness]]"
   - "[[Equality of Opportunity]]"
+  - "[[Moral Individualism]]"
+  - "[[Value Neutrality]]"
   - "[[Autonomy and Heteronomy]]"
   - "[[Commercial Surrogacy]]"
   - "[[Civic Obligation]]"
@@ -36,6 +38,7 @@ related_concepts:
 related_theories:
   - "[[Utilitarianism]]"
   - "[[Varieties of Capitalism]]"
+  - "[[Aristotle's Theory of Justice]]"
 related_methods: []
 related_instruments: []
 related_persons:
@@ -51,9 +54,11 @@ related_facts:
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch03]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch06]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch09]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch05]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch04]]"
-  - "[[Argument_Sandel_2009_AllenLane]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch08]]"
 confidence: high
 status: active
 created: 2026-12-29
@@ -150,7 +155,8 @@ updated: 2026-12-31
 > >
 > > - **自由至上主义立场（Nozick, 1974）** 征税剥夺工作与休闲选择权如同窃贼入室；穷人需求不能创造强制索取他人肾脏或财产的权利；队友与工作人员已获市场报酬；民主多数同意不能构成剥夺少数人财产与言论自由的空白支票；否定天赋归属将把公民所有权交给政治共同体。
 > > - **再分配支持者反驳** 征税允许少工作少交税从而轻于强迫劳动；穷人边际需求更迫切；球星成功依赖队友与社会协作；公民通过民主程序参与税法制定；最核心的是天赋及社会对某项才能的厚赏均属运气，受益者难以主张道德上独占全部市场回报。
-> - **[[John Rawls|罗尔斯]]平等主义批判（Rawls, 1971）** 在[[Veil of Ignorance|无知之幕]]后，理性各方为避免沦为赤贫无助者会拒斥放任市场；从[[Moral Arbitrariness|道德任意性]]看，自由至上主义虽以[[Equality of Opportunity|形式机会平等]]取代封建世袭，却放任家庭背景与教育起点悬殊左右分配份额，面对[[Milton Friedman|弗里德曼]]夫妇（Friedman & Friedman, 1980）“人生本不公平”的让步辩护，罗尔斯强调自然与社会分布只是中性事实，制度如何处理这些事实才决定正义。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 142, 153–154, 164–166)]]
+> > - **[[John Rawls|罗尔斯]]平等主义批判（Rawls, 1971）** 在[[Veil of Ignorance|无知之幕]]后，理性各方为避免沦为赤贫无助者会拒斥放任市场；从[[Moral Arbitrariness|道德任意性]]看，自由至上主义虽以[[Equality of Opportunity|形式机会平等]]取代封建世袭，却放任家庭背景与教育起点悬殊左右分配份额，面对[[Milton Friedman|弗里德曼]]夫妇（Friedman & Friedman, 1980）“人生本不公平”的让步辩护，罗尔斯强调自然与社会分布只是中性事实，制度如何处理这些事实才决定正义。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 142, 153–154, 164–166)]]
+> > - **中立国家与道德个人主义共识（Nozick, 1974; Goldwater, 1960; [[Argument_Sandel_2009_AllenLane|Sandel, 2009]]）** [[Michael Sandel|桑德尔]]指出，自由至上主义与平等主义自由派虽在福利国家与再分配征税上对立，却共享[[Moral Individualism|道德个人主义]]与[[Value Neutrality|中立国家]]理想；诺齐克主张政府必须在公民之间严守中立，巴里·戈德华特（Barry Goldwater）亦以个人自由为由反对其认为带有家长主义色彩的福利项目。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 218–220)]]
 >
 > > [!axis] 彻底贯彻自我所有权的极端道德后果
 > > 检验个人对自身身体与生命享有无限产权这一核心前提能否在非经济领域自圆其说。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 70–74)]]
@@ -169,4 +175,4 @@ updated: 2026-12-31
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch03|第 3]]–[[Argument_Sandel_2009_AllenLane_Ch04|4 章]]析最小国家、自我所有权与市场边界，[[Argument_Sandel_2009_AllenLane_Ch05|第 5]]–[[Argument_Sandel_2009_AllenLane_Ch06|6 章]]以康德与罗尔斯批判放任市场，[[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]以亚里士多德契合伦理检验自愿流水线劳动。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch03|第 3]]–[[Argument_Sandel_2009_AllenLane_Ch06|6 章]]析最小国家、市场边界及康德与罗尔斯批判，[[Argument_Sandel_2009_AllenLane_Ch08|第 8]]–[[Argument_Sandel_2009_AllenLane_Ch09|9 章]]以亚里士多德契合伦理检验自愿劳动并揭示其与平等自由派共享中立国家前提。

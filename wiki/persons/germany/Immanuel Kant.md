@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 73
+person_related_count: 76
 person_related_level: 7
 person_related_stars: "💎💎⭐"
 person_related_color: "#fef3c7"
@@ -56,6 +56,8 @@ related_concepts:
   - "[[Natural Beauty]]"
   - "[[Culture Industry]]"
   - "[[Good Will and Motive of Duty]]"
+  - "[[Moral Individualism]]"
+  - "[[The Right and the Good]]"
   - "[[Aesthetic Intuition]]"
   - "[[Typicality]]"
   - "[[Self-Cultivation]]"
@@ -107,11 +109,12 @@ related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
   - "[[Argument_Sandel_2009_AllenLane]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch05]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch09]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
 confidence: high
 status: active
 created: 2026-05-22
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
@@ -194,7 +197,7 @@ updated: 2026-12-30
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 第 1–[[Argument_Hammermeister_2002_Cambridge_Ch02|2]]、[[Argument_Hammermeister_2002_Cambridge_Ch07|7]]、[[Argument_Hammermeister_2002_Cambridge_Ch08|8]]、[[Argument_Hammermeister_2002_Cambridge_Ch09|9]]、[[Argument_Hammermeister_2002_Cambridge_Ch10|10 章]]析康德美学范式及[[Friedrich Nietzsche|尼采]]、卡西尔、卢卡奇、海德格尔、伽达默尔与阿多诺的承继与批判。
 > - [[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009)]] — 考证康德启蒙哲学如何直接催生朱利安比较教育的永久和平蓝图。
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch05|第 5 章]]系统阐释康德以[[Good Will and Motive of Duty|义务动机]]、自律与绝对命令为核心的伦理与契约正义观，并借性、谎言与政治案例检验其边界。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch05|第 5 章]]阐释康德[[Good Will and Motive of Duty|义务动机]]、自律与绝对命令，[[Argument_Sandel_2009_AllenLane_Ch09|第 9 章]]剖析其自我立法观如何支撑[[Moral Individualism|道德个人主义]]与[[The Right and the Good|正当优先于善]]。
 
 ---
 
@@ -249,6 +252,8 @@ updated: 2026-12-30
 > | [[Natural Beauty\|自然美]] | 概念 | 在《判断力批判》中与艺术美并重，后被阿多诺于黑格尔之后重新复活为非同一物的痕迹。[[Argument_Hammermeister_2002_Cambridge_Ch10\|(Hammermeister, 2002, p. 206)]] |
 > | [[Categorical Imperative\|绝对命令]] | 概念 | 确立无条件的最高道德法则，以普遍法则公式与人性目的公式支撑普遍人权与尊严伦理。[[Argument_Sandel_2009_AllenLane_Ch05\|(Sandel, 2009, pp. 119–123)]] |
 > | [[Autonomy and Heteronomy\|自律与他律]] | 概念 | 以自我立法界定真正的自由，区分理性自律与受自然因果、欲望及市场偏好支配的他律。[[Argument_Sandel_2009_AllenLane_Ch05\|(Sandel, 2009, pp. 108–110, 117)]] |
+> | [[Moral Individualism\|道德个人主义]] | 概念 | 其将道德主体界定为自主选择目的与义务的立法者，构成当代自由主义无涉自我与同意伦理的核心源头。[[Argument_Sandel_2009_AllenLane_Ch09\|(Sandel, 2009, pp. 214–218)]] |
+> | [[The Right and the Good\|正当与善]] | 概念 | 在《实践理性批判》（1788）中主张道德法则须独立于任何先在的善观念，开启自由主义正当优先于善传统。[[Argument_Sandel_2009_AllenLane_Ch09\|(Sandel, 2009, pp. 215–218)]] |
 > | [[Wight's Three Traditions of International Theory\|怀特国际理论三大传统]] | 理论 | 构成三大传统中与现实主义、理性主义并立的康德式世界主义道德传统。 |
 > | [[Kantian Ethics\|康德伦理学]] | 理论 | 以善良意志、义务动机、绝对命令与理念性原初契约建构反功利主义的义务论伦理与正义哲学。[[Argument_Sandel_2009_AllenLane_Ch05\|(Sandel, 2009, pp. 104–139)]] |
 > | [[Marc-Antoine Jullien\|马克-安托万·朱利安]] | 人物 | 启迪朱利安将启蒙理性与永久和平诉求转化为[[Transnational Education\|跨国教育]]比较观察表的行动蓝图。 |

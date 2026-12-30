@@ -9,7 +9,7 @@ aliases:
 summary: "古希腊哲学家亚里士多德提出的目的论与荣誉性正义理论，主张公正分配职位、荣誉与社会资源须依据社会实践的固有目的与相关德性，使人与适合其本性的社会角色相契合。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 22
+theory_related_count: 25
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -30,10 +30,12 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Document]]"
   - "[[Analytical Stance]]"
+  - "[[The Right and the Good]]"
 related_theories:
   - "[[Justice as Fairness]]"
   - "[[Utilitarianism]]"
   - "[[Libertarianism]]"
+  - "[[Communitarianism]]"
 related_persons:
   - "[[Immanuel Kant]]"
   - "[[John Rawls]]"
@@ -44,6 +46,7 @@ related_facts:
   - "[[PGA Tour v. Martin]]"
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch08]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch09]]"
   - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: draft
@@ -146,8 +149,8 @@ updated: 2026-12-31
 > > [!axis] 契合与目的伦理 vs 现代自由主义的选择与中立伦理
 > > 现代自由主义担心，事先为政治共同体或个人角色设定固有目的，会侵蚀公民自主选择人生目标的自由，甚至为当权者强行指派从属角色打开方便之门；支持目的论者则回应，彻底剥离目的与荣誉既无法在现实司法与招生争议中奏效，也削弱了批判不人道工作与机构商业化腐化的道德资源。
 > >
-> > - **自由主义[[Analytical Stance|批判立场]]（Kant；Rawls）** 主张正义与权利原则应独立于特定良好生活观念，社会角色应由自由选择与公平条件下的同意决定。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 187, 192–193, 200–201)]]
-> > - **目的论辩护立场（[[Argument_Sandel_2009_AllenLane|Sandel，2009]]）** 指出自然奴隶制属于亚里士多德本人受偏见蒙蔽的误用，契合伦理自身就蕴含批判强迫性奴役与非人道流水线工作的严格标准。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 200–203)]]
+> > - **自由主义[[Analytical Stance|批判立场]]（Kant, 1788; Rawls, 1971）** 反对亚里士多德在《政治学》卷七中将探究最理想生活方式置于理想政体之前的做法，主张[[The Right and the Good|正当优先于善]]、自我先于其所确认的目的，社会角色应由自由选择与公平条件下的同意决定。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 187, 192–193, 200–201)]][[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 215–218)]]
+> > - **目的论辩护立场（[[Argument_Sandel_2009_AllenLane|Sandel, 2009]]）** 指出自然奴隶制属于亚里士多德本人受偏见蒙蔽的误用，契合伦理自身蕴含批判强迫性奴役与非人道流水线工作的严格标准；若接受[[Communitarianism|社群主义]]的叙事自我观与团结义务，则正义无法回避对良好生活的实质审议，从而重新开启亚里士多德式的正义思考路径。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 200–203)]][[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 242–243)]]
 >
 > > [!axis] 社会实践与竞赛规则是否具有可推理的本质目的
 > > 面对现代法律纠纷，裁判者能否对一项游戏、体育运动或社会制度的本质进行理性论证，存在根本方法论分歧。
@@ -158,4 +161,4 @@ updated: 2026-12-31
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — 在[[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]借啦啦队风波、长笛分配、城邦德性、奴隶制辩护与高尔夫球车案系统阐释亚里士多德的目的论与荣誉性正义论（pp. 184–207）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]借长笛分配、城邦德性与高尔夫球车案阐释目的论与荣誉性正义论，[[Argument_Sandel_2009_AllenLane_Ch09|第 9 章]]对照康德与罗尔斯正当优先于善原则并借叙事自我观重开亚里士多德路径（pp. 184–207, 215–218, 242–243）。

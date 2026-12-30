@@ -49296,6 +49296,14 @@
       ],
       "title": ""
     },
+    "Gary Becker, 2005": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
+      ],
+      "title": ""
+    },
     "Gary Marks, 1993": {
       "doi": "",
       "isbn": "",
@@ -52123,7 +52131,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch09.md"
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch09.md",
+        "wiki/theories/educational-philosophy/Libertarianism.md"
       ],
       "title": "The Conscience of a Conservative"
     },
@@ -87517,6 +87526,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch09.md",
         "wiki/persons/uk/Alasdair MacIntyre.md",
+        "wiki/persons/us/John Rawls.md",
         "wiki/theories/educational-philosophy/Communitarianism.md"
       ],
       "title": "After Virtue"
@@ -94166,6 +94176,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/methods/qualitative/Open Coding.md"
+      ],
+      "title": ""
+    },
+    "Michael Kinsley, 2003": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
       ],
       "title": ""
     },
@@ -113256,6 +113274,7 @@
         "wiki/concepts/educational-philosophy/Veil of Ignorance.md",
         "wiki/persons/us/John Rawls.md",
         "wiki/persons/us/Milton Friedman.md",
+        "wiki/theories/educational-philosophy/Aristotle's Theory of Justice.md",
         "wiki/theories/educational-philosophy/Communitarianism.md",
         "wiki/theories/educational-philosophy/Justice as Fairness.md",
         "wiki/theories/educational-philosophy/Libertarianism.md",
@@ -113879,14 +113898,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "Assessing the Effectiveness of Project-Based Learning: A Comprehensive Meta-Analysis of Student Achievement between 2010 and 2023."
-    },
-    "Reich, 1991": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
-      ],
-      "title": ""
     },
     "Reichenbach, 1956": {
       "doi": "",
@@ -115729,6 +115740,14 @@
       ],
       "title": ""
     },
+    "Robert B. Reich, 1991": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
+      ],
+      "title": ""
+    },
     "Robert Bogdan & Sari Biklen, 1992": {
       "doi": "",
       "isbn": "",
@@ -117273,7 +117292,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch09.md"
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch09.md",
+        "wiki/persons/us/Franklin D. Roosevelt.md"
       ],
       "title": "Message to Congress on the State of the Union"
     },
@@ -120756,7 +120776,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch08.md",
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch09.md"
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch09.md",
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
       ],
       "title": "Honor and Resentment"
     },
@@ -120774,9 +120795,18 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch08.md"
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch08.md",
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
       ],
       "title": "Public Philosophy: Essays on Morality in Politics"
+    },
+    "Sandel, 2007": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
+      ],
+      "title": ""
     },
     "Sandel, 2012": {
       "doi": "",
@@ -135216,6 +135246,14 @@
       ],
       "title": ""
     },
+    "Tamara Metz, 2004": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
+      ],
+      "title": ""
+    },
     "Tamayo, 1992": {
       "datasets": [
         "eef:homework"
@@ -144595,6 +144633,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch09.md",
+        "wiki/persons/us/John Rawls.md",
         "wiki/theories/educational-philosophy/Communitarianism.md"
       ],
       "title": "Spheres of Justice"
@@ -156684,14 +156723,6 @@
       ],
       "title": "论教育学"
     },
-    "康涅狄格, 2008": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
-      ],
-      "title": ""
-    },
     "廖青, 2019": {
       "doi": "",
       "isbn": "9787301306352",
@@ -159463,14 +159494,6 @@
       ],
       "title": ""
     },
-    "艾奥瓦与佛蒙特, 2009": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
-      ],
-      "title": ""
-    },
     "苏罗威基, 2005": {
       "doi": "",
       "isbn": "",
@@ -160621,6 +160644,14 @@
       ],
       "title": "工业社会和新左派"
     },
+    "马歇尔在, 2003": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
+      ],
+      "title": ""
+    },
     "马毅飞和谭可, 2015": {
       "doi": "",
       "isbn": "",
@@ -160652,14 +160683,6 @@
         "wiki/arguments/journal-articles/Education and Economy/Argument_He_Zhang_Wang_2026_EduEcon.md"
       ],
       "title": "“择智”与“择志”: 对强基计划人才选拔效果的实证研究"
-    },
-    "马萨诸塞, 2003": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
-      ],
-      "title": ""
     },
     "马银琦等, 2024": {
       "doi": "",

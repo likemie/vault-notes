@@ -10,10 +10,10 @@ aliases:
 summary: "以最大化整体幸福与效用作为道德与立法最高准则的规范伦理理论，包含边沁的数量功利主义与密尔的质量修正，为分析公共政策与教育分配中的福利权衡、个体权利张力和价值通约难题提供框架。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 28
-theory_related_level: 2
-theory_related_stars: "⭐⭐"
-theory_related_color: "#e0e7ff"
+theory_related_count: 35
+theory_related_level: 3
+theory_related_stars: "💎"
+theory_related_color: "#ede9fe"
 tags:
   - theory/utilitarianism
   - theme/justice
@@ -28,6 +28,8 @@ related_concepts:
   - "[[Commensuration]]"
   - "[[Human Dignity]]"
   - "[[Total Society]]"
+  - "[[Veil of Ignorance]]"
+  - "[[Teleological Reasoning]]"
   - "[[Alienation]]"
   - "[[Commodification]]"
   - "[[Commercial Surrogacy]]"
@@ -36,6 +38,8 @@ related_concepts:
 related_theories:
   - "[[Libertarianism]]"
   - "[[Kantian Ethics]]"
+  - "[[Justice as Fairness]]"
+  - "[[Aristotle's Theory of Justice]]"
 related_methods:
   - "[[Philosophical Analysis in Education]]"
   - "[[Cost-Benefit Analysis]]"
@@ -53,7 +57,10 @@ related_arguments:
   - "[[Argument_Sandel_2009_AllenLane]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch03]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch05]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch06]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch09]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch04]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch08]]"
 confidence: high
 status: active
 created: 2026-12-29
@@ -154,7 +161,7 @@ updated: 2026-12-31
 > > - **[[Michael Sandel|桑德尔]]（2009）** 指出长远效用论证使权利受制于偶然经验，而密尔转向品格与人类繁荣理想实际上已背离边沁的功利前提。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 50–52)]]
 > > - **[[Libertarianism|自由至上主义]]（Nozick, 1974）** 功利主义可据边际效用推导出罗宾汉式财富再分配（如向比尔·盖茨征税济贫，仅受限于高税率削弱工作与投资激励的内部权衡），但自由至上主义直接以个人财产权与自由权否决此类强制征税。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 59–60)]]
 > > - **[[Kantian Ethics|康德伦理学]]（Kant, 1785, 1793）** 经验欲望与偏好变动不居，无法支撑普遍人权；幸福计算只教人更擅长算计却毁损道德尊严，在政治上把多数派幸福观强加于人，正义宪法须协调各人自由并排除效用计算介入基本权利。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 105–108, 138–139)]]
-> - **[[Justice as Fairness|罗尔斯作为公平的正义]]（Rawls, 1971）** 在[[Veil of Ignorance|无知之幕]]后的平等原初状态中，理性各方因不愿冒沦为受压迫宗教或族裔少数派的风险而拒斥功利主义，一致确立优先于社会效用与总体福利的平等基本自由原则。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 141–142, 151)]]
+> > - **[[Justice as Fairness|罗尔斯作为公平的正义]]（Rawls, 1971）** 在[[Veil of Ignorance|无知之幕]]后的平等原初状态中，理性各方因不愿冒沦为受压迫宗教或族裔少数派的风险而拒斥功利主义，确立优先于社会效用的平等基本自由原则；罗尔斯进一步将功利主义归类为从特定善观念推演权利的[[Teleological Reasoning|目的论]]学说，警示以此为根基的平等公民自由极不稳固，若绝大多数人厌恶少数派宗教便可能以多数满足为由将其取缔。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 141–142, 151)]][[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 216–218)]]
 >
 > > [!axis] 所有道德价值能否折算为单一尺度
 > > 功利主义将一切偏好置于同一快乐—痛苦或货币量表上衡量，其不评判偏好的平等精神虽具吸引力，却面临价值不可通约与偏好高低之辨的挑战。
@@ -175,4 +182,4 @@ updated: 2026-12-31
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch02|第 2]]–[[Argument_Sandel_2009_AllenLane_Ch04|4 章]]析成本效益、征税与市场辩护，[[Argument_Sandel_2009_AllenLane_Ch05|第 5]]–[[Argument_Sandel_2009_AllenLane_Ch06|6 章]]述康德与罗尔斯拒斥，[[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]以亚里士多德目的论与德性幸福对照功利计算。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch02|第 2]]–[[Argument_Sandel_2009_AllenLane_Ch06|6 章]]析成本效益、市场辩护及康德与罗尔斯拒斥，[[Argument_Sandel_2009_AllenLane_Ch08|第 8]]–[[Argument_Sandel_2009_AllenLane_Ch09|9 章]]对照亚里士多德德性幸福观并援引罗尔斯对目的论功利主义危及少数派自由的批判。

@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 17
+person_related_count: 19
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -29,6 +29,8 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Refined Mastery]]"
   - "[[Geopolitics]]"
+  - "[[Moral Individualism]]"
+  - "[[Value Neutrality]]"
   - "[[Hard Power]]"
   - "[[Institutional Drift]]"
 related_theories:
@@ -39,7 +41,6 @@ related_instruments: []
 related_persons:
   - "[[Leo Szilard]]"
   - "[[Vannevar Bush]]"
-  - "[[Michael Fullan]]"
   - "[[James Mahoney]]"
 related_facts:
   - "[[Einstein-Szilard Letter]]"
@@ -48,16 +49,17 @@ related_facts:
 related_arguments:
   - "[[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch03]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch09]]"
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-02
+updated: 2026-12-31
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美国第32任总统（1933–1945年在任），二战同盟国核心领袖，美国现代福利国家、规制行政国家与国家战时科研动员体系的最高奠基者。
+> - **身份位置** 美国第32任总统（1933–1945年在任），二战同盟国核心领袖，美国现代福利国家、规制行政国家与国家战时科研动员体系的最高开创者。
 > - **核心角色** 在大萧条与反法西斯战争双重历史危机节点上展现出非凡的政治领导力与制度架构能力；一方面通过新政立法与社会保障体系重塑联邦治理职能，以缴费型融资制度设计赋予公共福利反紧缩的自卫韧性；另一方面敏锐抓住前沿科学突破，打破官僚层级确立白宫与顶尖科学家常态化直连机制。
 > - **代表贡献** 推行新政并签署1935年《社会保障法案》（Social Security Act），开创缴费型融资（Contributory Financing）锁定机制；决断响应[[Einstein-Szilard Letter|爱因斯坦-西拉德信函]]建言，推动创设[[Office of Scientific Research and Development|科学研究与开发办公室]]（OSRD）并启动[[Manhattan Project|曼哈顿工程]]；奠定现代[[Technological Republic|技术共和国]]政产研协同[[Paradigm|范式]]。
 
@@ -80,7 +82,7 @@ updated: 2026-11-02
 > - **1939-10** 在白宫接见总统顾问亚历山大·萨克斯（Alexander Sachs），亲自审阅爱因斯坦与[[Leo Szilard|西拉德]]联名起草的战略密信，当即决断成立铀顾问委员会（Advisory Committee on Uranium）。
 > - **1941** 签署行政命令设立[[Office of Scientific Research and Development|科学研究与开发办公室]]（OSRD），委任[[Vannevar Bush|万尼瓦尔·布什]]（Vannevar Bush）直接向总统汇报，统领战时科研与军工防务研发。
 > - **1942** 批准陆军全面接管并启动代号为“[[Manhattan Project|曼哈顿工程]]”（Manhattan Project）的原子武器研发制造工程。
-> - **1944** 签署《退伍军人调整法案》（G.I. Bill），以巨额联邦资助向退伍军人开放高等教育通道，深刻重塑美国战后中产阶级形成格局。
+> - **1944** 1 月发表国情咨文提出第二份权利法案即“经济权利法案”，以个人自由与经济安全保障为福利国家辩护（Roosevelt, 1944）[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 218–219)]]；同年签署《退伍军人调整法案》（G.I. Bill），以巨额联邦资助向退伍军人开放高等教育通道，深刻重塑美国战后中产阶级形成格局。
 > - **1945-04** 逝世于佐治亚州沃姆斯普林斯。
 
 ---
@@ -89,7 +91,7 @@ updated: 2026-11-02
 > - **1933–1938 — 新政改革、制度韧性与现代国家能力建构** 打破放任自由主义信条，确立国家对经济周期、劳资博弈与社会风险的兜底职能；在制度架构中兼顾当期政治博弈与长期机制锁定。
 >   - **代表举措** 签署新政系列法案，创设田纳西河流域管理局（TVA）、全国劳资关系委员会（NLRB）与1935年《社会保障法案》。
 >   - **关键概念／方法** 缴费型融资、制度锁定、联邦规制国家。
->   - **阶段转向** 巧妙利用缴费型融资抵御激进民粹开支诉求，并通过将社会权利与工资缴费深度绑定，为福利体制注入了跨历史周期的政治抵御韧性。[[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|(Mahoney & Thelen, 2009, pp. 12–13)]]
+>   - **阶段转向** 巧妙利用缴费型融资抵御激进民粹开支诉求，并通过将社会权利与工资缴费深度绑定，为福利体制注入了跨历史周期的政治抵御韧性；[[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|(Mahoney & Thelen, 2009, pp. 12–13)]]同时在公共话语上以个人自由与经济权利而非纯粹社会团结为福利国家辩护，折射出美国平等主义自由派对[[Moral Individualism|道德个人主义]]与[[Value Neutrality|中立国家]]理念的接纳。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 218–219)]]
 > - **1939–1945 — 国家战略科技动员与全球[[Technological Republic|技术共和国]]塑造** 面对法西斯势力的全面军事威胁，将前沿基础科研提升为国家安全战略枢纽，创立政府资助、契约外包与高校自主并存的现代科技动员体制。
 >   - **代表举措** 设立 [[Office of Scientific Research and Development|OSRD]]、推进[[Manhattan Project|曼哈顿工程]]、委任[[Vannevar Bush|万尼瓦尔·布什]]撰写《科学：无止境的前沿》。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch03|(Karp & Zamiska, 2025, pp. 35–36)]]
 >   - **关键概念／方法** [[Hard Power]]、[[Technological Republic]]。
@@ -98,7 +100,7 @@ updated: 2026-11-02
 ---
 
 > [!claim] 核心思想
-> [[Michael Fullan|富兰]]克林·D. 罗斯福展现了成熟宪政民主国家统帅的战略决断力与制度前瞻性：面对大萧条与世界大战的系统性生存危机，最高执政者必须既能在微观制度设计上通过巧妙的机制嵌套（如以缴费型融资绑定合法性权利）实现政策防卫与抗风浪韧性，又能在宏观地缘战略上以高度互信跨越科层阻隔，将最顶尖的科学理性转化为守护民主自由的战略[[Hard Power|硬实力]]（Karp & Zamiska, 2025；[[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|Mahoney & Thelen, 2009, pp. 12–13]]）。
+> 富兰克林·罗斯福展现了成熟宪政民主国家统帅的战略决断力与制度前瞻性：面对大萧条与世界大战的系统性生存危机，最高执政者既在微观制度设计上通过缴费型融资绑定合法性权利实现政策防卫与抗风浪韧性，又在宏观地缘战略上以高度互信跨越科层阻隔，将顶尖科学理性转化为守护民主自由的战略[[Hard Power|硬实力]]（Karp & Zamiska, 2025；[[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|Mahoney & Thelen, 2009, pp. 12–13]]）。
 
 ---
 

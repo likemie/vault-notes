@@ -9,22 +9,26 @@ aliases:
 summary: "政治哲学中论证合法政府与公共法律正当性的核心概念，涵盖洛克诉诸历史同意的传统路径与康德将其重构为理性理念、以全体国民联合意志检验公共立法的想象性原初契约转向。"
 type: concept
 domain: "educational-philosophy"
-related_count: 16
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 21
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - theme/justice
   - theme/political-philosophy
   - theme/liberty
   - theory/kantian-ethics
 related_concepts:
+  - "[[Eudaimonia]]"
   - "[[Veil of Ignorance]]"
   - "[[Difference Principle]]"
   - "[[Epistemic Inequality]]"
+  - "[[Contractual Reciprocity]]"
   - "[[Harm Principle]]"
+  - "[[Obligations of Solidarity]]"
 related_theories:
   - "[[Utilitarianism]]"
+  - "[[Communitarianism]]"
   - "[[Kantian Ethics]]"
   - "[[Justice as Fairness]]"
   - "[[Social Contract of Science]]"
@@ -40,11 +44,12 @@ related_facts: []
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch05]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch06]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch09]]"
   - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: active
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
@@ -54,7 +59,7 @@ updated: 2026-12-30
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 以公民集体同意（历史事实同意或理性假设同意）确立政治权威与公共法律正当性的规范标准。
-> - **用途** 为拒斥[[Utilitarianism|功利主义]]以多数派幸福观立法提供替代路径，将正义宪法锚定在协调各人同等自由之上。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 138–139)]]
+> - **用途** 为拒斥[[Utilitarianism|功利主义]]以多数派[[Eudaimonia|幸福]]观立法提供替代路径，将正义宪法锚定在协调各人同等自由之上。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 138–139)]]
 > - **边界** 康德虽提出作为理性理念的想象原初契约，但未具体说明该契约的结构及其推导出的实质正义原则，这一空白直至近两百年后才由[[John Rawls|约翰·罗尔斯]]（John Rawls）接续展开。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, p. 139)]]
 
 > [!citation-card|notitle] 康德论想象性原初契约的实践约束力
@@ -86,7 +91,7 @@ updated: 2026-12-30
 ---
 
 > [!concept-proposition] 命题二｜实际契约受制于谈判与信息落差，无知之幕下的假设契约才是具备自足公平效力的纯粹形态
-> **实际契约的道德限度与假设契约的纯粹化** 实际契约的道德分量依托自律与互惠两项理想，但现实中各方权力与[[Epistemic Inequality|知识不平等]]使同意既不足以单独担保公平，也无法涵盖全部互惠义务；消除这些偶然落差的假设性契约反而具备更强的规范效力。
+> **实际契约的道德限度与假设契约的纯粹化** 实际契约的道德分量依托自律与互惠两项理想，但现实中各方权力与[[Epistemic Inequality|知识不平等]]使同意既不足以单独担保公平，也无法涵盖全部[[Contractual Reciprocity|互惠义务]]；消除这些偶然落差的假设性契约反而具备更强的规范效力。
 
 > [!claim] [[John Rawls|Rawls, J.]] / [[Michael Sandel|Sandel, M. J.]]
 > **纯粹假设契约超越实际协议的局限** 现实中任何实际契约（包括经批准却容忍奴隶制的 1787 年美国宪法）都必须接受独立公平标准的审问；现实案例（如棒球卡交换、5 万美元修马桶案、[[David Hume|休谟]]爱丁堡修房案与萨姆流动修车厢）显示，自愿同意既无法单独确保互惠公平，也无法替代独立成立的互惠义务。当罗尔斯通过[[Veil of Ignorance|无知之幕]]屏蔽一切阶层、性别、种族、信仰与天赋信息，使各方在权力与知识严格对等的原初状态中商定共同生活原则时，胁迫、欺诈与议价优势失去立足之地，假设性社会契约由此成为实际契约的纯粹形态，其产出的原则仅凭协议程序本身即具正义性（Rawls, 1971, sec. 24）。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 142–151)]]
@@ -101,6 +106,11 @@ updated: 2026-12-30
 
 ---
 
+> [!critique|notitle] 外部批评
+> - **[[Communitarianism|社群主义]]对契约主义义务论边界的批评** 桑德尔从[[Obligations of Solidarity|叙事自我观]]指出，将所有道德责任限定于普遍自然职责与社会契约下的自愿义务，无法解释跨代历史道歉与赔偿、家庭照护、爱国主义以及亲友忠诚等不以同意为前提的[[Obligations of Solidarity|团结义务]]。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 223–225, 240–241)]]
+
+---
+
 > [!entry-map] 条目关联
 >
 > | 条目 | 类型 | 关系 |
@@ -108,9 +118,11 @@ updated: 2026-12-30
 > | [[Kantian Ethics]] | 理论 | 想象性原初契约是康德义务论与自律自由观在政治宪法领域的直接延伸（[[Argument_Sandel_2009_AllenLane_Ch05\|Sandel, 2009, pp. 138–139]]）。 |
 > | [[Justice as Fairness]] | 理论 | 罗尔斯以无知之幕下的假设性社会契约作为作为公平的正义的核心程序支柱（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 141, 150–151]]）。 |
 > | [[Utilitarianism]] | 理论 | 康德与罗尔斯均以社会契约与基本自由优先原则直接拒斥功利主义作为宪法与权利基础（[[Argument_Sandel_2009_AllenLane_Ch05\|Sandel, 2009, pp. 138–139]]; [[Argument_Sandel_2009_AllenLane_Ch06\|pp. 141–142, 151]]）。 |
+> | [[Communitarianism]] | 理论 | 批评契约主义将政治与道德义务局限于同意框架，忽视源自共同体归属的团结义务（[[Argument_Sandel_2009_AllenLane_Ch09\|Sandel, 2009, pp. 223–225, 240–241]]）。 |
 > | [[Social Contract of Science]] | 理论 | 社会契约观念在现代科技政策领域的专门化延伸，界定科学共同体与国家之间的信任与自主约定。 |
 > | [[Veil of Ignorance]] | 概念 | 罗尔斯用以消除签约各方权力与知识不平等、确保假设性社会契约公平性的核心思想实验装置（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 141, 150–151]]）。 |
 > | [[Difference Principle]] | 概念 | 理性各方在无知之幕假设性社会契约中选定的第二正义原则（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 151–152]]）。 |
+> | [[Obligations of Solidarity]] | 概念 | 构成社会契约框架之外的第三类道德责任，补足契约同意无法解释的共同体与历史义务（[[Argument_Sandel_2009_AllenLane_Ch09\|Sandel, 2009, pp. 223–225, 240–241]]）。 |
 > | [[John Locke]] | 人物 | 早期历史性与默示社会契约论代表人物，主张合法政府源于被统治者的同意（[[Argument_Sandel_2009_AllenLane_Ch05\|Sandel, 2009, p. 139]]; [[Argument_Sandel_2009_AllenLane_Ch06\|p. 140]]）。 |
 > | [[Immanuel Kant]] | 人物 | 将原初契约从历史事实重构为理性理念，确立全体国民联合意志的立法检验标准（[[Argument_Sandel_2009_AllenLane_Ch05\|Sandel, 2009, pp. 138–139]]）。 |
 > | [[John Rawls]] | 人物 | 在《正义论》中接续康德构想，系统展开无知之幕假设性社会契约及其正义原则（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 140–152]]）。 |
@@ -118,4 +130,4 @@ updated: 2026-12-30
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch05|第 5 章]]对照洛克历史契约与康德想象原初契约（pp. 138–139）；[[Argument_Sandel_2009_AllenLane_Ch06|第 6 章]]借实际契约的自律与互惠限度阐明罗尔斯无知之幕假设契约的纯粹道德力量（pp. 140–151）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch05|第 5 章]]与[[Argument_Sandel_2009_AllenLane_Ch06|第 6 章]]剖析康德与罗尔斯假设契约（pp. 138–151）；[[Argument_Sandel_2009_AllenLane_Ch09|第 9 章]]从团结义务视角批判契约主义义务论边界（pp. 223–225, 240–241）。

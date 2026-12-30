@@ -10,25 +10,35 @@ aliases:
 summary: "契约伦理与正义理论中的核心规范概念，指基于回报他人所提供实际益处而产生的道德义务；与基于自愿同意的自律理想共同构成实际契约的双重道德支柱，并在棒球卡交易、修马桶诈骗、休谟爱丁堡修房案、纽约擦车人、萨姆修车厢与婚姻忠诚案例中揭示同意与互惠的独立边界。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 10
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/justice
   - theme/political-philosophy
   - theme/ethics
-related_concepts: []
+related_concepts:
+  - "[[Veil of Ignorance]]"
+  - "[[Social Contract]]"
+  - "[[Obligations of Solidarity]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Michael Sandel]]"
+  - "[[John Rawls]]"
+  - "[[David Hume]]"
+related_facts:
+  - "[[ASEAN Credit Transfer System]]"
+related_arguments:
+  - "[[Argument_Sandel_2009_AllenLane_Ch06]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch09]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: draft
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
@@ -44,7 +54,7 @@ updated: 2026-12-30
 > [!citation-card|notitle] 桑德尔论实际契约的自律与互惠双理想
 > 实际契约之所以具有道德分量，在于它们实现了两项理想：自律与互惠。作为自愿行为，契约表达了我们的自律，所创设的义务因自我施加而有分量；作为互利工具，契约依托互惠理想，履约义务源于回报他人为我们提供益处的义务。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 144–145)]]
 >
-> *Actual contracts carry moral weight insofar as they realize two ideals—autonomy and reciprocity. As voluntary acts, contracts express our autonomy; the obligations they create carry weight because they are self-imposed—we take them freely upon ourselves. As instruments of mutual benefit, contracts draw on the ideal of reciprocity; the obligation to fulfill them arises from the obligation to repay others for the benefits they provide us.*
+> *Actual contracts carry moral weight insofar as they realize two ideals—autonomy and reciprocity. As voluntary [[ASEAN Credit Transfer System|acts]], contracts express our autonomy; the obligations they create carry weight because they are self-imposed—we take them freely upon ourselves. As instruments of mutual benefit, contracts draw on the ideal of reciprocity; the obligation to fulfill them arises from the obligation to repay others for the benefits they provide us.*
 
 > [!boundary]- 概念边界
 > - 区别于单纯基于同意的义务：同意依托自律理想（自我施加的许诺），互惠依托互利理想（回报实际益处）；两者在现实交易中常交织出现，却各有独立规范根基。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 144–145, 148–149)]]
@@ -84,16 +94,22 @@ updated: 2026-12-30
 
 ---
 
+> [!warning|limits] 适用局限
+> 互惠与受益计算无法覆盖所有特殊道德责任：在家庭领域，子女照料失职或冷漠的年迈父母超出养育回报的互惠逻辑；在全球化经济时代，人们在商品与服务交换中对万里之外他国劳动者的依赖不亚于本国同胞，因此难以用国民经济互依中的默示互惠来解释爱国主义与同胞福利优先，须诉诸[[Obligations of Solidarity|团结义务]]。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 226, 233–234)]]
+
+---
+
 > [!entry-map] 条目关联
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Social Contract]] | 概念 | 实际契约自律与互惠理想的现实残缺，直接反衬出假设性社会契约的纯粹规范力量（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 142–151]]）。 |
 > | [[Veil of Ignorance]] | 概念 | 通过屏蔽特殊身份与信息落差，使契约中的自律与互惠两项理想得以纯粹实现（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 150–151]]）。 |
+> | [[Obligations of Solidarity]] | 概念 | 补足互惠与受益计算在家庭照护失职父母及全球化时代爱国同胞优先上的解释局限（[[Argument_Sandel_2009_AllenLane_Ch09\|Sandel, 2009, pp. 226, 233–234]]）。 |
 > | [[David Hume]] | 人物 | 其爱丁堡修房诉讼案成为检验纯粹同意义务与基于受益的互惠义务冲突的经典案例（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 146–147]]）。 |
 > | [[Michael Sandel]] | 人物 | 借龙虾交易、棒球卡、修马桶诈骗、休谟修房案、擦车人、萨姆修车厢与婚姻忠诚系统剖析契约互惠义务（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 144–150]]）。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane_Ch06|Sandel (2009, Ch. 6)]] — 借七组契约法与日常案例系统区分基于同意的自律义务与基于受益的互惠义务，揭示实际契约的道德限度并引出罗尔斯无知之幕假设契约（pp. 142–151）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch06|第 6 章]]区分自律同意义务与受益互惠义务（pp. 142–151）；[[Argument_Sandel_2009_AllenLane_Ch09|第 9 章]]揭示互惠计算在家庭照护与爱国主义中的解释边界（pp. 226, 233–234）。
