@@ -562,9 +562,7 @@
     "Alan H. Schoenfeld, 1985": "Alan H. Schoenfeld, 1985",
     "Alan Jacobs (2009)": "Alan Jacobs, 2009",
     "Alan Jacobs, 2009": "Alan Jacobs, 2009",
-    "Alasdair MacIntyre (1981)": "Alasdair MacIntyre, 1981",
     "Alasdair MacIntyre (2007)": "Alasdair MacIntyre, 2007",
-    "Alasdair MacIntyre, 1981": "Alasdair MacIntyre, 1981",
     "Alasdair MacIntyre, 2007": "Alasdair MacIntyre, 2007",
     "Alatas (2024)": "Alatas, 2024",
     "Alatas, 2024": "Alatas, 2024",
@@ -11203,8 +11201,6 @@
     "Gartlehner et al., 2025": "Gartlehner et al., 2025",
     "Garud & Karnøe (2003)": "Garud & Karnøe, 2003",
     "Garud & Karnøe, 2003": "Garud & Karnøe, 2003",
-    "Gary Becker (2005)": "Gary Becker, 2005",
-    "Gary Becker, 2005": "Gary Becker, 2005",
     "Gary Marks (1993)": "Gary Marks, 1993",
     "Gary Marks, 1993": "Gary Marks, 1993",
     "Gary S. Becker (1964)": "Gary S. Becker, 1964",
@@ -16641,6 +16637,8 @@
     "Kenett, 2006": "Kenett, 2006",
     "Kenichi Ohmae (1990)": "Kenichi Ohmae, 1990",
     "Kenichi Ohmae, 1990": "Kenichi Ohmae, 1990",
+    "Kennedy (1960)": "Kennedy, 1960",
+    "Kennedy (1968)": "Kennedy, 1968",
     "Kennedy (1978)": "Kennedy, 1978",
     "Kennedy (1982)": "Kennedy, 1982",
     "Kennedy (1991)": "Kennedy, 1991",
@@ -16649,6 +16647,8 @@
     "Kennedy (2006)": "Kennedy, 2006",
     "Kennedy (2010)": "Kennedy, 2010",
     "Kennedy (2018)": "Kennedy, 2018",
+    "Kennedy, 1960": "Kennedy, 1960",
+    "Kennedy, 1968": "Kennedy, 1968",
     "Kennedy, 1978": "Kennedy, 1978",
     "Kennedy, 1982": "Kennedy, 1982",
     "Kennedy, 1982b": "Kennedy, 1982",
@@ -21381,8 +21381,6 @@
     "Michael Fullan, 2010": "Michael Fullan, 2010",
     "Michael Huberman (1994)": "Michael Huberman, 1994",
     "Michael Huberman, 1994": "Michael Huberman, 1994",
-    "Michael Kinsley (2003)": "Michael Kinsley, 2003",
-    "Michael Kinsley, 2003": "Michael Kinsley, 2003",
     "Michael Lipsky (1980)": "Michael Lipsky, 1980",
     "Michael Lipsky, 1980": "Michael Lipsky, 1980",
     "Michael Mintrom (2000)": "Michael Mintrom, 2000",
@@ -21403,8 +21401,6 @@
     "Michael Spence, 1973": "Michael Spence, 1973",
     "Michael W. Apple (1982)": "Michael W. Apple, 1982",
     "Michael W. Apple, 1982": "Michael W. Apple, 1982",
-    "Michael Walzer (1983)": "Michael Walzer, 1983",
-    "Michael Walzer, 1983": "Michael Walzer, 1983",
     "Michaels (2001)": "Michaels, 2001",
     "Michaels, 2001": "Michaels, 2001",
     "Michalko (2001)": "Michalko, 2001",
@@ -23414,7 +23410,11 @@
     "Oakley, 2006": "Oakley, 2006",
     "Oates (2010)": "Oates, 2010",
     "Oates, 2010": "Oates, 2010",
+    "Obama (2006)": "Obama, 2006",
+    "Obama (2008)": "Obama, 2008",
     "Obama (2015)": "Obama, 2015",
+    "Obama, 2006": "Obama, 2006",
+    "Obama, 2008": "Obama, 2008",
     "Obama, 2015": "Obama, 2015",
     "Oberle (2004)": "Oberle, 2004",
     "Oberle, 2004": "Oberle, 2004",
@@ -25852,6 +25852,8 @@
     "Reheis, 2007": "Reheis, 2007",
     "Rehman et al. (2024)": "Rehman et al., 2024",
     "Rehman et al., 2024": "Rehman et al., 2024",
+    "Reich (1991)": "Reich, 1991",
+    "Reich, 1991": "Reich, 1991",
     "Reichenbach (1956)": "Reichenbach, 1956",
     "Reichenbach (2007)": "Reichenbach, 2007",
     "Reichenbach, 1956": "Reichenbach, 1956",
@@ -26271,8 +26273,6 @@
     "Robelen, 2012": "Robelen, 2012",
     "Robert Arnove (1980)": "Robert Arnove, 1980",
     "Robert Arnove, 1980": "Robert Arnove, 1980",
-    "Robert B. Reich (1991)": "Robert B. Reich, 1991",
-    "Robert B. Reich, 1991": "Robert B. Reich, 1991",
     "Robert Bogdan & Sari Biklen (1992)": "Robert Bogdan & Sari Biklen, 1992",
     "Robert Bogdan & Sari Biklen, 1992": "Robert Bogdan & Sari Biklen, 1992",
     "Robert Cowen & Andreas Kazamias (2009)": "Robert Cowen & Andreas Kazamias, 2009",
@@ -30703,8 +30703,6 @@
     "Talan, 2021c": "Talan, 2021c",
     "Talcott Parsons (1959)": "Talcott Parsons, 1959",
     "Talcott Parsons, 1959": "Talcott Parsons, 1959",
-    "Tamara Metz (2004)": "Tamara Metz, 2004",
-    "Tamara Metz, 2004": "Tamara Metz, 2004",
     "Tamayo (1992)": "Tamayo, 1992",
     "Tamayo, 1992": "Tamayo, 1992",
     "Tamim et al. (2011)": "Tamim et al., 2011",
@@ -31045,8 +31043,6 @@
     "Theobald, 2021": "Theobald, 2021",
     "Theodor Adorno (1962)": "Theodor Adorno, 1962",
     "Theodor Adorno, 1962": "Theodor Adorno, 1962",
-    "Theodore H. White (1961)": "Theodore H. White, 1961",
-    "Theodore H. White, 1961": "Theodore H. White, 1961",
     "Theodore Schultz (1961)": "Theodore Schultz, 1961",
     "Theodore Schultz, 1961": "Theodore Schultz, 1961",
     "Theodore W. Schultz (1961)": "Theodore W. Schultz, 1961",
@@ -33361,6 +33357,7 @@
     "White & Thomas, 2005": "White & Thomas, 2005",
     "White & Wade (1988)": "White & Wade, 1988",
     "White & Wade, 1988": "White & Wade, 1988",
+    "White (1961)": "White, 1961",
     "White (1973)": "White, 1973",
     "White (1986)": "White, 1986",
     "White (1988a)": "White, 1988a",
@@ -33375,6 +33372,7 @@
     "White (2019)": "White, 2019",
     "White et al. (1992)": "White et al., 1992",
     "White et al., 1992": "White et al., 1992",
+    "White, 1961": "White, 1961",
     "White, 1973": "White, 1973",
     "White, 1986": "White, 1986",
     "White, 1988": "White, 1988a",
@@ -35536,8 +35534,6 @@
     "大阪, 1931": "大阪, 1931",
     "奚亚英 (2021)": "奚亚英, 2021",
     "奚亚英, 2021": "奚亚英, 2021",
-    "奥巴马 (2006)": "奥巴马, 2006",
-    "奥巴马, 2006": "奥巴马, 2006",
     "委员会与进步主义决策者 (1994)": "委员会与进步主义决策者, 1994",
     "委员会与进步主义决策者, 1994": "委员会与进步主义决策者, 1994",
     "姚怡帆和许正中 (2024)": "姚怡帆和许正中, 2024",
@@ -36316,8 +36312,6 @@
     "联合国教科文组织, 2022": "联合国教科文组织, 2022",
     "聚焦哈蒂 (2009)": "聚焦哈蒂, 2009",
     "聚焦哈蒂, 2009": "聚焦哈蒂, 2009",
-    "肯尼迪 (1960)": "肯尼迪, 1960",
-    "肯尼迪, 1960": "肯尼迪, 1960",
     "胡卫平和韩葵葵 (2015)": "胡卫平和韩葵葵, 2015",
     "胡卫平和韩葵葵, 2015": "胡卫平和韩葵葵, 2015",
     "胡嘉康等 (2025)": "胡嘉康等, 2025",
@@ -36628,8 +36622,6 @@
     "马尔库塞, 2006": "马尔库塞, 2006",
     "马尔库塞等 (1982)": "马尔库塞等, 1982",
     "马尔库塞等, 1982": "马尔库塞等, 1982",
-    "马歇尔在 (2003)": "马歇尔在, 2003",
-    "马歇尔在, 2003": "马歇尔在, 2003",
     "马毅飞和谭可 (2015)": "马毅飞和谭可, 2015",
     "马毅飞和谭可, 2015": "马毅飞和谭可, 2015",
     "马浚锋和胡阳光 (2022)": "马浚锋和胡阳光, 2022",
@@ -40757,21 +40749,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/political-economy-geopolitics/Baptist-Bootlegger Coalition.md"
-      ],
-      "title": ""
-    },
-    "Alasdair MacIntyre, 1981": {
-      "aliases": [
-        "Alasdair MacIntyre, 1981",
-        "Alasdair MacIntyre (1981)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Alasdair MacIntyre, 1981"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
       ],
       "title": ""
     },
@@ -56599,7 +56576,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
       ],
-      "title": ""
+      "title": "Sell the Right to Immigrate"
     },
     "Becker, 2006": {
       "aliases": [
@@ -119991,21 +119968,6 @@
       ],
       "title": ""
     },
-    "Gary Becker, 2005": {
-      "aliases": [
-        "Gary Becker, 2005",
-        "Gary Becker (2005)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Gary Becker, 2005"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
-      ],
-      "title": ""
-    },
     "Gary Marks, 1993": {
       "aliases": [
         "Gary Marks, 1993",
@@ -160521,6 +160483,36 @@
       ],
       "title": ""
     },
+    "Kennedy, 1960": {
+      "aliases": [
+        "Kennedy, 1960",
+        "Kennedy (1960)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Kennedy, 1960"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
+      ],
+      "title": "Address of Senator John F. Kennedy to the Greater Houston Ministerial Association"
+    },
+    "Kennedy, 1968": {
+      "aliases": [
+        "Kennedy, 1968",
+        "Kennedy (1968)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Kennedy, 1968"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
+      ],
+      "title": "Remarks at the University of Kansas"
+    },
     "Kennedy, 1978": {
       "aliases": [
         "Kennedy, 1978",
@@ -163045,7 +163037,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
       ],
-      "title": ""
+      "title": "Abolish Marriage"
     },
     "Kiper, 2003": {
       "aliases": [
@@ -184157,6 +184149,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch09.md",
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md",
         "wiki/persons/uk/Alasdair MacIntyre.md",
         "wiki/persons/us/John Rawls.md",
         "wiki/theories/educational-philosophy/Communitarianism.md"
@@ -194497,7 +194490,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
       ],
-      "title": ""
+      "title": "Why We Should Disestablish Marriage"
     },
     "Metz, 2007": {
       "aliases": [
@@ -195315,21 +195308,6 @@
       ],
       "title": ""
     },
-    "Michael Kinsley, 2003": {
-      "aliases": [
-        "Michael Kinsley, 2003",
-        "Michael Kinsley (2003)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Michael Kinsley, 2003"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
-      ],
-      "title": ""
-    },
     "Michael Lipsky, 1980": {
       "aliases": [
         "Michael Lipsky, 1980",
@@ -195484,21 +195462,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Olmos_Torres_2009_StateTheories.md"
-      ],
-      "title": ""
-    },
-    "Michael Walzer, 1983": {
-      "aliases": [
-        "Michael Walzer, 1983",
-        "Michael Walzer (1983)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Michael Walzer, 1983"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
       ],
       "title": ""
     },
@@ -205398,7 +205361,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
       ],
-      "title": ""
+      "title": "The Naked Public Square"
     },
     "Neuman & McCormick, 1995": {
       "aliases": [
@@ -210559,6 +210522,36 @@
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
       "title": "Could Do Better: Using International Comparisons to Refine the National Curriculum in England"
+    },
+    "Obama, 2006": {
+      "aliases": [
+        "Obama, 2006",
+        "Obama (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Obama, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
+      ],
+      "title": "Call to Renewal Keynote Address"
+    },
+    "Obama, 2008": {
+      "aliases": [
+        "Obama, 2008",
+        "Obama (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Obama, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
+      ],
+      "title": "A New Era of Service"
     },
     "Obama, 2015": {
       "aliases": [
@@ -228714,6 +228707,21 @@
       "seen_in": [],
       "title": "Assessing the Effectiveness of Project-Based Learning: A Comprehensive Meta-Analysis of Student Achievement between 2010 and 2023."
     },
+    "Reich, 1991": {
+      "aliases": [
+        "Reich, 1991",
+        "Reich (1991)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Reich, 1991"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
+      ],
+      "title": "The Work of Nations"
+    },
     "Reichenbach, 1956": {
       "aliases": [
         "Reichenbach, 1956",
@@ -231828,21 +231836,6 @@
       "seen_in": [
         "wiki/facts/global/World Bank.md",
         "wiki/persons/us/Immanuel Wallerstein.md"
-      ],
-      "title": ""
-    },
-    "Robert B. Reich, 1991": {
-      "aliases": [
-        "Robert B. Reich, 1991",
-        "Robert B. Reich (1991)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Robert B. Reich, 1991"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
       ],
       "title": ""
     },
@@ -240433,7 +240426,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
       ],
-      "title": ""
+      "title": "Liberalism and the Limits of Justice"
     },
     "Sandel, 1996": {
       "aliases": [
@@ -240498,7 +240491,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
       ],
-      "title": ""
+      "title": "The Case Against Perfection"
     },
     "Sandel, 2012": {
       "aliases": [
@@ -264661,21 +264654,6 @@
       ],
       "title": ""
     },
-    "Tamara Metz, 2004": {
-      "aliases": [
-        "Tamara Metz, 2004",
-        "Tamara Metz (2004)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Tamara Metz, 2004"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
-      ],
-      "title": ""
-    },
     "Tamayo, 1992": {
       "aliases": [
         "Tamayo, 1992",
@@ -267201,21 +267179,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch07.md"
-      ],
-      "title": ""
-    },
-    "Theodore H. White, 1961": {
-      "aliases": [
-        "Theodore H. White, 1961",
-        "Theodore H. White (1961)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Theodore H. White, 1961"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
       ],
       "title": ""
     },
@@ -280452,6 +280415,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch09.md",
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md",
         "wiki/persons/us/John Rawls.md",
         "wiki/theories/educational-philosophy/Communitarianism.md"
       ],
@@ -284173,6 +284137,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Does research support claims about the benefits of involving parents in early intervention programs?"
+    },
+    "White, 1961": {
+      "aliases": [
+        "White, 1961",
+        "White (1961)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "White, 1961"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
+      ],
+      "title": "The Making of the President 1960"
     },
     "White, 1973": {
       "aliases": [
@@ -299951,21 +299930,6 @@
       ],
       "title": "人类命运共同体视域下小学国际理解教育的实践探索"
     },
-    "奥巴马, 2006": {
-      "aliases": [
-        "奥巴马, 2006",
-        "奥巴马 (2006)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "奥巴马, 2006"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
-      ],
-      "title": ""
-    },
     "委员会与进步主义决策者, 1994": {
       "aliases": [
         "委员会与进步主义决策者, 1994",
@@ -305803,21 +305767,6 @@
       ],
       "title": ""
     },
-    "肯尼迪, 1960": {
-      "aliases": [
-        "肯尼迪, 1960",
-        "肯尼迪 (1960)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "肯尼迪, 1960"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
-      ],
-      "title": ""
-    },
     "胡卫平和韩葵葵, 2015": {
       "aliases": [
         "胡卫平和韩葵葵, 2015",
@@ -308151,21 +308100,6 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
       ],
       "title": "工业社会和新左派"
-    },
-    "马歇尔在, 2003": {
-      "aliases": [
-        "马歇尔在, 2003",
-        "马歇尔在 (2003)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "马歇尔在, 2003"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
-      ],
-      "title": ""
     },
     "马毅飞和谭可, 2015": {
       "aliases": [

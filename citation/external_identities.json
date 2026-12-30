@@ -2389,14 +2389,6 @@
       ],
       "title": ""
     },
-    "Alasdair MacIntyre, 1981": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
-      ],
-      "title": ""
-    },
     "Alasdair MacIntyre, 2007": {
       "doi": "",
       "isbn": "",
@@ -11744,7 +11736,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
       ],
-      "title": ""
+      "title": "Sell the Right to Immigrate"
     },
     "Becker, 2006": {
       "datasets": [
@@ -49296,14 +49288,6 @@
       ],
       "title": ""
     },
-    "Gary Becker, 2005": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
-      ],
-      "title": ""
-    },
     "Gary Marks, 1993": {
       "doi": "",
       "isbn": "",
@@ -73315,6 +73299,22 @@
       ],
       "title": ""
     },
+    "Kennedy, 1960": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
+      ],
+      "title": "Address of Senator John F. Kennedy to the Greater Houston Ministerial Association"
+    },
+    "Kennedy, 1968": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
+      ],
+      "title": "Remarks at the University of Kansas"
+    },
     "Kennedy, 1978": {
       "doi": "",
       "isbn": "",
@@ -74845,7 +74845,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
       ],
-      "title": ""
+      "title": "Abolish Marriage"
     },
     "Kiper, 2003": {
       "doi": "",
@@ -87525,6 +87525,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch09.md",
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md",
         "wiki/persons/uk/Alasdair MacIntyre.md",
         "wiki/persons/us/John Rawls.md",
         "wiki/theories/educational-philosophy/Communitarianism.md"
@@ -93682,7 +93683,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
       ],
-      "title": ""
+      "title": "Why We Should Disestablish Marriage"
     },
     "Metz, 2007": {
       "doi": "",
@@ -94179,14 +94180,6 @@
       ],
       "title": ""
     },
-    "Michael Kinsley, 2003": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
-      ],
-      "title": ""
-    },
     "Michael Lipsky, 1980": {
       "doi": "",
       "isbn": "",
@@ -94271,14 +94264,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Olmos_Torres_2009_StateTheories.md"
-      ],
-      "title": ""
-    },
-    "Michael Walzer, 1983": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
       ],
       "title": ""
     },
@@ -100119,7 +100104,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
       ],
-      "title": ""
+      "title": "The Naked Public Square"
     },
     "Neuman & McCormick, 1995": {
       "doi": "",
@@ -103191,6 +103176,22 @@
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
       "title": "Could Do Better: Using International Comparisons to Refine the National Curriculum in England"
+    },
+    "Obama, 2006": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
+      ],
+      "title": "Call to Renewal Keynote Address"
+    },
+    "Obama, 2008": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
+      ],
+      "title": "A New Era of Service"
     },
     "Obama, 2015": {
       "doi": "",
@@ -113899,6 +113900,14 @@
       "seen_in": [],
       "title": "Assessing the Effectiveness of Project-Based Learning: A Comprehensive Meta-Analysis of Student Achievement between 2010 and 2023."
     },
+    "Reich, 1991": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
+      ],
+      "title": "The Work of Nations"
+    },
     "Reichenbach, 1956": {
       "doi": "",
       "isbn": "",
@@ -115737,14 +115746,6 @@
       "seen_in": [
         "wiki/facts/global/World Bank.md",
         "wiki/persons/us/Immanuel Wallerstein.md"
-      ],
-      "title": ""
-    },
-    "Robert B. Reich, 1991": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
       ],
       "title": ""
     },
@@ -120769,7 +120770,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
       ],
-      "title": ""
+      "title": "Liberalism and the Limits of Justice"
     },
     "Sandel, 1996": {
       "doi": "",
@@ -120806,7 +120807,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
       ],
-      "title": ""
+      "title": "The Case Against Perfection"
     },
     "Sandel, 2012": {
       "doi": "",
@@ -135246,14 +135247,6 @@
       ],
       "title": ""
     },
-    "Tamara Metz, 2004": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
-      ],
-      "title": ""
-    },
     "Tamayo, 1992": {
       "datasets": [
         "eef:homework"
@@ -136760,14 +136753,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch07.md"
-      ],
-      "title": ""
-    },
-    "Theodore H. White, 1961": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
       ],
       "title": ""
     },
@@ -144633,6 +144618,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch09.md",
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md",
         "wiki/persons/us/John Rawls.md",
         "wiki/theories/educational-philosophy/Communitarianism.md"
       ],
@@ -146888,6 +146874,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Does research support claims about the benefits of involving parents in early intervention programs?"
+    },
+    "White, 1961": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
+      ],
+      "title": "The Making of the President 1960"
     },
     "White, 1973": {
       "doi": "",
@@ -156230,14 +156224,6 @@
       ],
       "title": "人类命运共同体视域下小学国际理解教育的实践探索"
     },
-    "奥巴马, 2006": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
-      ],
-      "title": ""
-    },
     "委员会与进步主义决策者, 1994": {
       "doi": "",
       "isbn": "",
@@ -159380,14 +159366,6 @@
       ],
       "title": ""
     },
-    "肯尼迪, 1960": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
-      ],
-      "title": ""
-    },
     "胡卫平和韩葵葵, 2015": {
       "doi": "",
       "isbn": "",
@@ -160643,14 +160621,6 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
       ],
       "title": "工业社会和新左派"
-    },
-    "马歇尔在, 2003": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
-      ],
-      "title": ""
     },
     "马毅飞和谭可, 2015": {
       "doi": "",

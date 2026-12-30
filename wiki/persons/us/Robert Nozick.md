@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 8
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 12
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1938"
 died: "2002"
 lifespan: "1938–2002"
@@ -26,7 +26,10 @@ related_concepts:
   - "[[Distributive Justice]]"
   - "[[Self-Ownership]]"
   - "[[Minimal State]]"
+  - "[[Moral Individualism]]"
+  - "[[Polis]]"
   - "[[Organ Markets]]"
+  - "[[Value Neutrality]]"
 related_theories:
   - "[[Libertarianism]]"
 related_methods: []
@@ -37,10 +40,11 @@ related_facts:
   - "[[Rotenburg Cannibalism Case]]"
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch03]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch09]]"
 confidence: high
 status: active
 created: 2026-12-29
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
@@ -58,7 +62,7 @@ updated: 2026-12-30
 ---
 
 > [!person-thesis] 主张一｜个体权利强大到只允许存在最小国家，任何强制帮扶他人的扩张职能均属不正当
-> 诺齐克从强有力的个人权利前提出发，指出国家只能执行契约并保护公民免受暴力、盗窃与欺诈；一旦国家超越这一边界，强迫富裕者通过税收资助弱势群体，就侵犯了人们不被强迫行事及自由处置自身财产的权利。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, p. 62)]]
+> 诺齐克从强有力的个人权利前提出发，指出国家只能执行契约并保护公民免受暴力、盗窃与欺诈；一旦国家超越这一边界，强迫富裕者通过税收资助弱势群体，就侵犯了人们不被强迫行事及自由处置自身财产的权利。同时，他主张政府必须在公民之间严守中立，表明自由至上主义与平等主义自由派在中立国家与[[Moral Individualism|道德个人主义]]前提上存在深层共鸣。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, p. 62)]][[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, p. 219)]]
 >
 > > [!thesis-quote] 《无政府、国家与乌托邦》（Nozick, 1974; [[Argument_Sandel_2009_AllenLane_Ch03|Sandel, 2009, p. 62]]）
 > > 唯有局限于执行契约以及保护人们免受暴力、盗窃与欺诈侵害的最小国家才具正当性。任何职能更广泛的国家都会侵犯人们不被强迫做某些事情的权利，故而不具正当性。
@@ -83,7 +87,7 @@ updated: 2026-12-30
 > > [!axis] 自我所有权与持有正义能否抵御天赋运气论及极端身体处置案例的冲击
 > > 围绕诺齐克以自我所有权反对再分配的严密推导，学界就天赋归属与身体产权边界展开针锋相对的辩论。
 > >
-> > - **诺齐克立场（Nozick, 1974; [[Argument_Sandel_2009_AllenLane_Ch03|Sandel, 2009, pp. 65–69, 71]]）** 产权的核心在于决定如何处置所拥有之物；若否定个人对自身天赋及劳动所得的所有权，便等于把公民产权交给政治共同体。
+> > - **诺齐克立场（Nozick, 1974; [[Argument_Sandel_2009_AllenLane_Ch03|Sandel, 2009, pp. 65–69, 71]]）** 产权的核心在于决定如何处置所拥有之物；若否定个人对自身天赋及劳动所得的所有权，便等于把公民产权交给[[Polis|政治共同体]]。
 > > - **[[Michael Sandel|桑德尔]]质疑（[[Argument_Sandel_2009_AllenLane_Ch03|Sandel, 2009, pp. 69–74]]）** 个人无法为天生才能与所处时代的市场厚赏居功；且一旦将自我所有权贯彻到底，便不得不认可出于猎奇或致命后果的[[Organ Markets|肾脏买卖]]以及[[Rotenburg Cannibalism Case|罗滕堡自愿食人案]]。
 
 ---
@@ -94,4 +98,5 @@ updated: 2026-12-30
 > |:-----|:-----|:-----|
 > | [[Minimal State]] | 概念 | 论证唯有保护契约与产权的最小国家具有道德正当性（[[Argument_Sandel_2009_AllenLane_Ch03\|Sandel, 2009, p. 62]]）。 |
 > | [[Self-Ownership]] | 概念 | 以征税等同强迫劳动与部分所有权阐发自我所有权的道德连续体（[[Argument_Sandel_2009_AllenLane_Ch03\|Sandel, 2009, pp. 65–66, 71]]）。 |
+> | [[Value Neutrality]] | 概念 | 主张国家必须在公民之间严守中立，反映自由至上主义与平等自由派共享的道德个人主义前提（[[Argument_Sandel_2009_AllenLane_Ch09\|Sandel, 2009, p. 219]]）。 |
 > | [[Libertarianism]] | 理论 | 借《无政府、国家与乌托邦》为当代自由至上主义提供最系统的哲学辩护（[[Argument_Sandel_2009_AllenLane_Ch03\|Sandel, 2009, pp. 62–66]]）。 |

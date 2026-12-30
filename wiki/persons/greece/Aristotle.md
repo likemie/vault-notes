@@ -8,10 +8,10 @@ cssclasses:
   - person-page
 nationality: greece
 person_region: "greece"
-person_related_count: 45
-person_related_level: 4
-person_related_stars: "💎⭐"
-person_related_color: "#fce7f3"
+person_related_count: 53
+person_related_level: 5
+person_related_stars: "💎⭐⭐"
+person_related_color: "#ffedd5"
 born: "384 BCE"
 died: "322 BCE"
 lifespan: "384 BCE – 322 BCE"
@@ -29,6 +29,9 @@ related_concepts:
   - "[[Phronesis]]"
   - "[[Habituation]]"
   - "[[General Education]]"
+  - "[[Eudaimonia]]"
+  - "[[Moral Virtue]]"
+  - "[[Polis]]"
   - "[[Civic Virtue]]"
   - "[[Aesthetic Contemplation]]"
   - "[[Habitus]]"
@@ -43,6 +46,9 @@ related_concepts:
   - "[[Catharsis]]"
   - "[[Aesthetics of Ugliness]]"
   - "[[Animal Symbolicum]]"
+  - "[[Honorific Justice]]"
+  - "[[The Right and the Good]]"
+  - "[[Obligations of Solidarity]]"
   - "[[Philosophical Poetics]]"
 related_theories:
   - "[[Aristotle's Theory of Justice]]"
@@ -63,6 +69,7 @@ related_persons:
   - "[[Ernst Cassirer]]"
   - "[[Georg Lukács]]"
   - "[[Gotthold Ephraim Lessing]]"
+  - "[[John Rawls]]"
 related_facts:
   - "[[1968 Stanford Western Civ Reform]]"
   - "[[Critique of Judgment]]"
@@ -76,6 +83,7 @@ related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
   - "[[Argument_Sandel_2009_AllenLane]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch09]]"
 confidence: high
 status: active
 created: 2026-07-25
@@ -101,8 +109,8 @@ updated: 2026-12-31
 ---
 
 > [!work-line] 主要著作
-> - **350 BCE — *Nicomachean Ethics*（《尼各马可伦理学》）** 论述最高善（Eudaimonia）、理性作为人类的特殊功能（Telos）、德性分为知性德性与伦理德性，以及通过[[Habituation|习惯化]]（Habituation）培养德性。
-> - **335 BCE — *Politics*（《政治学》）** 论述城邦的本质、政体分类、[[Civic Virtue|公民美德]]与公民教育的公共责任。
+> - **350 BCE — *Nicomachean Ethics*（《尼各马可伦理学》）** 论述最高善（[[Eudaimonia]]）、理性作为人类的特殊功能（Telos）、德性分为知性德性与[[Moral Virtue|伦理德性]]，以及通过[[Habituation|习惯化]]（Habituation）培养德性。
+> - **335 BCE — *Politics*（《政治学》）** 论述[[Polis|城邦]]的本质、政体分类、[[Civic Virtue|公民美德]]与公民教育的公共责任。
 
 ---
 
@@ -142,7 +150,7 @@ updated: 2026-12-31
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07|Karp and Zamiska (2025)]] — 以图斯曼“为何选柏拉图而不选亚里士多德”之问为例，剖析 1960 年代高校通识正典大纲选目的武断性与合法性危机（p. 88）。
 > - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 析《诗学》在德国美学史的回响：[[Argument_Hammermeister_2002_Cambridge_Ch01|第 1]]–[[Argument_Hammermeister_2002_Cambridge_Ch02|2 章]]易观性与丑题材、[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]黑格尔与丑学、[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]卡西尔与卢卡奇重释卡塔西斯及摹仿。
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — 在[[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]系统阐释亚里士多德的目的论与荣誉性正义观、城邦公民德性、实践智慧及自然奴隶制辩护（pp. 184–207）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]阐释亚里士多德目的论与[[Honorific Justice|荣誉性正义]]观、实践智慧及自然奴隶制，[[Argument_Sandel_2009_AllenLane_Ch09|第 9 章]]以《政治学》卷七对照康德与[[John Rawls|罗尔斯]][[The Right and the Good|正当优先于善]]并借[[Obligations of Solidarity|叙事自我观]]重开其路径（pp. 184–207, 215–218, 242–243）。
 
 ---
 

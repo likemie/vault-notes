@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 30
+person_related_count: 34
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -36,8 +36,11 @@ related_concepts:
   - "[[Natural Education]]"
   - "[[Alienation]]"
   - "[[Western Learner]]"
+  - "[[Polis]]"
   - "[[Ideal Learner]]"
   - "[[Civic Obligation]]"
+  - "[[Obligations of Solidarity]]"
+  - "[[Civic Virtue]]"
   - "[[Progressive Education]]"
   - "[[Phronesis]]"
   - "[[Climatic Determinism]]"
@@ -63,12 +66,13 @@ related_arguments:
   - "[[Argument_Li_2012_Cambridge]]"
   - "[[Argument_Anderson_2016_Verso_Ch04]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch04]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch09]]"
   - "[[Argument_Anderson_2016_Verso_Ch07]]"
   - "[[Argument_Anderson_2016_Verso]]"
 confidence: high
 status: draft
 created: 2026-05-22
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
@@ -103,7 +107,7 @@ updated: 2026-12-30
 > - **1750 — *Discours sur les sciences et les arts*（《论科学与艺术》）** 提出科学与艺术的繁荣往往伴随着道德品质的衰退，建立反思文明异化的思想基石。
 > - **1755 — *Discours sur l'origine et les fondements de l'inégalité parmi les hommes*（《论人类不平等的起源与基础》）** 区分生理不平等与政治道德不平等，追溯私有财产与社会制度对自然平等的破坏。
 > - **1761 — *Julie, ou la nouvelle Héloïse*（《新爱洛漪丝》）** 以书信体形式探讨自然情感、美德与社会世俗道德之间的张力。
-> - **1762 — *Du contrat social*（《社会契约论》）** 提出以公意为基石的政治共同体契约，确立人民主权不可分割与不可转让学说。
+> - **1762 — *Du contrat social*（《社会契约论》）** 提出以公意为基石的[[Polis|政治共同体]]契约，确立人民主权不可分割与不可转让学说。
 > - **1762 — *Émile, ou De l'éducation*（《爱弥儿》）** 提出消极教育理念与[[Ideal Learner|理想学习者]]爱弥儿，倡导顺应儿童身心发育的内在时间表，通过感官与真实情境获得真知。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 33–34)]]
 > - **1782 — *Les Confessions*（《忏悔录》）** 以空前的坦诚剖析个体精神世界的矛盾，确立现代自传文学典范。
 
@@ -126,7 +130,7 @@ updated: 2026-12-30
 > > *Everything is good as it leaves the hands of the Author of things; everything degenerates in the hands of man... The first education, then, ought to be purely negative.*
 
 > [!person-thesis] 主张三｜合法国家秩序基于公意契约，亲身履行[[Civic Obligation|公民义务]]方能维系道德与政治自由
-> 卢梭指出，唯一的合法政治权威必须源于全体社会成员自愿缔结的社会契约。个体通过将自身及其一切权利完全转让给整个共同体，形成了体现公共善与正义原则的公意（General Will）；由于每个成员共同构成主权者的一部分，个体服从公意本质上是服从自己所立的法则，由此克服自然状态下力量强制的脆弱性，迈向道德与政治自由。在《社会契约论》（第三卷第 15 章）中，卢梭进一步强调，一旦公民宁愿掏钱雇兵而不愿亲身履行[[Civic Obligation|公民义务]]，国家便濒临衰亡，强制劳役反倒比花钱免役的赋税更不违背自由。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, p. 87)]]
+> 卢梭指出，唯一的合法政治权威必须源于全体社会成员自愿缔结的社会契约。个体通过将自身及其一切权利完全转让给整个共同体，形成了体现公共善与正义原则的公意（General Will）；由于每个成员共同构成主权者的一部分，个体服从公意本质上是服从自己所立的法则，由此克服自然状态下力量强制的脆弱性，迈向道德与政治自由。在《社会契约论》（第三卷第 15 章）中，卢梭进一步强调，一旦公民宁愿掏钱雇兵而不愿亲身履行[[Civic Obligation|公民义务]]，国家便濒临衰亡，强制劳役反倒比花钱免役的赋税更不违背自由。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, p. 87)]] 在《政治经济学论》（1755）中，卢梭亦为爱国主义与[[Obligations of Solidarity|团结义务]]提供经典辩护，认为若将人道情感无限泛化至全人类便会稀释无力，唯有将关切与同情凝聚于同胞共同体之中方能激发[[Civic Virtue|公民美德]]。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 232–233)]]
 >
 > > [!thesis-quote] 《社会契约论》（1762）
 > > 我们每个人都将自己的人身与全部力量置于公意的最高指导之下；我们在集体中接纳每一个成员作为全体不可分割的一部分。
@@ -192,4 +196,5 @@ updated: 2026-12-30
 > | [[Climatic Determinism]] | 概念 | 启蒙生态学说被宗主国庸俗化为排斥美洲土生臣民的早期生物种族主义意识形态。 |
 > | [[Discourse]] | 概念 | 《论科学与艺术》《论人类不平等的起源》确立批判性政治话语范本。 |
 > | [[Civic Obligation]] | 概念 | 在《社会契约论》中主张亲身履责构成真正自由的要件，反对以金钱替代公民兵役义务。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, p. 87)]] |
+> | [[Obligations of Solidarity]] | 概念 | 在《政治经济学论》（1755）中指出人道情怀须凝聚于同胞共同体方能激活，构成爱国主义与团结义务的经典哲学辩护。[[Argument_Sandel_2009_AllenLane_Ch09\|(Sandel, 2009, pp. 232–233)]] |
 > | [[Immanuel Kant]] | 人物 | 卢梭公意与自由观直接启迪康德意志自律道德哲学。 |
