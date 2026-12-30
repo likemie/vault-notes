@@ -8,7 +8,7 @@ aliases:
 summary: "亚里士多德伦理学与政治哲学的终极善概念，界定为合乎德性的灵魂活动与存在方式，区别于功利主义的快乐净值最大化，以校准苦乐对象为道德核心，并依托城邦政治参与和公民德性培育得以充分实现。"
 type: concept
 domain: "educational-philosophy"
-related_count: 11
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -19,10 +19,14 @@ tags:
   - theme/justice
 related_concepts:
   - "[[Polis]]"
+  - "[[Value Neutrality]]"
+  - "[[Self-Cultivation]]"
+  - "[[Common Good]]"
   - "[[Phronesis]]"
   - "[[Habituation]]"
-  - "[[Moral Virtue]]"
+  - "[[Teleological Reasoning]]"
   - "[[Civic Virtue]]"
+  - "[[Moral Virtue]]"
 related_theories:
   - "[[Utilitarianism]]"
   - "[[Aristotle's Theory of Justice]]"
@@ -49,7 +53,7 @@ updated: 2026-12-31
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向以德性实践与人类潜能充分展开为核心的生命存在状态，兼具道德品格校准与政治共同体参与两重维度。
 > - **用途** 帮助研究者区分实质德性导向的古典善观与偏好聚合型现代福利观，审视教育与政治制度为何必须关涉“何为值得过的生活”。
-> - **边界** 区别于主观心理愉悦或感官满足的瞬时体验，且在现代多元自由主义框架中常被担忧会与国家价值中立原则发生冲突。
+> - **边界** 区别于主观心理愉悦或感官满足的瞬时体验，且在现代多元自由主义框架中常被担忧会与国家[[Value Neutrality|价值中立]]原则发生冲突。
 
 > [!citation-card] 亚里士多德论城邦的终极目的在于良好生活
 > 城邦的宗旨与目的在于良好生活，社会生活的各项制度都是通往这一目的的手段。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, p. 194)]]
@@ -58,7 +62,7 @@ updated: 2026-12-31
 
 > [!boundary]- 概念边界
 > - 区别于[[Utilitarianism|功利主义]]快乐最大化 — 功利主义把幸福界定为快乐超过痛苦的总量最大化而不加区分快乐对象的贵贱；亚里士多德认为以观看斗狗等卑劣之事为乐属于应当克服的恶习，真正的幸福在于对高尚之事感到愉悦、对卑劣之事感到痛苦。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 196–197)]]
-> - 区别于私域自足的道德修身 — 良好生活无法仅靠居家读伦理著作或旁观政治实现，而要求公民在[[Polis|城邦]]中借由语言审议共同善、轮流统治与被统治并锤炼[[Phronesis|实践智慧]]。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 195–196, 199–200)]]
+> - 区别于私域自足的道德[[Self-Cultivation|修身]] — 良好生活无法仅靠居家读伦理著作或旁观政治实现，而要求公民在[[Polis|城邦]]中借由语言审议[[Common Good|共同善]]、轮流统治与被统治并锤炼[[Phronesis|实践智慧]]。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 195–196, 199–200)]]
 
 ---
 
@@ -90,7 +94,7 @@ updated: 2026-12-31
 > **德性幸福观与功利主义的分野** 围绕道德生活究竟追求何种幸福，亚里士多德与[[Michael Sandel|迈克尔·桑德尔]]（Michael Sandel）将亚里士多德的灵魂活动定义与功利主义的快乐净值计算加以对照。
 
 > [!claim] Aristotle
-> **道德卓越在于对齐苦乐反应** 在《尼各马可伦理学》中，亚里士多德指出道德生活指向幸福，但这种幸福区别于心理状态或快乐堆砌，而是“合乎德性的灵魂活动”。桑德尔借观看斗狗的例子说明：若有人以观看斗狗为乐，这构成应当克服的恶习，无法算作真正的幸福；道德卓越的关键在于校准快乐与痛苦的对象，使人乐于高尚而痛于卑劣。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 196–197)]]
+> **道德卓越在于对齐苦乐反应** 在《尼各马可伦理学》中，亚里士多德指出道德生活指向幸福，这种幸福区别于心理状态或快乐堆砌，表现为“合乎德性的灵魂活动”。桑德尔借观看斗狗的例子说明：若有人以观看斗狗为乐，这构成应当克服的恶习，无法算作真正的幸福；道德卓越的关键在于校准快乐与痛苦的对象，使人乐于高尚而痛于卑劣。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 196–197)]]
 
 ---
 
@@ -111,8 +115,8 @@ updated: 2026-12-31
 ---
 
 > [!tension|notitle] 核心张力
-> - **古典目的论善观（亚里士多德）** 认为正义、政治与教育皆以良好生活为实质归宿，公共制度理应积极培育公民德性与高尚品格。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 187, 193–194)]]
-> - **现代中立自由主义** 主张公共政治与法律框架应在各种关于良好生活的构想之间保持中立，避免将特定善观强加于持不同价值观的公民。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 187, 192–193)]]
+> - **古典[[Teleological Reasoning|目的论]]善观（亚里士多德）** 认为正义、政治与教育皆以良好生活为实质归宿，如《政治学》卷七（1323a）主张在考察理想政体之前须先确定最值得向往的生活方式，公共制度理应积极培育[[Civic Virtue|公民德性]]与高尚品格。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 187, 193–194)]]; [[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, p. 215)]]
+> - **现代中立自由主义** 康德与罗尔斯主张公共政治与法律框架应在各种关于良好生活的构想之间保持中立，确立[[The Right and the Good|正当优先于善]]，避免将特定善观强加于持不同价值观的公民。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 187, 192–193)]]; [[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 215–218)]]
 
 ---
 
@@ -131,4 +135,4 @@ updated: 2026-12-31
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]界定亚里士多德作为合乎德性之灵魂活动的幸福观，阐明城邦与正义争论难以脱离良好生活之辩（pp. 187, 193–200, 207）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]阐释亚里士多德合乎德性的幸福观与城邦宗旨（pp. 187–207）；[[Argument_Sandel_2009_AllenLane_Ch09|第 9 章]]借《政治学》卷七将其与康德、罗尔斯中立国家观对照（pp. 215–218, 241–243）。

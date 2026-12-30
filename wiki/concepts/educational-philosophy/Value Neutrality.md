@@ -138,7 +138,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-17
-updated: 2026-12-29
+updated: 2026-12-31
 ---
 
 ---
@@ -280,6 +280,17 @@ updated: 2026-12-29
 
 ---
 
+> [!concept-proposition] 命题七｜自由主义国家中立原则将权利框架与良好生活构想切割，在多元社会难以维系并会削弱公共生活
+> **政治哲学中的国家道德中立** 探讨自由主义如何以自由选择自我推导中立国家理想，以及社群主义对其现实可行性与公民后果的批判。
+
+> [!claim] Kant, I. & Rawls, J.
+> **自由独立自我与中立权利框架的相互支撑** 康德与罗尔斯反对将权利建立在功利主义或[[Aristotle|亚里士多德]]目的论的善观念之上，主张[[The Right and the Good|正当优先于善]]：唯有国家在相互竞争的道德与宗教观念之间保持中立，公民才能作为自由独立的自我（[[Moral Individualism|道德个人主义]]）自主选择人生目的。这一中立国家理想横跨当代美国政治光谱，既为平等自由主义辩护福利权利，也为[[Libertarianism|自由至上主义]]（如[[Robert Nozick|诺齐克]]）捍卫自由市场提供共同前提。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 215–219)]]
+
+> [!claim] Sandel, M. J.
+> **虚假国家中立诱发怨恨、贫瘠公民生活并招致原教旨主义反扑** [[Michael Sandel|迈克尔·桑德尔]]（Michael J. Sandel）从[[Communitarianism|社群主义]]与叙事自我观出发指出，公民在界定权利与义务时往往无法回避实质性的良好生活问题。要求民主公民进入公共领域时抛下道德与宗教信念，会在假装实现根本无法达致的中立时激起公众反弹与怨恨；抽空实质道德参与的政治造就贫瘠的公民生活，并在自由主义畏缩之处为狭隘不宽容的原教旨主义留出空间。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 241–243)]]
+
+---
+
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
@@ -289,6 +300,7 @@ updated: 2026-12-29
 > | **数字审计批判命题** | 循证教育对价值中立证据的操弄是新自由主义量化问责策略，剥夺教师专业判断并诱发民主赤字 | 循证政策评估、[[Performance Indicators\|绩效指标]]审计、[[Governing by Numbers\|数字治理]]反思 | [[Argument_Wrigley_2018_BERJ\|Wrigley (2018)]]; [[Argument_Biesta_2010_SPE\|Biesta (2010)]]; [[Argument_Skourdoumbis_2024_AER\|Skourdoumbis and Rowe (2024)]]; [[Argument_Rambla_2022_Springer\|Rambla (2022)]]; [[Argument_Meyer_2014_InterpretingData\|Meyer (2014)]] |
 > | **立法价值嵌入命题** | 政策制定天然关乎政治价值信念，固守中立平衡导致学术成果边缘化，实证证据充当合法化辩护燃料 | 宏观政策制定、国会立法游说、智库政策推介 | Weiss (1977, 1991); [[Argument_Serpell_2020_EducPsychol\|Serpell (2020)]] |
 > | **认知脱钩求真命题** | 当代舆论混淆事实描述与规范评价，侵蚀个体认知脱钩能力并对战略理性造成严重毒害 | 科技竞争战略评估、公共政策理性辩论、[[Geopolitics\|地缘政治]]研判 | Bush (1949); Silver (2024); [[Argument_Karp_Zamiska_2025_Technological_Republic\|Karp and Zamiska (2025)]] |
+> | **国家道德中立命题** | 自由主义从独立自我推导国家中立框架，社群主义批评虚假中立掏空公民生活并招致原教旨反扑 | 政治哲学、多元民主公共审议、公民教育 | Kant (1788); Rawls (1971); [[Argument_Sandel_2009_AllenLane_Ch09\|Sandel (2009)]] |
 
 ---
 
@@ -361,8 +373,11 @@ updated: 2026-12-29
 > | [[Educational Meliorism]] | 概念 | 历史对照：十九世纪比较教育早期传统将经验收集统领于道德改良目标之下。 |
 > | [[Evidence-Based Education]] | 概念 | 当代治理延续：借“价值中立证据”推进标准化问责并引起规范政治反思。 |
 > | [[Cognitive Decoupling]] | 概念 | 当代认识论转向：要求在评估描述性事实真伪时暂悬道德立场预设。 |
+> | [[Moral Individualism]] | 概念 | 政治哲学前提：自由独立自我观是自由主义国家保持价值中立的核心依据（[[Argument_Sandel_2009_AllenLane_Ch09\|Sandel, 2009, pp. 215–216]]）。 |
+> | [[The Right and the Good]] | 概念 | 规范表达：正当优先于善将国家价值中立确立为多元社会权利框架的原则（[[Argument_Sandel_2009_AllenLane_Ch09\|Sandel, 2009, pp. 216–218]]）。 |
 > | [[Critical Theory]] | 理论 | 批判解构阵营：揭露所谓中立知识生产背后隐藏的知识旨趣与阶级支配。 |
 > | [[Critical Realism]] | 理论 | 哲学替代立场：主张事实探究不可摆脱价值预设，需兼顾客观机制与规范反思。 |
+> | [[Communitarianism]] | 理论 | 政治哲学批评者：从负载自我与团结义务出发质疑国家中立的可行性与公民后果（[[Argument_Sandel_2009_AllenLane_Ch09\|Sandel, 2009, pp. 220–221, 241–243]]）。 |
 > | [[Quantitative Research]] | 方法 | 方法论要求：实证量化研究将价值无涉与程序控制列为[[Construct Validity\|构念效度]]前提。 |
 > | [[Max Weber]] | 人物 | 规范提出者：提出社会学“价值自由”（Wertfreiheit）原则以区隔讲台学术与党派倡议。 |
 > | [[John Hattie]] | 人物 | 实证综合代表：以“计数”自居维持中立表象，其教学准则实则隐含规范导向（[[Argument_Meyer_2014_InterpretingData\|Meyer, 2014, p. 118]]）。 |
@@ -386,3 +401,4 @@ updated: 2026-12-29
 > - [[Argument_Serpell_2020_EducPsychol|Serpell (2020)]] — 基于美国国会山立法沉浸反思，揭示立法决策的价值主导本质，批判学术界固守“中立平衡”与免责声明导致证据被政治家弃置的“中立陷阱”，论证研究者必须将实证证据融入立法者的价值体系。
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07|Karp & Zamiska (2025, Ch. 7)]] — 专著第7章，深度剖析当代公共与学术文化混淆描述性事实与规范性评价的[[Epistemology|认识论]]危机，阐发独立评估事实真伪的“[[Cognitive Decoupling|认知脱钩]]”能力对维护战略理性的重要意义。
 > - [[Argument_Peng_Zhang_2026_EDR|彭道林和张雨瑶 (2026)]] — 论证逻辑实证主义价值中立主张暗含价值预设，强调哲学[[Axiology|价值论]]在确立求知动机、资源优先级与前沿科技伦理边界中的引领作用。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — 在[[Argument_Sandel_2009_AllenLane_Ch09|第 9 章]]中剖析康德、罗尔斯及美国两党政治共享的国家中立理想，并从社群主义立场论证虚假中立对公民生活的侵蚀（pp. 215–220, 241–243）。

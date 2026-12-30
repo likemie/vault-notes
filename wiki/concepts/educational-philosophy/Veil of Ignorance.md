@@ -39,7 +39,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
@@ -104,6 +104,12 @@ updated: 2026-12-30
 > >
 > > - **批评者** 指出部分参与者或许愿意冒沦为封建农奴的风险去博取成为国王的机会，无知之幕本身未必唯一导出差异原则。
 > > - **Rawls (1971)** 认为当事人在不知自身是否热爱冒险且赌注关乎根本人生前景时不会孤注一掷，并进一步以独立于思想实验的[[Moral Arbitrariness|道德任意性]]论证支撑差异原则。
+>
+> > [!axis] 抽离特定身份是否会消解跨代历史责任与共同体义务
+> > 围绕无知之幕要求道德主体暂时搁置民族、历史与共同体归属的做法，学界对其能否合理解释跨代历史补偿与成员忠诚存在分歧。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 214–215, 242)]]
+> >
+> > - **自由主义立场（Rawls, 1971）** 主张唯有在无知之幕后抽离偶然的身份、利益与善观念，才能保障正义原则对所有公民的公平与中立。
+> > - **社群主义批评（[[Argument_Sandel_2009_AllenLane_Ch09|Sandel, 2009]]）** 指出一旦在思考正义时搁置德国人或美国人的历史身份，便难以说明当代人为何对大屠杀、奴隶制与种族隔离负有高于他人的特殊补偿责任。
 
 ---
 
@@ -111,12 +117,14 @@ updated: 2026-12-30
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Justice as Fairness]] | 理论 | 无知之幕是罗尔斯作为公平的正义推导两条正义原则的核心思想实验装置（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 141, 150–151]]）。 |
 > | [[Difference Principle]] | 概念 | 理性各方在无知之幕下就社会与经济不平等问题达成一致的第二正义原则（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 151–152]]）。 |
 > | [[Moral Arbitrariness]] | 概念 | 与无知之幕思想实验相互平行的独立道德论证，共同主张思考正义须抽离人的偶然事实（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 153, 157]]）。 |
+> | [[Moral Individualism]] | 概念 | 无知之幕将行动者抽离于社会角色与历史归属，体现了现代自由主义的无涉自我构想（[[Argument_Sandel_2009_AllenLane_Ch09\|Sandel, 2009, pp. 214–215]]）。 |
+> | [[Justice as Fairness]] | 理论 | 无知之幕是罗尔斯作为公平的正义推导两条正义原则的核心思想实验装置（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 141, 150–151]]）。 |
+> | [[Communitarianism]] | 理论 | 批评无知之幕抽离历史身份与共同体归属，导致难以解释跨代集体责任与团结义务（[[Argument_Sandel_2009_AllenLane_Ch09\|Sandel, 2009, pp. 214–215, 220–221, 242]]）。 |
 > | [[John Rawls]] | 人物 | 在 1971 年《正义论》中提出无知之幕与原初状态构想的政治哲学家（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 140–141]]）。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane_Ch06|Sandel (2009, Ch. 6)]] — 借实际契约的道德限度反衬无知之幕下假设性契约的纯粹道德力量，并检视由此推导两条正义原则的逻辑与风险偏好争议（pp. 140–153）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch06|第 6 章]]剖析无知之幕推导正义原则的纯粹契约逻辑（pp. 140–153）；[[Argument_Sandel_2009_AllenLane_Ch09|第 9 章]]从社群主义视角批判其抽离历史身份对跨代责任的消解（pp. 214–215, 242）。

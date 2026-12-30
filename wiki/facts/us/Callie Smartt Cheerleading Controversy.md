@@ -11,7 +11,7 @@ subtype: event
 region: us
 fact_region: "us"
 fact_kind: "event"
-fact_related_count: 6
+fact_related_count: 7
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
@@ -22,6 +22,7 @@ tags:
   - theme/educational-philosophy
 related_concepts:
   - "[[Teleological Reasoning]]"
+  - "[[Honorific Justice]]"
 related_theories:
   - "[[Aristotle's Theory of Justice]]"
 related_persons:
@@ -40,18 +41,18 @@ updated: 2026-12-31
 ---
 
 > [!claim] 核心定性
-> 卡莉·斯玛特啦啦队风波（Callie Smartt Cheerleading Controversy, 1996）是发生于美国西得克萨斯州安德鲁斯高中的校园残障包容与资格选拔争议。该事件表面围绕坐轮椅的一年级学生卡莉·斯玛特（Callie Smartt）是否必须通过传统体操动作选拔才能继续担任啦啦队员，在规范层面则集中呈现了[[Aristotle's Theory of Justice|亚里士多德正义论]]中[[Teleological Reasoning|目的论推理]]与[[Honorific Justice|荣誉性正义]]的内在关联：确定公平资格前提是辨明啦啦队的本质目的，而争辩该目的又必然触及学校希望表彰何种美德与荣誉。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 184–186, 271)]]
+> 卡莉·斯玛特啦啦队风波（Callie Smartt Cheerleading Controversy）发生于 1996 年，是美国西得克萨斯州安德鲁斯高中的校园残障包容与资格选拔争议。该事件表面围绕坐轮椅的一年级学生卡莉·斯玛特（Callie Smartt）是否必须通过传统体操动作选拔才能继续担任啦啦队员，在规范层面则集中呈现了[[Aristotle's Theory of Justice|亚里士多德正义论]]中[[Teleological Reasoning|目的论推理]]与[[Honorific Justice|荣誉性正义]]的内在关联：确定公平资格前提是辨明啦啦队的本质目的，而争辩该目的又必然触及学校希望表彰何种美德与荣誉。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 184–186, 271)]]
 
 > [!event-context] 事件背景
 > - **时间跨度 / 空间地理** 1996 年秋季学期至次年选拔前，发生于美国西得克萨斯州安德鲁斯高中（Andrews High School）。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 184, 271)]]
-> - **核心当事主体** 患有脑瘫、依靠轮椅活动的一年级啦啦队员卡莉·斯玛特及其母亲；牵头反对卡莉继续留队的首席啦啦队长父亲及其他部分啦啦队员与家长；作出除名及体操选拔决定的安德鲁斯高中校方官员。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, p. 184)]]
+> - **核心当事主体** 患有脑瘫、依靠轮椅活动的一年级啦啦队员卡莉·斯玛特及其母亲；牵头反对卡莉继续留队的首席啦啦队长父亲及其他部分啦啦队员与家长；作出除名及体操选拔决定的安德鲁斯高中校方官员。
 > - **校园实践背景** 高中啦啦队既承担在橄榄球赛场边为球队助威、激发校风士气的工具性功能，也承担着表彰传统体操技巧与校园卓越典范的荣誉性示范功能。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 185–186)]]
 > - **直接导火索** 卡莉在青少年校队橄榄球赛场边推着轮椅疾驰、挥舞彩球并展露笑容，极大鼓舞了球员与观众，在校园中广受欢迎；赛季结束时，在部分队员及家长敦促下，校方将其移出队伍，要求她次年必须参加包含劈叉与翻滚的严格体操选拔。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, p. 184)]]
 
 ---
 
 > [!timeline] 事件推进历程
-> - **1996 赛季期间** 卡莉作为一年级啦啦队员在青少年校队橄榄球赛场边依靠轮椅助威，凭热情表现赢得球员与观众广泛赞誉。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, p. 184)]]
+> - **1996 赛季期间** 卡莉作为一年级啦啦队员在青少年校队橄榄球赛场边依靠轮椅助威，凭热情表现赢得球员与观众广泛赞誉。
 > - **1996 赛季末** 在首席啦啦队长父亲等部分家长与队员推动下，校方将卡莉移出队伍，并规定次年选拔须统一完成劈叉、翻滚等严格体操动作；反对者宣称顾虑卡莉安全，卡莉母亲则怀疑其出于对卡莉受欢迎程度的怨恨。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, p. 184)]]
 > - **1996-11 至 1996-12** 《华盛顿邮报》记者苏·安妮·普莱斯利（Sue Anne Pressley）以《一次“安全”突袭》（*A 'Safety' Blitz*）报道该事件；政治哲学家[[Michael Sandel|迈克尔·桑德尔]]（Michael Sandel）随后在《新共和》发表评论《荣誉与怨恨》（*Honor and Resentment*），并在 2009 年著作《正义》第 8 章将其作为导引亚里士多德正义论的开篇案例。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 184–186, 271)]]
 

@@ -47,7 +47,7 @@ updated: 2026-12-30
 ---
 
 > [!def] Autonomy and Heteronomy
-> 自律与他律（Autonomy and Heteronomy）是[[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）用以界定人类自由本质的一对核心对照概念：自律（autonomy）指行动者依据自己通过纯粹[[Phronesis|实践理性]]赋予自身的法则行动，为目的本身而选择目的；他律（heteronomy）指行动者的意志受外在于自身的规定支配，包括自然物理法则、未经自主选择的生理欲望、消费者偏好或社会习俗。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 108–110, 117)]]
+> 自律与他律（Autonomy and Heteronomy）是[[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）用以界定人类自由本质的一对核心对照概念：自律（autonomy）指行动者依据自己通过纯粹实践理性赋予自身的法则行动，为目的本身而选择目的；他律（heteronomy）指行动者的意志受外在于自身的规定支配，包括自然物理法则、未经自主选择的生理欲望、消费者偏好或社会习俗。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 108–110, 117)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 以意志的立法来源区分自由与受制：唯有自我立法才构成自由，顺从任何既定外部目的皆属他律。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 109–110, 117–118)]]
@@ -97,17 +97,24 @@ updated: 2026-12-30
 
 ---
 
+> [!critique|notitle] 外部批评
+> - **社群主义对自律主体抽离历史归属的批评** 桑德尔将康德式自律置于[[Moral Individualism|道德个人主义]]谱系中指出，要求行动者跳出特定依恋、角色与历史身份来为自己立法，虽高于日常实际同意，却同样将道德主体抽离于共同体叙事之外，因而难以解释跨代历史道歉与赔偿以及非自愿的[[Obligations of Solidarity|团结义务]]。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 214–215, 220–225)]]
+
+---
+
 > [!entry-map] 条目关联
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Categorical Imperative]] | 概念 | 绝对命令是自律意志自我赋予的普遍法则，构成自律的具体规范内容（[[Argument_Sandel_2009_AllenLane_Ch05\|Sandel, 2009, pp. 119, 123–124]]）。 |
 > | [[Self-Ownership]] | 概念 | 与自由至上主义的身体产权观形成直接对立，康德式自律否定人可任意处置自身身体（[[Argument_Sandel_2009_AllenLane_Ch05\|Sandel, 2009, pp. 130–131]]）。 |
+> | [[Moral Individualism]] | 概念 | 康德式自律将自由界定为抽离特定归属的自我立法，构成道德个人主义的重要哲学阶段（[[Argument_Sandel_2009_AllenLane_Ch09\|Sandel, 2009, pp. 214–215]]）。 |
 > | [[Kantian Ethics]] | 理论 | 自律与他律的划分是康德伦理学连接自由观、道德动机与尊严原则的核心枢纽（[[Argument_Sandel_2009_AllenLane_Ch05\|Sandel, 2009, pp. 108–110, 117]]）。 |
 > | [[Libertarianism]] | 理论 | 康德以他律概念挑战自由至上主义将市场交换与无约束选择等同于真正自由的立场（[[Argument_Sandel_2009_AllenLane_Ch05\|Sandel, 2009, pp. 105–106]]）。 |
+> | [[Communitarianism]] | 理论 | 批评康德式自律抽离社会历史角色，导致难以容纳跨代历史责任与团结义务（[[Argument_Sandel_2009_AllenLane_Ch09\|Sandel, 2009, pp. 214–215, 220–225]]）。 |
 > | [[Immanuel Kant]] | 人物 | 创造“他律”一词并与自律对举，借双重视角论证理性存在者的自律能力（[[Argument_Sandel_2009_AllenLane_Ch05\|Sandel, 2009, pp. 109, 126–129]]）。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch05|第 5 章]]通过雪碧广告、台球坠落、大学生熬夜与性道德案例阐释康德自律与他律之分，并辨析其与当代同意伦理的差异。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch05|第 5 章]]阐释康德自律与他律之分（pp. 108–132）；[[Argument_Sandel_2009_AllenLane_Ch09|第 9 章]]从社群主义视角剖析其抽离历史身份的局限（pp. 214–215, 220–225）。

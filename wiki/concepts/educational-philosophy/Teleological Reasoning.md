@@ -99,19 +99,23 @@ updated: 2026-12-31
 > - **实践目的可推理立场** 社会机构与体育运动的规则旨在唤起并表彰值得钦佩的技艺与美德，因而可以理性论证某条规则是否契合或腐化该实践的本质（如大法官约翰·保罗·史蒂文斯对高尔夫击球本质的历史考证）。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 204–206)]]
 > - **游戏规则任意论** 大法官安东宁·斯卡利亚（Antonin Scalia）主张游戏除娱乐之外并无外在目的，其全部规则纯属任意制定，法院或外部观察者无从判定哪条规则属于本质。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, p. 205)]]
 
+> [!critique|notitle] 外部批评
+> - **现代自由主义对目的论危及自由的批判** [[Immanuel Kant|康德]]在《实践理性批判》（1788）中批评古代哲学家以最高善作为道德律的决定根据，导致本末倒置并危及自律；[[John Rawls|罗尔斯]]在《正义论》（1971）中指出，将平等公民的自由建立在功利主义或亚里士多德式目的论原则之上会使权利岌岌可危，主张反转目的论次序，确立[[The Right and the Good|正当优先于善]]。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 216–218)]]
+
 ---
 
 > [!entry-map] 条目关联
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Aristotle's Theory of Justice]] | 理论 | 目的论推理是亚里士多德正义论的核心方法论基础（[[Argument_Sandel_2009_AllenLane_Ch08\|Sandel, 2009, pp. 186–188]]）。 |
 > | [[Distributive Justice]] | 概念 | 提供从物品与职位固有目的反推正当分配标准的古典进路（[[Argument_Sandel_2009_AllenLane_Ch08\|Sandel, 2009, pp. 187–188, 192]]）。 |
 > | [[Moral Desert]] | 概念 | 将应得判断锚定于特定实践所要求的卓越品格，而非抽象整体优劣比较（[[Argument_Sandel_2009_AllenLane_Ch08\|Sandel, 2009, pp. 187–188]]）。 |
+> | [[The Right and the Good]] | 概念 | 康德与罗尔斯确立正当优先于善，直接反驳功利主义与亚里士多德目的论的推理次序（[[Argument_Sandel_2009_AllenLane_Ch09\|Sandel, 2009, pp. 216–218]]）。 |
+> | [[Aristotle's Theory of Justice]] | 理论 | 目的论推理是亚里士多德正义论的核心方法论基础（[[Argument_Sandel_2009_AllenLane_Ch08\|Sandel, 2009, pp. 186–188]]）。 |
 > | [[Aristotle]] | 人物 | 奠定目的论哲学传统并将其系统运用于伦理与城邦政治分析（[[Argument_Sandel_2009_AllenLane_Ch08\|Sandel, 2009, pp. 186–192]]）。 |
 > | [[PGA Tour v. Martin]] | 事实 | 美国最高法院围绕步行是否为高尔夫球本质展开的典型目的论司法辩论（[[Argument_Sandel_2009_AllenLane_Ch08\|Sandel, 2009, pp. 203–207]]）。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — 在[[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]借长笛、网球场、小熊维尼、大学宗旨与高尔夫球车案阐释目的论推理的机制、荣誉维度与现代争议（pp. 184–207）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]借长笛、大学宗旨与高尔夫球车案阐释目的论推理（pp. 184–207）；[[Argument_Sandel_2009_AllenLane_Ch09|第 9 章]]剖析康德与罗尔斯以正当优先于善对目的论的批判（pp. 216–218）。

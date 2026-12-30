@@ -47,7 +47,7 @@ updated: 2026-12-31
 > [!def] The Right and the Good
 > 正当与善（The Right and the Good）是政治哲学与伦理学中的基础概念对子：“正当”（The Right）指向规定个体基本权利、法律程序与[[Distributive Justice|分配正义]]的普遍规范与底线原则；“善”（The Good）则指向关于人生意义、德性卓越、[[Buen Vivir|美好生活]]（Good Life）与共同体终极价值的实质性构想。当代自由主义体制过度强调“正当优先于善”（The Priority of Right over Good），导致公共讨论与教育体系逐渐将一切对“善”的探索与价值决断驱逐出公共领域。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|(Karp & Zamiska, 2025, pp. 80–82)]]
 
-> [!concept-lens] 概念透镜
+> [!concept-lens|notitle] 概念透镜
 > - **含义** 揭示现代自由民主社会在确立程序公正与权利平等的同时，陷入无法对美好生活、国家使命与[[The Sublime|崇高]]美德做出肯定性判断的规范性困境。
 > - **用途** 解释当代公共机构与大学教育为何充斥着冷漠的合规技术与防卫性程序，而缺乏引领社会走向崇高目标的道德激情。
 > - **边界** 区分于相对主义道德观，正当与善的张力旨在寻找骨架（正当）与血肉（善）之间的有机结合，而非否定正义本身的必要性。
@@ -94,11 +94,25 @@ updated: 2026-12-31
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **血肉缺失命题** | 仅有正义程序而无实质之善会导致文明衰亡 | 伦理学、公共生活重构 | Heller (1987); [[Argument_Karp_Zamiska_2025_Technological_Republic\|Karp and Zamiska (2025)]] |
-> | **价值虚无命题** | 泛化的程序包容摧毁了区分高尚与平庸的评价基准 | 高等教育、文化批评、科技伦理 | [[Argument_Karp_Zamiska_2025_Technological_Republic\|Karp and Zamiska (2025)]]; Fukuyama (2015) |
+> | **血肉缺失与中立贫瘠** | 仅有正义程序而无实质之善会削弱公共生活并诱发原教旨反扑 | 伦理学、公共生活与政治哲学 | Heller (1987); [[Argument_Karp_Zamiska_2025_Technological_Republic\|Karp and Zamiska (2025)]]; [[Argument_Sandel_2009_AllenLane_Ch09\|Sandel (2009)]] |
+> | **价值虚无** | 泛化的程序包容摧毁了区分高尚与平庸的评价基准 | 高等教育、文化批评、科技伦理 | [[Argument_Karp_Zamiska_2025_Technological_Republic\|Karp and Zamiska (2025)]]; Fukuyama (2015) |
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Moral Individualism]] | 概念 | 自由独立自我观是自由主义确立正当优先于善原则的哲学前提。[[Argument_Sandel_2009_AllenLane_Ch09\|(Sandel, 2009, pp. 215–218)]] |
+> | [[Value Neutrality]] | 概念 | 正当优先于善在政治制度上表现为国家对竞争性良好生活观念保持价值中立。[[Argument_Sandel_2009_AllenLane_Ch09\|(Sandel, 2009, pp. 215–220)]] |
+> | [[Distributive Justice]] | 概念 | 正当维度规定权利边界与分配正义的程序原则。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06\|(Karp & Zamiska, 2025, pp. 80–82)]] |
+> | [[Communitarianism]] | 理论 | 批判正当优先于善的抽象前提，主张公共正义辩论应正面纳入实质善观念。[[Argument_Sandel_2009_AllenLane_Ch09\|(Sandel, 2009, pp. 220–221, 241–243)]] |
+> | [[Aristotle's Theory of Justice]] | 理论 | 代表善先于正当的古典目的论传统，构成康德与罗尔斯的直接批判对象。[[Argument_Sandel_2009_AllenLane_Ch09\|(Sandel, 2009, pp. 215–218)]] |
+> | [[John Rawls]] | 人物 | 在《正义论》中系统论证自我先于目的及正当对善的优先性。[[Argument_Sandel_2009_AllenLane_Ch09\|(Sandel, 2009, pp. 217–218)]] |
+> | [[Ágnes Heller]] | 人物 | 以“骨架与血肉”之喻揭示脱离美好生活的纯粹程序正义无法支撑完满人生。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06\|(Karp & Zamiska, 2025, p. 80)]] |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|Karp & Zamiska (2025)]] — 专著第6章，援引[[Ágnes Heller|赫勒]]与[[John Rawls|罗尔斯]]论正当与善的失衡，批判当代西方公共与学术[[Discourse|话语]]的无菌化。
 > - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — 在[[Argument_Sandel_2009_AllenLane_Ch09|第 9 章]]中剖析康德与罗尔斯正当优先于善的自由主义前提，并从社群主义立场论证其对公共生活的削弱（pp. 215–220, 241–243）。
