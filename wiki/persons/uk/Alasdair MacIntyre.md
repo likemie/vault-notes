@@ -49,7 +49,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
@@ -82,6 +82,8 @@ updated: 2026-12-30
 
 > [!claim] 核心思想
 > [[Enlightenment|启蒙运动]]试图脱离具体目的论传统建立普遍道德规则的方案已彻底破产，导致现代社会沦为情感主义支配下的无休止价值争吵；那种以绝对包容为名解构一切实质善恶标准的“[[Pluralism|淹没性多元主义]]”最终会导致社会的道德虚无与瘫痪；人类唯有在拥有共享[[The Sublime|崇高]]目的、叙事统一性与内在卓越实践的真实共同体中，方能维系有意义的道德生活。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(MacIntyre, 2007; Karp & Zamiska, 2025, p. 201)]]
+>
+> 在《追寻美德》（*After Virtue*, 1981）中，麦金太尔提出与[[Moral Individualism|意愿论人格观]]相对的叙事人格观，将人界定为“讲故事的存在者（storytelling beings）”：回答“我应当做什么”必须以回答“我发现自己身处何种故事之中”为前提。个体总是作为家庭、城邦、职业与民族的特定身份承载者进入处境，从共同体的过去继承债务、遗产与正当义务；道德审议是对生命故事连贯性的诠释，而将自我与社会历史角色割裂的现代个人主义（如否认蓄奴或纳粹历史道德关联的立场）会扭曲当下的道德关系。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 221–223)]]
 
 > [!citation-card] 麦金太尔论抵制淹没性多元主义与重建道德共同体
 > 正是那种威胁着要将我们所有人淹没的多元主义，必须予以坚决抵制……现在是时候去构建能够维系道德生活的新型共同体形式了。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(MacIntyre, 2007; Karp & Zamiska, 2025, p. 201)]]
@@ -91,12 +93,13 @@ updated: 2026-12-30
 ---
 
 > [!influence-path] 影响路径
-> - **道德哲学与政治理论路径** 成为当代美德伦理学复兴的奠基[[Document|文献]]，与[[John Rawls|罗尔斯]]自由主义正义论展开长期学术对话。
+> - **道德哲学与政治理论路径** 成为当代美德伦理学复兴的代表性[[Document|文献]]，与[[John Rawls|罗尔斯]]自由主义正义论展开长期学术对话。
 > - **社群主义与文化批评** 深刻启发了当代社群主义学者对契约主义、[[Instrumental Rationality|工具理性]]与后现代道德虚无的系统反思。
 > - **现代国家与[[Technological Republic|技术共和国]]伦理重构** 卡普与扎米斯卡（[[Argument_Karp_Zamiska_2025_Technological_Republic|Karp & Zamiska, 2025]]）在《技术共和国》中引述麦金太尔，批判硅谷与西方社会的道德不可知论，主张确立明确的卓越德性追求。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, p. 201)]]
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|Karp & Zamiska (2025, Ch. 17)]] — 借用麦金太尔对[[Pluralism|淹没性多元主义]]的批判，论证技术共和国必须拥有肯定性的共有道德叙事。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — 在[[Argument_Sandel_2009_AllenLane_Ch09|第 9 章]]设专节阐发《追寻美德》的叙事自我观，反驳自由主义无涉自我并为[[Obligations of Solidarity|团结义务]]提供主体论支撑（pp. 221–223）。
 
 ---
 
@@ -122,5 +125,8 @@ updated: 2026-12-30
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
 > | [[Pluralism\|多元主义]] | 理论 | 提出对“沉没多元主义”与虚无主义滑坡的经典哲学批判。 |
+> | [[Communitarianism\|社群主义]] | 理论 | 作为当代自由主义社群主义批判代表人物，以叙事自我观动摇无涉自我前提。[[Argument_Sandel_2009_AllenLane_Ch09\|(Sandel, 2009, pp. 220–223)]] |
 > | [[Technological Republic\|技术共和国]] | 概念 | 卡普借用其构建新型道德共同体的命题作为共和国文化重建指南。 |
 > | [[Civic Religion\|公民宗教]] | 概念 | 麦金太尔论证 shared traditions 与崇高德性对克服道德失语的关键功能。 |
+> | [[Moral Individualism\|道德个人主义]] | 概念 | 批判将自我与社会历史角色剥离的现代个人主义及其对跨代责任的否认。[[Argument_Sandel_2009_AllenLane_Ch09\|(Sandel, 2009, pp. 222–223)]] |
+> | [[Obligations of Solidarity\|团结义务]] | 概念 | 其“讲故事的存在者”与历史继承债务观构成团结义务的核心主体论依据。[[Argument_Sandel_2009_AllenLane_Ch09\|(Sandel, 2009, pp. 221–225)]] |

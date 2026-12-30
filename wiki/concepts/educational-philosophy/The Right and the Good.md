@@ -39,7 +39,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
@@ -78,6 +78,9 @@ updated: 2026-12-30
 > [!claim] Rawls (1988)
 > **正当对善的优先性界限** [[John Rawls|约翰·罗尔斯]]（John Rawls, 1988）虽然确立了正当对善的优先性，但也承认一个稳定的良序社会必须包含对合理善观念的容纳；当代体制的问题在于将这种哲学界分误读为彻底禁止在公共生活中探讨任何实质之善。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|(Karp & Zamiska, 2025, p. 80)]]
 
+> [!claim] Sandel, M. J.
+> **正当优先于善根植于道德个人主义自由观并削弱公共生活** [[Michael Sandel|迈克尔·桑德尔]]（Michael J. Sandel）追溯[[Immanuel Kant|伊曼努尔·康德]]《实践理性批判》（1788）与罗尔斯《正义论》（1971）论证，正当优先于善旨在反对功利主义和[[Aristotle|亚里士多德]]目的论，其深层前提是将人视为先于自身目的的自由独立自我（[[Moral Individualism|道德个人主义]]），因此要求国家在竞争性良好生活构想之间保持[[Value Neutrality|价值中立]]。若承认人为嵌入共同体叙事的负载自我，强行将道德与宗教信念逐出公共审议既无法真正实现，也会使公民生活趋于贫瘠并诱发狭隘原教旨主义反扑。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 215–220, 241–243)]]
+
 ---
 
 > [!concept-proposition] 命题二｜对一切价值的无差别包容终将退化为对任何崇高价值的普遍虚无
@@ -98,3 +101,4 @@ updated: 2026-12-30
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|Karp & Zamiska (2025)]] — 专著第6章，援引[[Ágnes Heller|赫勒]]与[[John Rawls|罗尔斯]]论正当与善的失衡，批判当代西方公共与学术[[Discourse|话语]]的无菌化。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — 在[[Argument_Sandel_2009_AllenLane_Ch09|第 9 章]]中剖析康德与罗尔斯正当优先于善的自由主义前提，并从社群主义立场论证其对公共生活的削弱（pp. 215–220, 241–243）。

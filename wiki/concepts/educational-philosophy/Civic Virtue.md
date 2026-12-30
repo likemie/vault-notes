@@ -6,10 +6,10 @@ aliases:
 summary: "共同体成员在公共生活尤其是危机时刻互助合作、共担牺牲的品格与倾向；在政治哲学中构成古代德性正义传统与现代中立自由传统之间的核心张力。"
 type: concept
 domain: "educational-philosophy"
-related_count: 15
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 21
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - theme/justice
   - theme/ethics
@@ -20,8 +20,13 @@ related_concepts:
   - "[[Buen Vivir]]"
   - "[[Civic Obligation]]"
   - "[[Social Contract]]"
+  - "[[Habituation]]"
+  - "[[Teleological Reasoning]]"
+  - "[[Champ]]"
+  - "[[Phronesis]]"
   - "[[Commodification]]"
-related_theories: []
+related_theories:
+  - "[[Aristotle's Theory of Justice]]"
 related_methods: []
 related_instruments: []
 related_persons:
@@ -35,6 +40,7 @@ related_facts: []
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch01]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch04]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch08]]"
   - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: medium
 status: draft
@@ -88,11 +94,11 @@ updated: 2026-12-31
 
 ---
 
-> [!concept-proposition] 命题三｜城邦政治的最高目的在于借由法律习惯化与公共审议培育公民德性
-> **古典目的论中的公民德性养成** 区别于将政治视作防务同盟、贸易协定或中立权利框架的现代观念，古典政治哲学把公民德性的养成与表彰置于城邦存续的核心位置。
+> [!concept-proposition] 命题三｜城邦政治的最高目的在于借由法律[[Habituation|习惯化]]与公共审议培育公民德性
+> **古典[[Teleological Reasoning|目的论]]中的公民德性养成** 区别于将政治视作防务同盟、贸易协定或中立权利框架的现代观念，古典政治哲学把公民德性的养成与表彰置于城邦存续的核心位置。
 
 > [!claim] [[Aristotle]]
-> **城邦的教育功能与公职荣誉分配** 在《政治学》与《尼各马可伦理学》中，亚里士多德批判寡头派唯财富论与民主派唯自由出身论，指出城邦超越了共同防务与贸易便利，其最高目的在于塑造良好公民、培育品格并实现良好生活。法律的首要任务是从青年时期起通过习惯养成塑造美德，而像伯里克利这样在公民德性与共同善审议中最为卓越者理应获得最高公职与公共承认，以此发挥良好城邦的公共教育作用；公民也唯有亲自进入公共场域轮流统治与被统治，方能锤炼[[Phronesis|实践智慧]]。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 193–200)]]
+> **城邦的教育功能与公职荣誉分配** 在《政治学》与《尼各马可伦理学》中，亚里士多德批判寡头派唯财富论与民主派唯自由出身论，指出城邦超越了共同防务与贸易便利，其最高目的在于塑造良好公民、培育品格并实现良好生活。法律的首要任务是从青年时期起通过习惯养成塑造美德，而像伯里克利这样在公民德性与共同善审议中最为卓越者理应获得最高公职与公共承认，以此发挥良好城邦的公共教育作用；公民也唯有亲自进入公共[[Champ|场域]]轮流统治与被统治，方能锤炼[[Phronesis|实践智慧]]。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 193–200)]]
 
 ---
 

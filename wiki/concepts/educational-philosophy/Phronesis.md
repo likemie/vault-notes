@@ -9,10 +9,10 @@ aliases:
 summary: "源自亚里士多德实践哲学的核心认识论概念；指在特定道德、教育与工程情境中，个体超越机械规则与算法推演，权衡复杂变量并做出适切行动决断的实践智慧，涵盖课程审议、教师临床判断与产线实验排障手感。"
 type: concept
 domain: "educational-philosophy"
-related_count: 44
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 53
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - theme/educational-philosophy
   - theme/curriculum-instruction
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Praxis]]"
   - "[[Champ]]"
   - "[[Homework]]"
+  - "[[Teleological Reasoning]]"
   - "[[Value Neutrality]]"
   - "[[Instrumental Rationality]]"
   - "[[Theory of Knowledge]]"
@@ -41,14 +42,17 @@ related_concepts:
   - "[[Tyler Rationale]]"
   - "[[Output-Oriented Governance]]"
   - "[[Creativity]]"
+  - "[[Engrenage]]"
   - "[[Reflexivity]]"
   - "[[Paradigm]]"
   - "[[Curriculum as Product]]"
   - "[[Tacit Knowledge]]"
   - "[[Problem Solving]]"
+  - "[[Civic Virtue]]"
 related_theories:
   - "[[Critical Theory]]"
   - "[[Beyond Synthesis Impact Chain]]"
+  - "[[Aristotle's Theory of Justice]]"
 related_methods:
   - "[[Experimental Research]]"
   - "[[Meta-analysis]]"
@@ -59,9 +63,11 @@ related_instruments: []
 related_persons:
   - "[[Aristotle]]"
   - "[[Gert Biesta]]"
+  - "[[Michael Sandel]]"
   - "[[Bob Darwish]]"
   - "[[Stephen Kemmis]]"
   - "[[Michael Kratsios]]"
+  - "[[John Dewey]]"
   - "[[Frankfurt School]]"
 related_facts:
   - "[[Laser Interferometer Gravitational-Wave Observatory]]"
@@ -69,7 +75,10 @@ related_arguments:
   - "[[Argument_Darwish_2009_Queens]]"
   - "[[Argument_Kratsios_2026_OSTP]]"
   - "[[Argument_Campbell_2026_JPCC]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch08]]"
+  - "[[Argument_Lin_2026_JECNUES]]"
   - "[[Argument_Green_2016_IJRME]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: active
 created: 2026-08-03
@@ -116,7 +125,7 @@ updated: 2026-12-31
 
 > [!feature] 核心要素
 > - **高度情境适切性（Situational Attunement）** 实践智慧无法脱离微观现场而独立存在，解题者必须对具体教学课堂、临床诊室或制造车间的细微征兆与多约束边界保持敏锐感知。
-> - **价值导向与责任担当（Value Orientation / Telos）** 审议过程受长远道德善、人类繁荣或系统总体效能的目标牵引，具有明确的规范性伦理立场，区别于[[Value Neutrality|价值中立]]的[[Instrumental Rationality|工具理性]]算计。[[Argument_Darwish_2009_Queens|(Darwish, 2009, p. 67)]]
+> - **价值导向与责任担当（Value Orientation / [[Teleological Reasoning|Telos]]）** 审议过程受长远道德善、人类繁荣或系统总体效能的目标牵引，具有明确的规范性伦理立场，区别于[[Value Neutrality|价值中立]]的[[Instrumental Rationality|工具理性]]算计。[[Argument_Darwish_2009_Queens|(Darwish, 2009, p. 67)]]
 > - **非算法即兴审议（Non-algorithmic Deliberation）** 无法通过机械套用现成操作手册或线性公式来替代决策，强调面对异常扰动时的临场调优与权衡取舍。[[Argument_Darwish_2009_Queens|(Darwish, 2009, p. 68)]]
 > - **深层默会经验内化（Tacit Know-how Integration）** 深植于长期具身实践中积累的“手感”、“眼力”与模式识别直觉，难以完全用文字或代码进行形式化编码。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 47, 56)]]
 
@@ -183,7 +192,7 @@ updated: 2026-12-31
 > - **2000s — 教师专业临床判断与实践探究** [[Stephen Kemmis|凯米斯]]（Stephen Kemmis）等倡导[[Practitioner Enquiry|实践者探究]]（Practitioner Enquiry），强调教师作为具备实践明智的专业实践者而非教条执行者。
 > - **2020s 至今 — 智能时代手艺传承与反纯算力迷思** 面对大语言模型与自动化系统的普及，科学哲学与科技政策学者重新发现 *Phronesis* 在实体工程排障、复杂实验仪器研制与人机共创中的独特价值，强调机器算法无法替代具身实践智慧。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 51, 56)]]
 > - **2026 年 — [[Output-Oriented Governance|循证治理]]中实践智慧的边缘化与认识论正义** [[Argument_Campbell_2026_JPCC\|Campbell et al. (2026)]] 批判超国家证据机构将因果量化实验特权化为唯一科学标准、将教师课堂实践智慧贬低为非正规经验的认识霸权，倡导承认实践智慧合法性的认识论正义（pp. 347–350）。
-> - **2026 年 — 教育科技人才一体推进中的创新人才养成** [[Argument_Lin_2026_JECNUES|林炊利 (2026)]] 借助亚里士多德的实践智慧（引自洪汉鼎，1998）与[[John Dewey|杜威]]经验智慧观，论证面对未知问题的判断力与创造力无法单靠课堂讲授获得，须通过“科研资源—人才培养”嵌合机制让本科生与研究生深度参与真实科研攻关与工程实践。
+> - **2026 年 — 教育科技人才一体推进中的创新人才养成** [[Argument_Lin_2026_JECNUES|林炊利 (2026)]] 借助亚里士多德的实践智慧（引自洪汉鼎，1998）与[[John Dewey|杜威]]经验智慧观，论证面对未知问题的判断力与[[Creativity|创造力]]无法单靠课堂讲授获得，须通过“科研资源—人才培养”[[Engrenage|嵌合机制]]让本科生与研究生深度参与真实科研攻关与工程实践。
 
 ---
 

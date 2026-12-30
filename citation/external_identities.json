@@ -5299,14 +5299,6 @@
       ],
       "title": ""
     },
-    "Antonin Scalia, 2001": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/theories/educational-philosophy/Aristotle's Theory of Justice.md"
-      ],
-      "title": ""
-    },
     "Antonio & Castro, 2023": {
       "datasets": [
         "metax:S2452"
@@ -6015,6 +6007,22 @@
       "isbn": "",
       "seen_in": [],
       "title": "he effect of learning motivation towards students' mathematical problem-solving ability: Meta-analysis correlational study."
+    },
+    "Aristotle, 1925": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch08.md"
+      ],
+      "title": "Nicomachean Ethics"
+    },
+    "Aristotle, 1946": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch08.md"
+      ],
+      "title": "The Politics"
     },
     "Arjun Appadurai, 1996": {
       "doi": "",
@@ -9884,6 +9892,14 @@
       "seen_in": [],
       "title": "A Promising Start  An Evaluation of the HIPPY Program in New Zealand"
     },
+    "Barkan, 2000": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch09.md"
+      ],
+      "title": ""
+    },
     "Barkan, 2012": {
       "doi": "",
       "isbn": "",
@@ -10372,6 +10388,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Higher Education/Argument_Erdem_2026_SHE.md"
+      ],
+      "title": ""
+    },
+    "Barry Goldwater, 1960": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch09.md"
       ],
       "title": ""
     },
@@ -23231,6 +23255,14 @@
       "seen_in": [
         "wiki/concepts/educational-policy-reform/Public-Private Partnership.md",
         "wiki/concepts/educational-policy-reform/School Inspection.md"
+      ],
+      "title": ""
+    },
+    "Carens, 1987": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/theories/educational-philosophy/Communitarianism.md"
       ],
       "title": ""
     },
@@ -46757,6 +46789,14 @@
       ],
       "title": ""
     },
+    "Freeman, 1934": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch09.md"
+      ],
+      "title": ""
+    },
     "Freeman, 1963": {
       "doi": "",
       "isbn": "",
@@ -47149,6 +47189,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md",
+        "wiki/concepts/educational-philosophy/Distributive Justice.md",
         "wiki/concepts/educational-philosophy/Moral Arbitrariness.md",
         "wiki/facts/us/National Science Foundation.md",
         "wiki/persons/us/Milton Friedman.md",
@@ -69089,14 +69130,6 @@
       ],
       "title": ""
     },
-    "John Paul Stevens, 2001": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/theories/educational-philosophy/Aristotle's Theory of Justice.md"
-      ],
-      "title": ""
-    },
     "John Rawls, 1988": {
       "doi": "",
       "isbn": "",
@@ -74956,7 +74989,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch08.md"
       ],
-      "title": ""
+      "title": "Keep the PGA on Foot"
     },
     "Kitmitto et al., 2018": {
       "doi": "",
@@ -87366,7 +87399,9 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/persons/uk/Alasdair MacIntyre.md"
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch09.md",
+        "wiki/persons/uk/Alasdair MacIntyre.md",
+        "wiki/theories/educational-philosophy/Communitarianism.md"
       ],
       "title": ""
     },
@@ -89703,7 +89738,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch08.md"
       ],
-      "title": ""
+      "title": "The Pursuit of Politeness"
     },
     "Martin, 1996": {
       "doi": "",
@@ -94769,6 +94804,14 @@
       ],
       "title": ""
     },
+    "Milne, 1988": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch08.md"
+      ],
+      "title": "Winnie-the-Pooh"
+    },
     "Milne, 2016": {
       "doi": "",
       "isbn": "",
@@ -97412,7 +97455,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch08.md"
       ],
-      "title": ""
+      "title": "Just Work"
     },
     "Muis & Duffy, 2013": {
       "doi": "",
@@ -110690,7 +110733,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch08.md"
       ],
-      "title": ""
+      "title": "A ‘Safety’ Blitz"
     },
     "Pressman & Wildavsky, 1975": {
       "doi": "",
@@ -113035,6 +113078,7 @@
       "isbn": "9780674000780",
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md",
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch09.md",
         "wiki/arguments/journal-articles/Asia Pacific Journal of Education/Argument_Lim_2013_APJE.md",
         "wiki/concepts/educational-philosophy/Difference Principle.md",
         "wiki/concepts/educational-philosophy/Distributive Justice.md",
@@ -113044,6 +113088,7 @@
         "wiki/concepts/educational-philosophy/Veil of Ignorance.md",
         "wiki/persons/us/John Rawls.md",
         "wiki/persons/us/Milton Friedman.md",
+        "wiki/theories/educational-philosophy/Communitarianism.md",
         "wiki/theories/educational-philosophy/Justice as Fairness.md",
         "wiki/theories/educational-philosophy/Libertarianism.md",
         "wiki/theories/educational-philosophy/Utilitarianism.md"
@@ -120510,7 +120555,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch08.md"
       ],
-      "title": ""
+      "title": "Honor and Resentment"
     },
     "Sandel, 1998": {
       "doi": "",
@@ -120521,6 +120566,14 @@
         "wiki/persons/us/Michael Sandel.md"
       ],
       "title": "Liberalism and the Limits of Justice"
+    },
+    "Sandel, 2005": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch08.md"
+      ],
+      "title": "Public Philosophy: Essays on Morality in Politics"
     },
     "Sandel, 2012": {
       "doi": "",
@@ -144318,6 +144371,15 @@
       "seen_in": [],
       "title": "Meta-analysis study of achievement motivation and academic achievement."
     },
+    "Walzer, 1983": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch09.md",
+        "wiki/theories/educational-philosophy/Communitarianism.md"
+      ],
+      "title": ""
+    },
     "Wan & Vickers, 2022": {
       "doi": "",
       "isbn": "",
@@ -147734,7 +147796,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch08.md"
       ],
-      "title": ""
+      "title": "Shame and Necessity"
     },
     "Williams, 1994": {
       "datasets": [

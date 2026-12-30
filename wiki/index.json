@@ -7727,6 +7727,18 @@
     ]
   },
   {
+    "title": "Moral Individualism",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Moral Individualism.md",
+    "aliases": [
+      "道德个人主义",
+      "无涉自我",
+      "Unencumbered Self",
+      "意愿论人格观",
+      "Voluntarist Conception of the Person"
+    ]
+  },
+  {
     "title": "Moral Reasoning",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Moral Reasoning.md",
@@ -7943,6 +7955,20 @@
       "客观主义",
       "objectivist approach",
       "objectivist paradigm"
+    ]
+  },
+  {
+    "title": "Obligations of Solidarity",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Obligations of Solidarity.md",
+    "aliases": [
+      "团结义务",
+      "成员义务",
+      "Obligations of Membership",
+      "负载自我",
+      "Encumbered Self",
+      "叙事自我观",
+      "Narrative Conception of the Self"
     ]
   },
   {
@@ -28155,6 +28181,17 @@
       "认知建构主义",
       "个体建构主义",
       "Cognitive Constructivist"
+    ]
+  },
+  {
+    "title": "Communitarianism",
+    "type": "theory",
+    "path": "wiki/theories/educational-philosophy/Communitarianism.md",
+    "aliases": [
+      "社群主义",
+      "共同体主义",
+      "Communitarian Critique of Liberalism",
+      "社群主义批判"
     ]
   },
   {
@@ -64901,6 +64938,11 @@
     "title": "Argument_Sandel_2009_AllenLane_Ch08",
     "type": "argument",
     "path": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch08.md"
+  },
+  {
+    "title": "Argument_Sandel_2009_AllenLane_Ch09",
+    "type": "argument",
+    "path": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch09.md"
   },
   {
     "title": "Argument_Beywl_Zierer_2014_TranslationAndRevision",

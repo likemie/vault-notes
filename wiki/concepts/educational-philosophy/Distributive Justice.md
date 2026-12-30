@@ -5,7 +5,7 @@ aliases:
 summary: "规范政治哲学中评判社会基本结构如何公正配置收入、财富、权力、机会与基本权利的核心概念；通过比较封建世袭制、自由至上主义、公平唯才制与罗尔斯差异原则四种体制，揭示道德任意性、道德应得与正当期望资格之间的深层规范分歧。"
 type: concept
 domain: "educational-philosophy"
-related_count: 11
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -16,21 +16,29 @@ tags:
 related_concepts:
   - "[[Moral Desert]]"
   - "[[Equality of Opportunity]]"
-  - "[[Difference Principle]]"
   - "[[Moral Arbitrariness]]"
+  - "[[Difference Principle]]"
+  - "[[Teleological Reasoning]]"
+  - "[[Affirmative Action in Higher Education]]"
+  - "[[Civic Virtue]]"
 related_theories:
   - "[[Justice as Fairness]]"
   - "[[Libertarianism]]"
+  - "[[Aristotle's Theory of Justice]]"
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[John Rawls]]"
   - "[[Michael Sandel]]"
-  - "[[Milton Friedman]]"
+  - "[[Ronald Dworkin]]"
+  - "[[Aristotle]]"
 related_facts:
   - "[[Head Start]]"
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch06]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch07]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch08]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: draft
 created: 2026-12-30
@@ -63,7 +71,7 @@ updated: 2026-12-31
 > |---|---|---|---|
 > | **封建或种姓制度** | 按出生门第固定划分等级与特权 | 无 | 人生前景完全取决于出身偶然 |
 > | **[[Libertarianism\|自由至上主义]]** | 自由市场配合[[Equality of Opportunity\|形式机会平等]] | 废除固定世袭身份，法律上允许人人竞争 | 家庭财富与教育起点悬殊，分配受社会境遇左右 |
-> | **公平唯才制** | 自由市场配合[[Equality of Opportunity\|公平机会平等]]（如[[Head Start\|启蒙计划]]与教育补偿） | 试图矫正阶级与家庭背景带来的起点劣势 | 起跑线拉齐后胜负仍由自然彩票与先天禀赋主宰 |
+> | **公平唯才制** | 自由市场配合[[Equality of Opportunity\|公平机会平等]]（如[[Head Start\|启蒙计划]]与教育补偿） | 试图矫正阶级与家庭背景带来的起点劣势 | 起跑线拉齐后胜负仍由[[Moral Arbitrariness\|自然彩票]]与先天禀赋主宰 |
 > | **平等主义（[[Difference Principle\|差异原则]]）** | 将自然天赋分布视为共同资产，仅允许惠及最不利者的不平等 | 消除出身、社会境遇与自然天赋对分配份额的单独主宰 | 面临工作激励、个人努力地位以及与唯才制应得直觉冲突的争议 |
 
 ---
@@ -94,7 +102,7 @@ updated: 2026-12-31
 
 ---
 
-> [!concept-proposition] 命题三｜分配正义内嵌荣誉面向与社会机构的独特善，难以彻底脱离道德应得与目的论争辩
+> [!concept-proposition] 命题三｜分配正义内嵌荣誉面向与社会机构的独特善，难以彻底脱离道德应得与[[Teleological Reasoning|目的论]]争辩
 > **荣誉面向与机构目的约束** 将罗尔斯与[[Ronald Dworkin|德沃金]]的无应得分配观推向大学招生争议时，分配正义与荣誉评价及机构宗旨的深层绑定便显现出来。
 
 > [!claim] [[Michael Sandel|Sandel, M. J.]]
@@ -111,7 +119,7 @@ updated: 2026-12-31
 ---
 
 > [!tension|notitle] 面对自然与社会不平等的两种分配正义立场
-> - **接纳人生本不公平（[[Milton Friedman|Friedman & Friedman]], 1980）** 承认富裕家境、精英学校与天生才华（如拳王穆罕默德·阿里）带来不公平优势，但反对政府试图矫正自然造就的不公，主张社会大众从允许强者获取高额回报的市场中获益。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 164–165)]]
+> - **接纳人生本不公平（Friedman & Friedman, 1980）** 承认富裕家境、精英学校与天生才华（如拳王穆罕默德·阿里）带来不公平优势，但反对政府试图矫正自然造就的不公，主张社会大众从允许强者获取高额回报的市场中获益。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 164–165)]]
 > - **以制度正义引导偶然事实（Rawls, 1971）** 指出自然分布与出身位置本身只是中性自然事实，实然不能决定应然，社会制度如何处理这些事实才构成正义与不正义的分野。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 165–166)]]
 
 ---

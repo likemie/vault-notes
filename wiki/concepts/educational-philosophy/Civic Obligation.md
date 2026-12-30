@@ -33,7 +33,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
@@ -69,6 +69,9 @@ updated: 2026-12-30
 > [!claim] Kennedy, D. M.
 > **专业志愿军带有雇佣军属性** 肯尼迪指出，当代美国武装力量在一定程度上脱离了其所代表的社会；绝大多数毫无服役风险的美国人实质上雇佣了处境最为不利的一小部分同胞去执行最危险的任务，使社会在发动战争时几乎感受不到切身代价。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, p. 86)]]
 
+> [!claim] Sandel, M. J.
+> **同意伦理难以奠定一般公民的特殊政治义务** [[Michael Sandel|迈克尔·桑德尔]]（Michael J. Sandel）援引[[John Rawls|约翰·罗尔斯]]（John Rawls）《正义论》（1971）指出，在只承认普遍自然职责与自愿同意义务的自由主义框架下，除主动竞选公职者外，普通公民严格来说缺乏对同胞的特殊政治义务；要解释福利国家优先保障本国公民、爱国主义与历史集体责任，必须在契约同意之外承认源自共享历史的[[Obligations of Solidarity|团结义务]]。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 224–225, 228–234)]]
+
 ---
 
 > [!tension|notitle] 公民义务 vs. 市场自由与效用
@@ -83,6 +86,7 @@ updated: 2026-12-30
 > |:-----|:-----|:-----|
 > | [[Civic Virtue]] | 概念 | 公民义务在制度层面承载并培育公民德性与共同牺牲精神。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, pp. 84–88)]] |
 > | [[Commodification]] | 概念 | 将兵役或陪审团等公民义务交由市场配置是引发腐蚀争议的核心场景。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, pp. 84–91)]] |
+| [[Obligations of Solidarity]] | 概念 | 补足自由主义契约框架对一般公民特殊政治义务的解释盲区，支撑同胞互助与福利边界。[[Argument_Sandel_2009_AllenLane_Ch09\|(Sandel, 2009, pp. 224–234)]] |
 > | [[Libertarianism]] | 理论 | 将强制征兵界定为国家对公民的奴役，从根本上排斥强制性公民兵役义务。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, p. 79)]] |
 > | [[Utilitarianism]] | 理论 | 主张劳动力市场招募兵员优于强制征兵，因互利交换可减少强迫带来的效用损失。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, pp. 79–81)]] |
 > | [[Jean-Jacques Rousseau]] | 人物 | 在《社会契约论》中提出以金钱替代亲身履行公民义务将破坏自由与国家的经典论断。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, p. 87)]] |
@@ -90,4 +94,4 @@ updated: 2026-12-30
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — 在[[Argument_Sandel_2009_AllenLane_Ch04|第 4 章]]中借陪审团义务、卢梭公民理论与伊拉克战争雇佣外包，论证兵役商品化对公民义务与政治问责的侵蚀（pp. 84–91）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch04|第 4 章]]批判兵役商品化对公民义务的侵蚀（pp. 84–91）；[[Argument_Sandel_2009_AllenLane_Ch09|第 9 章]]揭示罗尔斯框架下一般公民政治义务的缺失并以团结义务补足（pp. 224–234）。

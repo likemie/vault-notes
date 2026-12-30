@@ -7,10 +7,10 @@ aliases:
 summary: "判断个体或群体依据德性、牺牲、过错或结果成因应当获得何种荣誉、报酬或惩罚的核心规范概念；揭示灾后暴利、军事勋章与危机高薪等分配争议中难以回避的品格判断与责任归属。"
 type: concept
 domain: "educational-philosophy"
-related_count: 17
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 21
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - theme/justice
   - theme/ethics
@@ -20,10 +20,13 @@ related_concepts:
   - "[[Price Gouging]]"
   - "[[Moral Arbitrariness]]"
   - "[[Distributive Justice]]"
+  - "[[Teleological Reasoning]]"
   - "[[Affirmative Action in Higher Education]]"
+  - "[[Civic Virtue]]"
   - "[[Difference Principle]]"
 related_theories:
   - "[[Justice as Fairness]]"
+  - "[[Aristotle's Theory of Justice]]"
 related_methods: []
 related_instruments: []
 related_persons:
@@ -38,6 +41,7 @@ related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch01]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch06]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch07]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch08]]"
   - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: medium
 status: draft
@@ -106,7 +110,7 @@ updated: 2026-12-31
 ---
 
 > [!concept-proposition] 命题三｜分配正义的荣誉面向与社会机构的固有目的限制了对道德应得的彻底剥离
-> **平权招生与大学席位拍卖揭示的荣誉与目的论边界** 在[[Affirmative Action in Higher Education|高等教育平权行动]]争论中，[[Ronald Dworkin|罗纳德·德沃金]]（Ronald Dworkin）沿用罗尔斯剥离道德应得的进路，主张录取资格由高校自定使命界定；但将这一无荣誉、无固有目的的逻辑推向极致，会暴露出两重根本张力。
+> **平权招生与大学席位拍卖揭示的荣誉与[[Teleological Reasoning|目的论]]边界** 在[[Affirmative Action in Higher Education|高等教育平权行动]]争论中，[[Ronald Dworkin|罗纳德·德沃金]]（Ronald Dworkin）沿用罗尔斯剥离道德应得的进路，主张录取资格由高校自定使命界定；但将这一无荣誉、无固有目的的逻辑推向极致，会暴露出两重根本张力。
 
 > [!claim] [[Ronald Dworkin|Dworkin, R.]]
 > **高校使命界定才绩与无应得录取观** 大学录取属于服务社会目的的席位配置，高分申请者与弱势少数族裔申请者均不享有先于院校使命的道德应得。高校确立自身使命与标准后，符合综合标准者方获得正当期望资格，使命决定何种特质构成相关才绩。[[Argument_Sandel_2009_AllenLane_Ch07|(Sandel, 2009, pp. 173–175)]]
