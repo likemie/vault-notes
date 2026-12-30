@@ -21471,6 +21471,7 @@
     "Miller (2003a)": "Miller, 2003a",
     "Miller (2003b)": "Miller, 2003b",
     "Miller (2007)": "Miller, 2007",
+    "Miller (2008)": "Miller, 2008",
     "Miller (2012)": "Miller, 2012",
     "Miller (2013)": "Miller, 2013",
     "Miller (2014)": "Miller, 2014",
@@ -21488,6 +21489,7 @@
     "Miller, 2003a": "Miller, 2003b",
     "Miller, 2003b": "Miller, 2003b",
     "Miller, 2007": "Miller, 2007",
+    "Miller, 2008": "Miller, 2008",
     "Miller, 2012": "Miller, 2012",
     "Miller, 2013": "Miller, 2013",
     "Miller, 2014": "Miller, 2014",
@@ -76018,6 +76020,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch09.md",
         "wiki/theories/educational-philosophy/Communitarianism.md"
       ],
       "title": ""
@@ -196006,6 +196009,21 @@
       ],
       "title": "Contractors Outnumber Troops in Iraq"
     },
+    "Miller, 2008": {
+      "aliases": [
+        "Miller, 2008",
+        "Miller (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Miller, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch09.md"
+      ],
+      "title": ""
+    },
     "Miller, 2012": {
       "aliases": [
         "Miller, 2012",
@@ -239979,7 +239997,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch08.md"
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch08.md",
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch09.md"
       ],
       "title": "Honor and Resentment"
     },

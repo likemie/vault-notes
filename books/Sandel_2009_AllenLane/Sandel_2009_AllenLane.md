@@ -10,6 +10,7 @@ extracted_to:
   - "[[Argument_Sandel_2009_AllenLane_Ch06]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch07]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch08]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch09]]"
 processed_date: 2026-12-29
 ---
 
