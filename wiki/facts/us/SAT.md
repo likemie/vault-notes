@@ -52,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-19
-updated: 2026-12-20
+updated: 2026-12-30
 ---
 
 ---
@@ -101,6 +101,16 @@ updated: 2026-12-20
 
 ---
 
+> [!debates] 核心争议
+>
+> > [!axis] SAT 分数的背景依赖与平权校准争议
+> > 围绕 SAT 预测学业与事业成就的效度以及族裔分数差距的解读方式，高校招生实践面临背景校正与权利归因之争。[[Argument_Sandel_2009_AllenLane_Ch07|(Sandel, 2009, pp. 169, 173)]]
+> >
+> > - **背景校正立场** 指出即便控制经济阶层，非裔与拉丁裔整体得分仍低于白人，须结合家庭、社会、文化与教育背景解读分数，例如南布朗克斯薄弱公立中学学生考出的 700 分 SAT 比曼哈顿上东区精英私立中学毕业生的同等分数蕴含更高学术潜力。
+> > - **不可控禀赋分析（Dworkin, 1977）** 指出是否具备在 SAT 中取得高分的先天禀赋本身亦超出个人控制，从而削弱了白人申请者单凭高 SAT 分数主张优先录取权利的道德依据。
+
+---
+
 > [!entry-map] 相关条目网络
 >
 > | 条目 | 类型 | 关系 |
@@ -108,6 +118,7 @@ updated: 2026-12-20
 > | [[Standardized Tests]] | Concept | SAT 是美国高校招生领域最具代表性的全国性标准化测验。 |
 > | [[Achievement Gap]] | Concept | 2015 年 SAT 族裔均分落差是美国结构性学业差距的重要表征。[[Argument_Zhao_2018_TeachersCollegePress_Ch01\|(Zhao, 2018, Ch. 1, p. 23)]] |
 > | [[Adjustment to College]] | Concept | SAT 难以精确捕捉归属感、好奇心与支持网络等大学适应关键要素。[[Argument_Hattie_Hamilton_2018_Corwin\|(Hattie & Hamilton, 2018, p. 37)]] |
+> | [[Affirmative Action in Higher Education]] | Concept | 纠正 SAT 等标准化测验的背景偏差是高校平权招生的三项核心辩护理据之一。[[Argument_Sandel_2009_AllenLane_Ch07\|(Sandel, 2009, p. 169)]] |
 > | [[Brookings Institution]] | Fact (Organization) | 2015 年发布 SAT 族裔均分差距分析的研究机构（Reeves & Halikias, 2017）。 |
 > | [[International Baccalaureate]] | Fact (Program) | 借助大学理事会与 SAT 建立的外部评价先例进入北美公立高中，并弥补其高年级课程框架空缺。[[Argument_Peterson_1987_OpenCourt_Ch06\|(Peterson, 1987, Ch. 6, pp. 135–136)]] |
 > | [[Rainbow Project]] | Fact (Program) | 通过增设创造力与实践能力测度以弥补传统 SAT 选拔偏误的招生试验项目。[[Argument_Bouckaert_2023_OECD\|(Bouckaert, 2023)]] |
@@ -119,3 +130,4 @@ updated: 2026-12-20
 > - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 将 SAT 置于高利害测试的跨文化信号史中，指出其难以精确测度学习能力、好奇心与大学适应要素（p. 37）。
 > - [[Argument_Bouckaert_2023_OECD|Bouckaert (2023)]] — 以彩虹项目与万花筒项目为例，说明补充性三元能力测度如何超越传统 SAT 偏误并提升高校招生多元化。
 > - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]]；[[Argument_Zhao_2018_TeachersCollegePress_Ch05|Ch. 5]] — 援引 2015 年布鲁金斯学会 SAT 族裔均分分析揭示学业差距（p. 23），并引述 Cotter et al. (2016) 说明课外活动比 SAT 更能预测大学申请者的创造性表达（p. 119）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch07|第 7 章]]以南布朗克斯与曼哈顿 700 分 SAT 对比说明测验背景校正，并引德沃金论证高 SAT 禀赋亦属不可控因素（pp. 169, 173）。
