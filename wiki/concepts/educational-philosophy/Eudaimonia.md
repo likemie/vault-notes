@@ -102,7 +102,10 @@ updated: 2026-12-31
 > **正义与良好生活的不可分割性** 针对现代自由主义试图在不讨论良好生活的前提下确立中立正义原则的努力，亚里士多德与桑德尔论证正义与良好生活必然相连。
 
 > [!claim] Sandel, M. J.
-> **正义争论终究牵涉对良好生活的辨明** 桑德尔总结全章指出，无论是城邦公职分配还是大学招生与体育规则裁决，关于正义与权利的公共争论往往不可避免地转化为对社会机构宗旨、分配之物以及应当表彰之美德的争论。即便现代法律竭力在这些议题上保持中立，脱离对良好生活本质的辩论，人们往往难以说清何为正义。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 187, 207)]]
+> **正义争论终究牵涉对良好生活的辨明** 无论是城邦公职分配还是大学招生与体育规则裁决，关于正义与权利的公共争论往往不可避免地转化为对社会机构宗旨、分配之物以及应当表彰之美德的争论。即便现代法律竭力在这些议题上保持中立，脱离对良好生活本质的辩论，人们往往难以说清何为正义。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 187, 207)]]
+
+> [!claim] Sandel, M. J.
+> **堕胎、干细胞与同性婚姻争议中的良好生活审议** 现代政治自由主义试图通过[[Public Reason|公共理性]]将正义与良好生活彻底剥离，但在堕胎、胚胎干细胞研究与[[Goodridge v. Department of Public Health|古德里奇同性婚姻案]]中，权利界定必然预设对生命起点或婚姻目的的实质判断；公正社会无法单靠功利最大化或选择自由达成，必须依托[[Common Good|道德参与政治]]共同审议良好生活的意义并建立容纳必然分歧的公共文化。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 251–261, 268–269)]]
 
 ---
 
@@ -128,6 +131,8 @@ updated: 2026-12-31
 > | [[Polis]] | 概念 | 以良好生活为最高目的、使人类语言本性与公民德性得以实现的政治共同体（[[Argument_Sandel_2009_AllenLane_Ch08\|Sandel, 2009, pp. 193–196, 199–200]]）。 |
 > | [[Civic Virtue]] | 概念 | 良好生活在城邦公共审议与公民自治维度上的核心体现（[[Argument_Sandel_2009_AllenLane_Ch08\|Sandel, 2009, pp. 194–195, 199]]）。 |
 > | [[Phronesis]] | 概念 | 在具体变动处境中辨明并实现人类最高善的实践判断能力（[[Argument_Sandel_2009_AllenLane_Ch08\|Sandel, 2009, p. 199]]）。 |
+| [[Common Good]] | 概念 | 当代共同善政治承接亚里士多德传统，主张公民共同审议良好生活意义并培育公共文化（[[Argument_Sandel_2009_AllenLane_Ch10\|Sandel, 2009, pp. 260–261, 268–269]]）。 |
+| [[Public Reason]] | 概念 | 政治自由主义主张在正义辩论中悬置竞争性良好生活观，与古典善观构成当代核心张力（[[Argument_Sandel_2009_AllenLane_Ch10\|Sandel, 2009, pp. 247–251]]）。 |
 > | [[Aristotle's Theory of Justice]] | 理论 | 将正义原则与良好生活及德性培育紧密绑定的古典正义理论（[[Argument_Sandel_2009_AllenLane_Ch08\|Sandel, 2009, pp. 187, 207]]）。 |
 > | [[Utilitarianism]] | 理论 | 其快乐净值最大化的幸福观与亚里士多德的灵魂活动幸福观形成直接对比（[[Argument_Sandel_2009_AllenLane_Ch08\|Sandel, 2009, pp. 196–197]]）。 |
 > | [[Aristotle]] | 人物 | 在《尼各马可伦理学》与《政治学》中提出并系统阐发幸福与良好生活概念的哲学家（[[Argument_Sandel_2009_AllenLane_Ch08\|Sandel, 2009, pp. 193–197]]）。 |
@@ -135,4 +140,4 @@ updated: 2026-12-31
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]阐释亚里士多德合乎德性的幸福观与城邦宗旨（pp. 187–207）；[[Argument_Sandel_2009_AllenLane_Ch09|第 9 章]]借《政治学》卷七将其与康德、罗尔斯中立国家观对照（pp. 215–218, 241–243）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]阐释亚里士多德幸福观，[[Argument_Sandel_2009_AllenLane_Ch09|第 9 章]]对照中立国家观，[[Argument_Sandel_2009_AllenLane_Ch10|第 10 章]]借堕胎与同性婚姻论证正义离不开良好生活审议（pp. 187–218, 251–269）。

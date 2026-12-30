@@ -102,7 +102,7 @@ updated: 2026-12-31
 > | [[Commercial Surrogacy]] | 概念 | 检视生育与儿童商品化引发的知情同意缺陷与人格贬损争议的典型领域。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, pp. 91–101)]] |
 > | [[Civic Obligation]] | 概念 | 解释为何兵役与陪审团义务被视为不可交由市场交易的公民责任。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, pp. 84–91)]] |
 > | [[Civic Virtue]] | 概念 | 市场化外包公共责任会削弱共同牺牲与民主问责所依托的公民德性。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, pp. 84–88)]] |
-| [[Common Good]] | 概念 | 公开辩论并划定市场的道德边界、保护教育与公民实践免受市场规范改写，是共同善政治的重要支柱。[[Argument_Sandel_2009_AllenLane_Ch10\|(Sandel, 2009, p. 265)]] |
+> | [[Common Good]] | 概念 | 公开辩论并划定市场的道德边界、保护教育与公民实践免受市场规范改写，是共同善政治的重要支柱。[[Argument_Sandel_2009_AllenLane_Ch10\|(Sandel, 2009, p. 265)]] |
 > | [[Alienation]] | 概念 | 商业契约迫使劳动者背离生育等社会实践的固有情感目的时产生异化劳动。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, p. 97)]] |
 > | [[Libertarianism]] | 理论 | 以自愿交换尊重个人自由为由为市场扩张提供主要哲学辩护。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, pp. 75, 79, 95)]] |
 > | [[Utilitarianism]] | 理论 | 以互利交换增进总体福利为由支持市场配置，却面临多元高阶评价规范的挑战。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, pp. 75, 79–81, 98)]] |

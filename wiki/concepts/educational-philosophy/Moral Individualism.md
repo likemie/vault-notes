@@ -86,7 +86,7 @@ updated: 2026-12-31
 > [!feature] 道德个人主义的哲学谱系与政治延伸
 > - **洛克式实际同意** [[John Locke|约翰·洛克]]（John Locke）在《政府论下篇》（*Second Treatise of Government*, 1690）中提出，人生而自由、平等且独立，未经本人同意不得受制于他人的政治权力，借此否定父权权威与君权神授，构成选择性自我的早期形态。
 > - **[[Autonomy and Heteronomy|康德式自律]]意志** [[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）将自由提升为自律（autonomy），要求道德主体跳出偶然欲望与特定归属，依据纯粹实践理性的法则为自己立法，使道德主体的构想高于日常实际同意。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, p. 214)]]
-> - **[[John Rawls|罗尔斯]]式假设契约** [[John Rawls|约翰·罗尔斯]]（John Rawls）指出实际选择常受[[Economic Coercion|经济胁迫]]等道德任意因素扭曲，主张在[[Veil of Ignorance|无知之幕]]后搁置个人利益、优势与特定身份来选择正义原则，与康德同样将道德主体抽离于具体角色之外。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 214–215)]]
+> - **[[John Rawls|罗尔斯]]式假设契约与政治人格观转向** [[John Rawls|约翰·罗尔斯]]（John Rawls）指出实际选择常受[[Economic Coercion|经济胁迫]]等道德任意因素扭曲，主张在[[Veil of Ignorance|无知之幕]]后搁置个人利益、优势与特定身份来选择正义原则，与康德同样将道德主体抽离于具体角色之外。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 214–215)]] 面对 1980 年代社群主义对无涉自我的批判，罗尔斯在《政治自由主义》（Rawls, 1993）中承认人们在私人生活中可拥有不可抽离的忠诚与道德归属，但坚持公民在公共辩论中仍须采取独立于具体归属的政治人格观与[[Public Reason|公共理性]]。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 247–249)]]
 > - **中立国家与跨党派共识** 自由选择的独立自我与[[Value Neutrality|价值中立]]的国家相互支撑。在美国政治光谱中，平等自由主义（如罗斯福（Franklin D. Roosevelt）以个人自由与经济权利法案论证社会保障与福利国家）与[[Libertarianism|自由至上主义]]（如[[Robert Nozick|罗伯特·诺齐克]]与巴里·戈德华特捍卫私有产权与中立国家）虽政策对立，均以保障个体自主追求目的为立论前提。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 215–219)]]
 
 ---
@@ -118,6 +118,7 @@ updated: 2026-12-31
 > | [[The Right and the Good]] | 概念 | 道德个人主义的自由独立自我观是正当优先于善原则的核心哲学前提。[[Argument_Sandel_2009_AllenLane_Ch09\|(Sandel, 2009, pp. 216–218)]] |
 > | [[Value Neutrality]] | 概念 | 自由选择的独立自我要求国家在相互竞争的良好生活观念之间保持价值中立。[[Argument_Sandel_2009_AllenLane_Ch09\|(Sandel, 2009, pp. 215–216)]] |
 > | [[Veil of Ignorance]] | 概念 | 罗尔斯借无知之幕将道德主体抽离于特定身份与归属，体现现代自由主义的抽象自我构想。[[Argument_Sandel_2009_AllenLane_Ch09\|(Sandel, 2009, pp. 214–215)]] |
+> | [[Public Reason]] | 概念 | 晚期罗尔斯以政治人格观和公共理性重塑无涉自我，将私人负载与公民公共说理相分离。[[Argument_Sandel_2009_AllenLane_Ch10\|(Sandel, 2009, pp. 247–249)]] |
 > | [[Communitarianism]] | 理论 | 20 世纪 80 年代兴起的社群主义正是以批判道德个人主义与无涉自我作为理论起点。[[Argument_Sandel_2009_AllenLane_Ch09\|(Sandel, 2009, pp. 220–221)]] |
 > | [[Kantian Ethics]] | 理论 | 以自律意志为自由核心，构成道德个人主义的关键哲学来源。[[Argument_Sandel_2009_AllenLane_Ch09\|(Sandel, 2009, pp. 214, 217)]] |
 > | [[Justice as Fairness]] | 理论 | 继承康德自主自我观并系统论证正当优先于善与二分义务结构。[[Argument_Sandel_2009_AllenLane_Ch09\|(Sandel, 2009, pp. 214, 218, 223–224)]] |
@@ -127,4 +128,4 @@ updated: 2026-12-31
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — 在[[Argument_Sandel_2009_AllenLane_Ch09|第 9 章]]中借历史道歉争议追溯洛克、康德与罗尔斯的道德个人主义谱系，剖析其与中立国家观的绑定及对共同体义务的盲区（pp. 212–224, 241–243）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch09|第 9 章]]追溯洛克、康德与罗尔斯的道德个人主义谱系，[[Argument_Sandel_2009_AllenLane_Ch10|第 10 章]]析罗尔斯政治人格观对无涉自我的重塑（pp. 212–224, 241–249）。

@@ -117,7 +117,7 @@ updated: 2026-12-31
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Civic Obligation]] | 概念 | 兵役与陪审团等公民义务是将公民德性转化为共同牺牲与民主参与的制度载体。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, pp. 84–88)]] |
-| [[Common Good]] | 概念 | 共同善政治将培育公民德性、重建公立学校与共享公共基础设施视为应对贫富分化的核心方案。[[Argument_Sandel_2009_AllenLane_Ch10\|(Sandel, 2009, pp. 263–268)]] |
+> | [[Common Good]] | 概念 | 共同善政治将培育公民德性、重建公立学校与共享公共基础设施视为应对贫富分化的核心方案。[[Argument_Sandel_2009_AllenLane_Ch10\|(Sandel, 2009, pp. 263–268)]] |
 > | [[Commodification]] | 概念 | 将公共责任与社会实践商品化会削弱其背后依托的公民德性与共同善。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, pp. 84–91)]] |
 > | [[Phronesis]] | 概念 | 公民德性的充分施展依托于在城邦公共审议与共同自治中锤炼出的实践智慧。[[Argument_Sandel_2009_AllenLane_Ch08\|(Sandel, 2009, pp. 199–200)]] |
 > | [[Aristotle's Theory of Justice]] | 理论 | 将培育与表彰公民德性确立为城邦政治的最高目的与分配公职荣誉的实质标准。[[Argument_Sandel_2009_AllenLane_Ch08\|(Sandel, 2009, pp. 193–195)]] |

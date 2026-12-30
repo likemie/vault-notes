@@ -4954,5 +4954,31 @@
       "sentence": "尽管未被指控妨碍司法，威廉终在舆论压力下于 2003 年辞去马萨诸塞大学校长职务。",
       "target": "wiki/concepts/higher-education/Grandes Ecoles.md"
     }
+  ],
+  "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md": [
+    {
+      "sentence": "梳理两党分领域援引中立理想与罗尔斯《政治自由主义》的规范建构，指出自由派排斥道德宗教话语导致道德话语流向基督教右翼与公共精神失语。",
+      "target": "wiki/concepts/research-methodology/Discourse.md"
+    },
+    {
+      "sentence": "1960 年肯尼迪将宗教信仰严格界定为私人事务，开启了在 1960 至 1970 年代成形、由晚期罗尔斯《政治自由主义》完成哲学建构的自由主义中立传统；然而自由派此后将道德与宗教话语拱手让给基督教右翼，引发公共话语贫瘠，促成奥巴马在 2006 年反思世俗排斥并呼唤更具道德感召力的公共理性。",
+      "target": "wiki/concepts/research-methodology/Discourse.md"
+    },
+    {
+      "sentence": "**自由主义公共理性面临哲学与现实政治双重困境** 罗尔斯在《政治自由主义》中借合理多元主义事实、政治人格观与最高法院意见书检验要求公民将私人道德宗教信念排除于公共辩论之外；然而 1970 年代以来自由派恪守中立话语反使道德语言流向基督教右翼，促成奥巴马 2006 年反思世俗排斥并呼唤更具道德感召力的公共话语。",
+      "target": "wiki/concepts/research-methodology/Discourse.md"
+    },
+    {
+      "sentence": "citation-card] 巴拉克·奥巴马批评世俗自由派排斥宗教与道德话语",
+      "target": "wiki/concepts/research-methodology/Discourse.md"
+    },
+    {
+      "sentence": "**共同善政治仅为示意性构想** 关于指向共同善的政治话语究竟应采取何种完整形态，尚无彻底成形的定论，所提出的公民服务、市场边界、公共基础设施与道德参与四项主题仅属于示意性建议。",
+      "target": "wiki/concepts/research-methodology/Discourse.md"
+    },
+    {
+      "sentence": "**批判进步派放弃宗教话语的代价** 奥巴马坦言自身基督教信仰，指出进步派放弃政治中的宗教话语场域实为失误。",
+      "target": "wiki/concepts/research-methodology/Discursive Field.md"
+    }
   ]
 }
