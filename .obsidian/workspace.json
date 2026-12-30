@@ -89,7 +89,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -306,8 +306,9 @@
       "ai-usage-float:显示或隐藏额度浮窗": false
     }
   },
-  "active": "2f05aa32ab2eb42b",
+  "active": "0769418579c254a2",
   "lastOpenFiles": [
+    "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch02.md",
     "output/related-updates/Argument_Sandel_2009_AllenLane_Ch04-0d746c80/batch-006/result.json",
     "output/related-updates/Argument_Sandel_2009_AllenLane_Ch04-0d746c80/batch-005/result.json",
     "output/related-updates/Argument_Sandel_2009_AllenLane_Ch04-0d746c80/batch-004/result.json",
@@ -321,7 +322,6 @@
     "output/related-updates/Argument_Sandel_2009_AllenLane_Ch04-0d746c80/batch-005/batch-result.schema.json",
     "output/related-updates/Argument_Sandel_2009_AllenLane_Ch04-0d746c80/batch-004/prompt.md",
     "output/related-updates/Argument_Sandel_2009_AllenLane_Ch04-0d746c80/batch-004/batch-result.schema.json",
-    "output/related-updates/Argument_Sandel_2009_AllenLane_Ch04-0d746c80/batch-001/batch-result.schema.json",
     "output/related-updates/Argument_Sandel_2009_AllenLane_Ch04-0d746c80/batch-001/prompt.md",
     "output/related-updates/Argument_Sandel_2009_AllenLane_Ch04-0d746c80/batch-003/prompt.md",
     "output/related-updates/Argument_Sandel_2009_AllenLane_Ch04-0d746c80/batch-002/prompt.md",

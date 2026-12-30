@@ -17325,6 +17325,8 @@
     "Korpershoek et al., 2016": "Korpershoek et al., 2016",
     "Korpi (2006)": "Korpi, 2006",
     "Korpi, 2006": "Korpi, 2006",
+    "Korsgaard (1997)": "Korsgaard, 1997",
+    "Korsgaard, 1997": "Korsgaard, 1997",
     "Kortecamp (2023)": "Kortecamp, 2023",
     "Kortecamp, 2023": "Kortecamp, 2023",
     "Kortekaas-Rijlaarsdam et al. (2019)": "Kortekaas-Rijlaarsdam et al., 2019",
@@ -165414,6 +165416,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/theories/political-economy-geopolitics/Varieties of Capitalism.md"
+      ],
+      "title": ""
+    },
+    "Korsgaard, 1997": {
+      "aliases": [
+        "Korsgaard, 1997",
+        "Korsgaard (1997)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Korsgaard, 1997"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch05.md"
       ],
       "title": ""
     },
