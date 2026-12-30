@@ -98,7 +98,7 @@ updated: 2026-12-30
 > > *All knowledge, perhaps except logic and mathematics, derives from our experience; all previously regarded metaphysical knowledge and world concepts are attributed to the linguistic terms we use, and even religious revelation must be judged by reason.*
 
 > [!person-thesis] 主张二｜自然权利不可任意处分，有限政府源于历史性社会契约，教育旨在通过习惯养成培育理性绅士
-> 在政治哲学上，洛克主张人在自然状态中平等自由并享有不可剥夺的生命、自由与财产权利；他拒绝无限度的[[Self-Ownership|自我所有权]]，以生命与自由来自上帝馈赠为由否定人可任意处分自身，同时主张合法政府源于人们在历史上自愿订立的社会契约，政府一旦违背保护权利的信托，人民有权反抗与更换政府。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 104, 139)]] 在教育哲学上，《教育漫话》以培养健康、有德性、有判断力的绅士为目标，强调身体锻炼优先、习惯养成重于知识灌输，倡导游戏学习与游历体验（待核）。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 35)]]
+> 在政治哲学上，洛克主张人在自然状态中平等自由并享有不可剥夺的生命、自由与财产权利；他拒绝无限度的[[Self-Ownership|自我所有权]]，以生命与自由来自上帝馈赠为由否定人可任意处分自身，同时主张合法政府源于人们在历史上自愿订立的社会契约，并提出默示同意（tacit consent）学说，认为凡享受政府便利者（哪怕只是在公路上通行）即已默示服从法律（Locke, 1690, sec. 119），政府一旦违背保护权利的信托，人民有权反抗与更换政府。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 104, 139)]]; [[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, p. 140)]] 在教育哲学上，《教育漫话》以培养健康、有德性、有判断力的绅士为目标，强调身体锻炼优先、习惯养成重于知识灌输，倡导游戏学习与游历体验（待核）。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 35)]]
 >
 > > [!thesis-quote] [[Michael Sandel|桑德尔]]评述洛克不可剥夺权利论
 > > 即便作为财产权与有限政府的伟大理论家，约翰·洛克也拒绝主张无限的自我占有权，否定人们可以随心所欲处分自身生命与自由；但洛克的不可剥夺权利论诉诸上帝，这给寻求非宗教道德根基者带来了难题。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, p. 104)]]
@@ -109,7 +109,7 @@ updated: 2026-12-30
 
 > [!influence-path] 影响路径
 > - **认识论与经验传统** 开启对心智本质与经验认知运作的替代性探究，直接启发[[George Berkeley|贝克莱]]与大卫·休谟（David Hume）进一步推进经验论；在知识确定性演变中，洛克是继[[Francis Bacon|培根]]之后以更可行方法重振求知道路的代表人物。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 25–26, 29–30)]]
-> - **宪政民主与权利理论** 其自然权利与社会契约论深刻塑造现代宪政民主，美国《独立宣言》的“生命、自由和追求幸福”直接脱胎于洛克“生命、自由和财产”的表述；但[[Immanuel Kant|康德]]批评其权利论依赖上帝前提、其契约论诉诸难以证实的历史事实，转而提出以理性尊严与想象原初契约替代。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 104, 139)]]
+> - **宪政民主与权利理论** 其自然权利与社会契约论深刻塑造现代宪政民主，美国《独立宣言》的“生命、自由和追求幸福”直接脱胎于洛克“生命、自由和财产”的表述；大卫·休谟（David Hume）在《人性论》中痛批洛克社会契约论为毫无现实性的哲学虚构（Hume, 1978），[[Immanuel Kant|康德]]与[[John Rawls|罗尔斯]]亦分别以想象原初契约与无知之幕假设契约取代其历史契约与单薄的默示同意。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 104, 139)]]; [[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 140, 146)]]
 > - **教育思想与启蒙影响** 《教育漫话》与[[Immanuel Kant|康德]]的教育论著在西方教育史中并列受引，其经由经验、习惯与榜样施教的务实渐进风格成为英美教育思想的重要资源；[[Enlightenment|启蒙运动]]思想家伏尔泰亦盛赞洛克以[[Humility|谦逊]][[Student Attitude|态度]]写出了“灵魂的历史”（待核）。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 35)]]
 
 ---
@@ -137,5 +137,6 @@ updated: 2026-12-30
 > | [[Epistemology]] | 概念 | 在认识论中以经验起源论对抗先天观念论，并坚持理性对宗教启示的评判权。[[Argument_Li_2012_Cambridge\|(Li, 2012, pp. 26, 29–30)]] |
 > | [[Certainty of Knowledge]] | 概念 | 继培根之后以更可行的经验观察与理性反思路径推动知识确定性探索。[[Argument_Li_2012_Cambridge\|(Li, 2012, pp. 25–26)]] |
 > | [[Self-Ownership]] | 概念 | 虽为财产权与有限政府核心理论家，但诉诸上帝拒绝无限度的自我处分权。[[Argument_Sandel_2009_AllenLane_Ch05\|(Sandel, 2009, p. 104)]] |
+> | [[Social Contract]] | 概念 | 提出历史社会契约与默示同意学说，为有限政府与政治服从提供早期契约论论证（[[Argument_Sandel_2009_AllenLane_Ch05\|Sandel, 2009, p. 139]]; [[Argument_Sandel_2009_AllenLane_Ch06\|p. 140]]）。 |
 > | [[Enlightenment]] | 概念 | 其经验认识论、宗教宽容与自然权利学说构成欧洲启蒙运动的核心思想源头。 |
 > | [[Immanuel Kant]] | 人物 | 批判洛克经验论、神学权利前提与历史契约论，以先验理性与想象契约予以超越。[[Argument_Sandel_2009_AllenLane_Ch05\|(Sandel, 2009, pp. 104–105, 139)]] |
