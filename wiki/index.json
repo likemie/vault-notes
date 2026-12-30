@@ -13940,6 +13940,17 @@
     ]
   },
   {
+    "title": "Legacy Preferences",
+    "type": "concept",
+    "path": "wiki/concepts/higher-education/Legacy Preferences.md",
+    "aliases": [
+      "校友子女优先录取",
+      "校友子女优待",
+      "传承录取",
+      "Legacy Admissions"
+    ]
+  },
+  {
     "title": "Matthew Effect in Academia",
     "type": "concept",
     "path": "wiki/concepts/higher-education/Matthew Effect in Academia.md",
@@ -59890,6 +59901,18 @@
     "subtype": "event"
   },
   {
+    "title": "Regents of the University of California v. Bakke",
+    "type": "fact",
+    "path": "wiki/facts/us/Regents of the University of California v. Bakke.md",
+    "aliases": [
+      "巴克案",
+      "加州大学董事诉巴克案",
+      "Bakke Case",
+      "Regents of University of California v. Bakke"
+    ],
+    "subtype": "event"
+  },
+  {
     "title": "Research Triangle Park",
     "type": "fact",
     "path": "wiki/facts/us/Research Triangle Park.md",
@@ -59986,6 +60009,17 @@
       "Sputnik",
       "人造卫星冲击",
       "苏联卫星危机"
+    ],
+    "subtype": "event"
+  },
+  {
+    "title": "Starrett City",
+    "type": "fact",
+    "path": "wiki/facts/us/Starrett City.md",
+    "aliases": [
+      "斯塔雷特城",
+      "斯塔雷特城住房配额案",
+      "Starrett City Housing Quotas"
     ],
     "subtype": "event"
   },

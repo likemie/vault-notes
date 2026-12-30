@@ -69,7 +69,7 @@ updated: 2026-12-30
 > > *Dworkin’s point is that justice in admissions is not a matter of rewarding merit or virtue; we can know what counts as a fair way of allocating seats in the freshman class only once the university defines its mission. The mission defines the relevant merits, not the other way around.*
 
 > [!person-thesis] 主张二｜平权行动将种族视为服务多样性的社会有用特质，与基于劣等偏见的种族隔离存在原则分野
-> 针对“若高校可按自定使命设定标准，便无从谴责种族隔离或反犹配额”的追问，德沃金划定了一道规范界线：种族隔离时代的排斥（如 1946 年得克萨斯大学法学院拒绝黑人申请者）建立在某种族天生比另一族群更有价值的鄙视观念之上，将种族用作劣等标志；当代平权招生政策则不包含对任何群体的仇恨、轻蔑或污名化，仅仅基于在关键公共职业中促进多样性的需要，认定黑人或拉丁裔身份在特定语境下构成一种社会有用特质。（[[Argument_Sandel_2009_AllenLane_Ch07|Sandel, 2009, pp. 175–177]]）
+> 针对高校若可按自定使命设定标准便无从谴责种族隔离或反犹配额的追问，德沃金划定了一道规范界线：种族隔离时代的排斥（如 1946 年得克萨斯大学法学院拒绝黑人申请者赫曼·马里昂·斯威特引发的 *Sweatt v. Painter* 案）以及 1920–1940 年代哈佛（12% 上限）与达特茅斯学院（5%–6% 限制及基督教学院使命辩护）的反犹配额，均建立在某种族天生比另一族群更有价值的鄙视观念之上，将族群身份用作劣等标志；当代平权招生政策则不包含对任何群体的仇恨、轻蔑或污名化，仅仅基于在关键公共职业中促进多样性的需要，认定黑人或拉丁裔身份在特定语境下构成一种社会有用特质。（[[Argument_Sandel_2009_AllenLane_Ch07|Sandel, 2009, pp. 175–177]]）
 >
 > > [!thesis-quote] 德沃金《为何巴克败诉有理》（1977）
 > > 种族隔离时代的排斥依赖某种族天生比另一族群更有价值的卑劣观念，平权行动则把黑人或拉丁裔身份看作在推进关键职业多样性时具备社会有用性的特质。（[[Argument_Sandel_2009_AllenLane_Ch07|Sandel, 2009, p. 176]]）
@@ -93,6 +93,9 @@ updated: 2026-12-30
 >
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
-> | [[Affirmative Action in Higher Education]] | 概念 | 提出高校使命界定才绩与“无污名社会有用特质”论证，为平权招生提供权利导向辩护。（[[Argument_Sandel_2009_AllenLane_Ch07\|Sandel, 2009, pp. 173–177]]） |
+> | [[Affirmative Action in Higher Education]] | 概念 | 提出高校使命界定才绩与无污名社会有用特质论证，为平权招生提供权利导向辩护。（[[Argument_Sandel_2009_AllenLane_Ch07\|Sandel, 2009, pp. 173–177]]） |
 > | [[Moral Desert]] | 概念 | 主张大学招生与道德应得脱钩，仅在既定院校使命下承认正当期望资格。（[[Argument_Sandel_2009_AllenLane_Ch07\|Sandel, 2009, pp. 174–175, 178–181]]） |
+> | [[Legacy Preferences]] | 概念 | 其宽松的使命才绩观在由校友子女优先推演出的拍卖席位思想实验面前暴露出无法谴责商业腐化的局限。（[[Argument_Sandel_2009_AllenLane_Ch07\|Sandel, 2009, pp. 181–182]]） |
+> | [[Regents of the University of California v. Bakke]] | 事实 (Event) | 针对该案撰写《为何巴克败诉有理》（Dworkin, 1977），确立平权招生的权利中立辩护框架。（[[Argument_Sandel_2009_AllenLane_Ch07\|Sandel, 2009, pp. 173–176, 284]]） |
 > | [[Hopwood v. Texas]] | 事实 (Event) | 其权利分析框架被用来回应霍普伍德案中白人申请者关于权利受损的指控。（[[Argument_Sandel_2009_AllenLane_Ch07\|Sandel, 2009, pp. 173–177, 179–180]]） |
+> | [[Starrett City]] | 事实 (Event) | 其无轻蔑偏见且由使命界定才绩的标准在偏向白人的住房配额案中接受逻辑一致性检验。（[[Argument_Sandel_2009_AllenLane_Ch07\|Sandel, 2009, pp. 177–178]]） |
