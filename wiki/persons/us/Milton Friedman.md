@@ -50,7 +50,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-23
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -65,6 +65,7 @@ updated: 2026-12-29
 > [!timeline] 生平与职涯
 > - **1955** 发表开创性论述（Friedman, 1955），提出将公共教育转化为自由市场竞争体系，主张通过教育券让家长使用公共资金选择私立学校，由此拉开美国长达数十年的择校政策大论战。[[Argument_Zhao_2018_TeachersCollegePress_Ch06|(Zhao, 2018, p. 131)]]
 > - **1962** 出版《资本主义与自由》（*Capitalism and Freedom*），以[[Libertarianism|自由至上主义]]权利立场系统批判强制社会保障、最低工资法、反就业歧视立法与职业许可等国家干预措施。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 61–62)]]
+> - **1980** 与妻子罗斯·弗里德曼（Rose Friedman）合著畅销书《自由选择》（*Free to Choose*），成为罗纳德·里根（Ronald Reagan）执政时期的自由市场纲领性读本；书中坦承家境与天生才能带来不公平优势，但反对政府矫正自然不公。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 164–165)]]
 > - **1990s** 与妻子罗斯·弗里德曼共同创办[[Friedman Foundation for Educational Choice|弗里德曼教育选择基金会]]，将教育券构想转化为持续运作的政策倡导与研究发布机构；同期美国多地开始落地教育券试点（如[[Milwaukee Parental Choice Program|密尔沃基家长择校项目]]）及[[Charter Schools|特许学校]]、[[Magnet Schools|磁石学校]]等多元择校形式。[[Argument_Zhao_2018_TeachersCollegePress_Ch06|(Zhao, 2018, pp. 131–132)]]
 
 ---
@@ -105,6 +106,12 @@ updated: 2026-12-29
 > >
 > > - **倡导立场（弗里德曼及基金会报告；Forster, 2016）** 主张择校能同步提高参与者与公立学校[[Academic Achievement|学业成绩]]、节约纳税人资金并促进课堂融合，构成“双赢方案”。[[Argument_Zhao_2018_TeachersCollegePress_Ch06|(Zhao, 2018, pp. 132–133)]]
 > > - **批判与副作用视角（Ravitch, 2013; [[Argument_Zhao_2018_TeachersCollegePress_Ch06|Zhao, 2018, pp. 132–141]]）** 反对者质疑市场化削弱公立学校并加剧社会隔离；核验基金会自身汇总的 18 项随机试验亦显示仅有 6 项全员正向、2 项在路易斯安那呈明确负向，且在学生、家长与学科层面呈现显著赢—输分化。
+>
+> > [!axis] 接纳“人生本不公平” vs 以正义制度矫正[[Moral Arbitrariness|道德任意性]]
+> > 围绕社会应当顺应自然与家庭起点带来的不平等，还是通过再分配制度加以校正，弗里德曼与[[John Rawls|约翰·罗尔斯]]（John Rawls）展开经典思想交锋。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 164–166)]]
+> >
+> > - **Milton Friedman and Rose Friedman (1980)** 在《自由选择》中承认拳王穆罕默德·阿里（Muhammad Ali）的天生才华与一夜赚取数百万美元并不公平，但主张社会不应为抽象平等理想限制强者收益，否则反而剥夺了大众观赏其才华的更大益处。
+> > - **Rawls (1971)** 指出自然天赋与出身位置本身只是无所谓正义或不正义的自然事实，事实状态不能决定应然状态，真正正义与否取决于社会制度如何安排这些偶然事实以增进共同利益。
 
 ---
 

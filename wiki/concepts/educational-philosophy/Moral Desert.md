@@ -31,7 +31,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -51,6 +51,7 @@ updated: 2026-12-29
 
 > [!boundary]- 概念边界
 > - 与市场价格机制相区分：在自由市场辩护者看来，价格由供需决定，传统或内在价值意义上的“公平价格”并无立足之地；道德应得则质疑危机暴利或失败高薪是否配得上相关行为。[[Argument_Sandel_2009_AllenLane_Ch01|(Sandel, 2009, pp. 4–5, 15–19)]]
+> - 与正当期望的资格（Entitlements to Legitimate Expectations）相区分：[[John Rawls|约翰·罗尔斯]]（John Rawls）指出，正当资格只能在既定社会规则（如税制、招生标准或彩票规则）确立后产生，无法反过来决定规则应当如何设定；机会游戏（如州立彩票）只有资格问题而无应得问题，技艺竞赛（如波士顿红袜队赢得世界大赛）才在合法夺冠资格之外存在是否凭球技配得胜利的应得之问。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 160–162)]]
 > - 涉及[[Public Value|公共价值]]判断：相比福利测算与强制认定，以道德应得作为立法依据需要评判何为美德、何为恶习，这在多元社会中引发政府是否应保持中立的争论。[[Argument_Sandel_2009_AllenLane_Ch01|(Sandel, 2009, pp. 8–9)]]
 
 ---
@@ -82,6 +83,33 @@ updated: 2026-12-29
 
 ---
 
+> [!concept-proposition] 命题二｜双重道德任意性使分配正义须与道德应得脱钩并转向正当期望的资格
+> **平等主义契约论对道德应得的系统拒斥** 在[[Justice as Fairness|作为公平的正义]]框架下，自然禀赋与社会偏好结构的双重偶然性切断了市场回报与内在道德德性之间的必然联系。
+
+> [!claim] [[John Rawls|Rawls, J.]]
+> **自然天赋与社会价值偏好的双重任意性** 人们既无法将自己的自然禀赋分布和初始社会起点归功于自己，连培养能力所需的优良品格与努力意愿也在很大程度上取决于早期幸运的家庭与社会境遇；此外，某一技能能否换取丰厚回报（如中世纪托斯卡纳的湿壁画画家与 21 世纪加利福尼亚的程序员，或美国最高法院首席大法官约翰·罗伯茨与真人秀法官朱迪悬殊的年薪），完全受制于特定社会供需与价值偏好的偶然性。因此，正义的制度安排旨在兑现社会制度确立后的正当期望资格，其分配份额与人的内在德性价值并无比例对应关系。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 160–163)]]
+
+> [!claim] [[Michael Sandel|Sandel, M. J.]]
+> **唯才制社会中应得直觉的顽固存留** 围绕提高富人税率或大学招生纳入族裔多样性考量的公共争论，深层根源正是道德应得与正当期望资格之争。借伍迪·艾伦（Woody Allen）电影《星尘往事》（1980）中喜剧明星安慰出租车司机老友的桥段可见，即便指出世俗成败取决于所处社会恰好珍视幽默天赋的好运，仍难以抚平失意者的失落感，说明将世俗成功视为应得回报的观念在唯才制社会中极难彻底剥离。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 161, 163–164)]]
+
+---
+
 > [!tension] 德性立法与政府中立的张力
 > - **德性导向立场** 良好社会在危机中理应倡导互助与共担牺牲，法律可以通过限制过度贪婪来宣示共同体对恶习的不赞同。[[Argument_Sandel_2009_AllenLane_Ch01|(Sandel, 2009, pp. 7–8)]]
 > - **中立自由立场** 多元社会公民对美德与恶习存在分歧，将特定德性判断写入法律可能引发强加于人的风险；现代政治哲学家如[[Immanuel Kant|康德]]（Immanuel Kant）和[[John Rawls|罗尔斯]]（John Rawls）主张权利原则应独立于特定的善生活观念。[[Argument_Sandel_2009_AllenLane_Ch01|(Sandel, 2009, pp. 8–9)]]
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Justice as Fairness]] | 理论 | 罗尔斯“作为公平的正义”明确拒斥以道德应得作为分配正义的规范基础（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 160–162]]）。 |
+> | [[Moral Arbitrariness]] | 概念 | 揭示天赋、努力倾向与社会价值偏好的双重偶然性，动摇唯才制道德应得主张（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 158–163]]）。 |
+> | [[Difference Principle]] | 概念 | 与道德应得相对照，要求依据惠及最不利群体的制度规则界定正当期望资格（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 160–162]]）。 |
+> | [[Public Value]] | 概念 | 以道德应得立法往往牵涉公共价值与美德评判，引发多元社会政府中立争议（[[Argument_Sandel_2009_AllenLane_Ch01\|Sandel, 2009, pp. 8–9]]）。 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch01|第 1 章]]借灾后涨价、紫心勋章与危机高管奖金揭示道德应得在正义争论中的基础地位（pp. 3–19）；[[Argument_Sandel_2009_AllenLane_Ch06|第 6 章]]剖析罗尔斯以正当期望资格取代道德应得的双重任意性论证及现实直觉张力（pp. 160–164）。

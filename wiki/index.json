@@ -6612,6 +6612,16 @@
     ]
   },
   {
+    "title": "Difference Principle",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Difference Principle.md",
+    "aliases": [
+      "差异原则",
+      "差别原则",
+      "Rawls's Difference Principle"
+    ]
+  },
+  {
     "title": "Disciplina and Doctrina",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Disciplina and Doctrina.md",
@@ -6645,6 +6655,19 @@
       "双重诠释",
       "双重诠释学",
       "double hermeneutics"
+    ]
+  },
+  {
+    "title": "Duty of Truthfulness",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Duty of Truthfulness.md",
+    "aliases": [
+      "诚实义务",
+      "误导性真话",
+      "赤裸谎言",
+      "善意谎言",
+      "Misleading Truth",
+      "White Lies"
     ]
   },
   {
@@ -7195,6 +7218,18 @@
     ]
   },
   {
+    "title": "Good Will and Motive of Duty",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Good Will and Motive of Duty.md",
+    "aliases": [
+      "善良意志与义务动机",
+      "善良意志",
+      "义务动机",
+      "Good Will",
+      "Motive of Duty"
+    ]
+  },
+  {
     "title": "Grace and Dignity",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Grace and Dignity.md",
@@ -7276,6 +7311,16 @@
       "高级快乐",
       "低级快乐",
       "Qualitative Distinction of Pleasures"
+    ]
+  },
+  {
+    "title": "Human Dignity",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Human Dignity.md",
+    "aliases": [
+      "人类尊严",
+      "人格尊严",
+      "人的尊严"
     ]
   },
   {
@@ -7625,6 +7670,17 @@
     "aliases": [
       "反教育经验",
       "Mis-educative Experiences"
+    ]
+  },
+  {
+    "title": "Moral Arbitrariness",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Moral Arbitrariness.md",
+    "aliases": [
+      "道德任意性",
+      "自然彩票",
+      "Natural Lottery",
+      "道德偶然性"
     ]
   },
   {
@@ -8553,6 +8609,18 @@
     ]
   },
   {
+    "title": "Social Contract",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Social Contract.md",
+    "aliases": [
+      "社会契约",
+      "原初契约",
+      "想象性原初契约",
+      "Imaginary Social Contract",
+      "Original Contract"
+    ]
+  },
+  {
     "title": "Social Pedagogy",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Social Pedagogy.md",
@@ -8874,6 +8942,16 @@
     "path": "wiki/concepts/educational-philosophy/Value-Based Education.md",
     "aliases": [
       "价值本位教育"
+    ]
+  },
+  {
+    "title": "Veil of Ignorance",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Veil of Ignorance.md",
+    "aliases": [
+      "无知之幕",
+      "原初状态",
+      "Original Position"
     ]
   },
   {
@@ -28168,6 +28246,17 @@
       "Identitätsphilosophie",
       "同一哲学",
       "Philosophy of Identity"
+    ]
+  },
+  {
+    "title": "Justice as Fairness",
+    "type": "theory",
+    "path": "wiki/theories/educational-philosophy/Justice as Fairness.md",
+    "aliases": [
+      "作为公平的正义",
+      "罗尔斯正义论",
+      "Rawls's Theory of Justice",
+      "Rawlsian Justice"
     ]
   },
   {
@@ -64663,6 +64752,11 @@
     "title": "Argument_Sandel_2009_AllenLane_Ch05",
     "type": "argument",
     "path": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch05.md"
+  },
+  {
+    "title": "Argument_Sandel_2009_AllenLane_Ch06",
+    "type": "argument",
+    "path": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
   },
   {
     "title": "Argument_Beywl_Zierer_2014_TranslationAndRevision",

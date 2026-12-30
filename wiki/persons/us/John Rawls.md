@@ -85,6 +85,14 @@ updated: 2026-12-30
 > >
 > > *The priority of right over ideas of the good is a central feature of political liberalism, where 'the right' concerns fundamental requirements of justice, as opposed to 'the good,' that is, divergent views of the meaning, value, and purpose of human life.*
 
+> [!person-thesis] 主张二｜分配正义应以无知之幕下的平等契约与差异原则校正道德任意性，以正当期望资格取代道德应得
+> 在《正义论》（1971）中，罗尔斯通过[[Veil of Ignorance|无知之幕]]构想消除议价与知识不平等的假设性原初契约，推导出平等基本自由原则与[[Difference Principle|差异原则]]，将自然天赋分布视为共同资产，仅允许惠及最不利群体的社会经济不平等。结合独立于思想实验的[[Moral Arbitrariness|道德任意性]]论证，罗尔斯指出自然禀赋、早期家庭环境塑造的努力意愿以及特定社会珍视的技能均属偶然因素，因而分配正义的目标是满足制度规则确立后的正当期望资格，并拒斥以[[Moral Desert|道德应得]]作为分配依据。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 140–142, 151–166)]]
+>
+> > [!thesis-quote] 《正义论》（1971，第 17 节）
+> > 自然分布本身既无所谓正义也无所谓不正义，人们出生于社会特定位置同样无所谓不正义。这些只是自然事实。真正正义与不正义的，是社会制度处理这些事实的方式。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 165–166)]]
+> >
+> > *The natural distribution is neither just nor unjust; nor is it unjust that persons are born into society at some particular position. These are simply natural facts. What is just and unjust is the way that institutions deal with these facts.*
+
 ---
 
 > [!debates] 学术争议
@@ -102,12 +110,18 @@ updated: 2026-12-30
 >
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
+> | [[Justice as Fairness]] | 理论 | 在《正义论》（1971）中系统创立的平等主义契约论分配正义理论（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 140–166]]）。 |
 > | [[The Right and the Good]] | 概念 | 提出正当优先于善的经典自由主义分界理论。 |
+> | [[Veil of Ignorance]] | 概念 | 构建屏蔽特殊身份与优势信息的思想实验装置以确立平等原初状态（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 141, 150–151]]）。 |
+> | [[Difference Principle]] | 概念 | 确立仅允许惠及社会最不利成员之社会经济不平等的第二正义原则（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 151–152, 156–157]]）。 |
+> | [[Moral Arbitrariness]] | 概念 | 论证出身、社会境遇、自然天赋与社会偏好皆具道德任意性，为差异原则提供独立支撑（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 153–157, 162–163]]）。 |
+> | [[Moral Desert]] | 概念 | 拒斥道德应得作为分配正义的规范基础，主张以制度规则确立后的正当期望资格取而代之（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 160–164]]）。 |
 > | [[Technological Agnosticism]] | 概念 | 其程序中立构想被批判为技术精英道德避险的理论源头。 |
 > | [[Buen Vivir]] | 概念 | 与实质美好生活理论构成程序与实质维度的对比参照。 |
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
+> - [[Argument_Sandel_2009_AllenLane_Ch06|Sandel (2009, Ch. 6)]] — 以专章剖析罗尔斯无知之幕、两条正义原则、道德任意性论证及拒斥道德应得主张，检视其平等主义契约论的论证结构与争议（pp. 140–166）。
 > - [[Argument_Lim_2013_APJE|Lim (2013)]] — 结合罗尔斯前程向才能开放原则剖析新加坡教育唯才制，揭示均等主义程序承诺与精英主义效能分选之间的结构性张力。
 > - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 在回应《可见的学习》规范目的争议时，指出读写与数学素养等基础目标构成罗尔斯意义上的[[Overlapping Consensus|重叠共识]]（Rawls, 1993），为有效性研究提供社会合法性基础（p. 103）。
