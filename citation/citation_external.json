@@ -3118,6 +3118,7 @@
     "Bernstein (1977)": "Bernstein, 1977",
     "Bernstein (1983)": "Bernstein, 1983",
     "Bernstein (1990)": "Bernstein, 1990",
+    "Bernstein (1994)": "Bernstein, 1994",
     "Bernstein (2000)": "Bernstein, 2000",
     "Bernstein (2001)": "Bernstein, 2001",
     "Bernstein (2009)": "Bernstein, 2009",
@@ -3128,6 +3129,7 @@
     "Bernstein, 1977": "Bernstein, 1977",
     "Bernstein, 1983": "Bernstein, 1983",
     "Bernstein, 1990": "Bernstein, 1990",
+    "Bernstein, 1994": "Bernstein, 1994",
     "Bernstein, 2000": "Bernstein, 2000",
     "Bernstein, 2001": "Bernstein, 2001",
     "Bernstein, 2009": "Bernstein, 2009",
@@ -22695,7 +22697,9 @@
     "Neville & Searls, 1991": "Neville & Searls, 1991",
     "Neville (2008)": "Neville, 2008",
     "Neville, 2008": "Neville, 2008",
+    "New York Times (1922)": "New York Times, 1922",
     "New York Times (2011)": "New York Times, 2011",
+    "New York Times, 1922": "New York Times, 1922",
     "New York Times, 2011": "New York Times, 2011",
     "New Zealand Department of Education (1988)": "New Zealand Department of Education, 1988",
     "New Zealand Department of Education, 1988": "New Zealand Department of Education, 1988",
@@ -59798,6 +59802,21 @@
       ],
       "title": "Class, Codes and Control: The Structuring of Pedagogic Discourse"
     },
+    "Bernstein, 1994": {
+      "aliases": [
+        "Bernstein, 1994",
+        "Bernstein (1994)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bernstein, 1994"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch07.md"
+      ],
+      "title": "Racial Discrimination or Righting Past Wrongs?"
+    },
     "Bernstein, 2000": {
       "aliases": [
         "Bernstein, 2000",
@@ -68846,7 +68865,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch07.md"
       ],
-      "title": ""
+      "title": "Colleges Look for Answers to Racial Gaps in Testing"
     },
     "Bronwyn H. Hall, 2005": {
       "aliases": [
@@ -101594,9 +101613,10 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch07.md"
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch07.md",
+        "wiki/theories/educational-philosophy/Justice as Fairness.md"
       ],
-      "title": ""
+      "title": "Why Bakke Has No Case"
     },
     "Dworkin, 2003": {
       "aliases": [
@@ -143015,7 +143035,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch07.md"
       ],
-      "title": ""
+      "title": "Dartmouth Reveals Anti-Semitic Past"
     },
     "Hong et al., 2018": {
       "aliases": [
@@ -198875,7 +198895,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch07.md"
       ],
-      "title": ""
+      "title": "Double Reverse Discrimination"
     },
     "Morphy & Graham, 2012": {
       "aliases": [
@@ -204969,6 +204989,21 @@
         "wiki/concepts/instruction-pedagogy/Problem-Based Learning.md"
       ],
       "title": ""
+    },
+    "New York Times, 1922": {
+      "aliases": [
+        "New York Times, 1922",
+        "New York Times (1922)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "New York Times, 1922"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch07.md"
+      ],
+      "title": "Lowell Tells Jews Limit at Colleges Might Help Them"
     },
     "New York Times, 2011": {
       "aliases": [
@@ -223190,7 +223225,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch07.md"
       ],
-      "title": ""
+      "title": "Starrett City: 20,000 Tenants, Few Complaints"
     },
     "Price Model, 1976": {
       "aliases": [
@@ -239739,7 +239774,7 @@
         "wiki/concepts/political-economy-geopolitics/Hard Belief.md",
         "wiki/persons/us/Michael Sandel.md"
       ],
-      "title": ""
+      "title": "Liberalism and the Limits of Justice"
     },
     "Sandel, 2012": {
       "aliases": [
@@ -279087,7 +279122,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch07.md"
       ],
-      "title": ""
+      "title": "Texas Hunts for Ways to Foster Diversity"
     },
     "Walker, 1998": {
       "aliases": [

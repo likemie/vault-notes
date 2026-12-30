@@ -94,6 +94,14 @@ updated: 2026-12-30
 
 ---
 
+> [!concept-proposition] 命题三｜分配正义内嵌荣誉面向与社会机构的独特善，难以彻底脱离道德应得与目的论争辩
+> **荣誉面向与机构目的约束** 将罗尔斯与[[Ronald Dworkin|德沃金]]的无应得分配观推向大学招生争议时，分配正义与荣誉评价及机构宗旨的深层绑定便显现出来。
+
+> [!claim] [[Michael Sandel|Sandel, M. J.]]
+> **坦诚书信与拍卖席位揭示的双重限度** 在[[Affirmative Action in Higher Education|高等教育平权行动]]争论中，德沃金延续罗尔斯思路，主张由高校使命界定才绩并剥离道德应得；但假想中剥离一切荣誉修辞的坦诚拒信与录信反衬出大学难以舍弃褒奖特定德性的荣誉角色，而拍卖 10% 新生席位换取千万美元图书馆捐赠的设想更表明，大学受制于教学、研究与公民培育等独特善，仅凭无轻蔑偏见且服务自定使命的标准过于宽松，出售入学资格构成对大学宗旨的腐化。[[Argument_Sandel_2009_AllenLane_Ch07|(Sandel, 2009, pp. 173–183)]]
+
+---
+
 > [!tension|notitle] 面对自然与社会不平等的两种分配正义立场
 > - **接纳人生本不公平（[[Milton Friedman|Friedman & Friedman]], 1980）** 承认富裕家境、精英学校与天生才华（如拳王穆罕默德·阿里）带来不公平优势，但反对政府试图矫正自然造就的不公，主张社会大众从允许强者获取高额回报的市场中获益。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 164–165)]]
 > - **以制度正义引导偶然事实（Rawls, 1971）** 指出自然分布与出身位置本身只是中性自然事实，实然不能决定应然，社会制度如何处理这些事实才构成正义与不正义的分野。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 165–166)]]
@@ -110,8 +118,10 @@ updated: 2026-12-30
 > | [[Difference Principle]] | 概念 | 罗尔斯用以超越唯才制、将自然天赋分布视为共同资产的分配原则（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 155–157]]）。 |
 > | [[Moral Arbitrariness]] | 概念 | 检视四种分配正义体制是否受偶然运气主宰的核心规范标准（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 153–157]]）。 |
 > | [[Moral Desert]] | 概念 | 日常常识中与分配正义紧密相连的德性标准，被罗尔斯以正当期望资格取代（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 160–164]]）。 |
+> | [[Affirmative Action in Higher Education]] | 概念 | 高校平权招生与席位拍卖争议是检验分配正义能否剥离道德应得与机构目的的关键场域（[[Argument_Sandel_2009_AllenLane_Ch07\|Sandel, 2009, pp. 173–183]]）。 |
+> | [[Ronald Dworkin]] | 人物 | 将罗尔斯无应得分配正义逻辑延伸至大学招生，主张高校使命先行界定相关才绩（[[Argument_Sandel_2009_AllenLane_Ch07\|Sandel, 2009, pp. 173–177]]）。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane_Ch06|Sandel (2009, Ch. 6)]] — 系统比较封建制、自由至上主义、公平唯才制与差异原则四种分配正义理论，剖析道德应得与正当期望资格之争及弗里德曼与罗尔斯的交锋（pp. 152–166）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch06|第 6 章]]比较四种分配正义理论并剖析资格与应得之争（pp. 152–166）；[[Argument_Sandel_2009_AllenLane_Ch07|第 7 章]]借高校平权招生与席位拍卖揭示分配正义的荣誉面向与机构目的约束（pp. 173–183）。

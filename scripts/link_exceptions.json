@@ -4850,5 +4850,11 @@
       "sentence": "美国普通中学教师",
       "target": "wiki/facts/germany/Hauptschule.md"
     }
+  ],
+  "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch07.md": [
+    {
+      "sentence": "Dworkin’s account of justice in university admissions runs parallel to Rawls’s account of justice in income distribution: It is not a matter of moral desert.*",
+      "target": "wiki/methods/qualitative/Accounts.md"
+    }
   ]
 }
