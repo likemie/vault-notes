@@ -28,7 +28,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -58,6 +58,7 @@ updated: 2026-12-29
 > - **心理上的不忍** 若两种情形均包含“为避免更大伤亡而蓄意牺牲一名无辜者”，拒绝推人也可能源于徒手致死带来的生理厌恶与迟疑。活板门变体正是用来进一步检验这一心理假设。
 > - **原则的权重与情境** 道德困境往往源自相互冲突的道德原则：既要求尽可能挽救更多生命，又禁止杀害无辜者。面对此类冲突，人们需要重新权衡哪一项原则在特定处境下更具分量，并检查自身对具体个案的判断与一般原则是否一致。[[Argument_Sandel_2009_AllenLane_Ch01|(Sandel, 2009, p. 23)]]
 > - **自我所有权的权利边界** 从[[Self-Ownership|自我所有权]]视角看，人们抗拒将桥上男子推下铁轨挡车，源于承认他的生命归其本人所有：若该男子自愿跳下救人，旁人鲜有异议；但他人无权擅自取用不属于自己的生命，即便出于救人的善意。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, p. 69)]]
+> - **康德人格尊严与反工具化原则** 从[[Kantian Ethics|康德伦理学]]与[[Categorical Imperative|绝对命令]]视角看，把桥上男子推下轨道将其当作拦车手段，侵犯了人作为目的本身的内在尊严；即便改良功利主义者因担心路人日后害怕过桥的长期负效用而拒绝推人，放他活命若只为让他人安心过桥，依旧将其视作服务他人幸福的工具。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 110–111)]]
 
 ---
 
@@ -75,9 +76,11 @@ updated: 2026-12-29
 > |:-----|:-----|:-----|
 > | [[Self-Ownership]] | 概念 | 以生命归属本人解释人们为何抗拒将桥上路人推下铁轨挡车（[[Argument_Sandel_2009_AllenLane_Ch03\|Sandel, 2009, p. 69]]）。 |
 > | [[Moral Reasoning]] | 概念 | 借假设性道德两难剥离现实偶然因素，检验一般原则与个案直觉的一致性（[[Argument_Sandel_2009_AllenLane_Ch01\|Sandel, 2009, pp. 21–27]]）。 |
+> | [[Categorical Imperative]] | 概念 | 以人性目的公式说明桥上推人及功利主义次级效应避让理由均将受害者降格为手段（[[Argument_Sandel_2009_AllenLane_Ch05\|Sandel, 2009, pp. 110–111]]）。 |
 > | [[Utilitarianism]] | 理论 | 扳道分流与桥上推人的直觉分歧直接检验后果主义数量计算原则的边界（[[Argument_Sandel_2009_AllenLane_Ch01\|Sandel, 2009, pp. 21–23]]）。 |
+> | [[Kantian Ethics]] | 理论 | 以人格尊严原则批判桥上推人及基于长期效用担忧而不推人的功利辩护（[[Argument_Sandel_2009_AllenLane_Ch05\|Sandel, 2009, pp. 110–111]]）。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch01|第 1 章]]借三种电车变体阐明道德推理方法，[[Argument_Sandel_2009_AllenLane_Ch03|第 3 章]]进一步以自我所有权解释拒绝桥上推人的权利直觉。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch01|第 1 章]]借电车变体阐明道德推理，[[Argument_Sandel_2009_AllenLane_Ch03|第 3 章]]以自我所有权、[[Argument_Sandel_2009_AllenLane_Ch05|第 5 章]]以康德人格尊严论解释拒绝推人的直觉。

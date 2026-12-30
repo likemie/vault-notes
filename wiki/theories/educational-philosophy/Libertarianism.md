@@ -142,6 +142,7 @@ updated: 2026-12-30
 > >
 > > - **自由至上主义推论（Nozick, 1974）** 既然拥有身体与生命，成年人在自愿前提下有权出于任何目的出卖肾脏（包括卖给艺术品商人作摆件，或为供子女上大学卖掉第二颗肾脏而丧命），也有权参与协助自杀乃至德国罗滕堡案中的自愿食人。
 > > - **尊严与护生批评视角** 多数器官市场支持者只愿允许救命且不危及卖方性命的交易，多数协助自杀倡导者立足减轻绝症痛苦与同情；[[Rotenburg Cannibalism Case|罗滕堡自愿食人案]]剥离同情与绝症因素，直观暴露无限自我所有权难以被社会接受。
+> > - **[[Kantian Ethics|康德式自律]]与尊严反驳（Kant, 1785, 1981）** 康德直指市场消费选择受制于未经选择的偏好而沦为[[Autonomy and Heteronomy|他律]]，同时否定人拥有自身财产，主张人属于目的本身，禁止自愿卖牙、卖淫与随意自我处置。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 105–106, 108–110, 130–132)]]
 >
 > > [!axis] 自由市场扩展至兵役与商业代孕的道德边界
 > > 围绕自由至上主义将自愿交换推向全志愿兵役制与商业代孕契约的主张，市场怀疑论者提出背景平等条件与公民义务两重质疑。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, pp. 75, 79, 81–88, 95–96)]]
@@ -152,4 +153,4 @@ updated: 2026-12-30
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch03|第 3 章]]剖析最小国家、持有正义与自我所有权边界，[[Argument_Sandel_2009_AllenLane_Ch04|第 4 章]]借全志愿军与商业代孕检验自由至上市场辩护的限度。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch03|第 3]]、[[Argument_Sandel_2009_AllenLane_Ch04|4 章]]剖析最小国家、自我所有权与市场边界，[[Argument_Sandel_2009_AllenLane_Ch05|第 5 章]]以康德自律与尊严论批判市场自由与自我产权。

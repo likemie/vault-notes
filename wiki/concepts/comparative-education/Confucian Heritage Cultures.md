@@ -95,7 +95,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-22
-updated: 2026-12-19
+updated: 2026-12-30
 ---
 
 ---
@@ -108,7 +108,7 @@ updated: 2026-12-19
 > - **用途** 提供跨国别比较框架以解释东亚高绩效教育系统的文化动力与教学认知特征，打破西方中心主义视角的被动[[Rote Learning|死记硬背]]刻板印象。
 > - **边界** 严格区别于单一主权国族的华人（Chinese）或地理范畴东亚（East Asian）与亚洲（Asian）；亦不能替代具体国家的政治经济体制、语言政策与制度主义解释。
 
-> [!citation-card] 李锦（Li Jin）论儒家文化圈的[[Cultural Models|文化模型]]
+> [!citation-card] 李瑾（Li Jin）论儒家文化圈的[[Cultural Models|文化模型]]
 > 儒家文化圈学习者持有以自我完善和道德修养为导向的文化模型，将努力视为弥补能力不足和达成学术卓越的决定性机制，从而在认识论层面区别于西方以智力和好奇心为导向的学习模型。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 84–89)]]
 >
 > *Learners in Confucian Heritage Cultures hold a cultural model oriented toward [[Self-Cultivation|self-perfection]] and moral cultivation, viewing effort as the decisive mechanism to compensate for ability limitations and [[Achieve|achieve]] academic excellence.*
@@ -148,7 +148,7 @@ updated: 2026-12-19
 > **文化模型与自我完善导向** 探讨 CHC 学习者如何理解学习的目的与知识获取的内在动力机制。
 
 > [!claim] [[Jin Li|Li, J.]]
-> **道德修养与努力可塑性机制** 李锦（[[Argument_Li_2012_Cambridge|Li, 2012]]）通过系统的跨文化实证与文化模型分析表明，儒家文化圈学习者持有深度内化的“自我完善”文化导向。与西方侧重智力潜能、好奇心与个人兴趣的心智模型相比，CHC 传统将学习定义为终身进行道德雕琢与品格淬炼的过程。在此框架下，学习成效被归因为个体的坚韧意志、专注程度与勤勉付出；能力被视作高度可塑的动态[[Variable|变量]]，个体通过后天持久努力即可克服先天的认知局限。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 84–89)]]
+> **道德修养与努力可塑性机制** 李瑾（[[Argument_Li_2012_Cambridge|Li, 2012]]）通过系统的跨文化实证与文化模型分析表明，儒家文化圈学习者持有深度内化的“自我完善”文化导向。与西方侧重智力潜能、好奇心与个人兴趣的心智模型相比，CHC 传统将学习定义为终身进行道德雕琢与品格淬炼的过程。在此框架下，学习成效被归因为个体的坚韧意志、专注程度与勤勉付出；能力被视作高度可塑的动态[[Variable|变量]]，个体通过后天持久努力即可克服先天的认知局限。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 84–89)]]
 
 ---
 
@@ -184,7 +184,7 @@ updated: 2026-12-19
 > - **1996 — 范畴创立与“中国学习者悖论”提出** 戴维·沃特金斯与约翰·比格斯在合编著作《中国学习者》（*The Chinese Learner*）中正式提出 CHC 概念，打破单一国族边界，为解释大[[Class Size|班额]]、讲授式教学与高学业成就共存的悖论提供共享文化分析范畴。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 82–84)]]
 > - **2001 — 教学法拓展与师生互动研究** 沃特金斯与比格斯出版续作《教学中国学习者》（*Teaching the Chinese Learner*），将研究焦点从学习者个体认知机制拓展至课堂师生关系、教师关怀角色与教学情境互动。
 > - **2010 — 刻板印象反思与跨文化适应批判** 瑞安（Janette Ryan）等编著《中国学习者：误解、曲解与现实》，系统反思西方高校对 CHC 学生的文化刻板印象，剖析[[Transnational Education|跨国教育]]流动中的文化适应困境与多重视角。[[Argument_Ryan_2010_ChineseLearner|(Ryan, 2010, pp. 38–48)]]
-> - **2012 — 东西方学习文化模型理论建构** 李锦（Li Jin）出版《学习的文化基础：东与西》（*Cultural Foundations of Learning: East and West*），从儒家经典文本考证结合实证心理学，系统确立 CHC 以“自我完善”为核心的文化模型。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 84–89)]]
+> - **2012 — 东西方学习文化模型理论建构** 李瑾（Li Jin）出版《学习的文化基础：东与西》（*Cultural Foundations of Learning: East and West*），从儒家经典文本考证结合实证心理学，系统确立 CHC 以“自我完善”为核心的文化模型。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 84–89)]]
 > - **2013 — 教学杂糅因果建模与制度调适论证** 霍根等（[[Argument_Hogan_2013_ROE|Hogan et al., 2013]]）通过对新加坡中学课堂的结构方程全潜变量建模，实证确证直接讲授与教学杂糅是教师应对高利害统考的制度适应行为，为反思 CHC 文化决定论提供了微观量化因果证据。[[Argument_Hogan_2013_ROE|(Hogan et al., 2013, pp. 58–61)]]
 > - **2016 — [[Historical Institutionalism|历史制度主义]]批判与混合教学法解构** 邓宗怡与戈皮纳坦（[[Argument_Deng_2016_CE|Deng & Gopinathan, 2016]]）在《比较教育》发文，对 CHC 的单一文化决定论提出有力批评，结合新加坡教育治理[[Empiricism|经验论]]证国家制度能力、严密课程对齐与混合教学法在高成就生产中的核心主导功能。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, pp. 450–455)]]
 > - **2018 — 儒家尊教传统与等级制稀缺性[[Side Effects|副作用]]辨析** [[Yong Zhao|赵勇]]（[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao, 2018, Ch. 4]]）在肯定东亚社会共享儒家尊教传统与努力归因（Boylan, 2016; Chen et al., 1996, p. 83; Kristof, 2011; OECD, 2011, p. 86）的同时，指出深层等级观念与科举遗留的[[Manufactured Scarcity|人为稀缺]]性驱使人们不断攀升排位，将学习转化为争夺有限上层席位的持续竞争，进而诱发信[[Flow|心流]]失、幸福感下降与[[Talent Diversity|人才多样性]]萎缩。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, Ch. 4, pp. 86, 90–92)]]

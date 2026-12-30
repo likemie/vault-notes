@@ -78,7 +78,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-09
-updated: 2026-12-14
+updated: 2026-12-30
 ---
 
 ---
@@ -199,6 +199,7 @@ updated: 2026-12-14
 > >
 > > - **实证决定论阵营（Skinner, 1953; Watson, 1913）** 坚信唯有摒弃自由意志等概念，将行为还原为可测量的因果前因，教育学才能成为真正的科学。
 > > - **人本主义与质性学者（Rogers, 1969; Harré & Secord, 1972）** 批评决定论是对人类尊严的贬损，呼吁“把人当作真正的人类来对待”，主张行动由未来意图而非过去前因驱动。
+> > - **康德双重视角立场（Kant, 1785, 452–456; [[Argument_Sandel_2009_AllenLane_Ch05|Sandel, 2009, pp. 126–129]]）** 区分受自然因果律支配的感官界与自我立法的智思界，主张脑成像与认知神经科学仅在感官界内运作，既无法证实也无法证伪自由意志；人类若放弃自由行动者视角便无法理解道德责任。
 >
 > > [!axis] 线性等比预测 vs 复杂[[Emergence|涌现]]与[[Reflexivity|反身性]]断裂
 > > 争论基于历史数据的决定论模型是否能有效指导面向未来的教育变革。
@@ -223,9 +224,11 @@ updated: 2026-12-14
 > | [[Hedgehog and Fox Model]] | 理论 | 认知模型：对比单一决定论信徒（刺猬）与多维概率探索者（狐狸）在面对动态现实时的预测差异。 |
 > | [[Engineering Mindset]] | 概念 | [[Epistemology\|认识论]]超越：以代码与物理实测为反馈，摒弃刺猬型决定论意识形态，直面云状动态现实。 |
 > | [[Context in Comparative Education]] | 概念 | 批判脱离情境的宏观因果决定论，主张将微观地方理解视作宏观结构的内在组成。 |
+> | [[Autonomy and Heteronomy]] | 概念 | 康德以智思界的自我立法自律与感官界的自然因果他律对举，划定经验科学决定论与道德自由的边界（[[Argument_Sandel_2009_AllenLane_Ch05\|Sandel, 2009, pp. 126–129]]）。 |
 > | [[Karl Popper]] | 人物 | 哲学先驱：发表《论云与钟》，系统解构将一切云团强行视为机械钟表的物理决定论。 |
 > | [[Philip Tetlock]] | 人物 | 心理学家：通过长期实证检验揭示刺猬型决定论预测能力的系统性破产。 |
 > | [[Alexander Karp]] | 人物 | 现代学者：《[[Technological Republic\|技术共和国]]》撰写者，倡导以工程思维破除公共治理中的意识形态决定论。 |
+> | [[Immanuel Kant]] | 人物 | 以感官界与智思界双重视角论证物理与神经科学因果解释无法证伪自由意志（[[Argument_Sandel_2009_AllenLane_Ch05\|Sandel, 2009, pp. 126–129]]）。 |
 
 ---
 
@@ -235,3 +238,4 @@ updated: 2026-12-14
 > - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 以东亚新兴工业化经济体（新加坡等）的崛起实证反驳经典[[Dependency Theory|依附理论]]的结构决定论预设，论证强国家能力与战略性市场治理能够打破外围锁定。
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 批判比较教育中将宏观经济政治过程自主化与决定论化的倾向，论证单一[[Scale in Higher Education|尺度分析]]因抽离地方情境而制造虚假因果推论，倡导以垂直[[Case Study|案例研究]]消解外生机械决定论。
 > - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 批判循证教育预设封闭决定论机械因果观，将教育定位为开放递归符号系统，揭示效力缺陷与[[Complexity Reduction|复杂性化简]]（pp. 496–498）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch05|第 5 章]]阐释康德感官界与智思界双重视角，论证认知神经科学因果解释无法证伪道德自由意志（pp. 126–129）。

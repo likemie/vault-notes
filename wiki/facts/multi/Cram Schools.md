@@ -69,7 +69,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-23
-updated: 2026-12-19
+updated: 2026-12-30
 ---
 
 ---
@@ -156,7 +156,7 @@ updated: 2026-12-19
 > > - **官方素质课改立场** 主张通过少教多学、精简大纲和多维评价引导学生回归校内探究，打破校外应试操练循环。
 > > - **制度反拨实证立场（[[Argument_Deng_2016_CE|Deng & Gopinathan, 2016]]）** 证明只要高利害分流统考（如 PSLE）的筛选功能未变，校内减负必然刺激校外增负；补习班深嵌于东亚[[High-Performing Education Systems|高绩效教育系统]]的[[Institutional Complementarity|制度互补]]结构，构成了发挥减震与分流作用的制度缓冲机制。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, p. 457)]]
 
-> [!citation-card] 李锦论东亚补习班的文化心理根基
+> [!citation-card] 李瑾论东亚补习班的文化心理根基
 > 补习班在东亚的持久繁荣根植于深层的文化预设：学业优异被视为儿童成长中最重要的道德任务与能力证明。西方观察家往往只看到剥夺童年闲暇的严苛竞争，却忽视了东亚儿童在同伴支持与[[Self-Efficacy|自我效能]]提升中对课外努力的内在认同。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 68–69)]]
 >
 > *The belief in academic achievement as the paramount task of childhood underpins the flourishing of cram schools across East Asia...*

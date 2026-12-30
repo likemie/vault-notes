@@ -53,6 +53,7 @@ updated: 2026-12-30
 > - **供给短缺与扶贫诉求** 主张开放肾脏市场者指出，每年数千人在等待肾移植中死去，自由市场既能扩大移植器官供给，也能让缺钱者自主通过出售肾脏获益。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 70–71)]]
 > - **怪癖艺术商买肾当摆件** 假定一位身体健康的怪癖艺术品商人向发展中国家农民出价 8,000 美元收购一颗备用肾脏，用来卖给富豪客户摆在茶几上当谈资；按彻底的自我所有权逻辑，只要双方自愿处置便难以禁止，若因厌恶轻佻用途而仅放行救命移植，则意味着承认人对身体并不享有无限财产权。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, p. 71)]]
 > - **印度贫农卖掉第二颗肾脏致死** 假定一名印度贫农先卖掉一颗备用肾给美国富人以供长子上大学，几年后为供次子上大学又想高价出售第二颗肾脏；失去两颗肾必死无疑，但按自我所有权逻辑，个人不可能拥有一颗肾却不拥有另一颗。现实中 1990 年代美国加州一名囚犯希望把第二颗肾脏捐给女儿，遭到医院伦理委员会拒绝。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 71–72)]]
+> - **18 世纪买牙先例与康德反物化批判** [[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）时代虽无肾脏市场，但富人流行向穷人购买牙齿移植（如英国画家托马斯·罗兰森《移植牙齿》所绘场景）；康德以人性目的原则予以谴责，断言人无权出卖肢体甚至一颗牙齿，因为人属于目的本身，不属于可任意买卖的物件与私产（Kant, 1981, p. 165）。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, p. 131)]]
 
 ---
 
@@ -77,9 +78,11 @@ updated: 2026-12-30
 > | [[Self-Ownership]] | 概念 | 器官买卖是检验身体无限财产权逻辑是否成立的首个极限案例（[[Argument_Sandel_2009_AllenLane_Ch03\|Sandel, 2009, pp. 70–72]]）。 |
 > | [[Assisted Suicide]] | 概念 | 与器官买卖并列，共同用于检视身体自主权背后的产权路径与护生同情路径之分（[[Argument_Sandel_2009_AllenLane_Ch03\|Sandel, 2009, pp. 70–73]]）。 |
 > | [[Libertarianism]] | 理论 | 自由至上主义的身体产权推论在非救命、致命性肾脏买卖案例中面临严峻道德检验（[[Argument_Sandel_2009_AllenLane_Ch03\|Sandel, 2009, pp. 70–72]]）。 |
+> | [[Kantian Ethics]] | 理论 | 以人格尊严原则反对包括出卖牙齿与器官在内的一切身体部位商品化交易（[[Argument_Sandel_2009_AllenLane_Ch05\|Sandel, 2009, p. 131]]）。 |
 > | [[Robert Nozick]] | 人物 | 其“财产权核心在于决定如何处置该物”的定义被用于推导纯粹自由至上主义的器官交易立场（[[Argument_Sandel_2009_AllenLane_Ch03\|Sandel, 2009, p. 71]]）。 |
+> | [[Immanuel Kant]] | 人物 | 批评 18 世纪富人向穷人买牙移植的陋习，断言人无权出卖肢体或牙齿（[[Argument_Sandel_2009_AllenLane_Ch05\|Sandel, 2009, p. 131]]）。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch03|第 3 章]]以怪癖艺术商买肾与印度贫农卖第二颗肾脏两则思想实验，剖析器官市场辩护中救命逻辑与自我所有权逻辑的裂隙。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch03|第 3 章]]以买肾案例剖析救命逻辑与自我所有权的裂隙，[[Argument_Sandel_2009_AllenLane_Ch05|第 5 章]]借康德批判 18 世纪买牙陋习补充尊严视角。

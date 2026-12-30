@@ -4798,5 +4798,27 @@
       "sentence": "Morgan）、西奥多·罗斯福（Theodore Roosevelt）与富兰克林·罗斯福（Franklin Roosevelt）之父，以及后来出任美国总统的切斯特·阿瑟（Chester A.",
       "target": "wiki/persons/us/Benjamin Franklin.md"
     }
+  ],
+  "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch05.md": [
+    {
+      "sentence": "**考察对象** 康德《道德形而上学原理》（1785）、《伦理学讲演录》（1784–1785 年讲稿，1981 年英译）、《论俗语》（1793）与《论出于仁爱而说谎的所谓权利》（1799）中的核心道德与政治论证，以及横跨古典与当代的系列检验案例（精明店主、商业改进局广告、马里兰大学折扣卡、厌世者、拼字比赛男孩、雪碧广告、龙虾工具链、罗兰森《移植牙齿》、门前杀人犯、普鲁士审查令与克林顿弹劾听证）。",
+      "target": "wiki/concepts/chinese-philosophy/Benevolence.md"
+    },
+    {
+      "sentence": "借四重平行二元结构与纯粹实践理性确立普遍法则与人性目的两重公式，并以感官界与智思界双重视角回应神经科学决定论。",
+      "target": "wiki/concepts/educational-philosophy/Phronesis.md"
+    },
+    {
+      "sentence": "人作为理性存在者拥有纯粹实践理性与自律能力，本身值得尊重。",
+      "target": "wiki/concepts/educational-philosophy/Phronesis.md"
+    },
+    {
+      "sentence": "作为自然存在者的人类同样处于自然法则之下；若行动完全受物理律左右，人便与坠落台球毫无二致。",
+      "target": "wiki/concepts/political-economy-geopolitics/Natural Order.md"
+    },
+    {
+      "sentence": "**追问四：脑成像与认知神经科学能否证伪自由意志？",
+      "target": "wiki/concepts/educational-philosophy/Falsification.md"
+    }
   ]
 }

@@ -43,7 +43,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -99,6 +99,7 @@ updated: 2026-12-29
 > [!person-network] 关系网络
 > - **学生／继承者** [[John Stuart Mill|约翰·斯图亚特·密尔]] — 边沁弟子詹姆斯·密尔之子，试图通过引入[[Harm Principle|伤害原则]]与[[Higher and Lower Pleasures|高级快乐]]区分来挽救边沁的功利主义。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 48–56)]]
 > - **批评者／论敌** [[Michael Sandel|迈克尔·桑德尔]] — 肯定边沁在两位功利主义大师中逻辑更一贯，但批评其学说忽视个体基本权利，且无法用单一价值尺度无损涵盖全部道德善。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 37–48, 56)]]
+> - **批评者／论敌** [[Immanuel Kant|伊曼努尔·康德]] — 在边沁《道德与立法原理导论》问世五年后发表《道德形而上学原理》，批驳将道德系于苦乐与幸福计算会毁损道德尊严，指出理性能够支配意志、苦乐远非人类最高主宰。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 105–108)]]
 
 ---
 

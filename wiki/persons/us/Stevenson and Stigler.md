@@ -39,7 +39,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-05-25
-updated: 2026-12-19
+updated: 2026-12-30
 ---
 
 ---
@@ -49,7 +49,7 @@ updated: 2026-12-19
 > - **核心角色** 在 1980 至 1990 年代系统比较美国、日本、台湾与中国大陆小学生的[[Academic Achievement|学业成就]]及文化信念，是西方学界较早以系统实证数据揭示东亚学生数学与阅读优势的研究者。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 69–70)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, Ch. 4, p. 83)]]
 > - **代表贡献** 提出“学习鸿沟”与努力—能力归因框架，并推动后续跨文化课堂教学比较研究。
 
-> [!citation-card] 李锦论史蒂文森与斯蒂格勒发现的“学习鸿沟”
+> [!citation-card] 李瑾论史蒂文森与斯蒂格勒发现的“学习鸿沟”
 > 美国儿童、家长和教师基于能力的观念来解释孩子的学业成就，而东亚对应群体则将学业成就归因于努力。他们将这种学习差异称为“学习鸿沟”。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 69)]]
 >
 > *They found that whereas American children, parents, and teachers explained children's achievement based on the notion of ability, their Asian counterparts attributed children's achievement to their effort. They dubbed this learning difference the "[[Learning Gap|learning gap]]".*

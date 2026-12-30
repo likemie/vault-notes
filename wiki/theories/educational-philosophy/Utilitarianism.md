@@ -141,6 +141,7 @@ updated: 2026-12-30
 > > - **[[John Stuart Mill|密尔]]（1859）** 试图以长远效用与社会进步为个人自由和[[Harm Principle|伤害原则]]奠定功利主义基础，并进一步诉诸个性与品格发展。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 49–52)]]
 > > - **[[Michael Sandel|桑德尔]]（2009）** 指出长远效用论证使权利受制于偶然经验，而密尔转向品格与人类繁荣理想实际上已背离边沁的功利前提。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 50–52)]]
 > > - **[[Libertarianism|自由至上主义]]（[[Robert Nozick|Nozick]], 1974）** 功利主义可据边际效用推导出罗宾汉式财富再分配（如向比尔·盖茨征税济贫，仅受限于高税率削弱工作与投资激励的内部权衡），但自由至上主义直接以个人财产权与自由权否决此类强制征税。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 59–60)]]
+> > - **[[Kantian Ethics|康德伦理学]]（Kant, 1785, 1793）** 经验欲望与偏好变动不居，无法支撑普遍人权；幸福计算只教人更擅长算计却毁损道德尊严，在政治上把多数派幸福观强加于人，正义宪法须协调各人自由并排除效用计算介入基本权利。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 105–108, 138–139)]]
 >
 > > [!axis] 所有道德价值能否折算为单一尺度
 > > 功利主义将一切偏好置于同一快乐—痛苦或货币量表上衡量，其不评判偏好的平等精神虽具吸引力，却面临价值不可通约与偏好高低之辨的挑战。
@@ -160,4 +161,4 @@ updated: 2026-12-30
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch02|第 2 章]]检验救生艇案与成本效益分析困境，[[Argument_Sandel_2009_AllenLane_Ch03|第 3 章]]对照罗宾汉征税分歧，[[Argument_Sandel_2009_AllenLane_Ch04|第 4 章]]剖析全志愿军与商业代孕的功利市场辩护。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch02|第 2]]、[[Argument_Sandel_2009_AllenLane_Ch03|3]]、[[Argument_Sandel_2009_AllenLane_Ch04|4 章]]检验成本效益分析、征税与市场辩护困境，[[Argument_Sandel_2009_AllenLane_Ch05|第 5 章]]详述康德对功利主义的义务论批判。

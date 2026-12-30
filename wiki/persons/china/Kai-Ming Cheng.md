@@ -46,7 +46,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-30
 ---
 
 ---
@@ -72,9 +72,9 @@ updated: 2026-12-19
 > > *"...the sole path for upwards social mobility, the only hope for an individual's future" (p. 24); "They have little direct encounter with nature, for example, and little experience with the society in general." (p. 34)*
 
 > [!person-thesis] 主张二｜中国父母送子女入学的核心目的在于道德教化与社会融入，而非单纯获取读写算技能
-> 在[[Confucian Heritage Cultures|儒家文化圈]]与[[Paradox of the Chinese Learner|中国学习者悖论]]研究中，李锦（[[Jin Li|Jin Li]]）援引程介明的[[Ethnography|民族志]]发现指出，无论贫富背景，中国父母对学校教育的期待超越工具性的识字与算术训练，核心指向理解世界、在社会关系中妥善处事以及接受道德教化。这一发现说明不能仅凭西方工具性技能框架评判东亚学习者的学习质量。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 85)]]
+> 在[[Confucian Heritage Cultures|儒家文化圈]]与[[Paradox of the Chinese Learner|中国学习者悖论]]研究中，李瑾（[[Jin Li|Jin Li]]）援引程介明的[[Ethnography|民族志]]发现指出，无论贫富背景，中国父母对学校教育的期待超越工具性的识字与算术训练，核心指向理解世界、在社会关系中妥善处事以及接受道德教化。这一发现说明不能仅凭西方工具性技能框架评判东亚学习者的学习质量。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 85)]]
 >
-> > [!thesis-quote] 李锦转述程介明民族志研究
+> > [!thesis-quote] 李瑾转述程介明民族志研究
 > > 中国父母无论贫富，送孩子上学不只是为了学习识字和算术技能，更期望孩子成为一个了解世界、能在社会关系中良好运作、最重要的是道德上受教化的人。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 85)]]
 
 ---
