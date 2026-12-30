@@ -40,7 +40,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -89,6 +89,7 @@ updated: 2026-12-29
 > [!person-network] 关系网络
 > - **师承与渊源** [[Jeremy Bentham|杰里米·边沁]] — 密尔之父的挚友与思想导师，密尔毕生致力于修订并人道化其功利主义原则。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 48–49)]]
 > - **批评者／论敌** [[Michael Sandel|迈克尔·桑德尔]] — 认为密尔在两位功利主义哲学家中更为人道，但其对个性、品格与人类尊严的诉求实质上已背离纯粹功利主义前提。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 50–56)]]
+> - **思想交锋者** [[Immanuel Kant|伊曼努尔·康德]] — 密尔曾批评康德[[Categorical Imperative|绝对命令]]的普遍法则公式暗含后果主义，而康德立场则反驳密尔基于长期次级效用拒绝推人挡电车的理由仍把受害者视作工具。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 110–111, 121)]]
 
 ---
 
