@@ -117,6 +117,12 @@ updated: 2026-12-30
 > > - **Rawls (1988)** 坚持[[The Right and the Good|正当优先于善]]，以确保[[Pluralism|多元主义]]社会中公民平等的权利保障与国家中立。
 > > - **Heller (1987)** 批评指出“正义是骨架，美好生活则是血肉”，缺乏实质善追求的制度只是一具冰冷空洞的骨架。
 > > - **[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|Karp & Zamiska (2025)]]** 进一步批评指出，战后精英过度偏执于罗尔斯式的抽象程序正义，导致公共[[Discourse|话语]]无菌化，诱发了统治阶层的[[Culture of Disbelief|不信文化]]与[[Technological Agnosticism|技术不可知论]]，使社会丧失了维系共同体存续的[[The Sublime|崇高]]道德担当。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|(Karp & Zamiska, 2025, p. 80)]]
+>
+> > [!axis] 分配正义能否彻底剥离道德应得与机构目的
+> > 围绕罗尔斯以正当期望资格取代道德应得的路径能否完整适用于高校招生等具体制度展开交锋。
+> >
+> > - **Rawls (1971) 与 [[Ronald Dworkin|Dworkin]] (1977)** 主张无论收入分配还是大学招生都与先在道德应得无关，正义在于兑现既定规则或院校使命下的正当期望。[[Argument_Sandel_2009_AllenLane_Ch07|(Sandel, 2009, pp. 173–175)]]
+> > - **[[Argument_Sandel_2009_AllenLane|Sandel (2009)]]** 借假想坦诚拒信/录信与拍卖 10% 新生席位指出，分配正义内嵌荣誉面向且受大学等机构的独特善约束，难以彻底脱离应得与目的论争辩。[[Argument_Sandel_2009_AllenLane_Ch07|(Sandel, 2009, pp. 178–183)]]
 
 ---
 
@@ -136,6 +142,6 @@ updated: 2026-12-30
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane_Ch06|Sandel (2009, Ch. 6)]] — 以专章剖析罗尔斯无知之幕、两条正义原则、道德任意性论证及拒斥道德应得主张，检视其平等主义契约论的论证结构与争议（pp. 140–166）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch06|第 6 章]]剖析无知之幕、差异原则与道德任意性论证（pp. 140–166）；[[Argument_Sandel_2009_AllenLane_Ch07|第 7 章]]借高校平权招生与席位拍卖检验其剥离道德应得的中立规划（pp. 173–183）。
 > - [[Argument_Lim_2013_APJE|Lim (2013)]] — 结合罗尔斯前程向才能开放原则剖析新加坡教育唯才制，揭示均等主义程序承诺与精英主义效能分选之间的结构性张力。
 > - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 在回应《[[Visible Learning|可见的学习]]》规范目的争议时，指出读写与数学素养等基础目标构成罗尔斯意义上的[[Overlapping Consensus|重叠共识]]（Rawls, 1993），为有效性研究提供社会合法性基础（p. 103）。
