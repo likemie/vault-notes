@@ -146,6 +146,7 @@ updated: 2026-12-29
 ---
 
 > [!dev-timeline] 概念演变
+> - **17–18 世纪 — 经验论与功利主义的工具理性观及康德批判** 托马斯·霍布斯（Thomas Hobbes）将理性称作欲望的侦察兵，大卫·休谟（David Hume）将其称作激情的奴隶，功利主义者亦仅视理性为计算效用最大化手段的工具；[[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）据此将依赖工具理性的假言命令与无条件立法的纯粹实践理性及[[Categorical Imperative|绝对命令]]严格区分。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 118–119)]]
 > - **1920s — 社会学理论确立** [[Max Weber|马克斯·韦伯]]系统界定目的理性与价值理性，揭示现代官僚科层体制中手段计算对实质价值的压制。
 > - **1935–1950 — 海德格尔对技术计算与“持存物”的[[Ontology|本体论]]批判** 海德格尔在《[[The Origin of the Work of Art|艺术作品的本源]]》中批判传统美学与工具理性合流，将艺术降格为任人支配的“持存物”（*Bestand*），并视现代科学为将生活世界量化对象化的工具理性历史显现。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 178, 182–183, 186–187)]]
 > - **1947 — [[Frankfurt School|法兰克福学派]]批判** [[Max Horkheimer|霍克海默]]出版《理性的蚀变》，深刻剖析启蒙理性退化为征服自然与控制人群的工具理性过程。
@@ -178,11 +179,13 @@ updated: 2026-12-29
 > | [[Curricular Form]] | 概念 | 决定工具理性得以在课堂中传递与落地的深层课程组织结构。 |
 > | [[Critical Thinking]] | 概念 | 工具理性在[[Examination-Oriented Education\|应试教育]]中加以规训与降格的对象。 |
 > | [[World and Earth]] | 概念 | 海德格尔美学中以自我遮蔽的“大地”抵御工具理性计算式侵入、守护万物本真特质的本体论机制。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 182–183)]] |
+> | [[Categorical Imperative]] | 概念 | 康德以纯粹实践理性发出的无条件道德律令，与服务于既定欲望的假言命令及工具理性直接相对。[[Argument_Sandel_2009_AllenLane_Ch05\|(Sandel, 2009, pp. 118–119)]] |
 > | [[Bernstein's Theory of Pedagogic Codes]] | 理论 | 解释工具理性赖以生成的弱分类强框架教学代码理论。 |
 > | [[Michael W. Apple]] | 人物 | 批判课程研究中剖析教育知识工具化与劳动力再生产的核心学者。 |
 > | [[Basil Bernstein]] | 人物 | 提供分类与框架分析工具揭示工具理性符号控制机制的社会学家。 |
 > | [[Max Weber]] | 人物 | 界定目的理性与价值理性基础概念的经典社会学家。 |
 > | [[Martin Heidegger]] | 人物 | 批判传统美学与工具理性合流将艺术降格为“持存物”、视现代科学为工具理性历史显现的德国哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 178, 186–187)]] |
+> | [[Immanuel Kant]] | 人物 | 批驳经验论与功利主义将理性降格为欲望工具，提出先验立法的纯粹实践理性与之对举。[[Argument_Sandel_2009_AllenLane_Ch05\|(Sandel, 2009, pp. 118–119)]] |
 
 ---
 
@@ -192,3 +195,4 @@ updated: 2026-12-29
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 结合世界银行教育经济学家的折衷观点，揭示经济工具理性如何将地方情境降格为经济决策的外部注脚，阻碍深层认识论反思（p. 97）。
 > - [[Argument_Hammermeister_2002_Cambridge_Ch09|Hammermeister (2002)]] — 第 9 章析海德格尔批判传统美学与工具理性合流将艺术降格为“持存物”，并视现代科学为量化对象化生活世界的工具理性显现（pp. 178, 182–183, 186–187）。
 > - [[Argument_Zhao_2026_EDR|赵磊磊 (2026)]] — 从[[Critical Theory of Technology|技术批判视角]]剖析人工智能时代[[Top-Notch Innovative Talent|拔尖创新人才]]选拔中的工具理性僭越，揭示历史成功模板依赖与可控指标锁定如何制造同质化筛选陷阱。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch05|第 5 章]]梳理霍布斯、休谟与功利主义的工具理性观，对照康德超越手段计算的纯粹实践理性与绝对命令。

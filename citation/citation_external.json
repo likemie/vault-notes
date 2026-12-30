@@ -14369,6 +14369,8 @@
     "Hough, 1996": "Hough, 1996",
     "Houghton (1991)": "Houghton, 1991",
     "Houghton, 1991": "Houghton, 1991",
+    "House Judiciary Committee (1998)": "House Judiciary Committee, 1998",
+    "House Judiciary Committee, 1998": "House Judiciary Committee, 1998",
     "House et al. (1978)": "House et al., 1978",
     "House et al., 1978": "House et al., 1978",
     "House of Lords (2000)": "House of Lords, 2000",
@@ -16163,6 +16165,8 @@
     "Kansagra & Farley, 2012": "Kansagra & Farley, 2012",
     "Kansizoglu (2017)": "Kansizoglu, 2017",
     "Kansizoglu, 2017": "Kansizoglu, 2017",
+    "Kant (1981)": "Kant, 1981",
+    "Kant, 1981": "Kant, 1981",
     "Kao (2013)": "Kao, 2013",
     "Kao (2014)": "Kao, 2014",
     "Kao (2015)": "Kao, 2015",
@@ -31887,6 +31891,8 @@
     "UNESCO, 2026": "UNESCO, 2026",
     "UPCRC (2008)": "UPCRC, 2008",
     "UPCRC, 2008": "UPCRC, 2008",
+    "UPI (1983)": "UPI, 1983",
+    "UPI, 1983": "UPI, 1983",
     "US Copyright Office (1992)": "US Copyright Office, 1992",
     "US Copyright Office, 1992": "US Copyright Office, 1992",
     "US DOC (2000)": "US DOC, 2000",
@@ -139331,7 +139337,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch05.md"
       ],
-      "title": ""
+      "title": "Discounts for Honesty"
     },
     "Herrmann, 2004": {
       "aliases": [
@@ -143692,6 +143698,21 @@
         "wiki/methods/qualitative/Non-participant Observation.md"
       ],
       "title": ""
+    },
+    "House Judiciary Committee, 1998": {
+      "aliases": [
+        "House Judiciary Committee, 1998",
+        "House Judiciary Committee (1998)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "House Judiciary Committee, 1998"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch05.md"
+      ],
+      "title": "Impeachment Hearing Exchange Between Rep. Bob Inglis and Gregory Craig (December 8, 1998)"
     },
     "House et al., 1978": {
       "aliases": [
@@ -156800,6 +156821,21 @@
       "seen_in": [],
       "title": "The Effect of Graphic Organizers on Language Teaching and Learning Areas: A Meta-Analysis Study"
     },
+    "Kant, 1981": {
+      "aliases": [
+        "Kant, 1981",
+        "Kant (1981)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Kant, 1981"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch05.md"
+      ],
+      "title": "Duties Toward the Body in Respect of Sexual Impulse (in Lectures on Ethics)"
+    },
     "Kao, 2013": {
       "aliases": [
         "Kao, 2013",
@@ -165432,7 +165468,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch05.md"
       ],
-      "title": ""
+      "title": "Introduction, Immanuel Kant, Groundwork of the Metaphysics of Morals"
     },
     "Kortecamp, 2023": {
       "aliases": [
@@ -183529,7 +183565,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch05.md"
       ],
-      "title": ""
+      "title": "Truthfulness and Lies: What Can We Learn from Kant?"
     },
     "MacIntyre, 2007": {
       "aliases": [
@@ -273161,6 +273197,21 @@
         "wiki/concepts/university-industry-collaboration/Corporate R&D Labs.md"
       ],
       "title": ""
+    },
+    "UPI, 1983": {
+      "aliases": [
+        "UPI, 1983",
+        "UPI (1983)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "UPI, 1983"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch05.md"
+      ],
+      "title": "Misspeller Is a Spelling Bee Hero"
     },
     "US Copyright Office, 1992": {
       "aliases": [
