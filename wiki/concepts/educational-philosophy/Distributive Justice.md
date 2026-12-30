@@ -34,7 +34,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
@@ -102,6 +102,14 @@ updated: 2026-12-30
 
 ---
 
+> [!concept-proposition] 命题四｜古典目的论分配正义以公职与荣誉为核心对象，依据实践固有目的与相关卓越确立正当区分
+> **从收入财富扩展至公职、荣誉与物品目的** 区别于当代聚焦收入与财富再分配的平等主义视野，古典分配正义将关注点置于公职、荣誉以及具体社会实践中各类物品的恰当归属。
+
+> [!claim] [[Aristotle]]
+> **依据物品与城邦目的决定平等维度** [[Aristotle|亚里士多德]]（Aristotle）指出一切分配正义理论都必然做出区分，关键在于辨明何种区分合乎正义。平等者理应分得平等之物，而判定人在何种维度上平等，取决于被分配对象的固有目的（telos）：最好的长笛应配给最佳吹笛手（因为长笛旨在演奏卓越音乐，优于财富、门第、美貌或抽签），城邦最高公职与荣誉则应授予在[[Civic Virtue|公民德性]]与共同善审议中最为卓越的公民（如伯里克利）。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 186–188, 192–195)]]
+
+---
+
 > [!tension|notitle] 面对自然与社会不平等的两种分配正义立场
 > - **接纳人生本不公平（[[Milton Friedman|Friedman & Friedman]], 1980）** 承认富裕家境、精英学校与天生才华（如拳王穆罕默德·阿里）带来不公平优势，但反对政府试图矫正自然造就的不公，主张社会大众从允许强者获取高额回报的市场中获益。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 164–165)]]
 > - **以制度正义引导偶然事实（Rawls, 1971）** 指出自然分布与出身位置本身只是中性自然事实，实然不能决定应然，社会制度如何处理这些事实才构成正义与不正义的分野。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 165–166)]]
@@ -114,14 +122,17 @@ updated: 2026-12-30
 > |:-----|:-----|:-----|
 > | [[Justice as Fairness]] | 理论 | 罗尔斯提出的当代平等主义分配正义核心理论框架（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 140–166]]）。 |
 > | [[Libertarianism]] | 理论 | 主张自由市场配合形式机会平等的竞争性分配正义理论（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 153–154, 157]]）。 |
+> | [[Aristotle's Theory of Justice]] | 理论 | 以目的论与荣誉性为核心、聚焦公职荣誉与相关卓越的古典分配正义理论（[[Argument_Sandel_2009_AllenLane_Ch08\|Sandel, 2009, pp. 186–195]]）。 |
 > | [[Equality of Opportunity]] | 概念 | 区分自由至上主义形式机会平等与唯才制公平机会平等的关键分配基准（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 153–155]]）。 |
 > | [[Difference Principle]] | 概念 | 罗尔斯用以超越唯才制、将自然天赋分布视为共同资产的分配原则（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 155–157]]）。 |
 > | [[Moral Arbitrariness]] | 概念 | 检视四种分配正义体制是否受偶然运气主宰的核心规范标准（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 153–157]]）。 |
 > | [[Moral Desert]] | 概念 | 日常常识中与分配正义紧密相连的德性标准，被罗尔斯以正当期望资格取代（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 160–164]]）。 |
 > | [[Affirmative Action in Higher Education]] | 概念 | 高校平权招生与席位拍卖争议是检验分配正义能否剥离道德应得与机构目的的关键场域（[[Argument_Sandel_2009_AllenLane_Ch07\|Sandel, 2009, pp. 173–183]]）。 |
+> | [[Teleological Reasoning]] | 概念 | 亚里士多德从物品与社会实践固有目的反推正当分配标准的推理进路（[[Argument_Sandel_2009_AllenLane_Ch08\|Sandel, 2009, pp. 187–192]]）。 |
 > | [[Ronald Dworkin]] | 人物 | 将罗尔斯无应得分配正义逻辑延伸至大学招生，主张高校使命先行界定相关才绩（[[Argument_Sandel_2009_AllenLane_Ch07\|Sandel, 2009, pp. 173–177]]）。 |
+> | [[Aristotle]] | 人物 | 提出古典目的论分配正义，主张依据相关卓越分配长笛、公职与公共荣誉（[[Argument_Sandel_2009_AllenLane_Ch08\|Sandel, 2009, pp. 187–195]]）。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch06|第 6 章]]比较四种分配正义理论并剖析资格与应得之争（pp. 152–166）；[[Argument_Sandel_2009_AllenLane_Ch07|第 7 章]]借高校平权招生与席位拍卖揭示分配正义的荣誉面向与机构目的约束（pp. 173–183）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch06|第 6 章]]析四种分配正义与资格应得之争，[[Argument_Sandel_2009_AllenLane_Ch07|第 7 章]]论高校招生荣誉面向，[[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]阐释亚里士多德目的论公职与荣誉分配（pp. 152–207）。

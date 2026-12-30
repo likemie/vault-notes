@@ -73,7 +73,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-03
-updated: 2026-12-29
+updated: 2026-12-31
 ---
 
 ---
@@ -159,12 +159,21 @@ updated: 2026-12-29
 
 ---
 
+> [!concept-proposition] 命题四｜实践智慧须在公民政治参与中养成，用以在变动处境下权衡共同善并把握道德中道
+> **习惯养成与政治审议的结合** 探讨实践智慧如何弥补道德习惯与普遍规则的局限，在公共生活中连接个人品格与共同体命运。
+
+> [!claim] [[Aristotle]] & [[Michael Sandel|Sandel, M. J.]]
+> **从习惯养成到公民审议的实践智慧** 道德德性固然始于践行与习惯养成，但新情境层出不穷，把握中道要求“在恰当时间、针对恰当对象、以恰当方式和动机行恰当之事”，因此离不开针对具体变动事务的实践智慧（Phronesis）。实践智慧区别于关注普遍必然真理的科学知识，亦超越单纯利害计算，旨在当下处境中辨明可实现的人类最高善；这种面向共同体的审议能力无法居家旁观习得，必须在城邦政治中轮流统治与被统治、权衡方案并共担公共责任方能真正激活。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 198–200)]]
+
+---
+
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **课程审议命题** | 实践明智是过程模式开放探究与道德审议的[[Epistemology\|认识论]]基础 | 过程模式课程设计、TOK 知识论探究 | Aristotle; Grundy, S.; [[Bob Darwish\|Darwish, B.]] |
 > | **临床判断命题** | 教师教学机智与教育决断依赖情境化的专业实践智慧，需抵御实证主义证据等级的边缘化 | 教师专业发展、课堂即兴互动、超国家循证证据生态重构 | Schwab, J.; [[Stephen Kemmis\|Kemmis, S.]]; Biesta, G.; [[Argument_Campbell_2026_JPCC\|Campbell et al. (2026)]] |
 > | **工程手艺排障命题** | 资深工程师与技师在产线排障与仪器建造中体现深厚实践智慧 | 尖端仪器研发、先进制造工艺、[[Engineering Education\|工程教育]]实训 | Collins, H.; Weiss, R.; [[Michael Kratsios\|Kratsios, M.]] |
+> | **公民政治审议命题** | 实践智慧在公共参与中连接习惯养成、道德中道与共同善审议 | 城邦政治生活、公民教育与公共政策辩论 | Aristotle; [[Michael Sandel\|Sandel, M. J.]] |
 
 ---
 
@@ -194,6 +203,7 @@ updated: 2026-12-29
 > - [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]] — 白宫科技政策办公室战略报告，将熟练技师与工程师在现场排障与实验装置建造中的实践智慧，确立为国家创新公地与[[Engineering Education|工程教育]]不可分割的基石。
 > - [[Argument_Green_2016_IJRME|Green et al. (2016)]] — 主张将[[Systematic Review|系统综述]]的严谨程序与实践智慧的灵活性和[[Reflexivity|反思性]]相结合，提出[[Beyond Synthesis Impact Chain|超越综合影响链]]以弥合研究与实践落差。
 > - [[Argument_Lin_2026_JECNUES|林炊利 (2026)]] — 以实践智慧解释创新能力在真实科研攻关与产业实践中的生成机制，支撑教育科技人才一体推进中的“科研资源—人才培养”嵌合设计。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — 在[[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]阐释亚里士多德如何将实践智慧与道德习惯、中道判断及公民公共审议相联结（pp. 198–200）。
 
 ---
 
@@ -208,6 +218,8 @@ updated: 2026-12-29
 > | [[Process Knowledge]] | Concept | 实践智慧在工程制造与科学实验领域中的具体[[Tacit Knowledge\|默会知识]]形态。 |
 > | [[Engineering Education]] | Concept | 致力于培养具备工程科学基础与现场动手排障实践智慧的专门教育范式。 |
 > | [[Problem Solving]] | Concept | 实践智慧在面对现实劣构阻碍时开展非算法即兴决策的具体心智表征。 |
+> | [[Civic Virtue]] | Concept | 公民在城邦公共审议与共同自治中锤炼实践智慧并展现公民德性 [[Argument_Sandel_2009_AllenLane_Ch08\|(Sandel, 2009, pp. 199–200)]]。 |
+> | [[Aristotle's Theory of Justice]] | Theory | 将实践智慧确立为衔接道德习惯养成与城邦共同善审议的核心德性机制 [[Argument_Sandel_2009_AllenLane_Ch08\|(Sandel, 2009, pp. 198–200)]]。 |
 > | [[Aristotle]] | Person | 古希腊哲学集大成者，首次提出并系统界定实践明智的哲学宗师。 |
 > | [[Michael Kratsios]] | Person | 主张重振制造业现场实践智慧与国家创新公地的科技政策学者。 |
 

@@ -1231,6 +1231,8 @@
     "Antoni Verger et al., 2019": "Antoni Verger et al., 2019",
     "Antonietti et al. (2000)": "Antonietti et al., 2000",
     "Antonietti et al., 2000": "Antonietti et al., 2000",
+    "Antonin Scalia (2001)": "Antonin Scalia, 2001",
+    "Antonin Scalia, 2001": "Antonin Scalia, 2001",
     "Antonio & Castro (2023)": "Antonio & Castro, 2023",
     "Antonio & Castro, 2023": "Antonio & Castro, 2023",
     "Antonio & Prudente (2022)": "Antonio & Prudente, 2022",
@@ -15676,6 +15678,8 @@
     "John Lavis et al., 2006": "John Lavis et al., 2006",
     "John Law (1992)": "John Law, 1992",
     "John Law, 1992": "John Law, 1992",
+    "John Paul Stevens (2001)": "John Paul Stevens, 2001",
+    "John Paul Stevens, 2001": "John Paul Stevens, 2001",
     "John Rawls (1988)": "John Rawls, 1988",
     "John Rawls (2005)": "John Rawls, 2005",
     "John Rawls, 1988": "John Rawls, 1988",
@@ -17008,6 +17012,8 @@
     "Kitchin & Lauriault, 2014": "Kitchin & Lauriault, 2014",
     "Kitchin (2014)": "Kitchin, 2014",
     "Kitchin, 2014": "Kitchin, 2014",
+    "Kite (1998)": "Kite, 1998",
+    "Kite, 1998": "Kite, 1998",
     "Kitmitto (2018)": "Kitmitto, 2018",
     "Kitmitto et al. (2018)": "Kitmitto et al., 2018",
     "Kitmitto et al., 2018": "Kitmitto et al., 2018",
@@ -20335,6 +20341,7 @@
     "Martin & Graf, 2019": "Martin & Graf, 2019",
     "Martin & Vallance (2008)": "Martin & Vallance, 2008",
     "Martin & Vallance, 2008": "Martin & Vallance, 2008",
+    "Martin (1984)": "Martin, 1984",
     "Martin (1996)": "Martin, 1996",
     "Martin (2010)": "Martin, 2010",
     "Martin (2011)": "Martin, 2011",
@@ -20366,6 +20373,7 @@
     "Martin et al., 2020": "Martin et al., 2020",
     "Martin et al., 2021": "Martin et al., 2021",
     "Martin et al., 2022": "Martin et al., 2022",
+    "Martin, 1984": "Martin, 1984",
     "Martin, 1996": "Martin, 1996",
     "Martin, 2010": "Martin, 2010",
     "Martin, 2011": "Martin, 2011",
@@ -22098,6 +22106,8 @@
     "Muir, 1987": "Muir, 1987",
     "Muir, 1996": "Muir, 1996",
     "Muir, 2012": "Muir, 2012",
+    "Muirhead (2004)": "Muirhead, 2004",
+    "Muirhead, 2004": "Muirhead, 2004",
     "Muis & Duffy (2013)": "Muis & Duffy, 2013",
     "Muis & Duffy, 2013": "Muis & Duffy, 2013",
     "Muis et al. (2006)": "Muis et al., 2006",
@@ -25113,6 +25123,8 @@
     "Prenzel, 2009": "Prenzel, 2009",
     "PrepScholar (2024)": "PrepScholar, 2024",
     "PrepScholar, 2024": "PrepScholar, 2024",
+    "Pressley (1996)": "Pressley, 1996",
+    "Pressley, 1996": "Pressley, 1996",
     "Pressman & Wildavsky (1975)": "Pressman & Wildavsky, 1975",
     "Pressman & Wildavsky, 1975": "Pressman & Wildavsky, 1975",
     "Pressman & Wildawsky (1984)": "Pressman & Wildawsky, 1984",
@@ -27349,8 +27361,10 @@
     "Sancilio, 1992": "Sancilio, 1992",
     "Sanday (1993)": "Sanday, 1993",
     "Sanday, 1993": "Sanday, 1993",
+    "Sandel (1996)": "Sandel, 1996",
     "Sandel (1998)": "Sandel, 1998",
     "Sandel (2012)": "Sandel, 2012",
+    "Sandel, 1996": "Sandel, 1996",
     "Sandel, 1998": "Sandel, 1998",
     "Sandel, 2012": "Sandel, 2012",
     "Sandelowski (1996)": "Sandelowski, 1996",
@@ -33533,6 +33547,7 @@
     "Williams (1973)": "Williams, 1973",
     "Williams (1988)": "Williams, 1988",
     "Williams (1989)": "Williams, 1989",
+    "Williams (1993)": "Williams, 1993",
     "Williams (1994)": "Williams, 1994",
     "Williams (2002)": "Williams, 2002",
     "Williams (2006)": "Williams, 2006",
@@ -33549,6 +33564,7 @@
     "Williams, 1973": "Williams, 1973",
     "Williams, 1988": "Williams, 1988",
     "Williams, 1989": "Williams, 1989",
+    "Williams, 1993": "Williams, 1993",
     "Williams, 1994": "Williams, 1994",
     "Williams, 2002": "Williams, 2002",
     "Williams, 2006": "Williams, 2006",
@@ -45618,6 +45634,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/instruments/scales/Originality Scale of Visual Metaphors.md"
+      ],
+      "title": ""
+    },
+    "Antonin Scalia, 2001": {
+      "aliases": [
+        "Antonin Scalia, 2001",
+        "Antonin Scalia (2001)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Antonin Scalia, 2001"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/theories/educational-philosophy/Aristotle's Theory of Justice.md"
       ],
       "title": ""
     },
@@ -153296,6 +153327,21 @@
       ],
       "title": ""
     },
+    "John Paul Stevens, 2001": {
+      "aliases": [
+        "John Paul Stevens, 2001",
+        "John Paul Stevens (2001)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "John Paul Stevens, 2001"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/theories/educational-philosophy/Aristotle's Theory of Justice.md"
+      ],
+      "title": ""
+    },
     "John Rawls, 1988": {
       "aliases": [
         "John Rawls, 1988",
@@ -163076,6 +163122,21 @@
         "wiki/concepts/sociology-of-education/Data Infrastructure.md"
       ],
       "title": "The Data Revolution: Big Data, Open Data, Data Infrastructures and Their Consequences"
+    },
+    "Kite, 1998": {
+      "aliases": [
+        "Kite, 1998",
+        "Kite (1998)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Kite, 1998"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch08.md"
+      ],
+      "title": ""
     },
     "Kitmitto et al., 2018": {
       "aliases": [
@@ -187706,6 +187767,21 @@
       ],
       "title": ""
     },
+    "Martin, 1984": {
+      "aliases": [
+        "Martin, 1984",
+        "Martin (1984)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Martin, 1984"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch08.md"
+      ],
+      "title": ""
+    },
     "Martin, 1996": {
       "aliases": [
         "Martin, 1996",
@@ -200548,6 +200624,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-policy-reform/Educational Management Organisation.md"
+      ],
+      "title": ""
+    },
+    "Muirhead, 2004": {
+      "aliases": [
+        "Muirhead, 2004",
+        "Muirhead (2004)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Muirhead, 2004"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch08.md"
       ],
       "title": ""
     },
@@ -223082,6 +223173,21 @@
       ],
       "title": "The Complete Guide to the Coalition Application"
     },
+    "Pressley, 1996": {
+      "aliases": [
+        "Pressley, 1996",
+        "Pressley (1996)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Pressley, 1996"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch08.md"
+      ],
+      "title": ""
+    },
     "Pressman & Wildavsky, 1975": {
       "aliases": [
         "Pressman & Wildavsky, 1975",
@@ -239762,6 +239868,21 @@
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch03.md",
         "wiki/concepts/educational-policy-reform/Categorical Funding.md"
+      ],
+      "title": ""
+    },
+    "Sandel, 1996": {
+      "aliases": [
+        "Sandel, 1996",
+        "Sandel (1996)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Sandel, 1996"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch08.md"
       ],
       "title": ""
     },
@@ -285345,6 +285466,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+      ],
+      "title": ""
+    },
+    "Williams, 1993": {
+      "aliases": [
+        "Williams, 1993",
+        "Williams (1993)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Williams, 1993"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch08.md"
       ],
       "title": ""
     },

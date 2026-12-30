@@ -42,7 +42,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-29
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
@@ -116,6 +116,14 @@ updated: 2026-12-30
 
 ---
 
+> [!concept-proposition] 命题四｜亚里士多德式目的论将道德应得锚定于实践固有目的与相关卓越，并延伸为角色与本性相配的契合伦理
+> **特定卓越取代抽象优劣比较** 围绕“谁应得什么”的古典回答拒绝泛泛比较人的整体高下，要求对照被分配事物的固有目的（telos）确立相关卓越与荣誉标准。
+
+> [!claim] [[Aristotle]]
+> **长笛分配与契合伦理下的应得判准** 亚里士多德主张分配最好的长笛时无须寻找最富有、最英俊或整体上最优秀的人，只须寻找最优秀的吹笛手，因为长笛的固有目的在于演奏卓越音乐；同理，城邦最高公职与荣誉归于最具[[Civic Virtue|公民德性]]者。当这一“给予每人其所应得”的原则扩展至社会角色配置时，便体现为“契合（fit）”伦理：让人居于与其本性相契合、能展现人类潜能的角色中。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 186–188, 194–195, 200–203)]]
+
+---
+
 > [!tension] 德性立法与政府中立的张力
 > - **德性导向立场** 良好社会在危机中理应倡导互助与共担牺牲，法律可以通过限制过度贪婪来宣示共同体对恶习的不赞同。[[Argument_Sandel_2009_AllenLane_Ch01|(Sandel, 2009, pp. 7–8)]]
 > - **中立自由立场** 多元社会公民对美德与恶习存在分歧，将特定德性判断写入法律可能引发强加于人的风险；现代政治哲学家如[[Immanuel Kant|康德]]（Immanuel Kant）和[[John Rawls|罗尔斯]]（John Rawls）主张权利原则应独立于特定的善生活观念。[[Argument_Sandel_2009_AllenLane_Ch01|(Sandel, 2009, pp. 8–9)]]
@@ -127,14 +135,16 @@ updated: 2026-12-30
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Justice as Fairness]] | 理论 | 罗尔斯“作为公平的正义”明确拒斥以道德应得作为分配正义的规范基础（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 160–162]]）。 |
+> | [[Aristotle's Theory of Justice]] | 理论 | 将道德应得同实践目的（telos）、荣誉表彰与契合伦理紧密结合的古典正义理论（[[Argument_Sandel_2009_AllenLane_Ch08\|Sandel, 2009, pp. 186–188, 200–203]]）。 |
 > | [[Moral Arbitrariness]] | 概念 | 揭示天赋、努力倾向与社会价值偏好的双重偶然性，动摇唯才制道德应得主张（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 158–163]]）。 |
 > | [[Difference Principle]] | 概念 | 与道德应得相对照，要求依据惠及最不利群体的制度规则界定正当期望资格（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 160–162]]）。 |
 > | [[Public Value]] | 概念 | 以道德应得立法往往牵涉公共价值与美德评判，引发多元社会政府中立争议（[[Argument_Sandel_2009_AllenLane_Ch01\|Sandel, 2009, pp. 8–9]]）。 |
 > | [[Affirmative Action in Higher Education]] | 概念 | 大学平权招生与席位拍卖争议成为检验分配正义能否彻底剥离道德应得的试金石（[[Argument_Sandel_2009_AllenLane_Ch07\|Sandel, 2009, pp. 173–183]]）。 |
+> | [[Teleological Reasoning]] | 概念 | 通过追问物品与实践的固有目的来界定何种卓越构成正当应得依据（[[Argument_Sandel_2009_AllenLane_Ch08\|Sandel, 2009, pp. 187–188]]）。 |
 > | [[Ronald Dworkin]] | 人物 | 将罗尔斯剥离道德应得的逻辑延伸至大学录取，主张院校使命先行界定相关才绩（[[Argument_Sandel_2009_AllenLane_Ch07\|Sandel, 2009, pp. 174–175]]）。 |
 > | [[Hopwood v. Texas]] | 事实 (Event) | 围绕该案拟写的无荣誉坦诚拒信与录信直观暴露了剥离道德应得的现实张力（[[Argument_Sandel_2009_AllenLane_Ch07\|Sandel, 2009, pp. 179–181]]）。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch01|第 1 章]]借灾后涨价与勋章揭示应得底色（pp. 3–19）；[[Argument_Sandel_2009_AllenLane_Ch06|第 6 章]]剖析罗尔斯以正当资格取代应得（pp. 160–164）；[[Argument_Sandel_2009_AllenLane_Ch07|第 7 章]]借平权招生与席位拍卖揭示正义的荣誉面向与机构目的（pp. 173–183）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch01|第 1 章]]析日常应得底色，[[Argument_Sandel_2009_AllenLane_Ch06|第 6 章]]论罗尔斯以资格代应得，[[Argument_Sandel_2009_AllenLane_Ch07|第 7]]–[[Argument_Sandel_2009_AllenLane_Ch08|8 章]]借招生与亚里士多德目的论重申荣誉与相关卓越（pp. 3–19, 160–207）。

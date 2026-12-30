@@ -8767,6 +8767,18 @@
     ]
   },
   {
+    "title": "Teleological Reasoning",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Teleological Reasoning.md",
+    "aliases": [
+      "目的论推理",
+      "目的论思维",
+      "目的论",
+      "Telos",
+      "Teleology"
+    ]
+  },
+  {
     "title": "The Absolute",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/The Absolute.md",
@@ -28103,6 +28115,18 @@
     "aliases": [
       "阿多诺美学",
       "阿多诺的美学理论"
+    ]
+  },
+  {
+    "title": "Aristotle's Theory of Justice",
+    "type": "theory",
+    "path": "wiki/theories/educational-philosophy/Aristotle's Theory of Justice.md",
+    "aliases": [
+      "亚里士多德正义论",
+      "目的论正义论",
+      "目的论正义",
+      "Aristotelian Justice",
+      "Aristotelian Theory of Justice"
     ]
   },
   {
@@ -59844,6 +59868,18 @@
     "subtype": "event"
   },
   {
+    "title": "PGA Tour v. Martin",
+    "type": "fact",
+    "path": "wiki/facts/us/PGA Tour v. Martin.md",
+    "aliases": [
+      "美国职业高尔夫球协会诉马丁案",
+      "PGA巡回赛诉马丁案",
+      "凯西·马丁高尔夫球车案",
+      "Casey Martin Case"
+    ],
+    "subtype": "event"
+  },
+  {
     "title": "PISA Shock in the United States",
     "type": "fact",
     "path": "wiki/facts/us/PISA Shock in the United States.md",
@@ -64860,6 +64896,11 @@
     "title": "Argument_Sandel_2009_AllenLane_Ch07",
     "type": "argument",
     "path": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch07.md"
+  },
+  {
+    "title": "Argument_Sandel_2009_AllenLane_Ch08",
+    "type": "argument",
+    "path": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch08.md"
   },
   {
     "title": "Argument_Beywl_Zierer_2014_TranslationAndRevision",

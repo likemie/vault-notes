@@ -39,7 +39,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-29
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
@@ -88,16 +88,26 @@ updated: 2026-12-30
 
 ---
 
+> [!concept-proposition] 命题三｜城邦政治的最高目的在于借由法律习惯化与公共审议培育公民德性
+> **古典目的论中的公民德性养成** 区别于将政治视作防务同盟、贸易协定或中立权利框架的现代观念，古典政治哲学把公民德性的养成与表彰置于城邦存续的核心位置。
+
+> [!claim] [[Aristotle]]
+> **城邦的教育功能与公职荣誉分配** 在《政治学》与《尼各马可伦理学》中，亚里士多德批判寡头派唯财富论与民主派唯自由出身论，指出城邦超越了共同防务与贸易便利，其最高目的在于塑造良好公民、培育品格并实现良好生活。法律的首要任务是从青年时期起通过习惯养成塑造美德，而像伯里克利这样在公民德性与共同善审议中最为卓越者理应获得最高公职与公共承认，以此发挥良好城邦的公共教育作用；公民也唯有亲自进入公共场域轮流统治与被统治，方能锤炼[[Phronesis|实践智慧]]。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 193–200)]]
+
+---
+
 > [!entry-map] 条目关联
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Civic Obligation]] | 概念 | 兵役与陪审团等公民义务是将公民德性转化为共同牺牲与民主参与的制度载体。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, pp. 84–88)]] |
 > | [[Commodification]] | 概念 | 将公共责任与社会实践商品化会削弱其背后依托的公民德性与共同善。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, pp. 84–91)]] |
+> | [[Phronesis]] | 概念 | 公民德性的充分施展依托于在城邦公共审议与共同自治中锤炼出的实践智慧。[[Argument_Sandel_2009_AllenLane_Ch08\|(Sandel, 2009, pp. 199–200)]] |
+> | [[Aristotle's Theory of Justice]] | 理论 | 将培育与表彰公民德性确立为城邦政治的最高目的与分配公职荣誉的实质标准。[[Argument_Sandel_2009_AllenLane_Ch08\|(Sandel, 2009, pp. 193–195)]] |
 > | [[Aristotle]] | 人物 | 古代德性正义传统代表，主张在确立公正制度前须先行辨明值得尊崇的德性与美好生活。[[Argument_Sandel_2009_AllenLane_Ch01\|(Sandel, 2009, pp. 8–9)]] |
 > | [[Jean-Jacques Rousseau]] | 人物 | 警示公民以金钱替代亲身履行公共义务会损害自由并加速国家衰落。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, p. 87)]] |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — 在[[Argument_Sandel_2009_AllenLane_Ch01|第 1 章]]借灾后涨价与紫心勋章揭示德性正义在现代争议中的回归，并在[[Argument_Sandel_2009_AllenLane_Ch04|第 4 章]]剖析兵役市场化对公民德性与政治问责的侵蚀（pp. 7–10, 84–90）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch01|第 1 章]]析灾后涨价与勋章中的德性争议，[[Argument_Sandel_2009_AllenLane_Ch04|第 4 章]]论兵役市场化侵蚀公民德性，[[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]阐释亚里士多德城邦培育公民德性的目的（pp. 7–10, 84–90, 193–200）。

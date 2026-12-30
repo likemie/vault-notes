@@ -63,7 +63,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-25
-updated: 2026-12-24
+updated: 2026-12-31
 ---
 
 ---
@@ -102,6 +102,12 @@ updated: 2026-12-24
 > > [!thesis-quote] 《政治学》（*Politics*, 1260a30）
 > > 沉默是女性的光彩。（亚里士多德引索福克勒斯语）[[Argument_Darwish_2009_Queens|(Darwish, 2009, p. 5)]]
 
+> [!person-thesis] 主张三｜正义兼具目的论与荣誉性，政治参与是人类借由语言与实践智慧实现本性的必由之路
+> 在[[Aristotle's Theory of Justice|亚里士多德正义论]]中，公正分配物品、公职与荣誉须依赖[[Teleological Reasoning|目的论推理]]，依据实践的固有目的（telos）确立相关卓越标准（如最好的长笛应配给最佳吹笛手），并同时表彰值得尊崇的品格。城邦超越了共同防务同盟与经济交易协定，其最高目的在于借由法律习惯化与公共审议培育[[Civic Virtue|公民德性]]与良好生活；因为人类天生具备辨别正义与不正义的语言能力，人只有在城邦中轮流统治与被统治、锤炼[[Phronesis|实践智慧]]，方能实现自身本性。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 186–188, 193–200)]]
+>
+> > [!thesis-quote] 《政治学》（*Politics*, 1253a）
+> > 脱离城邦而孤立的人，若无力分享政治共同体的益处，或因已自给自足而无需分享，便不属于城邦的一部分，因此必然要么是野兽，要么是神明。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, p. 196)]]
+
 ---
 
 > [!citation-card] [[Joseph Tussman|约瑟夫·图斯曼]]论通识正典的选目武断性与合法性瓦解
@@ -120,6 +126,7 @@ updated: 2026-12-24
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07|Karp and Zamiska (2025)]] — 以图斯曼“为何选柏拉图而不选亚里士多德”之问为例，剖析 1960 年代高校通识正典大纲选目的武断性与合法性危机（p. 88）。
 > - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 析《诗学》在德国美学史的回响：[[Argument_Hammermeister_2002_Cambridge_Ch01|第 1]]–[[Argument_Hammermeister_2002_Cambridge_Ch02|2 章]]易观性与丑题材、[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]黑格尔与丑学、[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]卡西尔与卢卡奇重释卡塔西斯及摹仿。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — 在[[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]系统阐释亚里士多德的目的论与荣誉性正义观、城邦公民德性、实践智慧及自然奴隶制辩护（pp. 184–207）。
 
 ---
 
@@ -144,5 +151,7 @@ updated: 2026-12-24
 > | [[General Education]] | 概念 | 作为西方大学[[Western Civilization Course\|西方文明课程]]的核心正典思想家之一，其选目争议成为 1960 年代[[Canon Wars\|经典之争]]的导火索 [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07\|(Karp & Zamiska, 2025, p. 88)]]。 |
 > | [[Aesthetics of Ugliness]] | 概念 | 《诗学》（1448b）指出人对丑陋事物之精细模仿亦可产生审美快感，为后世黑格尔学派推进丑的美学提供古典依据 [[Argument_Hammermeister_2002_Cambridge_Ch05\|(Hammermeister, 2002, p. 105)]]。 |
 > | [[Philosophical Poetics\|哲学诗学]] | 概念 | 《诗学》提出易观性、卡塔西斯与摹仿说，构成西方诗学与美学传统的典范源头。 |
+> | [[Teleological Reasoning]] | 概念 | 确立从物品、社会实践与城邦的固有目的推导公正分配标准的目的论推理方法 [[Argument_Sandel_2009_AllenLane_Ch08\|(Sandel, 2009, pp. 186–192)]]。 |
+> | [[Aristotle's Theory of Justice]] | 理论 | 系统提出兼具目的论、荣誉性与契合伦理特征的古典政治与德性正义理论 [[Argument_Sandel_2009_AllenLane_Ch08\|(Sandel, 2009, pp. 186–203)]]。 |
 > | [[1968 Stanford Western Civ Reform]] | 事实 | 其正典选目代表性争议助推了 1968 年斯坦福大学废除西方文明统一必修课的改革。 |
 
