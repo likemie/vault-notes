@@ -6386,6 +6386,18 @@
     ]
   },
   {
+    "title": "Common Good",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Common Good.md",
+    "aliases": [
+      "共同善",
+      "共同善政治",
+      "Politics of the Common Good",
+      "道德参与政治",
+      "Politics of Moral Engagement"
+    ]
+  },
+  {
     "title": "Communicative Rationality",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Communicative Rationality.md",
@@ -7000,6 +7012,17 @@
     ]
   },
   {
+    "title": "Ethic of Fit",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Ethic of Fit.md",
+    "aliases": [
+      "契合伦理",
+      "目的与契合伦理",
+      "适位伦理",
+      "Justice as Fit"
+    ]
+  },
+  {
     "title": "Ethics of Care",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Ethics of Care.md",
@@ -7020,6 +7043,17 @@
       "伦理同情",
       "Mitleid",
       "Schopenhauerian Compassion"
+    ]
+  },
+  {
+    "title": "Eudaimonia",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Eudaimonia.md",
+    "aliases": [
+      "幸福",
+      "良好生活",
+      "丰盛人生",
+      "The Good Life"
     ]
   },
   {
@@ -7344,6 +7378,17 @@
       "高级快乐",
       "低级快乐",
       "Qualitative Distinction of Pleasures"
+    ]
+  },
+  {
+    "title": "Honorific Justice",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Honorific Justice.md",
+    "aliases": [
+      "荣誉性正义",
+      "正义的荣誉维度",
+      "荣誉分配",
+      "Honorific Purpose"
     ]
   },
   {
@@ -7747,6 +7792,17 @@
       "道德反思",
       "moral reflection",
       "dialectic of moral reflection"
+    ]
+  },
+  {
+    "title": "Moral Virtue",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Moral Virtue.md",
+    "aliases": [
+      "道德德性",
+      "道德美德",
+      "伦理德性",
+      "德性中道"
     ]
   },
   {
@@ -8227,6 +8283,17 @@
     ]
   },
   {
+    "title": "Polis",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Polis.md",
+    "aliases": [
+      "城邦",
+      "古典城邦",
+      "政治共同体",
+      "Political Community"
+    ]
+  },
+  {
     "title": "Politicity of Education",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Politicity of Education.md",
@@ -8412,6 +8479,18 @@
       "幸福的承诺",
       "幸福承诺",
       "promesse de bonheur"
+    ]
+  },
+  {
+    "title": "Public Reason",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Public Reason.md",
+    "aliases": [
+      "公共理性",
+      "自由主义公共理性",
+      "Liberal Public Reason",
+      "自由主义中立",
+      "Liberal Neutrality"
     ]
   },
   {
@@ -59489,6 +59568,18 @@
     "subtype": "event"
   },
   {
+    "title": "Callie Smartt Cheerleading Controversy",
+    "type": "fact",
+    "path": "wiki/facts/us/Callie Smartt Cheerleading Controversy.md",
+    "aliases": [
+      "卡莉·斯玛特啦啦队风波",
+      "安德鲁斯高中啦啦队风波",
+      "卡莉·斯玛特案",
+      "Andrews High School Cheerleading Controversy"
+    ],
+    "subtype": "event"
+  },
+  {
     "title": "Central Florida Research Park",
     "type": "fact",
     "path": "wiki/facts/us/Central Florida Research Park.md",
@@ -59694,6 +59785,18 @@
     "aliases": [
       "弗朗西斯·刘易斯高中采用国际文凭",
       "Francis Lewis IB adoption"
+    ],
+    "subtype": "event"
+  },
+  {
+    "title": "Goodridge v. Department of Public Health",
+    "type": "fact",
+    "path": "wiki/facts/us/Goodridge v. Department of Public Health.md",
+    "aliases": [
+      "古德里奇诉公共卫生部案",
+      "古德里奇案",
+      "Goodridge Case",
+      "马萨诸塞州同性婚姻案"
     ],
     "subtype": "event"
   },
@@ -64943,6 +65046,11 @@
     "title": "Argument_Sandel_2009_AllenLane_Ch09",
     "type": "argument",
     "path": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch09.md"
+  },
+  {
+    "title": "Argument_Sandel_2009_AllenLane_Ch10",
+    "type": "argument",
+    "path": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
   },
   {
     "title": "Argument_Beywl_Zierer_2014_TranslationAndRevision",

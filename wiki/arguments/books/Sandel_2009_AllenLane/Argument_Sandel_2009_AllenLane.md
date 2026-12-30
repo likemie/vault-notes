@@ -10,10 +10,10 @@ title: "Argument_Sandel_2009_AllenLane"
 argument_key: "Argument_Sandel_2009_AllenLane"
 argument_display_title: "Justice: What’s the Right Thing to Do?"
 argument_kind: "book"
-argument_related_count: 43
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#ede9fe"
+argument_related_count: 54
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 book_title: "Justice: What’s the Right Thing to Do?"
 publication_place: "London"
 publisher: "Allen Lane"
@@ -46,6 +46,12 @@ related_concepts:
   - "[[Civic Virtue]]"
   - "[[Teleological Reasoning]]"
   - "[[Phronesis]]"
+  - "[[Moral Individualism]]"
+  - "[[The Right and the Good]]"
+  - "[[Obligations of Solidarity]]"
+  - "[[Public Reason]]"
+  - "[[Commodification]]"
+  - "[[Common Good]]"
 related_persons:
   - "[[Michael Sandel]]"
   - "[[Jeremy Bentham]]"
@@ -56,6 +62,7 @@ related_persons:
   - "[[John Rawls]]"
   - "[[Milton Friedman]]"
   - "[[Ronald Dworkin]]"
+  - "[[Alasdair MacIntyre]]"
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch01]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch02]]"
@@ -65,18 +72,22 @@ related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch06]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch07]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch08]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch09]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch10]]"
 related_theories:
   - "[[Utilitarianism]]"
   - "[[Libertarianism]]"
   - "[[Kantian Ethics]]"
   - "[[Justice as Fairness]]"
   - "[[Aristotle's Theory of Justice]]"
+  - "[[Communitarianism]]"
 related_methods:
   - "[[Cost-Benefit Analysis]]"
 related_facts:
   - "[[In re Baby M]]"
   - "[[Hopwood v. Texas]]"
   - "[[PGA Tour v. Martin]]"
+  - "[[Goodridge v. Department of Public Health]]"
 status: draft
 created: 2026-12-29
 updated: 2026-12-31
@@ -112,7 +123,7 @@ updated: 2026-12-31
 > | [[Argument_Sandel_2009_AllenLane_Ch07\|第 7 章 · ARGUING AFFIRMATIVE ACTION]]（pp.167–183） | 以[[Hopwood v. Texas\|霍普伍德案]]、巴克案与斯塔雷特城住房配额案辨析[[Affirmative Action in Higher Education\|高等教育平权行动]]的测验纠偏、历史补偿与多样性三重理据，剖析[[Ronald Dworkin\|德沃金]]以院校使命界定才绩的无侵犯权利辩护，并借坦诚拒信与拍卖新生席位设想揭示[[Moral Desert\|道德应得]]的荣誉面向与大学固有的学术及公民目的。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch07_AffirmativeAction.epub) · [TXT](../../../../raw/Sandel_2009_AllenLane/Ch07_AffirmativeAction.txt) |
 > | [[Argument_Sandel_2009_AllenLane_Ch08\|第 8 章 · WHO DESERVES WHAT? / ARISTOTLE]]（pp.184–207） | 借残疾啦啦队员风波、长笛分配、城邦[[Civic Virtue\|公民德性]]、自然奴隶制辩护与[[PGA Tour v. Martin\|凯西·马丁高尔夫球车案]]系统阐释[[Aristotle's Theory of Justice\|亚里士多德正义论]]与[[Teleological Reasoning\|目的论推理]]，论证权利与分配正义难以脱离实践固有目的、[[Phronesis\|实践智慧]]及荣誉承认。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch08_Aristotle.epub) · [TXT](../../../../raw/Sandel_2009_AllenLane/Ch08_Aristotle.txt) |
 > | [[Argument_Sandel_2009_AllenLane_Ch09\|第 9 章 · WHAT DO WE OWE ONE ANOTHER? / DILEMMAS OF LOYALTY]]（pp.208–243） | 借跨国历史道歉、爱国主义、移民与“买美国货”争议及罗伯特·李与巴尔杰、卡钦斯基兄弟案例，剖析[[Moral Individualism\|道德个人主义]]与[[The Right and the Good\|正当优先于善]]的局限，系统阐发[[Communitarianism\|社群主义]]、[[Alasdair MacIntyre\|麦金太尔]]叙事自我观与[[Obligations of Solidarity\|团结义务]]。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch09_DilemmasOfLoyalty.epub) · [TXT](../../../../raw/Sandel_2009_AllenLane/Ch09_DilemmasOfLoyalty.txt) |
-> | 第 10 章 · JUSTICE AND THE COMMON GOOD（pp.244–269，含致谢） | 从公共争议出发，讨论公民如何参与关于共同善的道德辩论。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch10_CommonGood.epub) · [TXT](../../../../output/Sandel_2009_AllenLane/Ch10_CommonGood.txt) |
+> | [[Argument_Sandel_2009_AllenLane_Ch10\|第 10 章 · JUSTICE AND THE COMMON GOOD]]（pp.244–269，含致谢） | 借肯尼迪与奥巴马宗教演说对照、[[John Rawls\|罗尔斯]][[Public Reason\|公共理性]]、堕胎与干细胞争议及[[Goodridge v. Department of Public Health\|古德里奇案]]论证中立局限，综合福利、自由与德性三种进路，提出涵盖公民服务、[[Commodification\|市场边界]]、公共基础设施与道德参与的[[Common Good\|共同善政治]]。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch10_CommonGood.epub) · [TXT](../../../../raw/Sandel_2009_AllenLane/Ch10_CommonGood.txt) |
 
 ## 来源
 

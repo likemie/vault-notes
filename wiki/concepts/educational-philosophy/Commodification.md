@@ -7,7 +7,7 @@ aliases:
 summary: "将原本受公民规范、亲属伦理或人格尊严支配的物品与社会实践纳入市场买卖的过程；围绕其正当性的争论集中于不平等背景下的经济胁迫与低阶评价方式造成的贬损。"
 type: concept
 domain: "educational-philosophy"
-related_count: 17
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -22,6 +22,7 @@ related_concepts:
   - "[[Informed Consent]]"
   - "[[Commensuration]]"
   - "[[Alienation]]"
+  - "[[Common Good]]"
   - "[[Civic Virtue]]"
   - "[[Economic Coercion]]"
 related_theories:
@@ -39,11 +40,12 @@ related_facts:
   - "[[In re Baby M]]"
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch04]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch10]]"
   - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: draft
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
@@ -88,6 +90,9 @@ updated: 2026-12-30
 > [!claim] Sandel, M. J.
 > **高阶规范的两条哲学根基** 界定何种评价方式适合特定物品与实践存在两条核心路径：其一源于[[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）的自由观，以值得尊重的人格与可供使用的物件之分为道德基石；其二源于[[Aristotle|亚里士多德]]（Aristotle）的目的论正义观，主张透过辨识社会实践所服务的固有目的（如怀孕实践促进母婴情感联结）来确立恰当规范。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, p. 98)]]
 
+> [!claim] Sandel, M. J.
+> **市场推理向教育、惩戒与公民资格扩张的公共辩论** 当代市场机制正持续向传统非市场规范领域渗透，除雇佣兵、商业代孕与肾脏买卖外，还包括为薄弱学校学生在标准化考试中取得高分支付现金、按学生测验成绩向教师发放奖金、将囚犯羁押外包给营利性监狱公司，以及芝加哥大学经济学家加里·贝克尔（Gary Becker）提出的以 10 万美元出售美国公民资格的设想。由于市场化可能腐蚀教学、刑事惩戒与接纳新公民等核心实践的界定性规范，社会亟需在[[Common Good|共同善政治]]框架下展开公开辩论，明确划定市场的道德边界。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, p. 265)]]
+
 ---
 
 > [!entry-map] 条目关联
@@ -97,6 +102,7 @@ updated: 2026-12-30
 > | [[Commercial Surrogacy]] | 概念 | 检视生育与儿童商品化引发的知情同意缺陷与人格贬损争议的典型领域。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, pp. 91–101)]] |
 > | [[Civic Obligation]] | 概念 | 解释为何兵役与陪审团义务被视为不可交由市场交易的公民责任。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, pp. 84–91)]] |
 > | [[Civic Virtue]] | 概念 | 市场化外包公共责任会削弱共同牺牲与民主问责所依托的公民德性。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, pp. 84–88)]] |
+| [[Common Good]] | 概念 | 公开辩论并划定市场的道德边界、保护教育与公民实践免受市场规范改写，是共同善政治的重要支柱。[[Argument_Sandel_2009_AllenLane_Ch10\|(Sandel, 2009, p. 265)]] |
 > | [[Alienation]] | 概念 | 商业契约迫使劳动者背离生育等社会实践的固有情感目的时产生异化劳动。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, p. 97)]] |
 > | [[Libertarianism]] | 理论 | 以自愿交换尊重个人自由为由为市场扩张提供主要哲学辩护。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, pp. 75, 79, 95)]] |
 > | [[Utilitarianism]] | 理论 | 以互利交换增进总体福利为由支持市场配置，却面临多元高阶评价规范的挑战。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, pp. 75, 79–81, 98)]] |
@@ -106,4 +112,4 @@ updated: 2026-12-30
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — 在[[Argument_Sandel_2009_AllenLane_Ch04|第 4 章]]中借征兵与商业代孕两类争议，剖析自由市场的[[Economic Coercion|经济胁迫]]与高阶价值贬损两重道德边界（pp. 75–102）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch04|第 4 章]]借征兵与商业代孕析市场的[[Economic Coercion|经济胁迫]]与贬损边界，[[Argument_Sandel_2009_AllenLane_Ch10|第 10 章]]将市场边界辩论拓展至教育激励、营利监狱与公民权出售（pp. 75–102, 265）。

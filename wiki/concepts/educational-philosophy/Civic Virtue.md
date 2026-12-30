@@ -6,7 +6,7 @@ aliases:
 summary: "共同体成员在公共生活尤其是危机时刻互助合作、共担牺牲的品格与倾向；在政治哲学中构成古代德性正义传统与现代中立自由传统之间的核心张力。"
 type: concept
 domain: "educational-philosophy"
-related_count: 21
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Teleological Reasoning]]"
   - "[[Champ]]"
   - "[[Phronesis]]"
+  - "[[Common Good]]"
   - "[[Commodification]]"
 related_theories:
   - "[[Aristotle's Theory of Justice]]"
@@ -41,6 +42,7 @@ related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch01]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch04]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch08]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch10]]"
   - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: medium
 status: draft
@@ -102,11 +104,20 @@ updated: 2026-12-31
 
 ---
 
+> [!concept-proposition] 命题四｜贫富分化诱发富裕阶层退出公共空间，掏空培育公民德性的共享制度基础设施
+> **不平等的公民代价与公共复兴** 超越功利主义福利增减与自由主义假设同意，经济不平等的深层政治危害在于割裂不同阶层的日常相遇，削弱民主公民身份赖以维系的团结感。
+
+> [!claim] Sandel, M. J.
+> **公立学校、公民基础设施与共同善复兴** 传统上，公立学校与军队是来自不同经济阶层、宗教背景与族群的青年在共同制度中相互遭遇、接受非正式公民教育的场所。随着贫富差距拉大，富裕阶层纷纷转向私立学校、富裕郊区公立学校、私人俱乐部、封闭式安保社区与私家车出行，形成罗伯特·赖希（Robert B. Reich）所称的“特权阶层的退出”（secession of the privileged）。这一趋势既导致公共服务失去富裕纳税人的财政支持而趋于恶化，又使公立学校、公园、游乐场与社区中心丧失作为公民德性学校的功能。[[Common Good|共同善政治]]因而主张通过扩大公共服务计划（如美国服务队 AmeriCorps）以及向富裕群体征税重建公立学校、公共交通、图书馆与博物馆等公民基础设施，重新吸引不同阶层回归共享公共空间。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 263–268)]]
+
+---
+
 > [!entry-map] 条目关联
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Civic Obligation]] | 概念 | 兵役与陪审团等公民义务是将公民德性转化为共同牺牲与民主参与的制度载体。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, pp. 84–88)]] |
+| [[Common Good]] | 概念 | 共同善政治将培育公民德性、重建公立学校与共享公共基础设施视为应对贫富分化的核心方案。[[Argument_Sandel_2009_AllenLane_Ch10\|(Sandel, 2009, pp. 263–268)]] |
 > | [[Commodification]] | 概念 | 将公共责任与社会实践商品化会削弱其背后依托的公民德性与共同善。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, pp. 84–91)]] |
 > | [[Phronesis]] | 概念 | 公民德性的充分施展依托于在城邦公共审议与共同自治中锤炼出的实践智慧。[[Argument_Sandel_2009_AllenLane_Ch08\|(Sandel, 2009, pp. 199–200)]] |
 > | [[Aristotle's Theory of Justice]] | 理论 | 将培育与表彰公民德性确立为城邦政治的最高目的与分配公职荣誉的实质标准。[[Argument_Sandel_2009_AllenLane_Ch08\|(Sandel, 2009, pp. 193–195)]] |
@@ -116,4 +127,4 @@ updated: 2026-12-31
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch01|第 1 章]]析灾后涨价与勋章中的德性争议，[[Argument_Sandel_2009_AllenLane_Ch04|第 4 章]]论兵役市场化侵蚀公民德性，[[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]阐释亚里士多德城邦培育公民德性的目的（pp. 7–10, 84–90, 193–200）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch01|第 1 章]]、[[Argument_Sandel_2009_AllenLane_Ch04|第 4 章]]、[[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]与[[Argument_Sandel_2009_AllenLane_Ch10|第 10 章]]分别从灾后限价、兵役外包、亚里士多德城邦及特权退出与公共基础设施论公民德性（pp. 7–10, 84–90, 193–200, 263–268）。

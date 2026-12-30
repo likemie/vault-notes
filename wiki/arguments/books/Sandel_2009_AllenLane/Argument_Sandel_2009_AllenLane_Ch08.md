@@ -10,7 +10,7 @@ title: "Argument_Sandel_2009_AllenLane_Ch08"
 argument_key: "Argument_Sandel_2009_AllenLane_Ch08"
 argument_display_title: "Justice: What’s the right thing to do? Allen Lane"
 argument_kind: "book-chapter"
-argument_related_count: 26
+argument_related_count: 24
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#fef3c7"
@@ -32,25 +32,23 @@ sources:
   - "[[books/Sandel_2009_AllenLane/Sandel_2009_AllenLane|Sandel_2009_AllenLane]]"
 related_concepts:
   - "[[Teleological Reasoning]]"
+  - "[[Polis]]"
   - "[[Civic Virtue]]"
+  - "[[Moral Virtue]]"
   - "[[Habituation]]"
   - "[[Phronesis]]"
+  - "[[Ethic of Fit]]"
   - "[[Learning by Doing]]"
   - "[[Moral Desert]]"
-  - "[[Champ]]"
   - "[[Affirmative Action in Higher Education]]"
   - "[[Distributive Justice]]"
   - "[[Necessary and Sufficient Conditions]]"
-  - "[[Language Skills]]"
-  - "[[Aesthetic Contemplation]]"
-  - "[[Theoretical Standpoint]]"
-  - "[[Value Neutrality]]"
+  - "[[Champ]]"
 related_theories:
   - "[[Aristotle's Theory of Justice]]"
   - "[[Utilitarianism]]"
   - "[[Libertarianism]]"
   - "[[Justice as Fairness]]"
-  - "[[Theory of Mind]]"
 related_persons:
   - "[[Aristotle]]"
   - "[[Immanuel Kant]]"
@@ -71,7 +69,7 @@ updated: 2026-12-31
 > 谁应得什么？判断一项制度或社会实践的分配是否公正时，能否如现代中立自由主义所愿将权利与关于固有目的、荣誉、德性及良好生活的争论彻底切割？（pp. 184–187, 207）
 
 > [!claim] 核心主张
-> [[Aristotle's Theory of Justice|亚里士多德正义论]]揭示出正义在根本上兼具[[Teleological Reasoning|目的论]]与荣誉性双重特征：界定权利与分配标准必须先行追问相关社会实践的固有目的（telos），同时辩明该实践应当尊崇和奖赏何种卓越品格。从西得克萨斯州高中残疾啦啦队员卡莉·斯玛特（Callie Smartt）风波与长笛分配出发，即使现代自然科学已摒弃自然目的论，[[Teleological Reasoning|目的论推理]]仍在校园网球场、名琴归属、大学招生宗旨与体育规则争议中持续发挥效力。对[[Aristotle|亚里士多德]]（Aristotle）而言，城邦政治的最高目的在于培育[[Civic Virtue|公民德性]]与良好生活，道德德性依托法律[[Habituation|习惯化]]与公民公共审议中的[[Phronesis|实践智慧]]得以养成；尽管其以契合（fit）为自然奴隶制辩护暴露了时代偏见，契合伦理自身仍蕴含比自由主义同意伦理更严苛的工作正义批判标准。最终，美国最高法院审理[[PGA Tour v. Martin|美国职业高尔夫球协会诉马丁案]]（*PGA Tour v. Martin*）的 7 比 2 分歧与职业高尔夫界对全员乘车的激烈抵制直观表明，权利裁决终究离不开对实践本质与荣誉承认的公共辩论。（pp. 184–207）
+> [[Aristotle's Theory of Justice|亚里士多德正义论]]揭示出正义在根本上兼具[[Teleological Reasoning|目的论]]与[[Honorific Justice|荣誉性]]双重特征：界定权利与分配标准必须先行追问相关社会实践的固有目的（telos），同时辩明该实践应当尊崇和奖赏何种卓越品格。从西得克萨斯州高中残疾啦啦队员[[Callie Smartt Cheerleading Controversy|卡莉·斯玛特]]（Callie Smartt）风波与长笛分配出发，即使现代自然科学已摒弃自然目的论，[[Teleological Reasoning|目的论推理]]仍在校园网球场、名琴归属、大学招生宗旨与体育规则争议中持续发挥效力。对[[Aristotle|亚里士多德]]（Aristotle）而言，[[Polis|城邦]]政治的最高目的在于培育[[Civic Virtue|公民德性]]与[[Eudaimonia|良好生活]]，[[Moral Virtue|道德德性]]依托法律[[Habituation|习惯化]]与公民公共审议中的[[Phronesis|实践智慧]]得以养成；尽管其以[[Ethic of Fit|契合伦理]]为自然奴隶制辩护暴露了时代偏见，[[Ethic of Fit|契合伦理]]自身仍蕴含比自由主义同意伦理更严苛的工作正义批判标准。最终，美国最高法院审理[[PGA Tour v. Martin|美国职业高尔夫球协会诉马丁案]]（*PGA Tour v. Martin*）的 7 比 2 分歧与职业高尔夫界对全员乘车的激烈抵制直观表明，权利裁决终究离不开对实践本质与荣誉承认的公共辩论。（pp. 184–207）
 
 > [!concept-lens] 阅读透镜
 > - **考察对象** 西得克萨斯州安德鲁斯高中啦啦队员卡莉·斯玛特案（Pressley, 1996, pp. A1, A8; Sandel, 1996, p. 27; Sandel, 2005, pp. 97–100）、[[Aristotle|亚里士多德]]《政治学》（Aristotle, 1946）与《尼各马可伦理学》（Aristotle, 1925）、校园网球场与斯特拉迪瓦里小提琴分配思想实验、艾伦·亚历山大·米尔恩（A. A. Milne）1926 年经典童书《小熊维尼》（Milne, 1988, pp. 5–6）、大学平权招生与哈佛初创宗旨、礼仪专栏作家朱迪丝·马丁（Judith Martin）感谢信论述（Martin, 1984, p. 29）、伯纳德·威廉姆斯（Bernard Williams）奴隶制研究（Williams, 1993, pp. 103–129）、罗素·缪尔黑德（Russell Muirhead）工作正义研究（Muirhead, 2004）以及[[PGA Tour v. Martin|美国职业高尔夫球协会诉马丁案]]（*PGA Tour v. Martin*, 532 U.S. 661, 2001）。（pp. 184–207, 271, 285–286）
@@ -160,7 +158,7 @@ updated: 2026-12-31
 > [!sub-claim] 1. 球场让给校队、名琴该用来拉，日常直觉里满是目的论
 
 > [!row-contrast] 目的论推理在日常物品与自然观念中的表现对照（pp. 188–190, 271）
-> | [[Champ\|场域]]与实例 | 表面分配或解释方式 | 目的论推理揭示的深层直觉 | 当代适用边界 |
+> | 场域与实例 | 表面分配或解释方式 | 目的论推理揭示的深层直觉 | 当代适用边界 |
 > |---|---|---|---|
 > | **校园最佳网球场**（p. 189） | 设定高额场地费给最高出价者，或优先留给校长、诺贝尔奖得主科学家等校园名流 | 若两位著名科学家球技平平、勉强把球打过球网，此时校网球队前来练球，人们直觉科学家应移步次等球场，因为最佳球场在平庸球手手中形同浪费，理应由优秀球手物尽其用 | 体现物品功能与使用者技艺的适配直觉 |
 > | **斯特拉迪瓦里小提琴**（p. 189） | 富豪藏家在公开拍卖中出价击败小提琴大师伊扎克·帕尔曼（Itzhak Perlman），买下名琴仅作客厅陈设 | 即便拍卖程序完全公平，人们仍感到惋惜甚至不公，原因在于结果显得失当；背后的目的论直觉是斯特拉迪瓦里名琴生来是为了被演奏，远离演奏沦为摆设违背其本性 | 说明程序公平与目的契合之间存在张力 |
@@ -185,7 +183,7 @@ updated: 2026-12-31
 ---
 
 > [!claim|step] 论证步骤三　政治用来培养好公民，高于军事同盟和自由贸易
-> 当代政治讨论多将[[Distributive Justice|分配正义]]聚焦于收入、财富与机会，并倾向把政治视作允许公民自主选择目标的中立程序；[[Aristotle|亚里士多德]]则聚焦公职与荣誉的分配，指出城邦的最高目的在于培育[[Civic Virtue|公民德性]]与良好生活，人唯有在城邦中借由语言审议、法律[[Habituation|习惯化]]与[[Phronesis|实践智慧]]的锻炼，方能充分实现自身本性。（pp. 192–200）
+> 当代政治讨论多将[[Distributive Justice|分配正义]]聚焦于收入、财富与机会，并倾向把政治视作允许公民自主选择目标的中立程序；[[Aristotle|亚里士多德]]则聚焦公职与荣誉的分配，指出[[Polis|城邦]]的最高目的在于培育[[Civic Virtue|公民德性]]与良好生活，人唯有在城邦中借由语言审议、法律[[Habituation|习惯化]]与[[Phronesis|实践智慧]]的锻炼，方能充分实现自身本性。（pp. 192–200）
 
 > [!sub-claim] 1. 富人治国和多数决各偏一头，最高公职该给德性最出众的人
 
@@ -205,11 +203,11 @@ updated: 2026-12-31
 
 > [!chain-link] 从人类语言本性到法律习惯化养成的三层推演（Aristotle, 1946, Book I, chap. ii; Aristotle, 1925, Book II, chaps. 1, 3; pp. 195–198, 285）
 > - **一、语言本性与城邦的功能优先性**
->   自然不做无用之功，其他群居动物（如蜜蜂）虽能发声指示快乐与痛苦，唯有具备[[Language Skills|语言能力]]的人类能言说何为正义与不正义、辨明是非善恶。人无法先在沉默中领悟正义再贴上语词标签，语言本身就是人们辨识并审议善的媒介，且只能在城邦公共审议中施展。由此，城邦在功能目的上（而非时间先后上）先于个体、家庭与氏族；脱离城邦而孤立或自给自足者无法发展语言与道德审议能力，必然要么是野兽，要么是神明（pp. 195–196）。
+>   自然不做无用之功，其他群居动物（如蜜蜂）虽能发声指示快乐与痛苦，唯有具备语言能力的人类能言说何为正义与不正义、辨明是非善恶。人无法先在沉默中领悟正义再贴上语词标签，语言本身就是人们辨识并审议善的媒介，且只能在城邦公共审议中施展。由此，城邦在功能目的上（而非时间先后上）先于个体、家庭与氏族；脱离城邦而孤立或自给自足者无法发展语言与道德审议能力，必然要么是野兽，要么是神明（pp. 195–196）。
 > - **二、幸福作为合乎德性的灵魂活动**
 >   在《尼各马可伦理学》中，道德生活指向的幸福区别于功利主义的快乐净值最大化，被界定为“合乎德性的灵魂活动”。有德之人对高尚之事感到愉悦、对卑劣之事感到痛苦（例如以观看斗狗为乐属于应当克服的恶习），道德卓越在于校准快乐与痛苦的对象（pp. 196–197）。
 > - **三、做中学与立法者的习惯塑造职责**
->   既然幸福在于合乎德性的灵魂活动，道德德性便无法单靠居家读伦理书或听哲学讲座习得，正如学习吹笛、拉小提琴、烹饪（读再多食谱也成不了大厨）或喜剧表演（掌握节奏、时机、手势与语调，并观摩杰克·本尼（Jack Benny）、约翰尼·卡森（Johnny Carson）、艾迪·墨菲（Eddie Murphy）与罗宾·威廉姆斯（Robin Williams）等大师）一样，必须通过反复践行习得：“我们通过施行正义的行为变得正义，通过节制的行为变得节制，通过勇敢的行为变得勇敢。”由此，法律的首要目的在于引导公民自幼养成良好习惯；习惯化区别于机械死记，构成道德教育的第一步，最终让人体悟美德的真义（pp. 197–198）。
+>   既然幸福在于合乎德性的灵魂活动，[[Moral Virtue|道德德性]]便无法单靠居家读伦理书或听哲学讲座习得，正如学习吹笛、拉小提琴、烹饪（读再多食谱也成不了大厨）或喜剧表演（掌握节奏、时机、手势与语调，并观摩杰克·本尼（Jack Benny）、约翰尼·卡森（Johnny Carson）、艾迪·墨菲（Eddie Murphy）与罗宾·威廉姆斯（Robin Williams）等大师）一样，必须通过反复践行习得：“我们通过施行正义的行为变得正义，通过节制的行为变得节制，通过勇敢的行为变得勇敢。”由此，法律的首要目的在于引导公民自幼养成良好习惯；习惯化区别于机械死记，构成道德教育的第一步，最终让人体悟美德的真义（pp. 197–198）。
 
 > [!voice] 朱迪丝·马丁（“礼仪小姐”）论书写感谢信的习惯如何滋养真诚感激（Martin, 1984, p. 29; p. 198）
 > 我倒觉得恰恰相反，更靠谱的指望是靠坚持得体的举止慢慢养出好心肠：感谢信写得足够多，说不定哪天你心里真会泛起一丝感激之情。
@@ -222,13 +220,13 @@ updated: 2026-12-31
 
 > [!warrant] 为何习惯不足以穷尽德性，以及政治参与为何不可居家替代（Aristotle, 1925, Book II, chaps. 2, 9 & Book VI, chaps. 5–7; pp. 198–200, 285）
 > 1. **规则无法涵盖变动处境** 行动与何为对人有益之事如同医术与航海术一样毫无固定不变的程式；即便手握正确规则，人仍可能不知何时及如何适用。道德德性虽可笼统概括为极端之间的中道，但在具体处境中拿捏中道极难，要求“在恰当时间、对恰当对象、以恰当程度、恰当动机和恰当方式行恰当之事”。
-> 2. **实践智慧（[[Phronesis]]）的独特定位** 应对层出不穷的新情境需要审慎判断力，亚里士多德将这种实践智慧界定为“围绕人类之善、合乎理性且切合实际的行动能力”。它既区别于关注普遍必然事物的科学知识，也区别于[[Aesthetic Contemplation|沉思]]永恒事物的哲学思辨，更超越单纯的利害计算，旨在当下变动且具体的处境中辨明可实现的人类最高善。
-> 3. **公民自治场域的不可替代性** 公民居家旁观、在场边空想自己会支持何种政策，无法替代亲自步入公共场域权衡替代方案、辩护主张、轮流统治与被统治并共同承担共同体命运所带来的锤炼。对亚里士多德而言，政治超越了“以其他手段进行的经济学”或效用最大化工具，构成人类潜能得以展开的必由之路与良好生活不可或缺的组成部分。
+> 2. **实践智慧（[[Phronesis]]）的独特定位** 应对层出不穷的新情境需要审慎判断力，亚里士多德将这种实践智慧界定为“围绕人类之善、合乎理性且切合实际的行动能力”。它既区别于关注普遍必然事物的科学知识，也区别于沉思永恒事物的哲学思辨，更超越单纯的利害计算，旨在当下变动且具体的处境中辨明可实现的人类最高善。
+> 3. **公民自治[[Champ|场域]]的不可替代性** 公民居家旁观、在场边空想自己会支持何种政策，无法替代亲自步入公共场域权衡替代方案、辩护主张、轮流统治与被统治并共同承担共同体命运所带来的锤炼。对亚里士多德而言，政治超越了“以其他手段进行的经济学”或效用最大化工具，构成人类潜能得以展开的必由之路与良好生活不可或缺的组成部分。
 
 ---
 
 > [!claim|step] 论证步骤四　亚里士多德替奴隶制辩护是时代偏见，他的适位标尺其实比自愿契约更严
-> 亚里士多德将女性与奴隶排除在公民资格之外并为奴隶制提供哲学辩护，常被现代自由主义视作目的论思维危及自由的铁证；然而细察其论证结构可见，历史不公的长期存续（美国迟至 1865 年废除奴隶制、1920 年赋予女性选举权）虽无法为亚里士多德开脱，但自然奴隶制属于受时代偏见蒙蔽的误用，而目的与契合伦理在审视强迫奴役与现代非人道流水线工作时，反而提供了比自由主义选择与同意伦理更严苛的批判标准。（pp. 200–203）
+> 亚里士多德将女性与奴隶排除在公民资格之外并为奴隶制提供哲学辩护，常被现代自由主义视作目的论思维危及自由的铁证；然而细察其论证结构可见，历史不公的长期存续（美国迟至 1865 年废除奴隶制、1920 年赋予女性选举权）虽无法为亚里士多德开脱，但自然奴隶制属于受时代偏见蒙蔽的误用，而[[Ethic of Fit|目的与契合伦理]]在审视强迫奴役与现代非人道流水线工作时，反而提供了比自由主义选择与同意伦理更严苛的批判标准。（pp. 200–203）
 
 > [!sub-claim] 1. 得靠武力强迫正说明放错了位置，雅典战俘奴隶照样不公正
 
@@ -244,7 +242,7 @@ updated: 2026-12-31
 > [!sub-claim] 2. 就算工人自愿签字，摧残人性的鸡肉加工流水线照样不公正
 
 > [!row-contrast] 三种正义理论对高危、重复性流水线工作的规范评判（Muirhead, 2004; pp. 203, 285）
-> | [[Theoretical Standpoint\|理论立场]] | 判定流水线工作是否公正的核心标准 | 对鸡肉加工厂高危重复劳动的结论 |
+> | 理论立场 | 判定流水线工作是否公正的核心标准 | 对鸡肉加工厂高危重复劳动的结论 |
 > |---|---|---|
 > | **[[Libertarianism\|自由至上主义]]** | 工人是否自由地以劳动换取工资 | 只要雇佣合同出于自愿交换，该工作即属公正 |
 > | **[[John Rawls\|罗尔斯]][[Justice as Fairness\|作为公平的正义]]** | 自愿劳动交换是否发生在公平的背景条件之下 | 若收入分配与教育机会等背景条件公平，自愿签约即属公正 |
@@ -278,7 +276,7 @@ updated: 2026-12-31
 >
 > *It seems to me that those who support Casey Martin’s right to use a cart are ignoring the fact that we are talking about a competitive sport. … We are talking about an athletic event. And anyone who doesn’t think professional golf is an athletic sport simply hasn’t been there or done that.*
 >
-> **汤姆·凯特（[[Theory of Mind|Tom]] Kite，二十五年 PGA 巡回赛资历）**（p. 207）
+> **汤姆·凯特（Tom Kite，二十五年 PGA 巡回赛资历）**（p. 207）
 
 ---
 
@@ -286,9 +284,9 @@ updated: 2026-12-31
 
 > [!finding-cards] 第 8 章核心结论
 > 1. **正义兼具[[Teleological Reasoning|目的论]]与荣誉性双重结构** 西得克萨斯州残疾啦啦队员卡莉·斯玛特风波与[[Aristotle|亚里士多德]]长笛分配论证表明，分配公平无法停留在中立反歧视或功利聚合层面，必须先辨明社会实践的固有目的，并直面该实践所表彰与重塑的荣誉秩序。（pp. 184–192）
-> 2. **城邦政治是培育[[Civic Virtue|公民德性]]与[[Phronesis|实践智慧]]的必需[[Champ|场域]]** 政治共同体超越防务与贸易同盟，以培养良好公民和实现良好生活为最高目的；人凭借辨别是非的语言本性依赖城邦，并唯有在法律[[Habituation|习惯化]]与轮流执政的公共审议中，才能真正锤炼把握中道的[[Phronesis|实践智慧]]。（pp. 192–200）
-> 3. **契合伦理兼具历史警示与现代工作正义批判力** 亚里士多德自然奴隶制辩护属于受偏见蒙蔽的误用，但其以需要强迫作为本性错配征兆的契合伦理，不仅能批判雅典战俘奴役，更对现代高危僵化的流水线劳动提出超越自由主义同意伦理的严苛要求。（pp. 200–203）
-> 4. **当代司法权利争议难以脱离实践目的与荣誉承认** 美国最高法院在马丁案中的 7 比 2 分歧表明，法律虽力图保持[[Value Neutrality|价值中立]]，但裁定残障合理便利仍迫使法官直面高尔夫击球本质之辩，而职业高尔夫界拒绝全员乘车更印证了荣誉承认在正义争论中的深层分量。（pp. 203–207）
+> 2. **[[Polis|城邦]]政治是培育[[Civic Virtue|公民德性]]与[[Phronesis|实践智慧]]的必需场域** 政治共同体超越防务与贸易同盟，以培养良好公民和实现良好生活为最高目的；人凭借辨别是非的语言本性依赖城邦，并唯有在法律[[Habituation|习惯化]]与轮流执政的公共审议中，才能真正锤炼把握中道的[[Phronesis|实践智慧]]。（pp. 192–200）
+> 3. **[[Ethic of Fit|契合伦理]]兼具历史警示与现代工作正义批判力** 亚里士多德自然奴隶制辩护属于受偏见蒙蔽的误用，但其以需要强迫作为本性错配征兆的契合伦理，不仅能批判雅典战俘奴役，更对现代高危僵化的流水线劳动提出超越自由主义同意伦理的严苛要求。（pp. 200–203）
+> 4. **当代司法权利争议难以脱离实践目的与荣誉承认** 美国最高法院在马丁案中的 7 比 2 分歧表明，法律虽力图保持价值中立，但裁定残障合理便利仍迫使法官直面高尔夫击球本质之辩，而职业高尔夫界拒绝全员乘车更印证了荣誉承认在正义争论中的深层分量。（pp. 203–207）
 
 ---
 
@@ -299,7 +297,7 @@ updated: 2026-12-31
 >
 > *Justice is teleological. Defining rights requires us to figure out the telos (the purpose, end, or essential nature) of the social practice in question. Justice is honorific. To reason about the telos of a practice—or to argue about it—is, at least in part, to reason or argue about what virtues it should honor and reward.*
 
-> [!citation-card] [[Aristotle|亚里士多德]]论城邦培育德性的最高目的
+> [!citation-card] [[Aristotle|亚里士多德]]论[[Polis|城邦]]培育德性的最高目的
 > 凡是名副其实的城邦，都必须以培育美德为宗旨。否则，政治共同体就会沦为单纯的同盟，法律也会退化成一纸契约，只充当“人们彼此防卫权利的担保人”，成不了它本该成为的、引导城邦成员向善求公的生活准则。（Aristotle, 1946, Book III, chap. ix [1280b]; p. 193）
 >
 > *[A]ny polis which is truly so called, and is not merely one in name, must devote itself to the end of encouraging goodness. Otherwise, a political association sinks into a mere alliance… Otherwise, too, law becomes a mere covenant… “a guarantor of men’s rights against one another”—instead of being, as it should be, a rule of life such as will make the members of a polis good and just.*
