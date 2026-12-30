@@ -8739,7 +8739,9 @@
     "Dwiggins, 2015": "Dwiggins, 2015",
     "Dwight (2010)": "Dwight, 2010",
     "Dwight, 2010": "Dwight, 2010",
+    "Dworkin (1977)": "Dworkin, 1977",
     "Dworkin (2003)": "Dworkin, 2003",
+    "Dworkin, 1977": "Dworkin, 1977",
     "Dworkin, 2003": "Dworkin, 2003",
     "Dwyer (2017)": "Dwyer, 2017",
     "Dwyer, 2017": "Dwyer, 2017",
@@ -21867,6 +21869,8 @@
     "Morina et al., 2024": "Morina et al., 2024",
     "Morison et al. (2000)": "Morison et al., 2000",
     "Morison et al., 2000": "Morison et al., 2000",
+    "Morley (1984)": "Morley, 1984",
+    "Morley, 1984": "Morley, 1984",
     "Morphy & Graham (2012)": "Morphy & Graham, 2012",
     "Morphy & Graham, 2012": "Morphy & Graham, 2012",
     "Morris & Adamson (2010)": "Morris & Adamson, 2010",
@@ -25119,6 +25123,8 @@
     "Prevoo et al., 2016": "Prevoo et al., 2016",
     "Prewett (2020)": "Prewett, 2020",
     "Prewett, 2020": "Prewett, 2020",
+    "Prial (1984)": "Prial, 1984",
+    "Prial, 1984": "Prial, 1984",
     "Price (1961)": "Price, 1961",
     "Price (1963)": "Price, 1963",
     "Price (1965)": "Price, 1965",
@@ -101551,6 +101557,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Using a summer extended year program to increase learning for Title I students"
+    },
+    "Dworkin, 1977": {
+      "aliases": [
+        "Dworkin, 1977",
+        "Dworkin (1977)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Dworkin, 1977"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch07.md"
+      ],
+      "title": ""
     },
     "Dworkin, 2003": {
       "aliases": [
@@ -198799,6 +198820,21 @@
       ],
       "title": ""
     },
+    "Morley, 1984": {
+      "aliases": [
+        "Morley, 1984",
+        "Morley (1984)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Morley, 1984"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch07.md"
+      ],
+      "title": ""
+    },
     "Morphy & Graham, 2012": {
       "aliases": [
         "Morphy & Graham, 2012",
@@ -223096,6 +223132,21 @@
       "seen_in": [],
       "title": "Effectiveness of a social-emotional learning program  A mixed-method study of The Leader in Me"
     },
+    "Prial, 1984": {
+      "aliases": [
+        "Prial, 1984",
+        "Prial (1984)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Prial, 1984"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch07.md"
+      ],
+      "title": ""
+    },
     "Price Model, 1976": {
       "aliases": [
         "Price Model, 1976",
@@ -239636,6 +239687,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch07.md",
         "wiki/concepts/political-economy-geopolitics/Hard Belief.md",
         "wiki/persons/us/Michael Sandel.md"
       ],

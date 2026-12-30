@@ -100,6 +100,17 @@ updated: 2026-12-30
 
 ---
 
+> [!concept-proposition] 命题三｜分配正义的荣誉面向与社会机构的固有目的限制了对道德应得的彻底剥离
+> **平权招生与大学席位拍卖揭示的荣誉与目的论边界** 在[[Affirmative Action in Higher Education|高等教育平权行动]]争论中，[[Ronald Dworkin|罗纳德·德沃金]]（Ronald Dworkin）沿用罗尔斯剥离道德应得的进路，主张录取资格由高校自定使命界定；但将这一无荣誉、无固有目的的逻辑推向极致，会暴露出两重根本张力。
+
+> [!claim] [[Ronald Dworkin|Dworkin, R.]]
+> **高校使命界定才绩与无应得录取观** 大学录取属于服务社会目的的席位配置，高分申请者与弱势少数族裔申请者均不享有先于院校使命的道德应得。高校确立自身使命与标准后，符合综合标准者方获得正当期望资格，使命决定何种特质构成相关才绩。[[Argument_Sandel_2009_AllenLane_Ch07|(Sandel, 2009, pp. 173–175)]]
+
+> [!claim] [[Michael Sandel|Sandel, M. J.]]
+> **荣誉面向与机构固有目的对中立才绩观的双重反驳** 桑德尔指出，放弃道德应得虽有助于瓦解唯才制社会的自满傲慢，却在政治与哲学上均面临两道难关。第一，正义带有荣誉面向：桑德尔为[[Hopwood v. Texas|霍普伍德案]]拟写了剥离一切荣誉修辞的坦诚拒信与录信（将获录者比作恰好撞上社会所需特质的彩票中奖者），反衬出现实高校始终在录取通知中寄寓荣誉与嘉奖，无法彻底放弃褒奖特定德性的角色。第二，学校、军队、乐团等社会机构受其所服务的独特善约束：若仅要求无偏见轻蔑且符合院校自定使命，高价拍卖 10% 新生席位换取千万美元图书馆捐赠便会显得公平，而人们直觉该做法构成腐化，正因为大学的主要目的在于通过教学与研究促进学术与公民善，从某种意义上讲，大学颁发的每一个学位都是荣誉学位。[[Argument_Sandel_2009_AllenLane_Ch07|(Sandel, 2009, pp. 178–183)]]
+
+---
+
 > [!tension] 德性立法与政府中立的张力
 > - **德性导向立场** 良好社会在危机中理应倡导互助与共担牺牲，法律可以通过限制过度贪婪来宣示共同体对恶习的不赞同。[[Argument_Sandel_2009_AllenLane_Ch01|(Sandel, 2009, pp. 7–8)]]
 > - **中立自由立场** 多元社会公民对美德与恶习存在分歧，将特定德性判断写入法律可能引发强加于人的风险；现代政治哲学家如[[Immanuel Kant|康德]]（Immanuel Kant）和[[John Rawls|罗尔斯]]（John Rawls）主张权利原则应独立于特定的善生活观念。[[Argument_Sandel_2009_AllenLane_Ch01|(Sandel, 2009, pp. 8–9)]]
@@ -114,8 +125,11 @@ updated: 2026-12-30
 > | [[Moral Arbitrariness]] | 概念 | 揭示天赋、努力倾向与社会价值偏好的双重偶然性，动摇唯才制道德应得主张（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 158–163]]）。 |
 > | [[Difference Principle]] | 概念 | 与道德应得相对照，要求依据惠及最不利群体的制度规则界定正当期望资格（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 160–162]]）。 |
 > | [[Public Value]] | 概念 | 以道德应得立法往往牵涉公共价值与美德评判，引发多元社会政府中立争议（[[Argument_Sandel_2009_AllenLane_Ch01\|Sandel, 2009, pp. 8–9]]）。 |
+> | [[Affirmative Action in Higher Education]] | 概念 | 大学平权招生与席位拍卖争议成为检验分配正义能否彻底剥离道德应得的试金石（[[Argument_Sandel_2009_AllenLane_Ch07\|Sandel, 2009, pp. 173–183]]）。 |
+> | [[Ronald Dworkin]] | 人物 | 将罗尔斯剥离道德应得的逻辑延伸至大学录取，主张院校使命先行界定相关才绩（[[Argument_Sandel_2009_AllenLane_Ch07\|Sandel, 2009, pp. 174–175]]）。 |
+> | [[Hopwood v. Texas]] | 事实 (Event) | 围绕该案拟写的无荣誉坦诚拒信与录信直观暴露了剥离道德应得的现实张力（[[Argument_Sandel_2009_AllenLane_Ch07\|Sandel, 2009, pp. 179–181]]）。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch01|第 1 章]]借灾后涨价、紫心勋章与危机高管奖金揭示道德应得在正义争论中的基础地位（pp. 3–19）；[[Argument_Sandel_2009_AllenLane_Ch06|第 6 章]]剖析罗尔斯以正当期望资格取代道德应得的双重任意性论证及现实直觉张力（pp. 160–164）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch01|第 1 章]]借灾后涨价与勋章揭示应得底色（pp. 3–19）；[[Argument_Sandel_2009_AllenLane_Ch06|第 6 章]]剖析罗尔斯以正当资格取代应得（pp. 160–164）；[[Argument_Sandel_2009_AllenLane_Ch07|第 7 章]]借平权招生与席位拍卖揭示正义的荣誉面向与机构目的（pp. 173–183）。

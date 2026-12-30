@@ -46089,6 +46089,16 @@
     ]
   },
   {
+    "title": "Ronald Dworkin",
+    "type": "person",
+    "path": "wiki/persons/us/Ronald Dworkin.md",
+    "aliases": [
+      "罗纳德·德沃金",
+      "德沃金",
+      "Dworkin, R."
+    ]
+  },
+  {
     "title": "Rudolf Franz Flesch",
     "type": "person",
     "path": "wiki/persons/us/Rudolf Franz Flesch.md",
@@ -59605,6 +59615,17 @@
     "subtype": "event"
   },
   {
+    "title": "Hopwood v. Texas",
+    "type": "fact",
+    "path": "wiki/facts/us/Hopwood v. Texas.md",
+    "aliases": [
+      "霍普伍德诉得克萨斯州案",
+      "霍普伍德案",
+      "Cheryl J. Hopwood v. State of Texas"
+    ],
+    "subtype": "event"
+  },
+  {
     "title": "In re Baby M",
     "type": "fact",
     "path": "wiki/facts/us/In re Baby M.md",
@@ -64757,6 +64778,11 @@
     "title": "Argument_Sandel_2009_AllenLane_Ch06",
     "type": "argument",
     "path": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch06.md"
+  },
+  {
+    "title": "Argument_Sandel_2009_AllenLane_Ch07",
+    "type": "argument",
+    "path": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch07.md"
   },
   {
     "title": "Argument_Beywl_Zierer_2014_TranslationAndRevision",
