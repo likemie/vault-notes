@@ -57,7 +57,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-29
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
@@ -164,8 +164,9 @@ updated: 2026-12-30
 > >
 > > - **自由至上主义市场立场（Paul, 2007）** 强制征兵等同于宪法第十三修正案禁止的奴役，全志愿军与[[Commercial Surrogacy|商业代孕]]契约尊重成年人自愿选择，法律干预市场即侵犯个人自由。
 > > - **公平条件与公民义务反驳** 当社会存在显著机会不平等或产前信息盲区时，贫困青年参军与低收入女性代孕受制于[[Economic Coercion|生计胁迫]]与受损同意；同时，兵役属共享的[[Civic Obligation|公民义务]]，[[Commodification|商品化]]会腐蚀民主问责与高阶社会规范。
+> > - **[[Aristotle's Theory of Justice|亚里士多德契合伦理]]反驳（Muirhead, 2004）** 面对家禽加工厂流水线这类高危、重复且令人麻木的劳作，自由至上主义仅审查工人是否自愿以劳动换取工资，而目的与契合伦理主张即便出于自愿交换，违背人类本性发展的工作本身即属不正义，须加以重组。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, p. 203)]]
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch03|第 3]]、[[Argument_Sandel_2009_AllenLane_Ch04|4 章]]剖析最小国家、自我所有权与市场边界，[[Argument_Sandel_2009_AllenLane_Ch05|第 5]]、[[Argument_Sandel_2009_AllenLane_Ch06|6 章]]分别以康德自律尊严论与罗尔斯道德任意性论证批判放任市场。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch03|第 3]]–[[Argument_Sandel_2009_AllenLane_Ch04|4 章]]析最小国家、自我所有权与市场边界，[[Argument_Sandel_2009_AllenLane_Ch05|第 5]]–[[Argument_Sandel_2009_AllenLane_Ch06|6 章]]以康德与罗尔斯批判放任市场，[[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]以亚里士多德契合伦理检验自愿流水线劳动。

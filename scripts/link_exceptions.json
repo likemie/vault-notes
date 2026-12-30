@@ -4892,5 +4892,35 @@
       "sentence": "撇开宪法条文解释，直接面对在招生与雇佣中考量种族和族裔是否不正义的道德追问，支持者常提出三项理由，三者在道德分量上深浅不一，真正引发激烈交锋的是历史补偿论证与多样性论证。",
       "target": "wiki/facts/china/Zhongkao.md"
     }
+  ],
+  "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch08.md": [
+    {
+      "sentence": "场域与实例",
+      "target": "wiki/concepts/sociology-of-education/Champ.md"
+    },
+    {
+      "sentence": "**城邦政治是培育公民德性与实践智慧的必需场域** 政治共同体超越防务与贸易同盟，以培养良好公民和实现良好生活为最高目的；人凭借辨别是非的语言本性依赖城邦，并唯有在法律习惯化与轮流执政的公共审议中，才能真正锤炼把握中道的实践智慧。",
+      "target": "wiki/concepts/sociology-of-education/Champ.md"
+    },
+    {
+      "sentence": "自然不做无用之功，其他群居动物（如蜜蜂）虽能发声指示快乐与痛苦，唯有具备语言能力的人类能言说何为正义与不正义、辨明是非善恶。",
+      "target": "wiki/concepts/competency-and-assessment/Language Skills.md"
+    },
+    {
+      "sentence": "它既区别于关注普遍必然事物的科学知识，也区别于沉思永恒事物的哲学思辨，更超越单纯的利害计算，旨在当下变动且具体的处境中辨明可实现的人类最高善。",
+      "target": "wiki/concepts/educational-philosophy/Aesthetic Contemplation.md"
+    },
+    {
+      "sentence": "理论立场",
+      "target": "wiki/concepts/research-methodology/Theoretical Standpoint.md"
+    },
+    {
+      "sentence": "**当代司法权利争议难以脱离实践目的与荣誉承认** 美国最高法院在马丁案中的 7 比 2 分歧表明，法律虽力图保持价值中立，但裁定残障合理便利仍迫使法官直面高尔夫击球本质之辩，而职业高尔夫界拒绝全员乘车更印证了荣誉承认在正义争论中的深层分量。",
+      "target": "wiki/concepts/educational-philosophy/Value Neutrality.md"
+    },
+    {
+      "sentence": "**汤姆·凯特（Tom Kite，二十五年 PGA 巡回赛资历）**（p.",
+      "target": "wiki/theories/educational-psychology/Theory of Mind.md"
+    }
   ]
 }

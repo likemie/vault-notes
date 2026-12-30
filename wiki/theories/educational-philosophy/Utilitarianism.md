@@ -57,7 +57,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-29
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
@@ -164,6 +164,7 @@ updated: 2026-12-30
 > > - **[[John Stuart Mill|密尔]]（1861）** 提出高级快乐与低级快乐的质性区分，以兼具两种体验者的偏好和人类尊严感捍卫高尚生活。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 53–56)]]
 > > - **[[Michael Sandel|桑德尔]]（2009）** 借助福特平托、环保署老年折扣、圣安妮学院宿规及莎士比亚对比《辛普森一家》等案例指出，单一尺度会扭曲道德善，而密尔的高级快乐标准最终依赖独立于偏好的尊严理想。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 41–48, 54–56)]]
 > > - **[[Elizabeth Anderson|伊丽莎白·安德森]]（1990）** 主张不同物品适配质性高低有别的评价方式，按单一效用或货币尺度衡量儿童、怀孕与育儿会贬损儿童并使女性生育沦为[[Alienation|异化]]劳动（Anderson, 1990）。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, pp. 97–98)]]
+> > - **[[Aristotle's Theory of Justice|亚里士多德目的论]]（Aristotle, 1925, 1946）** 拒绝把幸福等同于快乐超过痛苦的净余额，主张幸福是合乎德性的灵魂活动、须校准快乐与痛苦的对象（如以观看斗狗为乐属恶习），且将最好长笛配给最佳吹笛手的理据在于长笛的固有目的，超越听众总快乐计算。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 188, 196–197)]]
 >
 > > [!axis] 互利市场交易能否证成兵役与代孕[[Commodification|商品化]]
 > > 功利主义主张无害于第三方的自愿交换必然增进总体福利，但付费参战与跨国代孕外包在带来显著福利增量的同时激发强烈道德反感。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, pp. 75, 79–81, 95, 100–101)]]
@@ -174,4 +175,4 @@ updated: 2026-12-30
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch02|第 2]]、[[Argument_Sandel_2009_AllenLane_Ch03|3]]、[[Argument_Sandel_2009_AllenLane_Ch04|4 章]]检验成本效益分析、征税与市场辩护困境，[[Argument_Sandel_2009_AllenLane_Ch05|第 5]]、[[Argument_Sandel_2009_AllenLane_Ch06|6 章]]详述康德义务论与罗尔斯无知之幕对功利主义的拒斥。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch02|第 2]]–[[Argument_Sandel_2009_AllenLane_Ch04|4 章]]析成本效益、征税与市场辩护，[[Argument_Sandel_2009_AllenLane_Ch05|第 5]]–[[Argument_Sandel_2009_AllenLane_Ch06|6 章]]述康德与罗尔斯拒斥，[[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]以亚里士多德目的论与德性幸福对照功利计算。

@@ -60,7 +60,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
@@ -122,7 +122,7 @@ updated: 2026-12-30
 > > 围绕罗尔斯以正当期望资格取代道德应得的路径能否完整适用于高校招生等具体制度展开交锋。
 > >
 > > - **Rawls (1971) 与 [[Ronald Dworkin|Dworkin]] (1977)** 主张无论收入分配还是大学招生都与先在道德应得无关，正义在于兑现既定规则或院校使命下的正当期望。[[Argument_Sandel_2009_AllenLane_Ch07|(Sandel, 2009, pp. 173–175)]]
-> > - **[[Argument_Sandel_2009_AllenLane|Sandel (2009)]]** 借假想坦诚拒信/录信与拍卖 10% 新生席位指出，分配正义内嵌荣誉面向且受大学等机构的独特善约束，难以彻底脱离应得与目的论争辩。[[Argument_Sandel_2009_AllenLane_Ch07|(Sandel, 2009, pp. 178–183)]]
+> > - **[[Argument_Sandel_2009_AllenLane|Sandel (2009)]]** 借假想坦诚拒信/录信与拍卖 10% 新生席位指出，分配正义内嵌荣誉面向且受大学等机构的独特善约束，难以彻底脱离应得与目的论争辩；[[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]进一步对比罗尔斯以自由选择和公平背景条件为核心的正义框架与[[Aristotle|亚里士多德]]的契合伦理，指出在鸡肉加工厂等枯燥流水线工作中，自由交易与公平背景仍不足以使工作符合人类天性。[[Argument_Sandel_2009_AllenLane_Ch07|(Sandel, 2009, pp. 178–183)]][[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 200–203)]]
 
 ---
 
@@ -142,6 +142,6 @@ updated: 2026-12-30
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch06|第 6 章]]剖析无知之幕、差异原则与道德任意性论证（pp. 140–166）；[[Argument_Sandel_2009_AllenLane_Ch07|第 7 章]]借高校平权招生与席位拍卖检验其剥离道德应得的中立规划（pp. 173–183）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch06|第 6 章]]剖析无知之幕、差异原则与道德任意性（pp. 140–166）；[[Argument_Sandel_2009_AllenLane_Ch07|第 7 章]]检验高校招生去应得规划（pp. 173–183）；[[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]以鸡肉流水线对照其选择伦理与亚里士多德契合伦理（pp. 200–203）。
 > - [[Argument_Lim_2013_APJE|Lim (2013)]] — 结合罗尔斯前程向才能开放原则剖析新加坡教育唯才制，揭示均等主义程序承诺与精英主义效能分选之间的结构性张力。
 > - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 在回应《[[Visible Learning|可见的学习]]》规范目的争议时，指出读写与数学素养等基础目标构成罗尔斯意义上的[[Overlapping Consensus|重叠共识]]（Rawls, 1993），为有效性研究提供社会合法性基础（p. 103）。

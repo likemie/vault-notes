@@ -49,7 +49,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
@@ -154,9 +154,9 @@ updated: 2026-12-30
 > > [[Ronald Dworkin|罗纳德·德沃金]]（Ronald Dworkin）将罗尔斯剥离道德应得的思路延伸至[[Affirmative Action in Higher Education|高等教育平权行动]]，主张由高校使命先行界定相关才绩与正当期望资格；桑德尔则以坦诚拒信/录信与拍卖 10% 新生席位检验这一中立规划的边界。[[Argument_Sandel_2009_AllenLane_Ch07|(Sandel, 2009, pp. 173–183)]]
 > >
 > > - **Rawls (1971) 与 Dworkin (1977)** 主张无论收入分配还是大学招生都与先在道德应得无关，正义在于兑现既定规则或院校使命下的正当期望资格。
-> > - **[[Argument_Sandel_2009_AllenLane|Sandel (2009)]]** 指出分配正义内嵌荣誉嘉奖面向，且大学、军队与乐团等机构受其服务的独特善约束，彻底剥离应得与机构目的将无从谴责拍卖入学名额等腐化行为。
+> > - **[[Argument_Sandel_2009_AllenLane|Sandel (2009)]]** 指出分配正义内嵌荣誉嘉奖面向，且大学、军队与乐团等机构受其服务的独特善约束，彻底剥离应得与机构目的将无从谴责拍卖入学名额等腐化行为；此外，在工作正义议题上，即便高危、重复的家禽加工厂流水线劳动发生在罗尔斯要求的公平背景与自愿同意之下，[[Aristotle's Theory of Justice|亚里士多德契合伦理]]仍因该工作违背人类本性而判定其不正义。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 200–203)]]
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch06|第 6 章]]梳理无知之幕、差异原则与道德任意性论证（pp. 140–166）；[[Argument_Sandel_2009_AllenLane_Ch07|第 7 章]]借平权招生、坦诚书信与席位拍卖检验其剥离应得与中立规划的边界（pp. 173–183）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch06|第 6 章]]析无知之幕与差异原则，[[Argument_Sandel_2009_AllenLane_Ch07|第 7 章]]借招生与席位拍卖检验中立规划，[[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]以亚里士多德契合伦理对照罗尔斯选择伦理与工作正义（pp. 140–203）。

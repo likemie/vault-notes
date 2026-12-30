@@ -77,7 +77,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-26
-updated: 2026-12-08
+updated: 2026-12-31
 ---
 
 ---
@@ -126,6 +126,9 @@ updated: 2026-12-08
 
 > [!claim] Dewey (1961) & [[Argument_Darwish_2009_Queens|Darwish (2009)]]
 > **经验重组与心智增长的行动性路径** [[John Dewey|杜威]]指出，最先进入个体认知且留存最深的是行动知识；但“做”必须是有目的、受[[Reflective Thinking|反思性思维]]引导的智性操作。通过构建真实问题情境（如自主设计并制造一台可投射的投石机），学习者在面对材料断裂、角度偏差等真实阻碍时，自然激发了假设检验、参数微调与同伴协商，从而使经验在持续重组中实现智性增长。[[Argument_Darwish_2009_Queens|(Dewey, 1961; Darwish, 2009, pp. 35, 44)]]
+
+> [!claim] [[Aristotle]] & [[Michael Sandel|Sandel, M. J.]]
+> **古典德性伦理中的做中学与技艺类比** 在《尼各马可伦理学》中，亚里士多德将道德德性的养成比作学习吹笛、拉小提琴、烹饪或喜剧表演：单靠阅读书籍、食谱或听讲座无法成为乐手、大厨或喜剧演员，人必须通过反复施行公正、节制与勇敢的行为来养成相应品格，并由立法者在青年时期通过习惯引导加以塑造。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 197–198)]]
 
 ---
 
@@ -215,25 +218,28 @@ updated: 2026-12-08
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[John Dewey]] | Person | 提出在做中学教育哲学的思想先驱。 |
+> | [[Aristotle]] | Person | 在《尼各马可伦理学》中以乐器演奏与技艺类比阐明道德德性须在做中学成（[[Argument_Sandel_2009_AllenLane_Ch08\|Sandel, 2009, pp. 197–198]]）。 |
 > | [[Chris Freeman]] | Person | 论述车间现场干中学与生产工程改良构成[[National Innovation System\|国家创新系统]]微观基础的核心学者。 |
 > | [[National Innovation System]] | Concept | 干中学与工艺改良在车间一线的制度化组织是国家[[Systems of Innovation\|创新系统]]区别于线性研发体系的关键。 |
 > | [[Active Learning]] | Concept | 在做中学是主动学习模型的[[Critical Thinking\|批判性思维]]与认知建构基石。 |
+> | [[Habituation]] | Concept | 古典德性伦理中通过反复践行养成良好品格的习惯化机制（[[Argument_Sandel_2009_AllenLane_Ch08\|Sandel, 2009, pp. 197–198]]）。 |
 > | [[Modern Industrial Policy]] | Concept | 干中学带来的动态规模报酬递增构成了现代产业政策补贴早期规模积累的理论依据，同时自适应规制学习构成政策落地的核心过程准则。 |
 > | [[Market Failure]] | Concept | 早期干中学过程中高昂的试错亏损与外部性外溢是导致纯私营市场投资不足的经典失灵形态。 |
 > | [[Agglomeration Externalities]] | Concept | 集群内多厂商高频的干中学经验通过劳动力流动外溢，共同催生了强大的空间集聚外部性。 |
+> | [[General Purpose Technology]] | Concept | 军方首发采购通过干中学降低成本，使集成电路等通用技术得以在民用商业市场广泛扩散。 |
+> | [[Second-Sourcing]] | Concept | 军方强制第二供应商制度迫使发明企业转移制造工艺，多厂商竞争加速了全行业的干中学进程。 |
 > | [[Taiwan Semiconductor Manufacturing Corporation]] | Fact (Organization) | 凭借庞大代工规模实现极致良率爬坡与干中学飞轮的全球晶圆代工巨擘。 |
 > | [[Fairchild Semiconductor]] | Fact (Organization) | 在半导体量产工艺中生动展现了组织化在做中学的经典微电子先驱企业。 |
 > | [[VLSI Project]] | Fact (Program) | 日本政府通过联合攻关组织五大企业共享共性工艺研发，加速国内企业跨越干中学门槛。 |
 > | [[Infrastructure Investment and Jobs Act]] | Fact (Policy) | 展现政府采购需求拉动与动态豁免规制自适应学习的现代基础设施法案。 |
 > | [[Inflation Reduction Act]] | Fact (Policy) | 在清洁能源技术中立与社会附加条件落地中体现自适应规制迭代的重大法案。 |
 > | [[CHIPS and Science Act]] | Fact (Policy) | 通过巨额直接资金支持本土先进制造跨越早期干中学高成本门槛的核心立法。 |
-> | [[General Purpose Technology]] | Concept | 军方首发采购通过干中学降低成本，使集成电路等通用技术得以在民用商业市场广泛扩散。 |
-> | [[Second-Sourcing]] | Concept | 军方强制第二供应商制度迫使发明企业转移制造工艺，多厂商竞争加速了全行业的干中学进程。 |
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Darwish_2009_Queens|Darwish (2009)]] — 详细拆解“在做中学”在[[Active Learning|主动学习]]模型中的案例与[[Reflective Thinking|反思性思维]]运作机制。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — 在[[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]阐释亚里士多德以乐器演奏、烹饪与喜剧表演类比道德德性的做中学养成机制（pp. 197–198）。
 > - [[Argument_Lecuyer_1999_HT|Lécuyer (1999)]] — 从微观企业史视角阐明高科技大规模制造车间中工程排障与工艺良率提升的组织化“在做中学”机制。
 > - [[Argument_Bown_2024_JEconPersp|Bown and Wang (2024)]] — 从[[Modern Industrial Policy|现代产业政策]]与半导体全球竞争视角，阐述干中学如何通过先进制程良率爬坡构筑动态成本壁垒，以及政府补贴介入的经济学逻辑。
 > - [[Argument_Fabrizio_Mowery_2005_REI|Fabrizio and Mowery (2005)]] — 实证阐明战后美国国防采购如何作为“学习曲线孵化器”，通过首发规模采购驱动集成电路良率爬坡与成本暴跌，最终促成其商业化外溢。
