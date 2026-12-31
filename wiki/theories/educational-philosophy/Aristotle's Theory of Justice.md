@@ -76,7 +76,7 @@ updated: 2026-12-31
 > [!dev-timeline] 理论版本与贡献
 > - **公元前 4 世纪 — 古典原初版本** [[Aristotle|亚里士多德]]在《政治学》与《尼各马可伦理学》中提出目的论正义、城邦良好生活与实践智慧，同时将契合逻辑应用于自然奴隶制辩护，将女性与奴隶排除出公民资格之外。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 187–203)]]
 > - **1993–2004 — 当代哲学重估与工作正义扩展** 伯纳德·威廉姆斯（Bernard Williams）剖析亚里士多德奴隶制辩护中的必然性与自然契合张力；罗素·缪尔黑德（Russell Muirhead）在《公正的工作》（*Just Work*）中发掘目的与契合伦理对当代危险、重复性劳作的批判潜力。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 201–203, 285)]]
-> - **1996–2009 — 公共哲学与当代法律教育争议应用** [[Michael Sandel|迈克尔·桑德尔]]（Michael J. Sandel）将亚里士多德正义论运用于解读得克萨斯州残疾啦啦队员卡莉·斯玛特风波、高校平权招生宗旨争辩及[[PGA Tour v. Martin|美国职业高尔夫球协会诉马丁案]]，用以检验现代中立自由主义的规范边界。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 184–192, 203–207)]]
+> - **1996–2009 — 公共哲学与当代法律教育争议应用** [[Michael Sandel|迈克尔·桑德尔]]（Michael J. Sandel）将亚里士多德正义论运用于解读得克萨斯州残疾啦啦队员卡莉·斯玛特风波、高校平权招生宗旨争辩、[[PGA Tour v. Martin|美国职业高尔夫球协会诉马丁案]]以及[[Goodridge v. Department of Public Health|古德里奇诉公共卫生部案]]同性婚姻裁决，借以检验现代中立自由主义的规范边界并提出[[Common Good|共同善]]政治。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 184–192, 203–207)]][[Argument_Sandel_2009_AllenLane_Ch10|(pp. 253–269)]]
 
 ---
 
@@ -157,8 +157,14 @@ updated: 2026-12-31
 > >
 > > - **规则任意论（安东宁·斯卡利亚大法官，2001 年马丁案异议）** 在马丁案异议中主张游戏除娱乐外无外在目的，其全部规则纯属任意设定，法官与公众均无法判定某条规则是否本质。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, p. 205)]]
 > > - **实践目的可辩论立场（约翰·保罗·史蒂文斯大法官，2001 年马丁案多数意见；Sandel，2009）** 主张体育与社会实践的规则旨在激发并表彰值得钦佩的技艺与美德，人们完全可以通过历史考证与规范辩论评判规则是在完善还是腐化该项实践。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 204–207)]]
+>
+> > [!axis] 同性婚姻裁决中的目的论与荣誉性承认
+> > 围绕国家应否承认同性婚姻，自由主义中立与自主选择论证在排除婚姻去官方化方案后难以独立证成现行婚姻制度，[[Goodridge v. Department of Public Health|古德里奇诉公共卫生部案]]（2003）由此展现出亚里士多德式目的论与荣誉性推理在当代司法中的不可回避性。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 253–260)]]
+> >
+> > - **自由主义中立与去官方化立场（Kinsley, 2003; Metz, 2004）** 主张国家不应对婚姻的道德价值作实质裁断，理想方案是由政府退出婚姻认证、仅提供民事结合，以免违背[[Value Neutrality|价值中立]]原则。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 254–256)]]
+> > - **亚里士多德式目的论司法推理（玛格丽特·马歇尔首席大法官，2003 年古德里奇案多数意见；Sandel, 2009）** 马萨诸塞州最高司法法院首席大法官玛格丽特·马歇尔（Margaret Marshall）指出，每桩民事婚姻都有伴侣双方与国家三位参与者，婚姻兼具公共荣誉与社会承认功能；其裁决驳斥生育能力作为婚姻必要条件（*sine qua non*）的主张，将婚姻的核心目的界定为两位伴侣彼此排他且持久的承诺，进而以同性伴侣同样符合该目的与德性为由授予同性婚姻法律地位。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 256–260)]]
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]借长笛分配、城邦德性与高尔夫球车案阐释目的论与荣誉性正义论，[[Argument_Sandel_2009_AllenLane_Ch09|第 9 章]]对照康德与罗尔斯正当优先于善原则并借叙事自我观重开亚里士多德路径（pp. 184–207, 215–218, 242–243）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]借长笛分配、城邦德性与高尔夫球车案阐释目的论与荣誉性正义论，[[Argument_Sandel_2009_AllenLane_Ch09|第 9]]–[[Argument_Sandel_2009_AllenLane_Ch10|10 章]]对照正当优先于善原则，剖析古德里奇同性婚姻案的目的论推理并提出共同善政治。

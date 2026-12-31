@@ -118,6 +118,14 @@ updated: 2026-12-31
 > >
 > > *The natural distribution is neither just nor unjust; nor is it unjust that persons are born into society at some particular position. These are simply natural facts. What is just and unjust is the way that institutions deal with these facts.*
 
+> [!person-thesis] 主张三｜在合理多元主义事实下，公民须以政治人格观与[[Public Reason|公共理性]]将私人道德与宗教信念隔离于正义辩论之外
+> 面对 20 世纪 80 年代[[Communitarianism|社群主义]]对无涉自我的批评，罗尔斯在《政治自由主义》（Rawls, 1993）中承认公民在私人生活中可能怀有难以割舍的社群与宗教依附，但主张在讨论公共正义与基本权利时，公民须以独立于私人身份的政治人格观参与审议。鉴于现代民主社会存在合理[[Pluralism|多元主义]]事实，理性公民在道德与宗教问题上难以达成一致，公民与政府均应严守[[Public Reason|公共理性]]，仅提出全体公民皆可合理接受的理由；罗尔斯并提出美国最高法院意见书检验作为衡量论证是否越界的标尺。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 247–250)]]
+>
+> > [!thesis-quote] 《政治自由主义》（Rawls, 1993, pp. 236, 254）
+> > 想检验自己守没守住公共理性，可以这么问：把我们的论证写成一份最高法院意见书，听起来像那么回事吗？大法官当然不能搬出个人道德，也不能搬出一般的道德理想和美德，这些都得当作不相干；同样，自己或别人的宗教与哲学观点也一概不能引用。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, p. 249)]]
+> >
+> > *To check whether we are following public reason we might ask: how would our argument strike us presented in the form of a supreme court opinion? … The justices cannot, of course, invoke their own personal morality, nor the ideals and virtues of morality generally. Those they must view as irrelevant. Equally, they cannot invoke their or other people’s religious or philosophical views.*
+
 ---
 
 > [!debates] 学术争议
@@ -144,6 +152,7 @@ updated: 2026-12-31
 > |:-----|:-----|:-----|
 > | [[Justice as Fairness]] | 理论 | 在《正义论》（1971）中系统创立的平等主义契约论分配正义理论（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 140–166]]）。 |
 > | [[The Right and the Good]] | 概念 | 提出正当优先于善的经典自由主义分界理论。 |
+> | [[Public Reason]] | 概念 | 在《政治自由主义》（1993）中以合理多元主义事实、政治人格观与最高法院意见书检验界定公共审议的道德克制边界（[[Argument_Sandel_2009_AllenLane_Ch10\|Sandel, 2009, pp. 247–250]]）。 |
 > | [[Veil of Ignorance]] | 概念 | 构建屏蔽特殊身份与优势信息的思想实验装置以确立平等原初状态（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 141, 150–151]]）。 |
 > | [[Difference Principle]] | 概念 | 确立仅允许惠及社会最不利成员之社会经济不平等的第二正义原则（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 151–152, 156–157]]）。 |
 > | [[Moral Arbitrariness]] | 概念 | 论证出身、社会境遇、自然天赋与社会偏好皆具道德任意性，为差异原则提供独立支撑（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 153–157, 162–163]]）。 |
@@ -156,6 +165,6 @@ updated: 2026-12-31
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch06|第 6]]–[[Argument_Sandel_2009_AllenLane_Ch08|8 章]]析无知之幕、差异原则、招生去应得与选择伦理，[[Argument_Sandel_2009_AllenLane_Ch09|第 9 章]]剖析其无涉自我、正当优先于善与二元义务观遭遇的社群主义批判（pp. 140–203, 214–225）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch06|第 6]]–[[Argument_Sandel_2009_AllenLane_Ch08|8 章]]析无知之幕、差异原则与招生去应得，[[Argument_Sandel_2009_AllenLane_Ch09|第 9]]–[[Argument_Sandel_2009_AllenLane_Ch10|10 章]]剖析无涉自我遭遇的社群主义批判及《政治自由主义》公共理性回应（pp. 140–203, 214–225, 247–250）。
 > - [[Argument_Lim_2013_APJE|Lim (2013)]] — 结合罗尔斯前程向才能开放原则剖析新加坡教育唯才制，揭示均等主义程序承诺与精英主义效能分选之间的结构性张力。
 > - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 在回应《[[Visible Learning|可见的学习]]》规范目的争议时，指出读写与数学素养等基础目标构成罗尔斯意义上的[[Overlapping Consensus|重叠共识]]（Rawls, 1993），为有效性研究提供社会合法性基础（p. 103）。

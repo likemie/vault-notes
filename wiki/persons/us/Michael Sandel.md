@@ -91,9 +91,9 @@ updated: 2026-12-31
 > - **1980年代 — [[John Rawls|罗尔斯]]批判与主体自我构成论** 解构自由主义将个体视为脱离社群历史、文化与情感依附的抽象原子假设，主张正义无法脱离具体的善观念与共同体认同。
 >   - **代表著作** *Liberalism and the Limits of Justice*（1982/1998）。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch05|(Karp & Zamiska, 2025, pp. 67–68)]]
 >   - **关键概念／方法** 构成性自我、正义的局限、善优先于权利。
-> - **1990–2000年代 — 共和主义公民身份与公共正义辨析** 批判战后美国沦为仅关注个体权利与程序公正、丧失共同体公共善与[[Civic Virtue|公民德性]]的程序共和国，并借公共争议案例系统比较福利、自由与德性三种正义进路，提出超越自然职责与自愿契约的[[Obligations of Solidarity|团结义务]]。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 220–243)]]
+> - **1990–2000年代 — 共和主义公民身份与公共正义辨析** 批判战后美国沦为仅关注个体权利与程序公正、丧失共同体公共善与[[Civic Virtue|公民德性]]的程序共和国，并借公共争议案例系统比较福利、自由与德性三种正义进路，提出超越自然职责与自愿契约的[[Obligations of Solidarity|团结义务]]，并针对晚期罗尔斯[[Public Reason|公共理性]]提出以公民服务、市场边界、公共基础设施与道德参与为核心的[[Common Good|共同善]]政治。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 220–243)]][[Argument_Sandel_2009_AllenLane_Ch10|(pp. 244–269)]]
 >   - **代表著作** *Democracy's Discontent: America in Search of a Public Philosophy*（1996）；*Justice: What’s the Right Thing to Do?*（2009）。
->   - **关键概念／方法** 公民共和主义、程序共和国、公民德性、[[Obligations of Solidarity|团结义务]]、[[Moral Reasoning|道德推理]]。
+>   - **关键概念／方法** 公民共和主义、程序共和国、公民德性、[[Obligations of Solidarity|团结义务]]、[[Moral Reasoning|道德推理]]、[[Common Good|共同善]]。
 > - **2010年代至今 — 市场道德界限、[[Market Triumphalism|市场必胜论]]与绩优制批判** 聚焦晚期资本主义市场逻辑向教育、医疗与公共治理领域的全面侵蚀，剖析科技界与商业精英在道德中立掩护下的避险逃避，指出道德真空被不受约束的市场交易所占据。
 >   - **代表著作** *What Money Can't Buy: The [[Commodification|Moral Limits of Markets]]*（2012）；*The Tyranny of Merit*（2020）。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch15|(Karp & Zamiska, 2025, pp. 171–173)]]
 >   - **关键概念／方法** [[Market Triumphalism|市场必胜论]]、市场的道德界限、公共广场道德真空、绩优暴政。
@@ -115,6 +115,14 @@ updated: 2026-12-31
 > > 我们如此急于将善的生活观念逐出公共话语，要求公民在进入公共广场时把道德和精神信念抛在身后，以至于留下的真空在很大程度上被市场的逻辑（即市场必胜论）所填补。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch15|(Karp & Zamiska, 2025, p. 172)]]
 > >
 > > *We have, as Michael Sandel of Harvard has argued, been so eager "to banish notions of [[Eudaimonia|the good life]] from public discourse," to require that "citizens leave their moral and spiritual convictions behind when they enter the public square," that the void left behind has been filled in large part by the logic of the market—what Sandel has described as "market triumphalism."*
+
+> [!person-thesis] 主张三｜正义兼具分配与恰当评价双重面向，当代民主须以共同善与道德参与政治取代价值回避
+> 综合福利、自由与德性三种正义进路，桑德尔指出自由主义[[Public Reason|公共理性]]在堕胎、胚胎干细胞研究与[[Goodridge v. Department of Public Health|古德里奇诉公共卫生部案]]同性婚姻裁决中难以回避对生命地位与婚姻目的的实质价值判断。据此，他在《正义：该如何做是好？》（2009）终章提出转向[[Common Good|共同善]]政治，主张围绕公民服务、重划[[Commodification|市场的道德边界]]、遏制特权阶层退出并重建跨阶层公共基础设施，以及以尊重异见的道德参与政治取代回避策略四项议题，重塑民主共同体的公共生活。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 244–269)]]
+>
+> > [!thesis-quote] 《正义：该如何做是好？》（Sandel, 2009, p. 261）
+> > 正义绕不开价值判断。不管大家争的是金融纾困还是紫心勋章、[[Commercial Surrogacy|商业代孕]]还是同性婚姻、平权行动还是兵役制度、高管薪酬还是坐高尔夫球车打球的权利，背后缠着的都是对荣誉和德性、自豪与承认的不同看法。正义不只关乎东西怎么分才对，也关乎事物怎么看才对。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, p. 261)]]
+> >
+> > *Justice is inescapably judgmental. Whether we’re arguing about financial bailouts or Purple Hearts, surrogate motherhood or same-sex marriage, affirmative action or military service, CEO pay or the right to use a golf cart, questions of justice are bound up with competing notions of honor and virtue, pride and recognition. Justice is not only about the right way to distribute things. It is also about the right way to value things.*
 
 ---
 
@@ -145,5 +153,7 @@ updated: 2026-12-31
 > | [[Moral Individualism]] | 概念 | 揭示康德、罗尔斯及自由至上主义共享的自由选择自我与同意伦理前提，剖析其在历史责任与忠诚议题中的盲区。[[Argument_Sandel_2009_AllenLane_Ch09\|(Sandel, 2009, pp. 213–220)]] |
 > | [[Obligations of Solidarity]] | 概念 | 提出自然职责与自愿义务之外的第三类道德责任，用以解释跨代道歉、爱国主义、同胞福利与家庭忠诚。[[Argument_Sandel_2009_AllenLane_Ch09\|(Sandel, 2009, pp. 224–240)]] |
 > | [[The Right and the Good]] | 概念 | 批判自由主义正当优先于善与价值中立方案，主张在多元社会中直接展开关于良好生活与公共善的实质辩论。[[Argument_Sandel_2009_AllenLane_Ch09\|(Sandel, 2009, pp. 215–218, 241–243)]] |
+> | [[Public Reason]] | 概念 | 批判晚期罗尔斯以政治人格观与最高法院意见书检验将道德与宗教信念隔离于公共辩论之外的中立构想。[[Argument_Sandel_2009_AllenLane_Ch10\|(Sandel, 2009, pp. 247–253)]] |
+> | [[Common Good]] | 概念 | 提出以公民服务、市场道德边界、重建跨阶层公共基础设施与道德参与政治为核心的共同善政治议程。[[Argument_Sandel_2009_AllenLane_Ch10\|(Sandel, 2009, pp. 260–269)]] |
 > | [[Communitarianism]] | 理论 | 1980 年代自由主义社群主义批判代表人物，反思无涉自我与国家中立理想并主张重构公共道德审议。[[Argument_Sandel_2009_AllenLane_Ch09\|(Sandel, 2009, pp. 220–225, 241–243)]] |
 > | 哈佛大学政府系 | 组织 | 长期任职机构。 |

@@ -47118,6 +47118,17 @@
     "subtype": "event"
   },
   {
+    "title": "Stolen Generations",
+    "type": "fact",
+    "path": "wiki/facts/australia/Stolen Generations.md",
+    "aliases": [
+      "被偷走的一代",
+      "澳大利亚被偷走的一代",
+      "澳大利亚向原住民道歉"
+    ],
+    "subtype": "event"
+  },
+  {
     "title": "Australian College of Educators",
     "type": "fact",
     "path": "wiki/facts/australia/Australian College of Educators.md",
@@ -54869,6 +54880,19 @@
     "subtype": "policy"
   },
   {
+    "title": "Operation Moses and Operation Solomon",
+    "type": "fact",
+    "path": "wiki/facts/israel/Operation Moses and Operation Solomon.md",
+    "aliases": [
+      "摩西行动与所罗门行动",
+      "摩西行动",
+      "所罗门行动",
+      "Operation Moses",
+      "Operation Solomon"
+    ],
+    "subtype": "event"
+  },
+  {
     "title": "Founding of United World College of the Adriatic",
     "type": "fact",
     "path": "wiki/facts/italy/Founding of United World College of the Adriatic.md",
@@ -59578,6 +59602,17 @@
     "subtype": "event"
   },
   {
+    "title": "Bulger Brothers Case",
+    "type": "fact",
+    "path": "wiki/facts/us/Bulger Brothers Case.md",
+    "aliases": [
+      "巴尔杰兄弟案",
+      "巴尔杰兄弟忠诚两难案",
+      "William and James Bulger Case"
+    ],
+    "subtype": "event"
+  },
+  {
     "title": "California Class Size Reduction 1996",
     "type": "fact",
     "path": "wiki/facts/us/California Class Size Reduction 1996.md",
@@ -59888,6 +59923,18 @@
     "subtype": "event"
   },
   {
+    "title": "Kaczynski Brothers Case",
+    "type": "fact",
+    "path": "wiki/facts/us/Kaczynski Brothers Case.md",
+    "aliases": [
+      "卡钦斯基兄弟案",
+      "大学炸弹客案",
+      "Unabomber Case",
+      "David and Ted Kaczynski Case"
+    ],
+    "subtype": "event"
+  },
+  {
     "title": "Kendall Square",
     "type": "fact",
     "path": "wiki/facts/us/Kendall Square.md",
@@ -60139,6 +60186,17 @@
       "Rising Above the Gathering Storm",
       "迎接风暴",
       "NASEM 2007 Rising Above the Gathering Storm"
+    ],
+    "subtype": "event"
+  },
+  {
+    "title": "Robert E. Lee Loyalty Dilemma",
+    "type": "fact",
+    "path": "wiki/facts/us/Robert E. Lee Loyalty Dilemma.md",
+    "aliases": [
+      "罗伯特·李忠诚两难",
+      "罗伯特·李选择效忠弗吉尼亚",
+      "Robert E. Lee Case"
     ],
     "subtype": "event"
   },

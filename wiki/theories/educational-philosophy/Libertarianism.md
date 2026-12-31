@@ -171,8 +171,14 @@ updated: 2026-12-31
 > > - **自由至上主义市场立场（Paul, 2007）** 强制征兵等同于宪法第十三修正案禁止的奴役，全志愿军与[[Commercial Surrogacy|商业代孕]]契约尊重成年人自愿选择，法律干预市场即侵犯个人自由。
 > > - **公平条件与公民义务反驳** 当社会存在显著机会不平等或产前信息盲区时，贫困青年参军与低收入女性代孕受制于[[Economic Coercion|生计胁迫]]与受损同意；同时，兵役属共享的[[Civic Obligation|公民义务]]，[[Commodification|商品化]]会腐蚀民主问责与高阶社会规范。
 > > - **[[Aristotle's Theory of Justice|亚里士多德契合伦理]]反驳（Muirhead, 2004）** 面对家禽加工厂流水线这类高危、重复且令人麻木的劳作，自由至上主义仅审查工人是否自愿以劳动换取工资，而目的与契合伦理主张即便出于自愿交换，违背人类本性发展的工作本身即属不正义，须加以重组。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, p. 203)]]
+>
+> > [!axis] 婚姻去官方化与自由进路对生活目的的回避
+> > 围绕同性婚姻争议，部分自由至上主义与中立自由派学者主张通过废除国家婚姻制度来恪守中立，但[[Michael Sandel|桑德尔]]指出这一方案与基于自由选择的正义进路存在共同局限。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 254–256, 260–261)]]
+> >
+> > - **婚姻去官方化立场（Kinsley, 2003; Metz, 2004）** 评论人迈克尔·金斯利（Michael Kinsley）与政治理论家塔玛拉·梅茨（Tamara Metz）主张国家应退出婚姻认证业务，将婚姻留给教会与私人社团，政府仅管理民事结合（civil union）契约，从而以理想自由至上主义方式回避对婚姻道德价值的评判。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 254–256)]]
+> > - **自由进路的道德盲区（[[Argument_Sandel_2009_AllenLane|Sandel, 2009]]）** 桑德尔将自由至上主义归入以尊重自由选择为核心的正义进路：该进路虽比功利主义更认真对待个人权利，却照单全收人们进入公共生活时的既有偏好，把目标的道德价值与[[Common Good|共同善]]排除在正义之外，并纵容市场逻辑向公民身份（如加里·贝克尔（Gary Becker）提议以 10 万美元出售美国公民身份；Becker, 2005）等非市场领域扩张。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 260–261, 265)]]
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch03|第 3]]–[[Argument_Sandel_2009_AllenLane_Ch06|6 章]]析最小国家、市场边界及康德与罗尔斯批判，[[Argument_Sandel_2009_AllenLane_Ch08|第 8]]–[[Argument_Sandel_2009_AllenLane_Ch09|9 章]]以亚里士多德契合伦理检验自愿劳动并揭示其与平等自由派共享中立国家前提。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch03|第 3]]–[[Argument_Sandel_2009_AllenLane_Ch06|6 章]]析最小国家、市场边界及康德与罗尔斯批判，[[Argument_Sandel_2009_AllenLane_Ch08|第 8]]–[[Argument_Sandel_2009_AllenLane_Ch10|10 章]]以亚里士多德契合伦理检验自愿劳动、剖析婚姻去官方化并反思自由进路的道德盲区。

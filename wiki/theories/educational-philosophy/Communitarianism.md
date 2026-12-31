@@ -149,8 +149,14 @@ updated: 2026-12-31
 > >
 > > - **沃尔泽（Walzer, 1983）** 认为自主设定成员准入与排斥条件是维持稳定品格共同体和公共福利体系的核心前提。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 231–232)]]
 > > - **开放边界与平等主义批评者（Carens, 1987）** 指出在贫富悬殊的世界中，出生地纯属道德偶然，限制移民会剥夺他国更贫困者的工作与生存机会。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 230–232, 288)]]
+>
+> > [!axis] 晚期罗尔斯的政治自由主义回应与共同善政治转向
+> > 面对 20 世纪 80 年代社群主义对无涉自我的批判，[[John Rawls|罗尔斯]]在 1993 年《政治自由主义》（Rawls, 1993）中作出重要修正，[[Michael Sandel|桑德尔]]则进一步将批判推进为建设性的[[Common Good|共同善]]政治构想。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 247–251, 260–269)]]
+> >
+> > - **罗尔斯的政治人格观回应（Rawls, 1993）** 罗尔斯在《政治自由主义》中承认公民在私人生活中可能怀有深厚的宗教与社群依附，但主张在界定公共正义原则时，公民应以独立于私人身份的政治人格参与[[Public Reason|公共理性]]审议，借此在合理多元主义事实下维系国家中立。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 247–250)]]
+> > - **桑德尔的共同善与道德参与转向（[[Argument_Sandel_2009_AllenLane|Sandel, 2009]]）** 桑德尔指出，堕胎、胚胎干细胞研究与同性婚姻等议题无法在道德中立前提下裁决，回避公共道德辩论反使宗教右翼垄断价值话语；当代民主需要转向以[[Civic Virtue|公民德性]]、公民服务、约束[[Commodification|市场边界]]、重建跨阶层公共基础设施以及尊重异见的道德参与政治为核心的[[Common Good|共同善]]政治。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 246–253, 260–269)]]
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — 在[[Argument_Sandel_2009_AllenLane_Ch09|第 9 章]]中系统阐发 1980 年代社群主义对自由主义无涉自我与中立国家的批判，整合麦金太尔叙事自我观、团结义务与沃尔泽共同体论证（pp. 220–243）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch09|第 9 章]]阐发 1980 年代社群主义对无涉自我与中立国家的批判并整合叙事自我观与团结义务，[[Argument_Sandel_2009_AllenLane_Ch10|第 10 章]]检视罗尔斯《政治自由主义》回应并提出共同善与道德参与政治构想（pp. 220–269）。
