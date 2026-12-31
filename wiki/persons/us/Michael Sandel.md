@@ -119,7 +119,7 @@ updated: 2026-12-31
 > [!person-thesis] 主张三｜正义兼具分配与恰当评价双重面向，当代民主须以共同善与道德参与政治取代价值回避
 > 综合福利、自由与德性三种正义进路，桑德尔指出自由主义[[Public Reason|公共理性]]在堕胎、胚胎干细胞研究与[[Goodridge v. Department of Public Health|古德里奇诉公共卫生部案]]同性婚姻裁决中难以回避对生命地位与婚姻目的的实质价值判断。据此，他在《正义：该如何做是好？》（2009）终章提出转向[[Common Good|共同善]]政治，主张围绕公民服务、重划[[Commodification|市场的道德边界]]、遏制特权阶层退出并重建跨阶层公共基础设施，以及以尊重异见的道德参与政治取代回避策略四项议题，重塑民主共同体的公共生活。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 244–269)]]
 >
-> > [!thesis-quote] 《正义：该如何做是好？》（Sandel, 2009, p. 261）
+> > [!thesis-quote] 《正义：该如何做是好？》（2009）
 > > 正义绕不开价值判断。不管大家争的是金融纾困还是紫心勋章、[[Commercial Surrogacy|商业代孕]]还是同性婚姻、平权行动还是兵役制度、高管薪酬还是坐高尔夫球车打球的权利，背后缠着的都是对荣誉和德性、自豪与承认的不同看法。正义不只关乎东西怎么分才对，也关乎事物怎么看才对。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, p. 261)]]
 > >
 > > *Justice is inescapably judgmental. Whether we’re arguing about financial bailouts or Purple Hearts, surrogate motherhood or same-sex marriage, affirmative action or military service, CEO pay or the right to use a golf cart, questions of justice are bound up with competing notions of honor and virtue, pride and recognition. Justice is not only about the right way to distribute things. It is also about the right way to value things.*
