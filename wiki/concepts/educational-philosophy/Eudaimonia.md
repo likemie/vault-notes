@@ -8,10 +8,10 @@ aliases:
 summary: "亚里士多德伦理学与政治哲学的终极善概念，界定为合乎德性的灵魂活动与存在方式，区别于功利主义的快乐净值最大化，以校准苦乐对象为道德核心，并依托城邦政治参与和公民德性培育得以充分实现。"
 type: concept
 domain: "educational-philosophy"
-related_count: 15
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 22
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - theme/ethics
   - theme/political-philosophy
@@ -24,8 +24,11 @@ related_concepts:
   - "[[Common Good]]"
   - "[[Phronesis]]"
   - "[[Habituation]]"
+  - "[[Public Reason]]"
+  - "[[Politics of Moral Engagement]]"
   - "[[Teleological Reasoning]]"
   - "[[Civic Virtue]]"
+  - "[[The Right and the Good]]"
   - "[[Moral Virtue]]"
 related_theories:
   - "[[Utilitarianism]]"
@@ -35,9 +38,13 @@ related_instruments: []
 related_persons:
   - "[[Aristotle]]"
   - "[[Michael Sandel]]"
+  - "[[Immanuel Kant]]"
+  - "[[John Rawls]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch08]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch10]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch09]]"
   - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: draft
@@ -105,7 +112,7 @@ updated: 2026-12-31
 > **正义争论终究牵涉对良好生活的辨明** 无论是城邦公职分配还是大学招生与体育规则裁决，关于正义与权利的公共争论往往不可避免地转化为对社会机构宗旨、分配之物以及应当表彰之美德的争论。即便现代法律竭力在这些议题上保持中立，脱离对良好生活本质的辩论，人们往往难以说清何为正义。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 187, 207)]]
 
 > [!claim] Sandel, M. J.
-> **堕胎、干细胞与同性婚姻争议中的良好生活审议** 现代政治自由主义试图通过[[Public Reason|公共理性]]将正义与良好生活彻底剥离，但在堕胎、胚胎干细胞研究与[[Goodridge v. Department of Public Health|古德里奇同性婚姻案]]中，权利界定必然预设对生命起点或婚姻目的的实质判断；公正社会无法单靠功利最大化或选择自由达成，必须依托[[Common Good|道德参与政治]]共同审议良好生活的意义并建立容纳必然分歧的公共文化。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 251–261, 268–269)]]
+> **堕胎、干细胞与同性婚姻争议中的良好生活审议** 现代政治自由主义试图通过[[Public Reason|公共理性]]将正义与良好生活彻底剥离，但在堕胎、胚胎干细胞研究与古德里奇同性婚姻案中，权利界定必然预设对生命起点或婚姻目的的实质判断；公正社会无法单靠功利最大化或选择自由达成，必须依托[[Politics of Moral Engagement|道德参与政治]]共同审议良好生活的意义并建立容纳必然分歧的公共文化。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 251–261, 268–269)]]
 
 ---
 
@@ -119,7 +126,7 @@ updated: 2026-12-31
 
 > [!tension|notitle] 核心张力
 > - **古典[[Teleological Reasoning|目的论]]善观（亚里士多德）** 认为正义、政治与教育皆以良好生活为实质归宿，如《政治学》卷七（1323a）主张在考察理想政体之前须先确定最值得向往的生活方式，公共制度理应积极培育[[Civic Virtue|公民德性]]与高尚品格。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 187, 193–194)]]; [[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, p. 215)]]
-> - **现代中立自由主义** 康德与罗尔斯主张公共政治与法律框架应在各种关于良好生活的构想之间保持中立，确立[[The Right and the Good|正当优先于善]]，避免将特定善观强加于持不同价值观的公民。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 187, 192–193)]]; [[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 215–218)]]
+> - **现代中立自由主义** [[Immanuel Kant|康德]]与[[John Rawls|罗尔斯]]主张公共政治与法律框架应在各种关于良好生活的构想之间保持中立，确立[[The Right and the Good|正当优先于善]]，避免将特定善观强加于持不同价值观的公民。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 187, 192–193)]]; [[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 215–218)]]
 
 ---
 

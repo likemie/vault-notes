@@ -6404,9 +6404,7 @@
     "aliases": [
       "共同善",
       "共同善政治",
-      "Politics of the Common Good",
-      "道德参与政治",
-      "Politics of Moral Engagement"
+      "Politics of the Common Good"
     ]
   },
   {
@@ -6667,6 +6665,16 @@
       "知识的规训与更新",
       "disciplina",
       "doctrina"
+    ]
+  },
+  {
+    "title": "Disestablishment of Marriage",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Disestablishment of Marriage.md",
+    "aliases": [
+      "婚姻去官方化",
+      "婚姻私有化",
+      "Privatization of Marriage"
     ]
   },
   {
@@ -8325,6 +8333,16 @@
       "politicidade da educação",
       "inherent politicity of education",
       "politicity"
+    ]
+  },
+  {
+    "title": "Politics of Moral Engagement",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Politics of Moral Engagement.md",
+    "aliases": [
+      "道德参与政治",
+      "回避政治",
+      "Politics of Avoidance"
     ]
   },
   {
@@ -25541,6 +25559,16 @@
       "科学资本",
       "科学资本理论",
       "science capital framework"
+    ]
+  },
+  {
+    "title": "Secession of the Privileged",
+    "type": "concept",
+    "path": "wiki/concepts/sociology-of-education/Secession of the Privileged.md",
+    "aliases": [
+      "特权阶层的退出",
+      "富裕阶层的退出",
+      "Secession by the Privileged"
     ]
   },
   {
@@ -60197,6 +60225,17 @@
       "罗伯特·李忠诚两难",
       "罗伯特·李选择效忠弗吉尼亚",
       "Robert E. Lee Case"
+    ],
+    "subtype": "event"
+  },
+  {
+    "title": "Robert F. Kennedy's 1968 University of Kansas Speech",
+    "type": "fact",
+    "path": "wiki/facts/us/Robert F. Kennedy's 1968 University of Kansas Speech.md",
+    "aliases": [
+      "罗伯特·肯尼迪 1968 年堪萨斯大学演说",
+      "罗伯特·肯尼迪堪萨斯大学演说",
+      "RFK GNP Speech"
     ],
     "subtype": "event"
   },

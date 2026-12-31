@@ -11,9 +11,9 @@ subtype: event
 region: us
 fact_region: "us"
 fact_kind: "event"
-fact_related_count: 7
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 11
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
 tags:
   - region/us
@@ -22,8 +22,12 @@ tags:
   - theme/law
 related_concepts:
   - "[[Public Reason]]"
+  - "[[Discourse]]"
   - "[[Teleological Reasoning]]"
+  - "[[Disestablishment of Marriage]]"
+  - "[[Necessary and Sufficient Conditions]]"
 related_theories:
+  - "[[Libertarianism]]"
   - "[[Aristotle's Theory of Justice]]"
 related_methods: []
 related_instruments: []
@@ -43,12 +47,12 @@ updated: 2026-12-31
 ---
 
 > [!claim] 核心定性
-> 古德里奇诉公共卫生部案（*Hillary Goodridge v. Department of Public Health*, 440 Mass. 309, 2003）是马萨诸塞州最高司法法院作出的里程碑式判决，使马萨诸塞州成为美国首个在法律上承认同性婚姻的州。该案多数意见在哲学上极具标本意义：判决开篇试图恪守自由主义[[Public Reason|公共理性]]与选择自由话语，实质论证却拒绝取消官方婚姻制度，转而步入[[Aristotle|亚里士多德]]式[[Teleological Reasoning|目的论推理]]，将民事婚姻的核心目的界定为排他且持久的相爱承诺，并正面肯定同性关系值得社会荣誉与尊重。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 254, 256–260)]]
+> 古德里奇诉公共卫生部案（*Hillary Goodridge v. Department of Public Health*, 440 Mass. 309, 2003）是马萨诸塞州最高司法法院作出的里程碑式判决，使马萨诸塞州成为美国首个在法律上承认同性婚姻的州。该案多数意见在哲学上极具标本意义：判决开篇试图恪守自由主义[[Public Reason|公共理性]]与选择自由[[Discourse|话语]]，实质论证却拒绝取消官方婚姻制度，转而步入[[Aristotle|亚里士多德]]式[[Teleological Reasoning|目的论推理]]，将民事婚姻的核心目的界定为排他且持久的相爱承诺，并正面肯定同性关系值得社会荣誉与尊重。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 254, 256–260)]]
 
 > [!event-context] 事件背景
 > - **时间跨度 / 空间地理** 2003 年由美国马萨诸塞州最高司法法院（Supreme Judicial Court of Massachusetts）作出终审判决。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 254, 256, 291)]]
 > - **核心当事主体** 原告希拉里·古德里奇（Hillary Goodridge）等申请结婚许可的同性伴侣、被告马萨诸塞州公共卫生部（Department of Public Health），以及撰写多数意见书的首席大法官玛格丽特·马歇尔（Margaret Marshall）。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 256–260, 291)]]
-> - **法律与制度背景** 围绕国家对婚姻的政策选择存在三种可能：仅承认一男一女传统婚姻、同时承认同性与异性婚姻，以及采纳自由至上主义方案废除官方婚姻承认（即婚姻去官方化，disestablishment of marriage）。在马萨诸塞州之前，部分州仅向同性伴侣提供民事结合或家庭伴侣法律保障，未授予官方婚姻身份。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 254–256)]]
+> - **法律与制度背景** 围绕国家对婚姻的政策选择存在三种可能：仅承认一男一女传统婚姻、同时承认同性与异性婚姻，以及采纳[[Libertarianism|自由至上主义]]方案废除官方婚姻承认（即[[Disestablishment of Marriage|婚姻去官方化]]，disestablishment of marriage）。在马萨诸塞州之前，部分州仅向同性伴侣提供民事结合或家庭伴侣法律保障，未授予官方婚姻身份。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 254–256)]]
 > - **直接导火索** 原告同性伴侣遭州公共卫生部拒绝核发结婚证，遂就州婚姻法将同性伴侣排除在民事婚姻之外是否违背个人自主与法律平等提起诉讼。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 256–257)]]
 
 ---
@@ -65,7 +69,7 @@ updated: 2026-12-31
 >
 > *In a real sense, there are three partners to every civil marriage: two willing spouses and an approving State. Civil marriage is at once a deeply personal commitment to another human being and a highly public celebration of the ideals of mutuality, companionship, intimacy, fidelity, and family.*
 
-> [!citation-card] 玛格丽特·马歇尔首席大法官反驳生育为婚姻必要条件
+> [!citation-card] 玛格丽特·马歇尔首席大法官反驳生育为婚姻[[Necessary and Sufficient Conditions|必要条件]]
 > 申请结婚证的异性伴侣从未被询问其通过性交生育子女的能力或意愿。生育能力从未作为结婚条件，也构不成离婚理由……民事婚姻不可或缺的核心要素在于配偶彼此间排他且持久的承诺，生育子女则处于次要地位。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, p. 259)]]
 >
 > *Heterosexual couples who apply for marriage licenses are not asked about “their ability or intention to conceive children by coitus. Fertility is not a condition of marriage, nor is it grounds for divorce. … it is the exclusive and permanent commitment of the marriage partners to one another, not the begetting of children, that is the sine qua non of civil marriage.”*

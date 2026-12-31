@@ -8,10 +8,10 @@ aliases:
 summary: "20世纪80年代兴起的当代自由主义批判传统，反对无涉自我与正当优先于善的中立政治，主张以叙事自我观、团结义务与共同体善观念重塑正义与公共审议。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 27
-theory_related_level: 2
-theory_related_stars: "⭐⭐"
-theory_related_color: "#e0e7ff"
+theory_related_count: 34
+theory_related_level: 3
+theory_related_stars: "💎"
+theory_related_color: "#ede9fe"
 tags:
   - theory/educational-philosophy
   - theory/political-philosophy
@@ -34,10 +34,15 @@ related_concepts:
   - "[[Contractual Reciprocity]]"
   - "[[Cultural Relativism]]"
   - "[[Reflexivity]]"
+  - "[[Common Good]]"
+  - "[[Public Reason]]"
+  - "[[Civic Virtue]]"
+  - "[[Politics of Moral Engagement]]"
 related_theories:
   - "[[Justice as Fairness]]"
   - "[[Kantian Ethics]]"
   - "[[Libertarianism]]"
+  - "[[Pluralism]]"
 related_methods: []
 related_instruments: []
 related_persons:
@@ -48,10 +53,12 @@ related_persons:
   - "[[Michael Sandel]]"
   - "[[Alasdair MacIntyre]]"
   - "[[Michael Walzer]]"
-related_facts: []
+related_facts:
+  - "[[Stolen Generations]]"
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch09]]"
   - "[[Argument_Sandel_2009_AllenLane]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch10]]"
 confidence: high
 status: draft
 created: 2026-12-31
@@ -74,7 +81,7 @@ updated: 2026-12-31
 > [!theory-origin] 提出者如何形成理论
 > - **提出者与原始文本** 20 世纪 80 年代（[[John Rawls|约翰·罗尔斯]]《正义论》出版约十年后），[[Michael Sandel|迈克尔·桑德尔]]（Michael J. Sandel）、[[Alasdair MacIntyre|阿拉斯代尔·麦金太尔]]（Alasdair MacIntyre，《追寻美德》，*After Virtue*, 1981）与[[Michael Walzer|迈克尔·沃尔泽]]（Michael Walzer，《正义诸领域》，*Spheres of Justice*, 1983）等学者系统挑战自由主义的无涉自我与中立国家理想，在学界被称为当代自由主义的社群主义批评者。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 220–223, 231–232)]]
 > - **原初问题** 自由主义通过确立自由独立自我与权利框架有效抵御了种姓、阶层、继承身份与宗教强迫的压迫，却在解释跨代历史道歉与赔偿、普通公民的政治义务、爱国主义与亲友忠诚时陷入困境。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 213–215, 220–224)]]
-> - **理论资源与材料** 理论资源方面汲取[[Aristotle|亚里士多德]]目的论伦理（正义离不开良好生活与德性培育）与[[Jean-Jacques Rousseau|让-雅克·卢梭]]《政治经济学论》（1755）关于爱国主义凝聚同胞情谊的论述；经验材料方面依托战后德国大屠杀赔偿、澳大利亚向“被偷走的一代”道歉、美国奴隶制道歉争议、以色列营救埃塞俄比亚犹太人、美墨边境移民与“买美国货”法案以及罗伯特·李、巴尔杰兄弟与卡钦斯基兄弟等道德两难案例。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 208–212, 226–240)]]
+> - **理论资源与材料** 理论资源方面汲取[[Aristotle|亚里士多德]]目的论伦理（正义离不开良好生活与德性培育）与[[Jean-Jacques Rousseau|让-雅克·卢梭]]《政治经济学论》（1755）关于爱国主义凝聚同胞情谊的论述；经验材料方面依托战后德国大屠杀赔偿、澳大利亚向“[[Stolen Generations|被偷走的一代]]”道歉、美国奴隶制道歉争议、以色列营救埃塞俄比亚犹太人、美墨边境移民与“买美国货”法案以及罗伯特·李、巴尔杰兄弟与卡钦斯基兄弟等道德两难案例。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 208–212, 226–240)]]
 > - **形成路径** 社群主义批评者先从公共争议逆向揭示[[Moral Individualism|道德个人主义]]的隐含前提（自由即仅受自愿义务约束），再引入麦金太尔的叙事自我观替代意愿论人格观，继而确立不以同意为前提的[[Obligations of Solidarity|团结义务]]，最终将批判从义务来源推进至否定国家[[Value Neutrality|价值中立]]、呼吁公共生活重新展开实质道德参与。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 213–243)]]
 
 ---
@@ -150,11 +157,11 @@ updated: 2026-12-31
 > > - **沃尔泽（Walzer, 1983）** 认为自主设定成员准入与排斥条件是维持稳定品格共同体和公共福利体系的核心前提。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 231–232)]]
 > > - **开放边界与平等主义批评者（Carens, 1987）** 指出在贫富悬殊的世界中，出生地纯属道德偶然，限制移民会剥夺他国更贫困者的工作与生存机会。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 230–232, 288)]]
 >
-> > [!axis] 晚期罗尔斯的政治自由主义回应与共同善政治转向
+> > [!axis] 晚期罗尔斯的政治自由主义回应与[[Common Good|共同善政治]]转向
 > > 面对 20 世纪 80 年代社群主义对无涉自我的批判，[[John Rawls|罗尔斯]]在 1993 年《政治自由主义》（Rawls, 1993）中作出重要修正，[[Michael Sandel|桑德尔]]则进一步将批判推进为建设性的[[Common Good|共同善]]政治构想。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 247–251, 260–269)]]
 > >
-> > - **罗尔斯的政治人格观回应（Rawls, 1993）** 罗尔斯在《政治自由主义》中承认公民在私人生活中可能怀有深厚的宗教与社群依附，但主张在界定公共正义原则时，公民应以独立于私人身份的政治人格参与[[Public Reason|公共理性]]审议，借此在合理多元主义事实下维系国家中立。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 247–250)]]
-> > - **桑德尔的共同善与道德参与转向（[[Argument_Sandel_2009_AllenLane|Sandel, 2009]]）** 桑德尔指出，堕胎、胚胎干细胞研究与同性婚姻等议题无法在道德中立前提下裁决，回避公共道德辩论反使宗教右翼垄断价值话语；当代民主需要转向以[[Civic Virtue|公民德性]]、公民服务、约束[[Commodification|市场边界]]、重建跨阶层公共基础设施以及尊重异见的道德参与政治为核心的[[Common Good|共同善]]政治。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 246–253, 260–269)]]
+> > - **罗尔斯的政治人格观回应（Rawls, 1993）** 罗尔斯在《政治自由主义》中承认公民在私人生活中可能怀有深厚的宗教与社群依附，但主张在界定公共正义原则时，公民应以独立于私人身份的政治人格参与[[Public Reason|公共理性]]审议，借此在合理[[Pluralism|多元主义]]事实下维系国家中立。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 247–250)]]
+> > - **桑德尔的共同善与道德参与转向（[[Argument_Sandel_2009_AllenLane|Sandel, 2009]]）** 桑德尔指出，堕胎、胚胎干细胞研究与同性婚姻等议题无法在道德中立前提下裁决，回避公共道德辩论反使宗教右翼垄断价值话语；当代民主需要转向以[[Civic Virtue|公民德性]]、公民服务、约束市场边界、重建跨阶层公共基础设施以及尊重异见的[[Politics of Moral Engagement|道德参与政治]]为核心的[[Common Good|共同善]]政治。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 246–253, 260–269)]]
 
 ---
 

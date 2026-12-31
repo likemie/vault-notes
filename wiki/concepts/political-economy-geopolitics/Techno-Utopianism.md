@@ -7,10 +7,10 @@ aliases:
 summary: "一种认为前沿科学与数字技术能够自发超越政治冲突、社会层级并解决人类一切生存与治理难题的意识形态信念。在硅谷演进中，它从早期反主流文化的去中心化赋权理想，逐渐异化为回避国家安全责任、退缩至狭隘功利主义与快消消费算法的市场神话。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 21
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - concept/political-economy
   - theme/silicon-valley
@@ -18,6 +18,7 @@ tags:
   - theme/ideology
 related_concepts:
   - "[[Paradigm]]"
+  - "[[Polis]]"
   - "[[Technological Republic]]"
   - "[[Hard Power]]"
   - "[[Public Value]]"
@@ -28,6 +29,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Innovation Desert]]"
   - "[[Intellectual Capital]]"
+  - "[[Politics of Moral Engagement]]"
   - "[[Discourse]]"
   - "[[Geopolitics]]"
 related_theories:
@@ -45,7 +47,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-07
-updated: 2026-12-29
+updated: 2026-12-31
 ---
 
 ---
@@ -54,7 +56,7 @@ updated: 2026-12-29
 > 技术乌托邦主义（Techno-Utopianism）是指一种坚信技术创新自身具备超越性力量、能够绕过传统政治制度与社会结构约束而自发实现人类解放与福利最大化的意识形态[[Paradigm|范式]]。在当代科技产业特别是硅谷的发展中，该理念将技术进步等同于人类文明进步，同时将国家公权力视作阻碍效率与创新的冗余负担，最终退化为将个体视为系统中待操纵原子的狭隘[[Utilitarianism|功利主义]]。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|(Karp & Zamiska, 2025, pp. xiv, 9–10)]]
 
 > [!concept-lens] 概念透镜
-> - **含义** 指向一种将技术创新抽离于国家战略、政治共同体与伦理责任的自足性神话体系。
+> - **含义** 指向一种将技术创新抽离于国家战略、[[Polis|政治共同体]]与伦理责任的自足性神话体系。
 > - **用途** 帮助研究者剖析科技资本与工程师阶层为何在享受国家安全庇护的同时，普遍对国家防务与公共治理产生政治冷漠与道德洁癖。
 > - **边界** 区别于一般的“技术乐观主义”（Technological Optimism，后者仅认可技术的积极工具价值）；技术乌托邦主义上升为一种替代性的政治哲学与伦理信仰。
 
@@ -116,7 +118,7 @@ updated: 2026-12-29
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **价值真空与资本异化** | 缺乏共同体信仰的技术乌托邦必然被消费主义收编并导致[[Intellectual Capital\|智力资本]]错配 | 数字经济批判、科技资本演化与硅谷文化史 | Karp & Zamiska; Sandel |
-> | **公共回避与创新荒漠** | 标榜道德中立与回避政治责任直接催生公共部门技术停滞 | 公共治理转型、防务科技采办与国家能力建设 | Karp & Zamiska |
+> | **公共回避与创新荒漠** | 标榜道德中立与[[Politics of Moral Engagement\|回避政治]]责任直接催生公共部门技术停滞 | 公共治理转型、防务科技采办与国家能力建设 | Karp & Zamiska |
 
 ---
 

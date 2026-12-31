@@ -10,9 +10,9 @@ aliases:
 summary: "主张科学研究应排除研究者主观价值偏见并保持程序中立的认识论规范；在启蒙发轫期曾服从于道德改良，在韦伯与20世纪实证学派中被法典化为科学基石，在批判理论中被解构为维护统治的意识形态，并在当代公共与科技竞争中凸显为区分描述性经验事实与规范性道德评价的认知脱钩求真能力。"
 type: concept
 domain: "educational-philosophy"
-related_count: 108
-related_level: 10
-related_stars: "💎💎💎⭐"
+related_count: 130
+related_level: 13
+related_stars: "💎💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - method/research-methods
@@ -51,6 +51,15 @@ related_concepts:
   - "[[Cognitive Decoupling]]"
   - "[[Epoché]]"
   - "[[Technical Rationality]]"
+  - "[[Eudaimonia]]"
+  - "[[Teleological Reasoning]]"
+  - "[[The Right and the Good]]"
+  - "[[Moral Individualism]]"
+  - "[[Obligations of Solidarity]]"
+  - "[[Public Reason]]"
+  - "[[Falsification]]"
+  - "[[Disestablishment of Marriage]]"
+  - "[[Politics of Moral Engagement]]"
   - "[[Scientific Paradigm]]"
   - "[[Paradigm]]"
   - "[[Performance Indicators]]"
@@ -71,6 +80,10 @@ related_concepts:
 related_theories:
   - "[[Transitology]]"
   - "[[Critical Theory]]"
+  - "[[Communitarianism]]"
+  - "[[Utilitarianism]]"
+  - "[[Libertarianism]]"
+  - "[[Pluralism]]"
   - "[[Post-colonial Theory]]"
   - "[[Critical Realism]]"
 related_methods:
@@ -113,10 +126,16 @@ related_persons:
   - "[[Niall Ferguson]]"
   - "[[Nate Silver]]"
   - "[[Vannevar Bush]]"
+  - "[[Immanuel Kant]]"
+  - "[[John Rawls]]"
+  - "[[Aristotle]]"
+  - "[[Robert Nozick]]"
+  - "[[Michael Sandel]]"
 related_facts:
   - "[[World Bank]]"
   - "[[OECD]]"
   - "[[United States Congress]]"
+  - "[[Goodridge v. Department of Public Health]]"
   - "[[Education Endowment Foundation]]"
   - "[[PISA]]"
 related_arguments:
@@ -133,8 +152,11 @@ related_arguments:
   - "[[Argument_Serpell_2020_EducPsychol]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch09]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch10]]"
   - "[[Argument_Rust_2009_Reflections]]"
   - "[[Argument_Peng_Zhang_2026_EDR]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: completed
 created: 2026-06-17
@@ -280,14 +302,14 @@ updated: 2026-12-31
 
 ---
 
-> [!concept-proposition] 命题七｜自由主义国家中立原则将权利框架与良好生活构想切割，在多元社会难以维系并会削弱公共生活
-> **政治哲学中的国家道德中立** 探讨自由主义如何以自由选择自我推导中立国家理想，以及社群主义对其现实可行性与公民后果的批判。
+> [!concept-proposition] 命题七｜自由主义国家中立原则将权利框架与[[Eudaimonia|良好生活]]构想切割，在多元社会难以维系并会削弱公共生活
+> **政治哲学中的国家道德中立** 探讨自由主义如何以自由选择自我推导中立国家理想，以及[[Communitarianism|社群主义]]对其现实可行性与公民后果的批判。
 
-> [!claim] Kant, I. & Rawls, J.
-> **自由独立自我与中立权利框架的相互支撑** 康德与罗尔斯反对将权利建立在功利主义或[[Aristotle|亚里士多德]]目的论的善观念之上，主张[[The Right and the Good|正当优先于善]]：唯有国家在相互竞争的道德与宗教观念之间保持中立，公民才能作为自由独立的自我（[[Moral Individualism|道德个人主义]]）自主选择人生目的。这一中立国家理想横跨当代美国政治光谱，既为平等自由主义辩护福利权利，也为[[Libertarianism|自由至上主义]]（如[[Robert Nozick|诺齐克]]）捍卫自由市场提供共同前提。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 215–219)]]
+> [!claim] [[Immanuel Kant|Kant, I.]] & [[John Rawls|Rawls, J.]]
+> **自由独立自我与中立权利框架的相互支撑** 康德与罗尔斯反对将权利建立在[[Utilitarianism|功利主义]]或[[Aristotle|亚里士多德]][[Teleological Reasoning|目的论]]的善观念之上，主张[[The Right and the Good|正当优先于善]]：唯有国家在相互竞争的道德与宗教观念之间保持中立，公民才能作为自由独立的自我（[[Moral Individualism|道德个人主义]]）自主选择人生目的。这一中立国家理想横跨当代美国政治光谱，既为平等自由主义辩护福利权利，也为[[Libertarianism|自由至上主义]]（如[[Robert Nozick|诺齐克]]）捍卫自由市场提供共同前提。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 215–219)]]
 
-> [!claim] Sandel, M. J.
-> **虚假国家中立诱发怨恨、贫瘠公民生活并招致原教旨主义反扑** [[Michael Sandel|迈克尔·桑德尔]]（Michael J. Sandel）从[[Communitarianism|社群主义]]与叙事自我观出发指出，公民在界定权利与义务时往往无法回避实质性的良好生活问题。要求民主公民进入公共领域时抛下道德与宗教信念，会在假装实现根本无法达致的中立时激起公众反弹与怨恨；抽空实质道德参与的政治造就贫瘠的公民生活，并在自由主义畏缩之处为狭隘不宽容的原教旨主义留出空间。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 241–243)]]
+> [!claim] [[Michael Sandel|Sandel, M. J.]]
+> **虚假国家中立的双重失效与道德参与转向** [[Michael Sandel|迈克尔·桑德尔]]（Michael J. Sandel）从[[Communitarianism|社群主义]]与[[Obligations of Solidarity|叙事自我观]]出发指出，公民在界定权利与义务时往往无法回避实质性的良好生活问题；要求民主公民进入公共领域时抛下道德与宗教信念，会在假装实现无法达致的中立时激起公众反弹与怨恨，并掏空公民生活（[[Argument_Sandel_2009_AllenLane_Ch09|Sandel, 2009, pp. 241–243]]）。针对晚期罗尔斯在《政治自由主义》（Rawls, 1993）中借合理[[Pluralism|多元主义]]事实、政治人格观与[[Public Reason|公共理性]]重塑的中立原则，桑德尔进一步以堕胎、胚胎干细胞研究及[[Goodridge v. Department of Public Health|古德里奇诉公共卫生部案]][[Falsification|证伪]]其可行性：前两者暗含生命与人格起点的道德神学预设，后者在排除[[Disestablishment of Marriage|婚姻去官方化]]后必须诉诸婚姻目的与荣誉承认；由此主张以[[Politics of Moral Engagement|道德参与政治]]取代价值回避。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 244–260, 268–269)]]
 
 ---
 
@@ -375,6 +397,9 @@ updated: 2026-12-31
 > | [[Cognitive Decoupling]] | 概念 | 当代认识论转向：要求在评估描述性事实真伪时暂悬道德立场预设。 |
 > | [[Moral Individualism]] | 概念 | 政治哲学前提：自由独立自我观是自由主义国家保持价值中立的核心依据（[[Argument_Sandel_2009_AllenLane_Ch09\|Sandel, 2009, pp. 215–216]]）。 |
 > | [[The Right and the Good]] | 概念 | 规范表达：正当优先于善将国家价值中立确立为多元社会权利框架的原则（[[Argument_Sandel_2009_AllenLane_Ch09\|Sandel, 2009, pp. 216–218]]）。 |
+> | [[Public Reason]] | 概念 | 政治自由主义重构：晚期罗尔斯以公共理性与最高法院意见书检验划定中立审议边界（[[Argument_Sandel_2009_AllenLane_Ch10\|Sandel, 2009, pp. 247–250]]）。 |
+> | [[Disestablishment of Marriage]] | 概念 | 极端中立参照系：彻底废除官方婚姻认证以回避婚姻目的与性道德评判（[[Argument_Sandel_2009_AllenLane_Ch10\|Sandel, 2009, pp. 254–256]]）。 |
+> | [[Politics of Moral Engagement]] | 概念 | 建设性替代：针对中立回避引发的虚假尊重，主张公开直面道德分歧以夯实民主互敬（[[Argument_Sandel_2009_AllenLane_Ch10\|Sandel, 2009, pp. 268–269]]）。 |
 > | [[Critical Theory]] | 理论 | 批判解构阵营：揭露所谓中立知识生产背后隐藏的知识旨趣与阶级支配。 |
 > | [[Critical Realism]] | 理论 | 哲学替代立场：主张事实探究不可摆脱价值预设，需兼顾客观机制与规范反思。 |
 > | [[Communitarianism]] | 理论 | 政治哲学批评者：从负载自我与团结义务出发质疑国家中立的可行性与公民后果（[[Argument_Sandel_2009_AllenLane_Ch09\|Sandel, 2009, pp. 220–221, 241–243]]）。 |
@@ -401,4 +426,4 @@ updated: 2026-12-31
 > - [[Argument_Serpell_2020_EducPsychol|Serpell (2020)]] — 基于美国国会山立法沉浸反思，揭示立法决策的价值主导本质，批判学术界固守“中立平衡”与免责声明导致证据被政治家弃置的“中立陷阱”，论证研究者必须将实证证据融入立法者的价值体系。
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07|Karp & Zamiska (2025, Ch. 7)]] — 专著第7章，深度剖析当代公共与学术文化混淆描述性事实与规范性评价的[[Epistemology|认识论]]危机，阐发独立评估事实真伪的“[[Cognitive Decoupling|认知脱钩]]”能力对维护战略理性的重要意义。
 > - [[Argument_Peng_Zhang_2026_EDR|彭道林和张雨瑶 (2026)]] — 论证逻辑实证主义价值中立主张暗含价值预设，强调哲学[[Axiology|价值论]]在确立求知动机、资源优先级与前沿科技伦理边界中的引领作用。
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — 在[[Argument_Sandel_2009_AllenLane_Ch09|第 9 章]]中剖析康德、罗尔斯及美国两党政治共享的国家中立理想，并从社群主义立场论证虚假中立对公民生活的侵蚀（pp. 215–220, 241–243）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch09|第 9]]–[[Argument_Sandel_2009_AllenLane_Ch10|10 章]]剖析康德、罗尔斯与公共理性中立原则，借堕胎、干细胞与古德里奇案证伪国家中立并提出道德参与政治（pp. 215–220, 241–260, 268–269）。

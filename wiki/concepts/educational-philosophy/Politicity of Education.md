@@ -9,7 +9,7 @@ aliases:
 summary: "批判教育学揭示的教育本质属性，拒绝技术官僚主义的价值中立虚构，主张教育在认识论、分析与伦理维度上天然内嵌于权力关系、国家意志与意识形态对抗之中，学校教育本质上是多元社会政治经济方案博弈的争鸣场域"
 type: concept
 domain: "educational-philosophy"
-related_count: 44
+related_count: 45
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Banking Model of Education]]"
   - "[[Compensatory Legitimation]]"
   - "[[Distributive Justice]]"
+  - "[[Politics of Moral Engagement]]"
   - "[[Knowledge Production]]"
   - "[[Popular Education]]"
   - "[[Financial-Intellectual Complex]]"
@@ -73,7 +74,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-28
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
@@ -140,7 +141,7 @@ updated: 2026-12-30
 ---
 
 > [!concept-proposition] 命题三｜在结构不平等面前标榜[[Value Neutrality|价值中立]]实质上合谋于既有统治秩序，批判解放教育必须直面权力政治
-> **[[Value Neutrality|价值中立]]的意识形态解构与伦理责任** 论证在阶级剥削与压迫现实面前，回避政治立场即是选择站在压迫者一边，批判研究必须确立明确的政治意图。
+> **[[Value Neutrality|价值中立]]的意识形态解构与伦理责任** 论证在阶级剥削与压迫现实面前，[[Politics of Moral Engagement|回避政治]]立场即是选择站在压迫者一边，批判研究必须确立明确的政治意图。
 
 > [!claim] [[Paulo Freire|Freire, P.]]
 > **在压迫秩序中保持中立即是支持压迫** 弗莱雷断言，洗手不介入被压迫者与压迫者的斗争，并是支持压迫者，有别于保持中立。教育要么作为一种使年轻一代融入并顺从既有[[Institutional Logics|制度逻辑]]的工具，要么成为“自由的实践”——使人们能够批判性地参与现实，发现如何参与世界的改造。[[Argument_Olmos_Torres_2009_StateTheories|Olmos and Torres (2009, p. 77)]]
@@ -202,7 +203,7 @@ updated: 2026-12-30
 > | [[Conditioned State Theory]] | 理论 | 揭示外围受限国家在跨国资本与本土阶级冲突夹击下，教育体系必然呈现的依附与分裂特征。 |
 > | [[Financial-Intellectual Complex]] | 概念 | 揭示国际金融机构如何利用贷款资金捆绑去政治化的技术主义研究[[Discourse\|话语]]。 |
 > | [[Dual School System]] | 概念 | 体现教育政治性的制度产物，由精英垄断高阶教育与大众滞留劣质公学构成结构割裂。 |
-> | [[Paulo Freire]] | 人物 | 奠基者，首次系统提出教育固有的政治性命题，开创解放教育学传统。 |
+> | [[Paulo Freire]] | 人物 | 创立者，首次系统提出教育固有的政治性命题，开创解放教育学传统。 |
 > | [[Carlos Alberto Torres]] | 人物 | 将弗莱雷思想与新马克思主义国家理论结合，系统阐释教育政治性的[[Epistemology\|认识论]]、分析与伦理维度。 |
 > | [[Liliana Esther Olmos]] | 人物 | 与托雷斯合著，深度剖析教育扩张背后的国家政治理论与新自由主义全球化批判。 |
 

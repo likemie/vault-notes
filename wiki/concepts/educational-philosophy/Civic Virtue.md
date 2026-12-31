@@ -6,7 +6,7 @@ aliases:
 summary: "共同体成员在公共生活尤其是危机时刻互助合作、共担牺牲的品格与倾向；在政治哲学中构成古代德性正义传统与现代中立自由传统之间的核心张力。"
 type: concept
 domain: "educational-philosophy"
-related_count: 23
+related_count: 29
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -17,16 +17,22 @@ tags:
 related_concepts:
   - "[[Student Attitude]]"
   - "[[Price Gouging]]"
+  - "[[Common Good]]"
   - "[[Buen Vivir]]"
+  - "[[Public Reason]]"
+  - "[[Eudaimonia]]"
   - "[[Civic Obligation]]"
   - "[[Social Contract]]"
+  - "[[Polis]]"
   - "[[Habituation]]"
   - "[[Teleological Reasoning]]"
+  - "[[Honorific Justice]]"
   - "[[Champ]]"
   - "[[Phronesis]]"
-  - "[[Common Good]]"
+  - "[[Secession of the Privileged]]"
   - "[[Commodification]]"
 related_theories:
+  - "[[Utilitarianism]]"
   - "[[Aristotle's Theory of Justice]]"
 related_methods: []
 related_instruments: []
@@ -61,7 +67,7 @@ updated: 2026-12-31
 > - **边界** 在多元社会中，借由法律宣示或培育公民德性容易引发谁来判定美德与恶习、会否导致不宽容或强制的担忧。
 
 > [!citation-card|notitle] 危难时刻的共同牺牲
-> 法律无法根除贪婪，却至少可以约束其最嚣张的表现并宣示社会的不赞同。借由惩戒贪婪行径（而非任其获利），社会肯定了为共同善而共担牺牲的公民德性。[[Argument_Sandel_2009_AllenLane_Ch01|(Sandel, 2009, pp. 7–8)]]
+> 法律无法根除贪婪，却至少可以约束其最嚣张的表现并宣示社会的不赞同。借由惩戒贪婪行径（而非任其获利），社会肯定了为[[Common Good|共同善]]而共担牺牲的公民德性。[[Argument_Sandel_2009_AllenLane_Ch01|(Sandel, 2009, pp. 7–8)]]
 >
 > *Price-gouging laws cannot banish greed, but they can at least restrain its most brazen expression, and signal society’s disapproval of it. By punishing greedy behavior rather than rewarding it, society affirms the civic virtue of shared sacrifice for the common good.*
 
@@ -84,7 +90,7 @@ updated: 2026-12-31
 > **教科书二分的局限** 将古代归于德性、现代归于自由的教科书划分固然抓住了重要理论差异，但在当代普通公民围绕政策与经济的真实争论中，德性判断依然反复浮现。
 
 > [!claim] [[Michael Sandel|Sandel, M. J.]]
-> **自由主义中立与日常义愤的拉锯** 围绕灾后限价、紫心勋章与危机高管奖金的公共争端显示，社会表面上多谈经济增长与个人自由，底层却始终潜伏着关于哪些品格值得嘉奖、哪些恶习应当受到约束的深层信念。思考正义似乎难以完全摆脱对良好生活方式的评判。[[Argument_Sandel_2009_AllenLane_Ch01|(Sandel, 2009, pp. 9–10)]]
+> **[[Public Reason|自由主义中立]]与日常义愤的拉锯** 围绕灾后限价、紫心勋章与危机高管奖金的公共争端显示，社会表面上多谈经济增长与个人自由，底层却始终潜伏着关于哪些品格值得嘉奖、哪些恶习应当受到约束的深层信念。思考正义似乎难以完全摆脱对[[Eudaimonia|良好生活]]方式的评判。[[Argument_Sandel_2009_AllenLane_Ch01|(Sandel, 2009, pp. 9–10)]]
 
 ---
 
@@ -96,19 +102,19 @@ updated: 2026-12-31
 
 ---
 
-> [!concept-proposition] 命题三｜城邦政治的最高目的在于借由法律[[Habituation|习惯化]]与公共审议培育公民德性
+> [!concept-proposition] 命题三｜[[Polis|城邦]]政治的最高目的在于借由法律[[Habituation|习惯化]]与公共审议培育公民德性
 > **古典[[Teleological Reasoning|目的论]]中的公民德性养成** 区别于将政治视作防务同盟、贸易协定或中立权利框架的现代观念，古典政治哲学把公民德性的养成与表彰置于城邦存续的核心位置。
 
 > [!claim] [[Aristotle]]
-> **城邦的教育功能与公职荣誉分配** 在《政治学》与《尼各马可伦理学》中，亚里士多德批判寡头派唯财富论与民主派唯自由出身论，指出城邦超越了共同防务与贸易便利，其最高目的在于塑造良好公民、培育品格并实现良好生活。法律的首要任务是从青年时期起通过习惯养成塑造美德，而像伯里克利这样在公民德性与共同善审议中最为卓越者理应获得最高公职与公共承认，以此发挥良好城邦的公共教育作用；公民也唯有亲自进入公共[[Champ|场域]]轮流统治与被统治，方能锤炼[[Phronesis|实践智慧]]。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 193–200)]]
+> **城邦的教育功能与公职[[Honorific Justice|荣誉分配]]** 在《政治学》与《尼各马可伦理学》中，亚里士多德批判寡头派唯财富论与民主派唯自由出身论，指出城邦超越了共同防务与贸易便利，其最高目的在于塑造良好公民、培育品格并实现良好生活。法律的首要任务是从青年时期起通过习惯养成塑造美德，而像伯里克利这样在公民德性与共同善审议中最为卓越者理应获得最高公职与公共承认，以此发挥良好城邦的公共教育作用；公民也唯有亲自进入公共[[Champ|场域]]轮流统治与被统治，方能锤炼[[Phronesis|实践智慧]]。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 193–200)]]
 
 ---
 
 > [!concept-proposition] 命题四｜贫富分化诱发富裕阶层退出公共空间，掏空培育公民德性的共享制度基础设施
-> **不平等的公民代价与公共复兴** 超越功利主义福利增减与自由主义假设同意，经济不平等的深层政治危害在于割裂不同阶层的日常相遇，削弱民主公民身份赖以维系的团结感。
+> **不平等的公民代价与公共复兴** 超越[[Utilitarianism|功利主义]]福利增减与自由主义假设同意，经济不平等的深层政治危害在于割裂不同阶层的日常相遇，削弱民主公民身份赖以维系的团结感。
 
 > [!claim] Sandel, M. J.
-> **公立学校、公民基础设施与共同善复兴** 传统上，公立学校与军队是来自不同经济阶层、宗教背景与族群的青年在共同制度中相互遭遇、接受非正式公民教育的场所。随着贫富差距拉大，富裕阶层纷纷转向私立学校、富裕郊区公立学校、私人俱乐部、封闭式安保社区与私家车出行，形成罗伯特·赖希（Robert B. Reich）所称的“特权阶层的退出”（secession of the privileged）。这一趋势既导致公共服务失去富裕纳税人的财政支持而趋于恶化，又使公立学校、公园、游乐场与社区中心丧失作为公民德性学校的功能。[[Common Good|共同善政治]]因而主张通过扩大公共服务计划（如美国服务队 AmeriCorps）以及向富裕群体征税重建公立学校、公共交通、图书馆与博物馆等公民基础设施，重新吸引不同阶层回归共享公共空间。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 263–268)]]
+> **公立学校、公民基础设施与共同善复兴** 传统上，公立学校与军队是来自不同经济阶层、宗教背景与族群的青年在共同制度中相互遭遇、接受非正式公民教育的场所。随着贫富差距拉大，富裕阶层纷纷转向私立学校、富裕郊区公立学校、私人俱乐部、封闭式安保社区与私家车出行，形成罗伯特·赖希（Robert B. Reich）所称的“[[Secession of the Privileged|特权阶层的退出]]”（secession of the privileged）。这一趋势既导致公共服务失去富裕纳税人的财政支持而趋于恶化，又使公立学校、公园、游乐场与社区中心丧失作为公民德性学校的功能。[[Common Good|共同善政治]]因而主张通过扩大公共服务计划（如美国服务队 AmeriCorps）以及向富裕群体征税重建公立学校、公共交通、图书馆与博物馆等公民基础设施，重新吸引不同阶层回归共享公共空间。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 263–268)]]
 
 ---
 

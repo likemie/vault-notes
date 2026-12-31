@@ -7,10 +7,10 @@ aliases:
 summary: "以个人基本自由权与自我所有权为道德根基的规范政治哲学，主张仅保留保护契约与私有财产的最小国家，反对家长主义立法、道德立法以及出于再分配目的的征税。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 36
-theory_related_level: 3
-theory_related_stars: "💎"
-theory_related_color: "#ede9fe"
+theory_related_count: 40
+theory_related_level: 4
+theory_related_stars: "💎⭐"
+theory_related_color: "#fce7f3"
 tags:
   - theory/libertarianism
   - theme/justice
@@ -21,6 +21,7 @@ related_concepts:
   - "[[Self-Ownership]]"
   - "[[Discourse]]"
   - "[[Distributive Justice]]"
+  - "[[Polis]]"
   - "[[Research Question]]"
   - "[[Organ Markets]]"
   - "[[Assisted Suicide]]"
@@ -29,16 +30,17 @@ related_concepts:
   - "[[Moral Arbitrariness]]"
   - "[[Equality of Opportunity]]"
   - "[[Moral Individualism]]"
-  - "[[Value Neutrality]]"
   - "[[Autonomy and Heteronomy]]"
   - "[[Commercial Surrogacy]]"
   - "[[Civic Obligation]]"
   - "[[Economic Coercion]]"
   - "[[Commodification]]"
+  - "[[Ethic of Fit]]"
+  - "[[Disestablishment of Marriage]]"
+  - "[[Common Good]]"
 related_theories:
   - "[[Utilitarianism]]"
   - "[[Varieties of Capitalism]]"
-  - "[[Aristotle's Theory of Justice]]"
 related_methods: []
 related_instruments: []
 related_persons:
@@ -48,6 +50,7 @@ related_persons:
   - "[[Michael Sandel]]"
   - "[[John Rawls]]"
   - "[[Immanuel Kant]]"
+  - "[[Aristotle]]"
 related_facts:
   - "[[United States Congress]]"
   - "[[Rotenburg Cannibalism Case]]"
@@ -59,6 +62,7 @@ related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch05]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch04]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch08]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch10]]"
 confidence: high
 status: active
 created: 2026-12-29
@@ -116,7 +120,7 @@ updated: 2026-12-31
 > 诺齐克以篮球巨星威尔特·张伯伦（Wilt Chamberlain）为例，[[Michael Sandel|桑德尔]]更新为年薪 3,100 万美元的迈克尔·乔丹（Michael Jordan）：即便起点设定为完全平等分配，只要大批球迷自愿每次购票多投 5 美元进乔丹专属票箱，赛季结束时乔丹便坐拥巨额财富。买票球迷、不看球者和乔丹本人皆出于自愿且无人受损，强行征税既推翻自愿选择又强迫乔丹行善。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 63–65)]]
 
 > [!theory-proposition] 命题三｜对劳动所得征收再分配税在道德上等同于强迫劳动，实质主张国家对公民享有部分所有权
-> 诺齐克把征税、强迫劳动与奴役连接成道德连续体：若个人拥有自身，就必然拥有自身劳动与劳动果实；国家强行拿走 30% 的劳动收入，在性质上等同于强令公民把 30% 的时间无偿奉献给国家支配。即便高额累进税不会拿走全部收入，它依然宣称国家或政治共同体对纳税人享有相应比例的部分产权。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 65–66)]]
+> 诺齐克把征税、强迫劳动与奴役连接成道德连续体：若个人拥有自身，就必然拥有自身劳动与劳动果实；国家强行拿走 30% 的劳动收入，在性质上等同于强令公民把 30% 的时间无偿奉献给国家支配。即便高额累进税不会拿走全部收入，它依然宣称国家或[[Polis|政治共同体]]对纳税人享有相应比例的部分产权。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 65–66)]]
 
 > [!example|notitle]
 > 1993 年迈克尔·乔丹宣布退役时，芝加哥市议会或[[United States Congress|美国国会]]显然无权立法强迫他下赛季复出打满三分之一赛程来抚慰球迷；按同一权利逻辑，国会同样无权强迫他交出打球所得的三分之一去资助公共项目。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, p. 66)]]
@@ -156,7 +160,7 @@ updated: 2026-12-31
 > > - **自由至上主义立场（Nozick, 1974）** 征税剥夺工作与休闲选择权如同窃贼入室；穷人需求不能创造强制索取他人肾脏或财产的权利；队友与工作人员已获市场报酬；民主多数同意不能构成剥夺少数人财产与言论自由的空白支票；否定天赋归属将把公民所有权交给政治共同体。
 > > - **再分配支持者反驳** 征税允许少工作少交税从而轻于强迫劳动；穷人边际需求更迫切；球星成功依赖队友与社会协作；公民通过民主程序参与税法制定；最核心的是天赋及社会对某项才能的厚赏均属运气，受益者难以主张道德上独占全部市场回报。
 > > - **[[John Rawls|罗尔斯]]平等主义批判（Rawls, 1971）** 在[[Veil of Ignorance|无知之幕]]后，理性各方为避免沦为赤贫无助者会拒斥放任市场；从[[Moral Arbitrariness|道德任意性]]看，自由至上主义虽以[[Equality of Opportunity|形式机会平等]]取代封建世袭，却放任家庭背景与教育起点悬殊左右分配份额，面对[[Milton Friedman|弗里德曼]]夫妇（Friedman & Friedman, 1980）“人生本不公平”的让步辩护，罗尔斯强调自然与社会分布只是中性事实，制度如何处理这些事实才决定正义。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 142, 153–154, 164–166)]]
-> > - **中立国家与道德个人主义共识（Nozick, 1974; Goldwater, 1960; [[Argument_Sandel_2009_AllenLane|Sandel, 2009]]）** [[Michael Sandel|桑德尔]]指出，自由至上主义与平等主义自由派虽在福利国家与再分配征税上对立，却共享[[Moral Individualism|道德个人主义]]与[[Value Neutrality|中立国家]]理想；诺齐克主张政府必须在公民之间严守中立，巴里·戈德华特（Barry Goldwater）亦以个人自由为由反对其认为带有家长主义色彩的福利项目。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 218–220)]]
+> > - **中立国家与[[Moral Individualism|道德个人主义]]共识（Nozick, 1974; Goldwater, 1960; [[Argument_Sandel_2009_AllenLane|Sandel, 2009]]）** [[Michael Sandel|桑德尔]]指出，自由至上主义与平等主义自由派虽在福利国家与再分配征税上对立，却共享[[Moral Individualism|道德个人主义]]与中立国家理想；诺齐克主张政府必须在公民之间严守中立，巴里·戈德华特（Barry Goldwater）亦以个人自由为由反对其认为带有家长主义色彩的福利项目。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 218–220)]]
 >
 > > [!axis] 彻底贯彻自我所有权的极端道德后果
 > > 检验个人对自身身体与生命享有无限产权这一核心前提能否在非经济领域自圆其说。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 70–74)]]
@@ -170,9 +174,9 @@ updated: 2026-12-31
 > >
 > > - **自由至上主义市场立场（Paul, 2007）** 强制征兵等同于宪法第十三修正案禁止的奴役，全志愿军与[[Commercial Surrogacy|商业代孕]]契约尊重成年人自愿选择，法律干预市场即侵犯个人自由。
 > > - **公平条件与公民义务反驳** 当社会存在显著机会不平等或产前信息盲区时，贫困青年参军与低收入女性代孕受制于[[Economic Coercion|生计胁迫]]与受损同意；同时，兵役属共享的[[Civic Obligation|公民义务]]，[[Commodification|商品化]]会腐蚀民主问责与高阶社会规范。
-> > - **[[Aristotle's Theory of Justice|亚里士多德契合伦理]]反驳（Muirhead, 2004）** 面对家禽加工厂流水线这类高危、重复且令人麻木的劳作，自由至上主义仅审查工人是否自愿以劳动换取工资，而目的与契合伦理主张即便出于自愿交换，违背人类本性发展的工作本身即属不正义，须加以重组。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, p. 203)]]
+> > - **[[Aristotle|亚里士多德]][[Ethic of Fit|契合伦理]]反驳（Muirhead, 2004）** 面对家禽加工厂流水线这类高危、重复且令人麻木的劳作，自由至上主义仅审查工人是否自愿以劳动换取工资，而目的与契合伦理主张即便出于自愿交换，违背人类本性发展的工作本身即属不正义，须加以重组。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, p. 203)]]
 >
-> > [!axis] 婚姻去官方化与自由进路对生活目的的回避
+> > [!axis] [[Disestablishment of Marriage|婚姻去官方化]]与自由进路对生活目的的回避
 > > 围绕同性婚姻争议，部分自由至上主义与中立自由派学者主张通过废除国家婚姻制度来恪守中立，但[[Michael Sandel|桑德尔]]指出这一方案与基于自由选择的正义进路存在共同局限。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 254–256, 260–261)]]
 > >
 > > - **婚姻去官方化立场（Kinsley, 2003; Metz, 2004）** 评论人迈克尔·金斯利（Michael Kinsley）与政治理论家塔玛拉·梅茨（Tamara Metz）主张国家应退出婚姻认证业务，将婚姻留给教会与私人社团，政府仅管理民事结合（civil union）契约，从而以理想自由至上主义方式回避对婚姻道德价值的评判。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 254–256)]]

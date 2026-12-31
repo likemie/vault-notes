@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 32
+person_related_count: 37
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -26,12 +26,15 @@ related_concepts:
   - "[[Market Triumphalism]]"
   - "[[Civic Virtue]]"
   - "[[Obligations of Solidarity]]"
+  - "[[Public Reason]]"
+  - "[[Common Good]]"
   - "[[Moral Reasoning]]"
   - "[[Commodification]]"
   - "[[Discourse]]"
   - "[[Technological Republic]]"
-  - "[[Common Good]]"
   - "[[Eudaimonia]]"
+  - "[[Politics of Moral Engagement]]"
+  - "[[Commercial Surrogacy]]"
   - "[[Paradigm]]"
   - "[[Polis]]"
   - "[[Technological Escapism]]"
@@ -57,10 +60,12 @@ related_persons:
   - "[[Nicholas Zamiska]]"
 related_facts:
   - "[[CREATES Project]]"
+  - "[[Goodridge v. Department of Public Health]]"
 related_arguments:
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch05]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch15]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch09]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch10]]"
 confidence: high
 status: active
 created: 2026-10-08
@@ -116,7 +121,7 @@ updated: 2026-12-31
 > >
 > > *We have, as Michael Sandel of Harvard has argued, been so eager "to banish notions of [[Eudaimonia|the good life]] from public discourse," to require that "citizens leave their moral and spiritual convictions behind when they enter the public square," that the void left behind has been filled in large part by the logic of the market—what Sandel has described as "market triumphalism."*
 
-> [!person-thesis] 主张三｜正义兼具分配与恰当评价双重面向，当代民主须以共同善与道德参与政治取代价值回避
+> [!person-thesis] 主张三｜正义兼具分配与恰当评价双重面向，当代民主须以共同善与[[Politics of Moral Engagement|道德参与政治]]取代价值回避
 > 综合福利、自由与德性三种正义进路，桑德尔指出自由主义[[Public Reason|公共理性]]在堕胎、胚胎干细胞研究与[[Goodridge v. Department of Public Health|古德里奇诉公共卫生部案]]同性婚姻裁决中难以回避对生命地位与婚姻目的的实质价值判断。据此，他在《正义：该如何做是好？》（2009）终章提出转向[[Common Good|共同善]]政治，主张围绕公民服务、重划[[Commodification|市场的道德边界]]、遏制特权阶层退出并重建跨阶层公共基础设施，以及以尊重异见的道德参与政治取代回避策略四项议题，重塑民主共同体的公共生活。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 244–269)]]
 >
 > > [!thesis-quote] 《正义：该如何做是好？》（2009）

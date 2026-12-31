@@ -7,7 +7,7 @@ title: "Argument_Wu_2026_ICE"
 argument_key: "Argument_Wu_2026_ICE"
 argument_display_title: "教育知识的全球迁移与重构——以“可见的学习”为例"
 argument_kind: "journal-article"
-argument_related_count: 87
+argument_related_count: 88
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -58,6 +58,7 @@ related_concepts:
   - "[[Structured Teaching]]"
   - "[[Effective Teaching]]"
   - "[[Side Effects]]"
+  - "[[Politics of Moral Engagement]]"
   - "[[Transnational Education]]"
   - "[[Objectivism]]"
   - "[[Epistemology]]"
@@ -128,7 +129,7 @@ sources:
 part_of:
 status: active
 created: 2026-12-13
-updated: 2026-12-30
+updated: 2026-12-31
 book_title: ""
 publication_place: ""
 publisher: ""
@@ -240,7 +241,7 @@ issuing_organization: ""
 > [!case] 北美的商业驱动案例
 > - **品牌矩阵与市场扩张** 世哲出版公司（SAGE Publications, SAGE）子公司科温出版社于 2013 年获“可见的学习+”北美独家合作权、2018 年完成全面收购；组织[[Douglas Fisher|道格拉斯·费舍]]（Douglas Fisher）与[[Nancy Frey|南希·弗雷]]（Nancy Frey）将其拓展至读写、数学、科学、社会科等学科，[[Lea Waters|莉亚·沃特斯]]（Lea Waters）开拓学生身心健康领域，形成系列丛书、年度国际会议与在线订阅资源库矩阵，将复杂理论标准化、模块化与可复制化。
 > - **联邦经费合规与美国体系免疫** 美国自 1990 年代起通过《[[No Child Left Behind Act 2001|不让一个孩子掉队法案]]（No Child Left Behind Act, NCLB）》与《[[Every Student Succeeds Act|每个学生成功法]]案（Every Student Succeeds Act, ESSA）》建立将循证研究与问责及经费分配绑定的体系，并设有[[Effective Teaching|有效教学]]策略网（[[What Works Clearinghouse]], WWC）、[[Best Evidence Encyclopedia|最佳证据百科全书]]（Best Evidence Encyclopedia, BEE）与[[Evidence for ESSA]]等评级机构，但机构间评级一致性较低。夏威夷州利华德学区（Leeward District）自 2015 年起将 ESSA 第一类资助（[[Title I of the Elementary and Secondary Education Act|Title I]]）经费及疫情期间中小学紧急救济金用于支持“可见的学习+”，使其成为夏威夷州教育部采购优先选项。因纳入标准比 WWC 严格 RCT 更宽松，堪萨斯州教育部将其列为与 WWC 同等权威的一般性补充资源，但整体对美国学术与政策议程影响有限。
-> - **去政治化策略与教育[[Side Effects|副作用]]警示** 通过将教育改革框定为技术问题与效率提升，“可见的学习+”回避政治争议与价值冲突，使不同政治立场教育者均能接受。堪萨斯大学[[Yong Zhao|赵勇]]（Yong Zhao）教授指出教育干预如同药物，在时间和资源恒定下过度聚焦学业成就可能挤占好奇心与探究精神的培养空间（[[Argument_Zhao_2018_TeachersCollegePress|Zhao, 2018]]）。
+> - **去政治化策略与教育[[Side Effects|副作用]]警示** 通过将教育改革框定为技术问题与效率提升，“可见的学习+”[[Politics of Moral Engagement|回避政治]]争议与价值冲突，使不同政治立场教育者均能接受。堪萨斯大学[[Yong Zhao|赵勇]]（Yong Zhao）教授指出教育干预如同药物，在时间和资源恒定下过度聚焦学业成就可能挤占好奇心与探究精神的培养空间（[[Argument_Zhao_2018_TeachersCollegePress|Zhao, 2018]]）。
 
 > [!warrant] [[Transnational Education|跨国教育]]公司突破了比奇五种关系性空间模型的行动者边界
 > 商业驱动模式呈现出比奇五种关系性空间模型未能充分涵盖的关键行动者，即以科温出版社为代表的跨国教育公司。该类企业绕过民族国家这一传统权力中心，直接连接全球学术空间、地方学者与教育机构，使行动者之间的联结建立在功能交换逻辑之上：地方学术空间生产可售知识、企业提供循证专业发展服务获取市场份额、学校购买服务满足联邦资金合规要求，联邦政府则通过资金导向间接实现教育标准化目标。
