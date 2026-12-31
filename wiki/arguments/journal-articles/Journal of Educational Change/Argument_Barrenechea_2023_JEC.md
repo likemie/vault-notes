@@ -53,6 +53,7 @@ related_concepts:
   - "[[Instructional Coaching]]"
   - "[[Professional Learning Community]]"
   - "[[Instructional Leadership]]"
+  - "[[Collective Responsibility]]"
   - "[[Tacit Knowledge]]"
   - "[[Teacher Leadership]]"
   - "[[Professional Accountability]]"
@@ -65,6 +66,7 @@ related_concepts:
   - "[[Structured Teaching]]"
   - "[[Effective Teaching]]"
   - "[[General Education]]"
+  - "[[Achievement Gap]]"
   - "[[Publication Bias]]"
 related_theories: []
 related_methods:
@@ -108,14 +110,14 @@ sources:
 part_of:
 status: draft
 created: 2026-11-10
-updated: 2026-12-18
+updated: 2026-12-31
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Barrenechea_2023_JEC"
 argument_key: "Argument_Barrenechea_2023_JEC"
 argument_display_title: "How can education systems improve? A systematic literature review"
 argument_kind: "journal-article"
-argument_related_count: 77
+argument_related_count: 79
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -290,7 +292,7 @@ issuing_organization: ""
 > - **英国伦敦挑战计划校本教练制** 伦敦学校改进计划（伦敦挑战计划）全面转向基于本校真实课堂场景的校本[[Instructional Coaching|教学教练指导]]制度，通过优秀校长的同行带教实现横向教学经验辐射（McAleavy & Elwick, 2016; Zavadsky, 2016）。
 
 > [!case] 教学引领者转型与[[Professional Learning Community|专业学习共同体]]实践
-> - **加州桑格学区管理者角色转型** 加州桑格联合学区推动学区行政官员与中小学校长从传统的科层事务管理者转向以[[Instructional Leadership|教学领导力]]（Instructional Leadership）为核心的学习引领者，推行分布式领导与教师集体责任制（David & Talbert, 2012；另见圣地亚哥学区，O’Day & Quick, 2009；Spillane (2006) 与 Cohen and Spillane (1992) 的分布式领导与课程治理研究）。
+> - **加州桑格学区管理者角色转型** 加州桑格联合学区推动学区行政官员与中小学校长从传统的科层事务管理者转向以[[Instructional Leadership|教学领导力]]（Instructional Leadership）为核心的学习引领者，推行分布式领导与教师[[Collective Responsibility|集体责任]]制（David & Talbert, 2012；另见圣地亚哥学区，O’Day & Quick, 2009；Spillane (2006) 与 Cohen and Spillane (1992) 的分布式领导与课程治理研究）。
 > - **威尔士专业学习共同体** 威尔士政府自 2008 年起在全辖区学校建立专业学习共同体（Professional Learning Communities, PLCs），鼓励一线教师以教研小组形式共享[[Tacit Knowledge|默会知识]]、反思日常教学行为（Harris & Jones, 2017）。
 > - **中国上海名师带教与委托管理** Pang and Miao (2017) 指出，上海通过多级教师专业荣誉与职级体系培育骨干[[Teacher Leadership|教师领导力]]（Teacher Leadership），并推行优质校托管薄弱校模式，促进师资专业经验的制度化流动。
 
@@ -316,7 +318,7 @@ issuing_organization: ""
 > - **南非豪登省教材教具与教学指导交付** Fleisch (2016) 对南非[[Gauteng Primary Language and Mathematics Strategy|豪登省基础语文与数学战略]]（GPLMS）教学核心（Instructional Core）系统改进的研究表明，针对资源匮乏与师资薄弱环境，行之有效的策略是将优质教学材料的精准配发与到校教学教练紧密嵌合。向一线教师直接提供结构化脚本化教案（Scripted Curriculum）、分级阅读图书，配合常态化教学教练随堂指导，成功实现了微观教学实践的规制与提升。
 
 > [!mechanism] 推迟学段分流与扩充[[Effective Teaching|有效教学]]时间：波兰学制改革
-> 波兰 1999 年改革在小学与高中之间创设独立的初级中学，强制将原本在初中阶段便过早分流的职业教育延后一年，使全体学生在 16 岁前接受均质化的[[General Education|通识教育]]；同时显著增加了核心学科的在校教学课时，成为波兰在 PISA 测试中大幅缩小学生学业差距的核心制度根源（Bin Mahfooz & Hovde, 2010; Jakubowski, 2015）。
+> 波兰 1999 年改革在小学与高中之间创设独立的初级中学，强制将原本在初中阶段便过早分流的职业教育延后一年，使全体学生在 16 岁前接受均质化的[[General Education|通识教育]]；同时显著增加了核心学科的在校教学课时，成为波兰在 PISA 测试中大幅缩小学生[[Achievement Gap|学业差距]]的核心制度根源（Bin Mahfooz & Hovde, 2010; Jakubowski, 2015）。
 
 > [!pathways] 兜牢底线再全面推开的梯次推进路径：新西兰经验
 > Dinham et al. (2011) 总结新西兰经验，其系统提升采取清晰的两步走路径：第一阶段（1990 年代至 2009 年）将财政资源和专家智力密集倾斜于生源来自低收入家庭、学校治理混乱或成绩严重落后的底层学校；待底线兜牢后，第二阶段才全面推开针对全系统所有学校的综合能力建设。

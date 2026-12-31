@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 18
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 20
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "1947"
 lifespan: "1947–至今"
 tags:
@@ -24,6 +24,7 @@ tags:
   - region/us
 related_concepts:
   - "[[Cosmopolitanism]]"
+  - "[[Patriotism]]"
   - "[[Post-Nationalism]]"
   - "[[Human Dignity]]"
   - "[[Philosophical Aesthetics]]"
@@ -31,6 +32,7 @@ related_concepts:
   - "[[Technological Republic]]"
 related_theories:
   - "[[Capability Approach]]"
+  - "[[Communitarianism]]"
   - "[[Imagined Community]]"
 related_methods:
   - "[[Systematic Review]]"
@@ -50,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
@@ -58,7 +60,7 @@ updated: 2026-12-30
 > [!person-profile] 人物档案
 > - **身份位置** 美国著名政治哲学家、伦理学家、法学家，芝加哥大学法律与哲学杰出贡献教授（Ernst Freund Distinguished Service Professor of Law and Ethics），京都奖与霍尔堡奖得主。
 > - **核心角色** 当代[[Cosmopolitanism|世界主义]]（Cosmopolitanism）与自由主义全球正义理论的代表人物。
-> - **代表贡献** 与阿玛蒂亚·森（Amartya Sen）共同发展[[Capability Approach|可行能力方法]]（[[Capability Approach]]）；在 1994 年发表《爱国主义与世界主义》（*Patriotism and Cosmopolitanism*），批判民族认同并倡导后国家世界公民理想。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, p. 198)]]
+> - **代表贡献** 与阿玛蒂亚·森（Amartya Sen）共同发展[[Capability Approach|可行能力方法]]（[[Capability Approach]]）；在 1994 年发表《[[Patriotism|爱国主义]]与世界主义》（*Patriotism and Cosmopolitanism*），批判民族认同并倡导后国家世界公民理想。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, p. 198)]]
 
 > [!citation-card] Karp 与 Zamiska 论努斯鲍姆的后国家世界主义
 > 政治哲学家玛莎·努斯鲍姆（Martha Nussbaum）同样将“爱国自豪感”斥责为“在道德上是危险的”，敦促我们的“首要效忠对象”应当是“全世界的人类共同体”。他们的纲领本质上是[[Post-Nationalism|后国家主义]]的。然而，那种彻底废除民族国家的举动既不可取也为时过早。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, p. 198)]]
@@ -115,7 +117,7 @@ updated: 2026-12-30
 > > 公民的首要道德义务应当是对全人类的抽象世界主义承诺，还是对特定宪政共和国的现实共同体忠诚与防御承担。
 > >
 > > - **Nussbaum（1994）** 坚持对全人类共同体的首要效忠，批判爱国主义自豪感在道德上的危险性。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, p. 198)]]
-> > - **社群主义与共和主义学者** 强调缺乏具体历史文化边界与政治实体的世界主义无法提供真实的公民认同与自我牺牲意愿。
+> > - **[[Communitarianism|社群主义]]与共和主义学者** 强调缺乏具体历史文化边界与政治实体的世界主义无法提供真实的公民认同与自我牺牲意愿。
 
 ---
 

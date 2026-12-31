@@ -11,10 +11,10 @@ aliases:
 summary: "知识建构理论与学习科学中的核心协作模式：学生打破固定分组与预设脚本，根据涌现的兴趣、认知需求与探究线索自发组队与流动重组，以通透边界促进全班知识共享与深度建构"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 27
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - theme/knowledge-building
   - learning-sciences
@@ -26,14 +26,17 @@ related_concepts:
   - "[[Cooperative Learning]]"
   - "[[Emergence]]"
   - "[[Epistemic Responsibility]]"
+  - "[[Instructional Design]]"
   - "[[Epistemic Agency]]"
   - "[[Authentic Science Practices]]"
   - "[[Metacognition]]"
   - "[[Creativity]]"
+  - "[[Collective Responsibility]]"
   - "[[Collective Intelligence]]"
   - "[[Discourse]]"
   - "[[Homework]]"
   - "[[Academic Achievement]]"
+  - "[[The Strength of Weak Ties]]"
   - "[[Collaborative Learning]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Open-Mindedness]]"
@@ -58,7 +61,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-22
-updated: 2026-11-03
+updated: 2026-12-31
 ---
 
 ---
@@ -68,13 +71,13 @@ updated: 2026-11-03
 
 > [!concept-lens] 概念透镜
 > - **含义** 一种以学习者认知需求与问题演进为驱动、具有高度通透边界与自组织特性的动态群体协作模式。
-> - **用途** 帮助教学设计者突破传统固定分组导致的信息孤岛与角色僵化，为学生行使[[Epistemic Agency|认识能动性]]与开展[[Authentic Science Practices|真实科学探究]]提供灵活的社会组织架构。
+> - **用途** 帮助[[Instructional Design|教学设计]]者突破传统固定分组导致的信息孤岛与角色僵化，为学生行使[[Epistemic Agency|认识能动性]]与开展[[Authentic Science Practices|真实科学探究]]提供灵活的社会组织架构。
 > - **边界** 弹性协作有别于毫无规则的无序漫游或放任自流，它必须依托班级公共认知制品（如意向领域图表、知识总结墙）与持续的[[Metacognition|元认知]]监控反思机制而有序运作。
 
 > [!citation-card] Zhang et al. 论弹性协作的自组织本质
 > 真实世界的知识创造团队应对的是[[Creativity|创造性]]过程中突现与不断展开的本质。与按固定角色执行预设脚本的协作模式不同，弹性协作允许学生根据共同关心的深层问题自发组建团队，并随着新问题的出现动态重构协作网络，从而在班级中实现广泛的思想交融与对称性知识推进。[[Argument_Zhang_2022_SE\|(Zhang et al., 2022, pp. 892–893)]]
 >
-> *Unlike fixed small groups with scripted roles, opportunistic collaboration allows students to form collaborative groups based on shared interests and emergent needs, and further reform their group structures over time as their inquiry brings forth new problems and knowledge connections, fostering collective responsibility and deep understanding.*
+> *Unlike fixed small groups with scripted roles, opportunistic collaboration allows students to form collaborative groups based on shared interests and emergent needs, and further reform their group structures over time as their inquiry brings forth new problems and knowledge connections, fostering [[Collective Responsibility|collective responsibility]] and deep understanding.*
 
 > [!boundary]- 概念边界
 > - 不等于 [[Cooperative Learning|合作学习]]中的固定分组（Fixed Small Groups） — 传统的合作学习通常由教师在单元初指定成员与分工，并在整个探究中保持固定；弹性协作的分组是动态、通透且可随时重组的。
@@ -142,7 +145,7 @@ updated: 2026-11-03
 > **意外相遇的创生效能** 张建伟等在五年级人体系统探究中证实，眼睛小组与基因小组、神经反射小组之间的偶然交流（意外相遇，Serendipity of Encounters），直接催生了对虹膜遗传、疲劳反射等跨系统机制的突破性理解，使 81.25% 的总结达到完全科学水平。[[Argument_Zhang_2022_SE\|(Zhang et al., 2022, pp. 916–917)]]
 
 > [!claim] Gloor, P. A.
-> **协同创新网络的弱连接优势** 格洛尔指出，高效协作创新网络依赖于跨越子群体边界的非正式弱连接；弹性协作中的跨组穿梭正是生成高密度创新连边的核心社会机制。(Gloor, 2006)
+> **协同创新网络的[[The Strength of Weak Ties|弱连接优势]]** 格洛尔指出，高效协作创新网络依赖于跨越子群体边界的非正式弱连接；弹性协作中的跨组穿梭正是生成高密度创新连边的核心社会机制。(Gloor, 2006)
 
 ---
 

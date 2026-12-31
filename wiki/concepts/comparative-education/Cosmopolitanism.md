@@ -9,7 +9,7 @@ aliases:
 summary: "主张个体首要伦理忠诚应归于全人类共同体而非特定民族国家的规范哲学与教育思潮。在比较教育中主张超越狭隘爱国主义培育世界公民；在政治哲学与战略治理中则引发深层张力——批评者指出抽象世界主义常制造公共道德真空，弱化民主政体的防卫意志与制度凝聚力；安德森在民族主义研究中揭示其对爱国政治之爱的病理化误判，并展示启蒙普遍主义如何使早期美洲独立实践被体验为自明的全人类真理。"
 type: concept
 domain: "comparative-education"
-related_count: 67
+related_count: 69
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Nationalism]]"
   - "[[Post-Nationalism]]"
   - "[[Paradigm]]"
+  - "[[Patriotism]]"
   - "[[Global Citizenship]]"
   - "[[Civic Religion]]"
   - "[[Everyday Plebiscite]]"
@@ -37,6 +38,7 @@ related_concepts:
   - "[[Pluriverse]]"
   - "[[International Education]]"
   - "[[Third Culture Kids]]"
+  - "[[Polis]]"
   - "[[Perpetual Peace]]"
   - "[[Technological Republic]]"
   - "[[Neoliberalism]]"
@@ -96,7 +98,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-09
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
@@ -121,7 +123,7 @@ updated: 2026-12-30
 ---
 
 > [!contrast-table|notitle] 核心[[Paradigm|范式]]辨析
-> | 维度 | 世界主义（Cosmopolitanism） | 爱国主义与公民民族主义 | 后现代解构主义 |
+> | 维度 | 世界主义（Cosmopolitanism） | [[Patriotism\|爱国主义]]与公民民族主义 | 后现代解构主义 |
 > |---|---|---|---|
 > | **首要忠诚对象** | 跨越国界的全人类道德共同体 | 宪政共和国与共享历史神话的国民群体 | 去中心化的流动个体与亚文化社群 |
 > | **公共精神载体** | 普遍人权原则与[[Global Citizenship\|全球公民]]伦理 | [[Civic Religion\|公民宗教]]与[[Everyday Plebiscite\|每日公民投票]] | 微观叙事与解构性批判[[Discourse\|话语]] |
@@ -184,7 +186,7 @@ updated: 2026-12-30
 ---
 
 > [!dev-timeline] 概念演变
-> - **公元前 4 世纪 — 犬儒学派与斯多葛哲学** 第欧根尼（Diogenes）自称世界公民（Cosmopolites），斯多葛学派确立了超越城邦边界的全人类普遍理性同心圆理论。
+> - **公元前 4 世纪 — 犬儒学派与斯多葛哲学** 第欧根尼（Diogenes）自称世界公民（Cosmopolites），斯多葛学派确立了超越[[Polis|城邦]]边界的全人类普遍理性同心圆理论。
 > - **1776–1811 — 启蒙普遍主义与跨国宪政移植** 1776年美国《独立宣言》与共和宪政实践完全未曾诉诸民族古老性叙事，而被体验为全人类的自明普世真理；委内瑞拉第一共和国起草宪法时逐字抄录美国宪法，展现出早期独立运动共享启蒙普世主义真理的特征。[[Argument_Anderson_2016_Verso_Ch11|(Anderson, 2016, pp. 196–197)]]
 > - **1795 — [[Immanuel Kant|康德]][[Perpetual Peace|永久和平]]构想** 康德（Immanuel Kant）发表《走向永久和平》，提出以世界公民法权（Weltbürgerrecht）作为跨国交往与普遍好客原则的宪政基础。
 > - **1983 — 安德森反思世界主义对民族主义的病理化偏见** [[Benedict Anderson|本尼迪克特·安德森]]出版《[[Imagined Community|想象的共同体]]》，批评欧洲世界主义知识分子将民族主义简单贬抑为排外恐惧与种族主义的狭隘，论证爱国主义的深层动力在于无私舍生之爱。[[Argument_Anderson_2016_Verso_Ch08|(Anderson, 2016, pp. 145–146)]]

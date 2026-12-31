@@ -10,9 +10,9 @@ title: "Argument_Schaffar_2024_CogentEdu"
 argument_key: "Argument_Schaffar_2024_CogentEdu"
 argument_display_title: "Phenomenon-based learning in Finland: A critical overview of its historical and philosophical roots"
 argument_kind: "journal-article"
-argument_related_count: 39
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 44
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
 journal: Cogent Education
 citation: "Schaffar, B., & Wolff, L.-A. (2024). Phenomenon-based learning in Finland: A critical overview of its historical and philosophical roots. Cogent Education, 11(1), 2309733. https://doi.org/10.1080/2331186X.2024.2309733"
@@ -36,16 +36,21 @@ related_concepts:
   - "[[Pragmatic Paradigm]]"
   - "[[Constructivist Paradigm]]"
   - "[[Discourse]]"
+  - "[[Lifeworld]]"
   - "[[Open-Mindedness]]"
   - "[[Dialogue in Education]]"
   - "[[Epochal Key Problems]]"
   - "[[Ontology]]"
+  - "[[Instructional Psychology]]"
   - "[[Paradigm]]"
   - "[[Document]]"
   - "[[Praxis]]"
   - "[[Intentionality]]"
+  - "[[Collective Responsibility]]"
   - "[[Disciplinary Institutionalization]]"
   - "[[Discipline-Based Theory]]"
+  - "[[Teleological Reasoning]]"
+  - "[[Instructional Design]]"
   - "[[Self-control]]"
   - "[[Nordic Model of Education]]"
   - "[[International Education]]"
@@ -77,7 +82,7 @@ sources:
 part_of: ""
 status: draft
 created: 2026-05-06
-updated: 2026-11-19
+updated: 2026-12-31
 ---
 > [!question] [[Research Question\|研究问题]]
 > 芬兰[[Phenomenon-Based Learning\|现象本位学习]]（Phenomenon-based learning, PhBL）的历史与哲学根源是什么？如何理解其核心的现象概念？该教学模式的整体性教育价值与课程化过程中遭遇的[[Neoliberalism|新自由主义]]（Neoliberalism）测量与问责（Accountability）政策之间存在何种内在张力？
@@ -87,7 +92,7 @@ updated: 2026-11-19
 
 > [!concept-lens] 阅读透镜
 > - **对象** 芬兰基础教育国家核心课程中的 PhBL 政策[[Discourse|话语]]、背后的教育思想史脉络，以及赫尔辛基大学的 SveaSus 教学实验案例
-> - **张力** [[Phenomenology\|现象学]]与教化传统主张的生活世界体验整体性、[[Open-Mindedness|开放性]]和内在价值，与新自由主义全球治理下以经济和测量为导向的技能拆分及绩效问责之间的冲突
+> - **张力** [[Phenomenology\|现象学]]与教化传统主张的[[Lifeworld|生活世界]]体验整体性、[[Open-Mindedness|开放性]]和内在价值，与新自由主义全球治理下以经济和测量为导向的技能拆分及绩效问责之间的冲突
 > - **贡献** 澄清了国际社会对芬兰取消学科的普遍误读，从概念考古学和知识社会学视角揭示了 PhBL 课程化背后的新自由主义悖论，为理解跨学科课程改革的政策风险提供了[[Analytic Framework\|分析框架]]
 
 ---
@@ -101,7 +106,7 @@ updated: 2026-11-19
 > | **[[Constructivist Paradigm\|建构主义心理学]]**<br>Educational Psychology & Constructivism | 特别是[[Pragmatic Constructivism\|实用主义建构主义]]（Pragmatic Constructivism），用于追溯芬兰 [[Phenomenon-Based Learning\|PhBL]] 政策在教学心理学层面的直接学术来源（如 Dewey 与 [[George Herbert Mead\|Mead]] 的思想整合）。 |
 
 > [!warrant]- 理论如何支撑论证
-> 上述理论工具构成了一个从[[Ontology\|本体论]]到社会批判的推理链条。现象学为现象本位提供了体验论与存在论根基，使学习回归生活世界。教化与教学论传统为跨学科整合提供了规范性方向（即面向时代危机培养自治公民）。[[Pragmatic Paradigm\|实用主义]]建构主义则提供了具体实施的教学心理学机制。这三者的结合，使我们能够识别并批判当代政策治理中将 [[Phenomenon-Based Learning\|PhBL]] 矮化为碎片化技能包的政治经济学过程。
+> 上述理论工具构成了一个从[[Ontology\|本体论]]到社会批判的推理链条。现象学为现象本位提供了体验论与存在论根基，使学习回归生活世界。教化与教学论传统为跨学科整合提供了规范性方向（即面向时代危机培养自治公民）。[[Pragmatic Paradigm\|实用主义]]建构主义则提供了具体实施的[[Instructional Psychology|教学心理学]]机制。这三者的结合，使我们能够识别并批判当代政策治理中将 [[Phenomenon-Based Learning\|PhBL]] 矮化为碎片化技能包的政治经济学过程。
 
 ---
 
@@ -147,7 +152,7 @@ updated: 2026-11-19
 > 为使上述抽象概念易于理解，可将其置于具体的教育情境中。
 > - **回到事物本身的教学含义** 例如学生在生物课上学习叶子。对学生而言，叶子首先是通过绿色、粗糙的质感、叶绿素的气味以及校门口大树的记忆被直观感知到的。教学应从这种丰富的直观联系开始，而不应直接跳入抽象的生化公式与中立标本。
 > - **生活世界的教学含义** 例如学习气候变化时不应仅呈现全球气温曲线等抽象数据，而应连接到学生的生活世界，如观察家乡的冬天变暖、学校操场的草坪提前干枯、或因极端高温不得不缩短户外体育课。知识的建构必须以这些切身的日常体验为根基。
-> - **具身与主体间性的教学含义** 例如在 SveaSus 项目中，学生在风吹雨打的芬兰堡岛屿上用双脚行走，亲手触摸历史石墙并感受空气的冷冽，这展现了**具身学习**。在小组合作讨论如何保护遗产地时，他们分享彼此的担忧、信任与困惑，在共同的时空交互中建立集体责任感，这展现了学习中的**主体间性**。
+> - **具身与主体间性的教学含义** 例如在 SveaSus 项目中，学生在风吹雨打的芬兰堡岛屿上用双脚行走，亲手触摸历史石墙并感受空气的冷冽，这展现了**具身学习**。在小组合作讨论如何保护遗产地时，他们分享彼此的担忧、信任与困惑，在共同的时空交互中建立[[Collective Responsibility|集体责任]]感，这展现了学习中的**主体间性**。
 
 > [!warrant]- 推理桥梁：体验的存在论本质
 > 现象学为 PhBL 奠定了存在论（Ontological）基石。既然世界是通过主观与主体间性的具身经验构成的，那么真正的学习就不能被简化为外在的、碎片化的指标测量，而必须是一场人与世界之间终身的存在性对话。
@@ -173,8 +178,8 @@ updated: 2026-11-19
 > 芬兰教育体制深度植根于源自德国启盟运动时期的 [[Bildung]]（教化）与 [[Didaktik]]（教学论）传统，这两大传统赋予了 PhBL 追求社会正义、个人自治（Autonomy）和面向不确定未来进行批判性探索的规范性价值。
 
 > [!exegesis]- 德语区哲学的本土化与批判性转化
-> - **教化的双重追问与非预设性** Bildung 关注何为人类以及如何成为人类这一非目的论（Non-teleological）的过程。Snellman 将其引入芬兰，强调个体的道德与精神自我修养。Bildung 主张教育面向不可预知的开放未来（Open future），与对既有规范的简单复制保持距离。
-> - **Klafki 的时代关键问题（Epochal key problems）** Didaktik 传统（特别是 [[Wolfgang Klafki]] 的批判建设性教学论）指出，教学设计者和教师无法预知学生未来需要的具体知识。因此，课程设计必须围绕时代关键问题（如环境危机、社会不平等、战争）展开，这些问题要求统合学科深度与跨学科广度。
+> - **教化的双重追问与非预设性** Bildung 关注何为人类以及如何成为人类这一非[[Teleological Reasoning|目的论]]（Non-teleological）的过程。Snellman 将其引入芬兰，强调个体的道德与精神自我修养。Bildung 主张教育面向不可预知的开放未来（Open future），与对既有规范的简单复制保持距离。
+> - **Klafki 的时代关键问题（Epochal key problems）** Didaktik 传统（特别是 [[Wolfgang Klafki]] 的批判建设性教学论）指出，[[Instructional Design|教学设计]]者和教师无法预知学生未来需要的具体知识。因此，课程设计必须围绕时代关键问题（如环境危机、社会不平等、战争）展开，这些问题要求统合学科深度与跨学科广度。
 
 ---
 

@@ -8,7 +8,7 @@ aliases:
 summary: "20世纪80年代兴起的当代自由主义批判传统，反对无涉自我与正当优先于善的中立政治，主张以叙事自我观、团结义务与共同体善观念重塑正义与公共审议。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 23
+theory_related_count: 27
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -19,6 +19,7 @@ tags:
   - theme/communitarianism
   - theme/ethics
 related_concepts:
+  - "[[Patriotism]]"
   - "[[Moral Individualism]]"
   - "[[The Right and the Good]]"
   - "[[Teleological Reasoning]]"
@@ -27,10 +28,12 @@ related_concepts:
   - "[[Value Neutrality]]"
   - "[[Discourse]]"
   - "[[Research Question]]"
+  - "[[Collective Responsibility]]"
   - "[[Moral Reasoning]]"
   - "[[Patriotic Education]]"
   - "[[Contractual Reciprocity]]"
   - "[[Cultural Relativism]]"
+  - "[[Reflexivity]]"
 related_theories:
   - "[[Justice as Fairness]]"
   - "[[Kantian Ethics]]"
@@ -44,6 +47,7 @@ related_persons:
   - "[[Jean-Jacques Rousseau]]"
   - "[[Michael Sandel]]"
   - "[[Alasdair MacIntyre]]"
+  - "[[Michael Walzer]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch09]]"
@@ -57,7 +61,7 @@ updated: 2026-12-31
 ---
 
 > [!theory-position] 理论定位
-> - **解释对象** 个人身份与共同体归属的关系、超越契约同意的道德与政治义务（如历史责任、爱国主义、家庭与社群忠诚）以及多元社会中公共正义辩论的规范结构。
+> - **解释对象** 个人身份与共同体归属的关系、超越契约同意的道德与政治义务（如历史责任、[[Patriotism|爱国主义]]、家庭与社群忠诚）以及多元社会中公共正义辩论的规范结构。
 > - **理论问题** 回应当代自由主义（尤其是[[Immanuel Kant|康德]]与[[John Rawls|罗尔斯]]传统）将道德主体抽象为[[Moral Individualism|无涉自我]]、主张[[The Right and the Good|正当优先于善]]所导致的理论盲区与公共生活贫瘠问题。
 > - **理论类型** 规范政治哲学理论与自由主义批判视角。
 > - **知识位置** 隶属当代政治哲学与道德哲学，上承[[Aristotle|亚里士多德]][[Teleological Reasoning|目的论]]与德性传统及[[Jean-Jacques Rousseau|卢梭]]公民共和思想，与[[Justice as Fairness|作为公平的正义]]、[[Kantian Ethics|康德伦理学]]及[[Libertarianism|自由至上主义]]展开核心论辩。
@@ -68,7 +72,7 @@ updated: 2026-12-31
 ---
 
 > [!theory-origin] 提出者如何形成理论
-> - **提出者与原始文本** 20 世纪 80 年代（[[John Rawls|约翰·罗尔斯]]《正义论》出版约十年后），[[Michael Sandel|迈克尔·桑德尔]]（Michael J. Sandel）、[[Alasdair MacIntyre|阿拉斯代尔·麦金太尔]]（Alasdair MacIntyre，《追寻美德》，*After Virtue*, 1981）与迈克尔·沃尔泽（Michael Walzer，《正义诸领域》，*Spheres of Justice*, 1983）等学者系统挑战自由主义的无涉自我与中立国家理想，在学界被称为当代自由主义的社群主义批评者。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 220–223, 231–232)]]
+> - **提出者与原始文本** 20 世纪 80 年代（[[John Rawls|约翰·罗尔斯]]《正义论》出版约十年后），[[Michael Sandel|迈克尔·桑德尔]]（Michael J. Sandel）、[[Alasdair MacIntyre|阿拉斯代尔·麦金太尔]]（Alasdair MacIntyre，《追寻美德》，*After Virtue*, 1981）与[[Michael Walzer|迈克尔·沃尔泽]]（Michael Walzer，《正义诸领域》，*Spheres of Justice*, 1983）等学者系统挑战自由主义的无涉自我与中立国家理想，在学界被称为当代自由主义的社群主义批评者。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 220–223, 231–232)]]
 > - **原初问题** 自由主义通过确立自由独立自我与权利框架有效抵御了种姓、阶层、继承身份与宗教强迫的压迫，却在解释跨代历史道歉与赔偿、普通公民的政治义务、爱国主义与亲友忠诚时陷入困境。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 213–215, 220–224)]]
 > - **理论资源与材料** 理论资源方面汲取[[Aristotle|亚里士多德]]目的论伦理（正义离不开良好生活与德性培育）与[[Jean-Jacques Rousseau|让-雅克·卢梭]]《政治经济学论》（1755）关于爱国主义凝聚同胞情谊的论述；经验材料方面依托战后德国大屠杀赔偿、澳大利亚向“被偷走的一代”道歉、美国奴隶制道歉争议、以色列营救埃塞俄比亚犹太人、美墨边境移民与“买美国货”法案以及罗伯特·李、巴尔杰兄弟与卡钦斯基兄弟等道德两难案例。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 208–212, 226–240)]]
 > - **形成路径** 社群主义批评者先从公共争议逆向揭示[[Moral Individualism|道德个人主义]]的隐含前提（自由即仅受自愿义务约束），再引入麦金太尔的叙事自我观替代意愿论人格观，继而确立不以同意为前提的[[Obligations of Solidarity|团结义务]]，最终将批判从义务来源推进至否定国家[[Value Neutrality|价值中立]]、呼吁公共生活重新展开实质道德参与。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 213–243)]]
@@ -108,7 +112,7 @@ updated: 2026-12-31
 ---
 
 > [!theory-use] 框架入口
-> - **[[Research Question|研究问题]]** 适用于分析公共政策争议、历史正义与公民教育议题中，权利中立话语与共同体认同、集体责任及道德归属之间的深层冲突，属于规范分析与批判视角。
+> - **[[Research Question|研究问题]]** 适用于分析公共政策争议、历史正义与公民教育议题中，权利中立话语与共同体认同、[[Collective Responsibility|集体责任]]及道德归属之间的深层冲突，属于规范分析与批判视角。
 > - **分析对象与单位** 国家与地方公共政策文本、历史道歉与课程叙事、公共辩论话语以及个体在多重归属冲突中的[[Moral Reasoning|道德推理]]过程。
 > - **需要的材料** 政策辩论记录、议会决议与官方演说、司法或伦理两难案例、公民教育与[[Patriotic Education|爱国主义教育]]文本。
 > - **解释目标** 识别争论双方隐含的人格观（无涉自我 vs 负载自我）与义务预设（同意伦理 vs 团结义务），判断政策话语是否遮蔽了关于良好生活与共同体边界的实质分歧。
@@ -138,7 +142,7 @@ updated: 2026-12-31
 > > 社群主义强调负载自我与共同体纽带的道德分量，如何在承认非自愿义务的同时防止滑向[[Cultural Relativism|文化相对主义]]与传统压迫。
 > >
 > > - **自由主义阵营（Kant, 1788; Rawls, 1971）** 坚持正当优先于善，认为将权利建立在特定良好生活观念之上会危及公民平等自由，并诱发不宽容与强迫。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 216–218)]]
-> > - **社群主义阵营（MacIntyre, 1981; [[Argument_Sandel_2009_AllenLane|Sandel, 2009]]）** 主张通过叙事诠释与反思性情境自我在归属与自由之间寻找平衡，认为压抑公共道德辩论反而招致狭隘原教旨主义。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 221–223, 242–243)]]
+> > - **社群主义阵营（MacIntyre, 1981; [[Argument_Sandel_2009_AllenLane|Sandel, 2009]]）** 主张通过叙事诠释与[[Reflexivity|反思性]]情境自我在归属与自由之间寻找平衡，认为压抑公共道德辩论反而招致狭隘原教旨主义。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 221–223, 242–243)]]
 >
 > > [!axis] 共同体边界与全球平等的冲突
 > > 富裕国家以共同体团结为由限制移民、优先保障本国公民福利，究竟属于正当的成员责任还是维护出身特权的偏袒。

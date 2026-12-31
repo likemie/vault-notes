@@ -12,7 +12,7 @@ aliases:
 summary: "由Brown et al. 提出的证据知情学校改进模型，将校内基于数据的决策（DBDM）与校外研究知情教学实践（RITP）整合为八步探究反馈回路；并在证据知情学校系统中确立为防止活动陷阱、依托专业学习共同体检验干预成效的关键迭代引擎。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 50
+related_count: 51
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Reliability]]"
   - "[[Scaling Up]]"
   - "[[Reflexivity]]"
+  - "[[Collective Responsibility]]"
   - "[[Joint Practice Development]]"
   - "[[Lesson Study]]"
   - "[[School Leadership]]"
@@ -81,7 +82,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-09-02
-updated: 2026-12-24
+updated: 2026-12-31
 ---
 
 ---
@@ -146,7 +147,7 @@ updated: 2026-12-24
 > ```
 
 > [!factors] 探究循环有效运转的四大支撑生态（[[Argument_Brown_Greany_2018_LPS\|Brown & Greany, 2018]]）
-> - **嵌入[[Professional Learning Community\|专业学习共同体]]（PLC Auspices）** 探究循环有别于教师个体的孤立任务，而必须全面置于学校[[Professional Learning Community\|专业学习共同体]]的组织摇篮中，依托[[Reflexivity\|反思性]]专业探究与集体责任感维系运转。
+> - **嵌入[[Professional Learning Community\|专业学习共同体]]（PLC Auspices）** 探究循环有别于教师个体的孤立任务，而必须全面置于学校[[Professional Learning Community\|专业学习共同体]]的组织摇篮中，依托[[Reflexivity\|反思性]]专业探究与[[Collective Responsibility|集体责任]]感维系运转。
 > - **依托[[Joint Practice Development\|联合实践开发]]机制（JPD & [[Lesson Study\|课例研究]]）** 探究循环中的方案试验与微调，高度依赖联合实践发展（Joint Practice Development, JPD）及[[Lesson Study\|课例研究]]等课堂情境化协作载体，避免研讨脱离真实教学互动。
 > - **探究性思维习惯（Enquiry Habit of Mind）** [[School Leadership\|学校领导]]者与骨干教师需持续示范探究心态：不急于下定论、主动审视理所当然的前提假设、多元搜寻证据，防范[[Empiricism\|经验主义]]惯性。
 > - **基于行动理论的情境化转译（Theories of Action）** 拒绝将外部研究结论机械剪贴（cut-and-paste）到校本课堂，必须透彻解析干预方案在原语境下起效的因果链条与依赖条件，并在本土探究循环中进行适配。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, pp. 122–123)]]

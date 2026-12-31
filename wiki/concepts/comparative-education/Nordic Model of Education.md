@@ -8,7 +8,7 @@ aliases:
 summary: "北欧福利国家公共教育范式，以民主、团结、社会公平与全纳基础教育为核心原则；在全球化与循证治理冲击下，既展现出文化语言上的防御韧性，又在证据采信与改革机制上呈现显著的国别分化与隐秘跨国趋同。"
 type: concept
 domain: "comparative-education"
-related_count: 37
+related_count: 38
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -22,6 +22,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[New Public Management]]"
   - "[[Discourse]]"
+  - "[[Collective Responsibility]]"
   - "[[Output-Oriented Governance]]"
   - "[[Global Education Industry]]"
   - "[[Activity Traps]]"
@@ -63,7 +64,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-22
-updated: 2026-12-18
+updated: 2026-12-31
 ---
 
 ---
@@ -77,7 +78,7 @@ updated: 2026-12-18
 > - **边界** 北欧模式属于相似历史文化与社会民主框架下各国政策实践的综合表述，有别于均质孤立的刚性地理容器；各国在治理机制与改革路径上存在显著内部差异。
 
 > [!citation-card|notitle] 关键表述
-> 北欧教育模式将学校视为促进社会理解、培育集体责任感与消除阶层隔阂的合作共同体，强调协作解决问题与公民道德成长，构成了福利国家民主生活方式的基石。[[Argument_Schaffar_2024_CogentEdu|(Schaffar & Wolff, 2024, p. 8)]]
+> 北欧教育模式将学校视为促进社会理解、培育[[Collective Responsibility|集体责任]]感与消除阶层隔阂的合作共同体，强调协作解决问题与公民道德成长，构成了福利国家民主生活方式的基石。[[Argument_Schaffar_2024_CogentEdu|(Schaffar & Wolff, 2024, p. 8)]]
 >
 > *The Nordic model of education conceptualises the school as a cooperative community promoting mutual understanding, collective responsibility, and social integration, forming the bedrock of democratic life in welfare states.*
 

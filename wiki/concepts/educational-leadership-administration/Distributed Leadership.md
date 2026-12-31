@@ -5,7 +5,7 @@ aliases:
 summary: "一种将领导力视为分布于组织内多主体协同互动、而非单个科层管理者专属特质的教育领导力范式；强调在学校改进中由行政人员、学科带头人与教师团队共同承担教学改进责任，搭建支撑课堂教学实践的专业网络。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 14
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -16,10 +16,12 @@ tags:
   - collaborative-practice
 related_concepts:
   - "[[Paradigm]]"
+  - "[[Middle Management in Schools]]"
   - "[[Interaction Effect]]"
   - "[[School Leadership]]"
   - "[[Professional Judgment]]"
   - "[[Instructional Leadership]]"
+  - "[[Collective Responsibility]]"
   - "[[Emergence]]"
   - "[[Academic Achievement]]"
   - "[[System-Wide Improvement]]"
@@ -38,13 +40,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-12-31
 ---
 
 ---
 
 > [!def] Distributed Leadership
-> 分布式领导力（Distributed Leadership）是一种将领导力理解为在学校组织成员互动网络中动态生成的实践[[Paradigm|范式]]。该概念强调领导行为由校长、中层管理人员、教研组长和一线教师在具体教学改进情境中共同分担，领导效能产生于行动者、追随者以及组织情境三者之间的[[Interaction Effect|交互作用]]，而非由法定行政职级所垄断。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 491)]]
+> 分布式领导力（Distributed Leadership）是一种将领导力理解为在学校组织成员互动网络中动态生成的实践[[Paradigm|范式]]。该概念强调领导行为由校长、[[Middle Management in Schools|中层管理]]人员、教研组长和一线教师在具体教学改进情境中共同分担，领导效能产生于行动者、追随者以及组织情境三者之间的[[Interaction Effect|交互作用]]，而非由法定行政职级所垄断。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 491)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向领导活动在组织网络中的扩散与交互属性，关注教学指导权与责任在多元专业角色之间的分担。
@@ -58,7 +60,7 @@ updated: 2026-11-11
 
 > [!boundary]- 概念边界
 > - 不等于 [[Instructional Leadership|教学领导力]]：教学领导力界定了领导活动的内容导向（聚焦课堂与学习），而分布式领导力界定了领导权力的组织架构与主体关系（多元协同而非单中心）。
-> - 不等于 简单行政分工（Delegation）：分布式领导力强调多主体在解决教学复杂难题时的交互生成与集体责任，而行政分工是自上而下派发执行既定科层事务。
+> - 不等于 简单行政分工（Delegation）：分布式领导力强调多主体在解决教学复杂难题时的交互生成与[[Collective Responsibility|集体责任]]，而行政分工是自上而下派发执行既定科层事务。
 
 ---
 

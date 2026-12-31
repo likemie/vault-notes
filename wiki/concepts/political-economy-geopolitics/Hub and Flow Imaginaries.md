@@ -7,7 +7,7 @@ aliases:
 summary: "把世界想象为由枢纽中心和边缘区域构成流动结构的空间想象，用于解释知识经济中的集中、连接和不平等。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 33
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -32,11 +32,13 @@ related_concepts:
   - "[[Post-Fordism]]"
   - "[[Competitiveness]]"
   - "[[Economic Patriotism]]"
+  - "[[Patriotism]]"
   - "[[Spatial Sortings]]"
   - "[[International Education Hubs]]"
   - "[[Emergence]]"
   - "[[International Branch Campus]]"
   - "[[Mimesis]]"
+  - "[[Regionness]]"
   - "[[Progressive Neoliberalism]]"
   - "[[Nationalism]]"
   - "[[Geopolitical Subject]]"
@@ -59,7 +61,7 @@ related_arguments:
 confidence: low
 status: draft
 created: '2026-05-07'
-updated: 2026-11-19
+updated: 2026-12-31
 ---
 
 > [!info] 定义
@@ -100,7 +102,7 @@ Moisio 借用 Jessop（2005）对"想象"（imaginaries）的分析——想象�
 ### 城市政策与空间极化
 
 - **城市政策的全面渗透** 自 1990 年代以来，集群、创意城市、创业城市等概念从学术讨论全面进入全球城市政策的核心语汇——从伦敦的"创意产业"战略到硅谷的"[[Innovation Ecosystem|创新生态系统]]"叙事，再到新加坡的"智慧国家"计划，都体现了 枢纽与流动想象的深层影响([[Argument_Moisio_2022_Springer|Moisio, 2022, p.27]])
-- **[[Economic Patriotism|经济爱国主义]]的兴起** Crouch & Le Galès（2012, p.406）观察到，"国家将资源转移到大规模投资首都城市和城市基础设施……没有什么能阻止它们发展国家冠军城市或区域"。这种"经济爱国主义"将爱国情感与特定领土的经济利益绑定，本质上是 枢纽与流动想象与国家竞争逻辑的合流——国家通过打造"冠军城市"来争夺全球资本和人才的枢纽地位([[Argument_Moisio_2022_Springer|Moisio, 2022, pp.28–29]])
+- **[[Economic Patriotism|经济爱国主义]]的兴起** Crouch & Le Galès（2012, p.406）观察到，"国家将资源转移到大规模投资首都城市和城市基础设施……没有什么能阻止它们发展国家冠军城市或区域"。这种"经济[[Patriotism|爱国主义]]"将爱国情感与特定领土的经济利益绑定，本质上是 枢纽与流动想象与国家竞争逻辑的合流——国家通过打造"冠军城市"来争夺全球资本和人才的枢纽地位([[Argument_Moisio_2022_Springer|Moisio, 2022, pp.28–29]])
 - **[[Spatial Sortings|空间分选]]的极化后果** 枢纽与流动想象的履行性力量导致了系统性的[[Spatial Sortings]]——"将某些地点和人口置于发展和资本积累的中心，同时将其他地点和人口边缘化"([[Argument_Moisio_2022_Springer|Moisio, 2022, pp.30–31]])。增长潜力日益集中于[[Knowledge-Based Economy|知识经济]]的城市枢纽，而枢纽之外的地区经历相对衰退
 
 ### 高等教育的枢纽化与国家策略
@@ -118,7 +120,7 @@ Moisio 借用 Jessop（2005）对"想象"（imaginaries）的分析——想象�
 ---
 
 > [!warning] 争议与批评
-> - 枢纽与流动想象将复杂的世界空间简化为"枢纽"与"边缘"的二元对立，遮蔽了那些既非枢纽也非边缘的"中间地带"——比如区域性的中等城市、不以创新经济为主导的产业城镇——的空间经验和政策需求
+> - 枢纽与流动想象将复杂的世界空间简化为"枢纽"与"边缘"的二元对立，遮蔽了那些既非枢纽也非边缘的"中间地带"——比如[[Regionness|区域性]]的中等城市、不以创新经济为主导的产业城镇——的空间经验和政策需求
 - 该想象内含的增长逻辑——"无限增长的诱人承诺"([[Argument_Moisio_2022_Springer|Moisio, 2022, p.24]])——与生态可持续性之间存在根本张力：枢纽的繁荣以高密度的资源消耗和碳排放为代价
 - Moisio 提醒，作为 枢纽与流动想象政治基底的"[[Progressive Neoliberalism|进步新自由主义]]"和"硅谷世界观"可能正在消退——民粹[[Nationalism|民族主义]]的回潮和[[Geopolitics|地缘政治]]对抗的加剧正在催生替代性的空间想象，可能根本性地重构枢纽与流动的空间逻辑([[Argument_Moisio_2022_Springer|Moisio, 2022, pp.31–32]])
 - **枢纽逻辑依赖落差而非绝对优势** 对教育枢纽的实证研究揭示了一个被 Moisio 理论化但未被充分经验验证的机制——枢纽通过制造和维持区域"空隙"来繁荣，这使该想象内含的不平等逻辑具有了**自我强化**的属性：成功的枢纽有意维持周边地区的低高教发展水平以确保持续的优势地位（[[Argument_Erfurth_2022_education-hubs|Erfurth, 2022, p. 211]]）。详见该文步骤三的地缘政治意涵论述。

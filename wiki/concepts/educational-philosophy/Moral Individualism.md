@@ -9,7 +9,7 @@ aliases:
 summary: "以自愿同意与自由选择界定自由与道德义务的个人主义伦理观，将行动者视为先于目的与社群纽带的独立自我，支撑现代自由主义中立国家原则，却难以解释跨代集体责任与非自愿共同体义务。"
 type: concept
 domain: "educational-philosophy"
-related_count: 24
+related_count: 26
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -22,11 +22,12 @@ tags:
 related_concepts:
   - "[[Obligations of Solidarity]]"
   - "[[Polis]]"
-  - "[[Student Attitude]]"
+  - "[[Collective Responsibility]]"
   - "[[Autonomy and Heteronomy]]"
   - "[[Phronesis]]"
   - "[[Economic Coercion]]"
   - "[[Veil of Ignorance]]"
+  - "[[Public Reason]]"
   - "[[Value Neutrality]]"
   - "[[Civic Obligation]]"
   - "[[The Right and the Good]]"
@@ -42,13 +43,14 @@ related_persons:
   - "[[John Locke]]"
   - "[[Immanuel Kant]]"
   - "[[John Rawls]]"
-  - "[[Benjamin Franklin]]"
+  - "[[Franklin D. Roosevelt]]"
   - "[[Robert Nozick]]"
   - "[[Alasdair MacIntyre]]"
 related_facts:
   - "[[United States Congress]]"
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch09]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch10]]"
   - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: draft
@@ -79,15 +81,15 @@ updated: 2026-12-31
 > | **自由的含义** | 只受自己通过选择、承诺或契约自愿承担的义务约束 | 在具体社群与历史叙事中反思并承接归属身份所附带的道德要求 |
 > | **自我与目的的关系** | 自我先于其所认同的目的，道德主体由选择能力界定 | 自我嵌入家庭、[[Polis\|城邦]]与民族的故事之中，道德审议是对生命叙事的诠释 |
 > | **义务的分类范围** | 仅承认普遍自然职责与基于同意的特殊自愿义务 | 在上述两类之外承认不以同意为前提的[[Obligations of Solidarity\|团结义务]] |
-> | **对历史正义的立场** | 当代人无需为前代罪行承担集体责任、道歉或赔偿 | 跨代共同体成员在分享历史荣光的同时须承担修复历史不公的道德负担 |
+> | **对历史正义的立场** | 当代人无需为前代罪行承担[[Collective Responsibility\|集体责任]]、道歉或赔偿 | 跨代共同体成员在分享历史荣光的同时须承担修复历史不公的道德负担 |
 
 ---
 
 > [!feature] 道德个人主义的哲学谱系与政治延伸
 > - **洛克式实际同意** [[John Locke|约翰·洛克]]（John Locke）在《政府论下篇》（*Second Treatise of Government*, 1690）中提出，人生而自由、平等且独立，未经本人同意不得受制于他人的政治权力，借此否定父权权威与君权神授，构成选择性自我的早期形态。
-> - **[[Autonomy and Heteronomy|康德式自律]]意志** [[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）将自由提升为自律（autonomy），要求道德主体跳出偶然欲望与特定归属，依据纯粹实践理性的法则为自己立法，使道德主体的构想高于日常实际同意。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, p. 214)]]
-> - **[[John Rawls|罗尔斯]]式假设契约与政治人格观转向** [[John Rawls|约翰·罗尔斯]]（John Rawls）指出实际选择常受[[Economic Coercion|经济胁迫]]等道德任意因素扭曲，主张在[[Veil of Ignorance|无知之幕]]后搁置个人利益、优势与特定身份来选择正义原则，与康德同样将道德主体抽离于具体角色之外。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 214–215)]] 面对 1980 年代社群主义对无涉自我的批判，罗尔斯在《政治自由主义》（Rawls, 1993）中承认人们在私人生活中可拥有不可抽离的忠诚与道德归属，但坚持公民在公共辩论中仍须采取独立于具体归属的政治人格观与[[Public Reason|公共理性]]。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 247–249)]]
-> - **中立国家与跨党派共识** 自由选择的独立自我与[[Value Neutrality|价值中立]]的国家相互支撑。在美国政治光谱中，平等自由主义（如罗斯福（Franklin D. Roosevelt）以个人自由与经济权利法案论证社会保障与福利国家）与[[Libertarianism|自由至上主义]]（如[[Robert Nozick|罗伯特·诺齐克]]与巴里·戈德华特捍卫私有产权与中立国家）虽政策对立，均以保障个体自主追求目的为立论前提。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 215–219)]]
+> - **[[Autonomy and Heteronomy|康德式自律]]意志** [[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）将自由提升为自律（autonomy），要求道德主体跳出偶然欲望与特定归属，依据纯粹[[Phronesis|实践理性]]的法则为自己立法，使道德主体的构想高于日常实际同意。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, p. 214)]]
+> - **[[John Rawls|罗尔斯]]式假设契约与政治人格观转向** [[John Rawls|约翰·罗尔斯]]（John Rawls）指出实际选择常受[[Economic Coercion|经济胁迫]]等道德任意因素扭曲，主张在[[Veil of Ignorance|无知之幕]]后搁置个人利益、优势与特定身份来选择正义原则，与康德同样将道德主体抽离于具体角色之外。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 214–215)]] 面对 1980 年代[[Communitarianism|社群主义]]对无涉自我的批判，罗尔斯在《政治自由主义》（Rawls, 1993）中承认人们在私人生活中可拥有不可抽离的忠诚与道德归属，但坚持公民在公共辩论中仍须采取独立于具体归属的政治人格观与[[Public Reason|公共理性]]。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 247–249)]]
+> - **中立国家与跨党派共识** 自由选择的独立自我与[[Value Neutrality|价值中立]]的国家相互支撑。在美国政治光谱中，平等自由主义（如罗斯福（[[Franklin D. Roosevelt]]）以个人自由与经济权利法案论证社会保障与福利国家）与[[Libertarianism|自由至上主义]]（如[[Robert Nozick|罗伯特·诺齐克]]与巴里·戈德华特捍卫私有产权与中立国家）虽政策对立，均以保障个体自主追求目的为立论前提。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 215–219)]]
 
 ---
 

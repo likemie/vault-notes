@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 8
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 10
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1927"
 died: "1999"
 lifespan: "1927–1999"
@@ -23,12 +23,14 @@ tags:
   - theme/holocaust-remembrance
   - region/germany
 related_concepts:
+  - "[[Patriotism]]"
   - "[[Technological Republic]]"
   - "[[Hard Power]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Mark Bray]]"
   - "[[Martin Walser]]"
   - "[[Alexander Karp]]"
   - "[[Nicholas Zamiska]]"
@@ -40,7 +42,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-10-22
+updated: 2026-12-31
 ---
 
 ---
@@ -58,7 +60,7 @@ updated: 2026-10-22
 ---
 
 > [!timeline] 生平与职涯
-> - **1927** 出生于德国西里西亚的布雷斯劳（今波兰弗罗茨瓦夫）。
+> - **1927** 出生于德国西里西亚的[[Mark Bray|布雷]]斯劳（今波兰弗罗茨瓦夫）。
 > - **1939–1945** 在纳粹大屠杀中失去多位至亲，作为幸存者经历琴斯托霍瓦隔都与强迫劳动营。
 > - **1950年代** 定居法兰克福，投身商业与城市公共生活。
 > - **1992** 当选德国犹太人中央理事会主席。
@@ -74,7 +76,7 @@ updated: 2026-10-22
 ---
 
 > [!claim] 核心思想
-> 对纳粹大屠杀罪责的公开、制度化铭记与忏悔是战后德国重返文明世界、确立宪政爱国主义（Verfassungspatriotismus）不可动摇的道德基石；任何试图以“厌烦耻辱展示”或“道德大棒”为由将奥斯威辛私有化、相对化或边缘化的企图，都是危险的“精神纵火”，将为极右翼历史修正主义与反犹主义复活打开缺口。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, pp. 203–204)]]
+> 对纳粹大屠杀罪责的公开、制度化铭记与忏悔是战后德国重返文明世界、确立宪政[[Patriotism|爱国主义]]（Verfassungspatriotismus）不可动摇的道德基石；任何试图以“厌烦耻辱展示”或“道德大棒”为由将奥斯威辛私有化、相对化或边缘化的企图，都是危险的“精神纵火”，将为极右翼历史修正主义与反犹主义复活打开缺口。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, pp. 203–204)]]
 
 > [!citation-card] 布比斯论对大屠杀记忆的公共责任底线
 > 任何将对大屠杀罪责的公开提醒贬损为‘道德大棒’或试图免除后代历史警觉的言论，都是对受害者的背叛，构成对战后民主德国道德根基的精神纵火。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Bubis, 1998; Karp & Zamiska, 2025, pp. 203–204)]]

@@ -5,10 +5,10 @@ aliases:
 summary: "解释资本主义为何一方面依赖空间固着来组织生产与投资、另一方面又不断推动流动以打破既有配置的空间动力学理论"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 19
-theory_related_level: 1
-theory_related_stars: "⭐"
-theory_related_color: "#dbeafe"
+theory_related_count: 21
+theory_related_level: 2
+theory_related_stars: "⭐⭐"
+theory_related_color: "#e0e7ff"
 tags:
 - fixity-motion-tension
 - harvey
@@ -20,9 +20,10 @@ related_concepts:
   - "[[Geopolitics]]"
   - "[[Knowledge-Based Economization]]"
   - "[[Knowledge-Based Economy]]"
+  - "[[Student Attitude]]"
   - "[[Innovation Park]]"
   - "[[Competitiveness]]"
-  - "[[Pride in Learning]]"
+  - "[[Entrepreneurial Ecosystem]]"
   - "[[Creativity]]"
   - "[[Creative Destruction]]"
   - "[[Unit of Analysis]]"
@@ -37,14 +38,15 @@ related_concepts:
   - "[[Operationalization]]"
 related_theories: []
 related_methods: []
-related_persons: []
+related_persons:
+  - "[[Karl Marx]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Moisio_2022_Springer]]"
 confidence: medium
 status: draft
 created: '2026-05-07'
-updated: 2026-10-30
+updated: 2026-12-31
 ---
 
 > [!info] 定义
@@ -64,7 +66,7 @@ Harvey 的理论论证从资本主义生产方式的根本特征出发，可以�
 
 资本不是在空中漂浮的抽象物——它必须*在某个地方*运作。这要求特定的基础设施被固定在特定空间([[Argument_Moisio_2022_Springer|Moisio, 2022, pp.27–28]])：
 - **物质基础设施** 工厂、办公楼、实验室、交通网络、港口——这些投入了巨量资本、无法轻易移动的物理资产
-- **社会基础设施** 教育系统（培养具备特定技能的劳动力）、法律体系（保障合同执行和产权）、文化制度（塑造对工作和消费的特定态度）
+- **社会基础设施** 教育系统（培养具备特定技能的劳动力）、法律体系（保障合同执行和产权）、文化制度（塑造对工作和消费的特定[[Student Attitude|态度]]）
 
 没有这些固着，资本流通根本不可能发生。即使是"流动的"金融资本，也依赖于固定在纽约、伦敦、新加坡等地的交易系统、法律框架和人才池。
 
@@ -93,8 +95,8 @@ Harvey 的理论论证从资本主义生产方式的根本特征出发，可以�
 
 以下例子用于展示该张力的运作逻辑：
 
-1. **固着** 一座城市投入巨资建设[[Innovation Park|创新园区]]和创业生态系统，设立大学-产业合作项目，改造市中心为"创意街区"，降低创业签证门槛
-2. **资本流入** 全球科技公司和创业人才被吸引而来——房地产升值、服务业繁荣、城市[[Pride in Learning|自豪]]感上升
+1. **固着** 一座城市投入巨资建设[[Innovation Park|创新园区]]和[[Entrepreneurial Ecosystem|创业生态系统]]，设立大学-产业合作项目，改造市中心为"创意街区"，降低创业签证门槛
+2. **资本流入** 全球科技公司和创业人才被吸引而来——房地产升值、服务业繁荣、城市自豪感上升
 3. **固着的悖论性后果** 成功推高了生活成本和工资水平，本地居民被挤出，城市的"创新氛围"开始商业化
 4. **流动** 资本发现另一座城市（更低的生活成本、更宽松的监管、同样受过教育的年轻人口）提供更高的潜在回报——开始流向新的地点
 5. **循环重启** 原城市发现自己的创新园区利用率下降，必须重新投资——这一次可能是 AI 中心、量子计算园区或绿色科技集群——以再次锚定资本的流动
@@ -144,7 +146,7 @@ Harvey 的理论论证从资本主义生产方式的根本特征出发，可以�
 
 
 - David Harvey（1985/2001）的资本主义[[Geopolitics|地缘政治理论]]——该概念的原生理论框架：地缘政治源于资本主义生产方式内部的政治经济动力，特别是资本流通中的固着与流动之间的张力
-- Marx 的资本流通分析——Harvey 的理论根植于马克思主义政治经济学传统，固着-流动张力可以被理解为资本有机构成和利润率下降趋势的空间表达
+- Marx 的资本流通分析——Harvey 的理论根植于[[Karl Marx|马克思]]主义政治经济学传统，固着-流动张力可以被理解为资本有机构成和利润率下降趋势的空间表达
 
 ---
 

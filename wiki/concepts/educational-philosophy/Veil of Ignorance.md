@@ -7,10 +7,10 @@ aliases:
 summary: "约翰·罗尔斯在《正义论》中构建的思想实验装置，通过暂时屏蔽社会契约参与者关于自身阶层、性别、种族、天赋、家庭背景与价值信念的一切特殊信息，确立平等的原初状态以推导公平的正义原则。"
 type: concept
 domain: "educational-philosophy"
-related_count: 14
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - theme/justice
   - theme/political-philosophy
@@ -19,12 +19,16 @@ related_concepts:
   - "[[Social Contract]]"
   - "[[Epoché]]"
   - "[[Necessary and Sufficient Conditions]]"
+  - "[[Contractual Reciprocity]]"
   - "[[Harm Principle]]"
   - "[[Difference Principle]]"
   - "[[Moral Arbitrariness]]"
+  - "[[Collective Responsibility]]"
+  - "[[Moral Individualism]]"
 related_theories:
   - "[[Utilitarianism]]"
   - "[[Libertarianism]]"
+  - "[[Communitarianism]]"
   - "[[Justice as Fairness]]"
 related_methods: []
 related_instruments: []
@@ -36,6 +40,8 @@ related_persons:
 related_facts: []
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch06]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch09]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: draft
 created: 2026-12-30
@@ -85,7 +91,7 @@ updated: 2026-12-31
 > **契约公平的条件重构** 现实契约之所以无法自证公正，根源在于签约各方身处不平等的权力与信息位置；无知之幕通过校正初始签约境况，使自律与互惠两项契约理想得以完全实现。
 
 > [!claim] [[Michael Sandel|Sandel, M. J.]]
-> **假设性契约的道德强化机制** 通过剖析实际契约中同意既非道德义务的[[Necessary and Sufficient Conditions|充分条件]]（如棒球卡不公平交易与 5 万美元修马桶诈骗）也非必要条件（如[[David Hume|大卫·休谟]]房屋修缮案与互惠义务），桑德尔指出实际契约的道德分量来自自律与互惠两项理想。现实中的谈判优势与信息不对称持续削弱这两项理想，而罗尔斯的无知之幕使所有参与者立于完全相同的处境来商定公民基本权利义务，消除了任何无意或有意利用议价优势的空间，从而使假设性契约成为比实际契约更具道德约束力的纯粹形态。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 144–151)]]
+> **假设性契约的道德强化机制** 通过剖析实际契约中同意既非道德义务的[[Necessary and Sufficient Conditions|充分条件]]（如棒球卡不公平交易与 5 万美元修马桶诈骗）也非必要条件（如[[David Hume|大卫·休谟]]房屋修缮案与[[Contractual Reciprocity|互惠义务]]），桑德尔指出实际契约的道德分量来自自律与互惠两项理想。现实中的谈判优势与信息不对称持续削弱这两项理想，而罗尔斯的无知之幕使所有参与者立于完全相同的处境来商定公民基本权利义务，消除了任何无意或有意利用议价优势的空间，从而使假设性契约成为比实际契约更具道德约束力的纯粹形态。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, pp. 144–151)]]
 
 ---
 
@@ -105,11 +111,11 @@ updated: 2026-12-31
 > > - **批评者** 指出部分参与者或许愿意冒沦为封建农奴的风险去博取成为国王的机会，无知之幕本身未必唯一导出差异原则。
 > > - **Rawls (1971)** 认为当事人在不知自身是否热爱冒险且赌注关乎根本人生前景时不会孤注一掷，并进一步以独立于思想实验的[[Moral Arbitrariness|道德任意性]]论证支撑差异原则。
 >
-> > [!axis] 抽离特定身份是否会消解跨代历史责任与共同体义务
+> > [!axis] 抽离特定身份是否会消解[[Collective Responsibility|跨代历史责任]]与共同体义务
 > > 围绕无知之幕要求道德主体暂时搁置民族、历史与共同体归属的做法，学界对其能否合理解释跨代历史补偿与成员忠诚存在分歧。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 214–215, 242)]]
 > >
 > > - **自由主义立场（Rawls, 1971）** 主张唯有在无知之幕后抽离偶然的身份、利益与善观念，才能保障正义原则对所有公民的公平与中立。
-> > - **社群主义批评（[[Argument_Sandel_2009_AllenLane_Ch09|Sandel, 2009]]）** 指出一旦在思考正义时搁置德国人或美国人的历史身份，便难以说明当代人为何对大屠杀、奴隶制与种族隔离负有高于他人的特殊补偿责任。
+> > - **[[Communitarianism|社群主义]]批评（[[Argument_Sandel_2009_AllenLane_Ch09|Sandel, 2009]]）** 指出一旦在思考正义时搁置德国人或美国人的历史身份，便难以说明当代人为何对大屠杀、奴隶制与种族隔离负有高于他人的特殊补偿责任。
 
 ---
 

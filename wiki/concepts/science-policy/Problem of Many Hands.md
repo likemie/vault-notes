@@ -8,7 +8,7 @@ aliases:
 summary: "指在多元行动者共同参与的复杂决策网络与层叠制度中，由于行动者增厚与权责边界重叠，导致无法将系统后果归咎于任何单一主体的责任困境与治理病理。"
 type: concept
 domain: "science-policy"
-related_count: 17
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Regulatory Ratchet]]"
   - "[[Horizontal Coordination]]"
   - "[[Argument Mapping]]"
+  - "[[Collective Responsibility]]"
 related_theories:
   - "[[Historical Institutionalism]]"
   - "[[Public Choice Theory]]"
@@ -45,7 +46,7 @@ related_persons:
 confidence: high
 status: draft
 created: 2026-10-03
-updated: 2026-12-08
+updated: 2026-12-31
 ---
 
 ---
@@ -168,7 +169,7 @@ updated: 2026-12-08
 
 > [!debates] 学术争议
 >
-> > [!axis] 集体责任归咎与个体免责倾向的辩证
+> > [!axis] [[Collective Responsibility|集体责任]]归咎与个体免责倾向的辩证
 > > 批评者担心过度强调多手难题会导致体制内官员滥用该概念作为推卸法定渎职责任的免罪牌。
 > >
 > > - **严格问责派** 主张无论系统多么复杂，必须确立一把手或法定直接责任人的连带赔偿与惩戒机制。

@@ -10,7 +10,7 @@ subtype: policy
 region: hong-kong
 fact_region: "hong-kong"
 fact_kind: "policy"
-fact_related_count: 24
+fact_related_count: 25
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -25,6 +25,7 @@ tags:
 related_concepts:
   - "[[General Education]]"
   - "[[Alienation]]"
+  - "[[Patriotism]]"
   - "[[Analytical Stance]]"
   - "[[Zhonghua Minzu]]"
   - "[[Critical Thinking]]"
@@ -53,7 +54,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-05-01'
-updated: 2026-12-14
+updated: 2026-12-31
 ---
 
 ---
@@ -67,7 +68,7 @@ updated: 2026-12-14
 ---
 
 > [!claim] 政策核心
-> 公民与社会发展科（CSD）是香港高中必修科目，其目标是通过精简课程内容、取消独立专题探究（[[Institute of Education Sciences\|IES]]）、改以必修内地考察，并将评估简化为通过/不通过非分级制，全面转向灌输国家安全、守法意识与爱国主义认同（[[Argument_Yan_2025_JCS\|Yan & Morris, 2025, pp. 490–491]]）。
+> 公民与社会发展科（CSD）是香港高中必修科目，其目标是通过精简课程内容、取消独立专题探究（[[Institute of Education Sciences\|IES]]）、改以必修内地考察，并将评估简化为通过/不通过非分级制，全面转向灌输国家安全、守法意识与[[Patriotism|爱国主义]]认同（[[Argument_Yan_2025_JCS\|Yan & Morris, 2025, pp. 490–491]]）。
 
 > [!policy-design] 政策设计与机制
 > - **设计目标** 纠正原[[General Education\|通识教育]]科中被指责的[[Analytical Stance\|批判立场]]偏颇、国家认知淡漠的问题，培养学生对国家和[[Zhonghua Minzu\|中华民族]]的单一认同感和归属感（[[Argument_Vickers_2024_CE\|Vickers, 2024, p.149]]）。

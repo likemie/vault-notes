@@ -6,7 +6,7 @@ aliases:
 summary: "指打破学校传统科层金字塔与单一行政职位垄断、赋权一线优秀教师在微观课堂之外承担课程研发、同行现场教练、跨校教研与集体决策等引领职能的分布式专业权力形态，由庞圣基、阿尔玛·哈里斯等学者结合上海、威尔士等教育系统提质实证深入阐发。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 18
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -18,6 +18,7 @@ tags:
 related_concepts:
   - "[[Construct]]"
   - "[[Tacit Knowledge]]"
+  - "[[Collective Responsibility]]"
   - "[[Professional Learning Community]]"
   - "[[Instructional Leadership]]"
   - "[[Distributed Leadership]]"
@@ -43,7 +44,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-13
-updated: 2026-11-15
+updated: 2026-12-31
 ---
 
 ---
@@ -53,7 +54,7 @@ updated: 2026-11-15
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向教学一线教师依靠学科深厚素养、课堂实践信誉与人际带教能力生发的非科层性专业影响力。
-> - **用途** 帮助研究者分析学校微观教研共同体如何形成对教学质量的集体责任感，并解释优秀教学法在缺乏行政强制命令下跨班级、跨校际扩散的内在机理。
+> - **用途** 帮助研究者分析学校微观教研共同体如何形成对教学质量的[[Collective Responsibility|集体责任]]感，并解释优秀教学法在缺乏行政强制命令下跨班级、跨校际扩散的内在机理。
 > - **边界** 植根于教育教学专业实践与同行互助网络，不涵盖校长或学区官员所独有的法定人事任免、预算终审与对外行政问责职权。
 
 > [!citation-card] 庞圣基与苗振伟论教师领导力在系统成功中的核心地位（Pang & Miao, 2017）

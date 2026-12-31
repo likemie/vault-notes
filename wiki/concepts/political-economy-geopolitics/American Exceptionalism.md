@@ -7,10 +7,10 @@ aliases:
 summary: "主张美国在政治制度、历史使命与道德价值上较其他国家更为卓越且享有独特地位的意识形态心态；在当代美国教育政治中常作为基督保守主义自然秩序观的国际延伸，驱动对国际文凭等跨国课程的抵制。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - region/us
   - theme/politics-of-education
@@ -32,6 +32,7 @@ related_concepts:
   - "[[International-mindedness]]"
   - "[[Distributive Justice]]"
   - "[[International Baccalaureate]]"
+  - "[[Patriotism]]"
   - "[[Equality of Opportunity]]"
   - "[[World Spirit]]"
   - "[[Critical Thinking]]"
@@ -55,7 +56,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-14
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
@@ -94,7 +95,7 @@ updated: 2026-12-30
 > **国际等级秩序与教育抵制** 当跨国课程进入美国公立学校并引导学生在国际视野下反思本国历史与全球责任时，美国例外论心态会将其解读为削弱爱国忠诚与颠覆美国独特性的意识形态渗透。
 
 > [!claim] [[Argument_Peng_2023_TJE|彭正梅等 (2023)]]
-> **自然秩序延伸与两条反 IB 攻击路线** 在美国反[[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）运动中，[[Edwatch|为自由国家而教育]]组织（Education for a Free Nation，Edwatch）主席蕾妮·道尔（Renee Doyle）公开宣称美国例外论是美国作为自由国度的根基（Doyle, 2010）。这一心态滋生出两条攻击路线：其一，将 IB 视作联合国关联的标准化产品批发商，指责其教导学生批判美国资源消耗与污染问题，削弱爱国主义与联邦共和国信条（Lamb, 2004）；其二，将 IB 视作推行联合国《21 世纪议程》的超级全球化载体，指责其以集体主义、社会正义和环境正义取代美国梦所依托的[[Equality of Opportunity|机会平等]]与个人责任（Tyler）。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, pp. 102–103)]]
+> **自然秩序延伸与两条反 IB 攻击路线** 在美国反[[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）运动中，[[Edwatch|为自由国家而教育]]组织（Education for a Free Nation，Edwatch）主席蕾妮·道尔（Renee Doyle）公开宣称美国例外论是美国作为自由国度的根基（Doyle, 2010）。这一心态滋生出两条攻击路线：其一，将 IB 视作联合国关联的标准化产品批发商，指责其教导学生批判美国资源消耗与污染问题，削弱[[Patriotism|爱国主义]]与联邦共和国信条（Lamb, 2004）；其二，将 IB 视作推行联合国《21 世纪议程》的超级全球化载体，指责其以集体主义、社会正义和环境正义取代美国梦所依托的[[Equality of Opportunity|机会平等]]与个人责任（Tyler）。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, pp. 102–103)]]
 
 ---
 

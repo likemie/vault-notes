@@ -10,7 +10,7 @@ aliases:
 summary: "18世纪欧洲以理性批判、经验科学、世俗化与普遍人权为核心的现代性开创运动，主张摆脱未成熟状态，将公共教育确立为培育自主公民、重构公共领域与推进立宪法权的本体机制；同时通过消解神权王权合法性催生世俗主权想象，当代延伸至科学实践的理性证据协商与实质伦理重构。"
 type: concept
 domain: "educational-philosophy"
-related_count: 91
+related_count: 94
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -24,6 +24,7 @@ tags:
 related_concepts:
   - "[[Paradigm]]"
   - "[[Perpetual Peace]]"
+  - "[[Polis]]"
   - "[[Nationalism]]"
   - "[[Positivism]]"
   - "[[Technical Rationality]]"
@@ -35,6 +36,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Scientific Method]]"
   - "[[Grand Theory]]"
+  - "[[Public Reason]]"
   - "[[Empiricism]]"
   - "[[Proto-Scientific Motif]]"
   - "[[Value Neutrality]]"
@@ -56,6 +58,7 @@ related_concepts:
   - "[[General Education]]"
   - "[[Discourse]]"
   - "[[Communicative Rationality]]"
+  - "[[Patriotism]]"
   - "[[Practical Epistemology]]"
   - "[[Technopole]]"
   - "[[Civic Virtue]]"
@@ -121,13 +124,13 @@ related_facts:
 confidence: high
 status: completed
 created: 2026-09-06
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
 
 > [!def] Enlightenment
-> 启蒙运动（Enlightenment，德语：*Aufklärung*），又称启蒙现代性[[Paradigm|范式]]，是指18世纪发端于西欧并扩展至全大西洋世界的理性批判、制度重构与现代性核心思想文化运动。在教育哲学与政治现代性视阈下，启蒙运动将人确立为拥有先验理性与自我完善潜能的自主行动者，主张启蒙即人类脱离自己所加之于自己的不成熟状态（*Unmündigkeit*）；它颠覆了传统原罪救赎与等级特权的人性假设，在法权上将普及公共教育确立为世俗现代国家培育独立公民、重构公共领域、保障立宪民主与走向世界[[Perpetual Peace|永久和平]]的本体性制度载体（[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki & Kazamias, 2009, pp. 18–20, 25]]；[[Argument_Kelly_Licona_2018_EpistemicPractices|Kelly & Licona, 2018, pp. 147–148, 161]]）。在政治共同体与[[Nationalism|民族主义]]起源视阈下，启蒙运动瓦解了神权天命与世袭王权的形而上学合法性，促使现代人以享有主权且有限的想象政治共同体确认自身自由与政治自决（[[Argument_Anderson_2016_Verso_Ch01|Anderson, 2016, p. 7]]）。
+> 启蒙运动（Enlightenment，德语：*Aufklärung*），又称启蒙现代性[[Paradigm|范式]]，是指18世纪发端于西欧并扩展至全大西洋世界的理性批判、制度重构与现代性核心思想文化运动。在教育哲学与政治现代性视阈下，启蒙运动将人确立为拥有先验理性与自我完善潜能的自主行动者，主张启蒙即人类脱离自己所加之于自己的不成熟状态（*Unmündigkeit*）；它颠覆了传统原罪救赎与等级特权的人性假设，在法权上将普及公共教育确立为世俗现代国家培育独立公民、重构公共领域、保障立宪民主与走向世界[[Perpetual Peace|永久和平]]的本体性制度载体（[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki & Kazamias, 2009, pp. 18–20, 25]]；[[Argument_Kelly_Licona_2018_EpistemicPractices|Kelly & Licona, 2018, pp. 147–148, 161]]）。在[[Polis|政治共同体]]与[[Nationalism|民族主义]]起源视阈下，启蒙运动瓦解了神权天命与世袭王权的形而上学合法性，促使现代人以享有主权且有限的想象政治共同体确认自身自由与政治自决（[[Argument_Anderson_2016_Verso_Ch01|Anderson, 2016, p. 7]]）。
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指西方现代文明以理性、自由、进步与科学为轴心的世界观重构，及其将公共教育系统与主权国家制度化为现代社会大厦基础的文明进程。
@@ -164,7 +167,7 @@ updated: 2026-12-30
 ---
 
 > [!feature] 核心要素
-> - **理性的公共运用与公民批判自主（Public Reason and Critical Autonomy）** 确立现代教育的首要使命是破除教条盲从，保障受教育者在社会公共生活中享有公开运用理性的自由，使公众成长为心智成熟的现代公民。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009, p. 20)]]
+> - **理性的公共运用与公民批判自主（[[Public Reason]] and Critical Autonomy）** 确立现代教育的首要使命是破除教条盲从，保障受教育者在社会公共生活中享有公开运用理性的自由，使公众成长为心智成熟的现代公民。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009, p. 20)]]
 > - **自然自由与儿童中心身心潜能发展（Natural Freedom and Child-Centered Growth）** 承袭[[Jean-Jacques Rousseau|卢梭]]《爱弥儿》与[[Johann Heinrich Pestalozzi|裴斯泰洛齐]]的感官教化法，主张教育必须尊重受教育者的天赋潜能与个性，使教师成为引导儿童自我发展的外部助力而非惩戒暴君。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009, pp. 20, 24)]]
 > - **教育、政治学与民族国家构建的三位一体（Triad of Education, Politics, and State-Building）** 启蒙运动将国民公共教育定位为国家公共工程与政治科学的核心维度，将学校确立为塑造具有爱国认同与法律敬畏的现代公民的根本熔炉。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009, pp. 19–20, 25)]]
 > - **世俗政治主权与神权王朝秩序的解构（Secular Sovereignty and Dynastic Demise）** 启蒙运动摧毁了神授王朝秩序与宗教宇宙论等级的形而上学合法性，促使主权概念由超越性神权转移至世俗政治共同体自身，奠定了现代民族国家作为有限主权实体的观念基座。[[Argument_Anderson_2016_Verso_Ch01|(Anderson, 2016, p. 7)]]
@@ -266,7 +269,7 @@ updated: 2026-12-30
 > - **1830s–1860s — 北美[[Common School Movement|公学运动]]与世俗公民体制确立** [[Horace Mann|霍勒斯·曼]]领导马萨诸塞州公学运动，将启蒙理性落地为公共税收维持、面向全体平民的非宗派世俗公立学校。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009, pp. 31–34)]]
 > - **20世纪中叶 — [[Dialectic of Enlightenment|启蒙辩证法]]反思与极权主义批判** [[Max Horkheimer|霍克海默]]与[[Theodor Adorno|阿多诺]]在《启蒙辩证法》（1947）中深刻反思工具理性异化，指出盲目崇拜技术算计与控制自然会导致启蒙走向神话反面。
 > - **20世纪后半叶 — 启蒙理性的世界文化扩散与世界体系批判** [[Stanford School|斯坦福新制度主义学派]]（Meyer et al., 1997）将战后全球大众教育普及与公民权扩展追溯至源自启蒙理性的普遍[[Cultural Models|文化模型]]扩散；而[[Immanuel Wallerstein|沃勒斯坦]]与[[Robert Arnove|阿诺夫]]（1980, 2009）等现实主义学者则批判其掩盖了资本主义世界经济中核心对边缘的剩余剥削与依附固化。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 101–106)]]
-> - **20世纪末 — [[Jürgen Habermas|哈贝马斯]]坚守[[Communicative Rationality|交往理性]]与未完成的现代性工程** 哈贝马斯提出交往行动理论与宪政爱国主义，主张通过主体间无强迫的理性商谈守护启蒙的批判解放潜能，坚守现代性是一项未完成的崇高工程。
+> - **20世纪末 — [[Jürgen Habermas|哈贝马斯]]坚守[[Communicative Rationality|交往理性]]与未完成的现代性工程** 哈贝马斯提出交往行动理论与宪政[[Patriotism|爱国主义]]，主张通过主体间无强迫的理性商谈守护启蒙的批判解放潜能，坚守现代性是一项未完成的崇高工程。
 > - **21世纪初 — 科学[[Practical Epistemology|实践认识论]]与公共民主审议素养** [[Argument_Kelly_Licona_2018_EpistemicPractices|Kelly and Licona (2018)]] 结合当代科学实践研究，将启蒙理性的公共运用落实到科学教育视阈中以证据评估与理性说服为核心的微观[[Epistemic Practices|认识论实践]]，服务于现代民主公共生活。
 > - **2020年代 — 科技共和国视阈下的启蒙反思与实质美德重铸** [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch18|Karp & Zamiska (2025)]] 结合列奥·施特劳斯政治哲学，批判启蒙科学中立在当代异化为[[Technological Agnosticism|技术不可知论]]与文化虚无主义，倡导以儒家[[Junzi|君子]]美德与国民[[Civic Rituals|公民仪式]]重铸现代技术文明的价值锚桩（pp. 214–218）。
 > - **2023 年 — 人类世对启蒙人类例外论的反思** [[Argument_Seddon_2023_CE|Seddon (2023)]] 批判启蒙现代性中关于最佳路径与追求最优的例外论假设将人类置于其他有情生命之上并分裂集体行动主体，主张在人类世转向融合科学、人文与传播的行星认识论与支持他者（pp. 437, 439, 452–453）。

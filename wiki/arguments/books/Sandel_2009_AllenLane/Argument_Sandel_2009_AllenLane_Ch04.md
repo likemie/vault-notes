@@ -10,9 +10,9 @@ title: "Argument_Sandel_2009_AllenLane_Ch04"
 argument_key: "Argument_Sandel_2009_AllenLane_Ch04"
 argument_display_title: "Justice: What’s the right thing to do? Allen Lane"
 argument_kind: "book-chapter"
-argument_related_count: 18
-argument_related_level: 1
-argument_related_stars: "⭐"
+argument_related_count: 21
+argument_related_level: 2
+argument_related_stars: "⭐⭐"
 argument_related_color: "#fef3c7"
 book_title: "Justice: What’s the Right Thing to Do?"
 publication_place: "London"
@@ -38,8 +38,11 @@ related_concepts:
   - "[[Commodification]]"
   - "[[Civic Obligation]]"
   - "[[Alienation]]"
+  - "[[Common Good]]"
   - "[[Equality of Opportunity]]"
   - "[[Social Contract]]"
+  - "[[Patriotism]]"
+  - "[[Teleological Reasoning]]"
 related_theories:
   - "[[Libertarianism]]"
   - "[[Utilitarianism]]"
@@ -57,7 +60,7 @@ related_facts:
 related_arguments: []
 status: draft
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
@@ -147,7 +150,7 @@ updated: 2026-12-30
 ---
 
 > [!claim|step] 论证步骤二　穷人往往是被生计逼上战场，花钱雇兵更会掏空[[Civic Obligation|公民责任]]
-> 市场逻辑对全志愿军的推崇面临两项根本挑战：一是公平与自由视角，指出阶层悬殊使低收入青年承受隐性的经济征召；二是[[Civic Virtue|公民德性]]与共同善视角，主张兵役如同陪审团属于共享的[[Civic Obligation|公民义务]]，一旦将其彻底推向市场、延伸至外籍军团与私营军事公司，民主问责与共同体纽带便会瓦解。（pp. 81–91）
+> 市场逻辑对全志愿军的推崇面临两项根本挑战：一是公平与自由视角，指出阶层悬殊使低收入青年承受隐性的经济征召；二是[[Civic Virtue|公民德性]]与[[Common Good|共同善]]视角，主张兵役如同陪审团属于共享的[[Civic Obligation|公民义务]]，一旦将其彻底推向市场、延伸至外籍军团与私营军事公司，民主问责与共同体纽带便会瓦解。（pp. 81–91）
 
 > [!sub-claim] 1. 没钱读大学才去当兵，所谓志愿其实带着[[Economic Coercion|生计胁迫]]
 
@@ -175,7 +178,7 @@ updated: 2026-12-30
 > [!evidence-grid] 公民义务论反对兵役[[Commodification|商品化]]的三重论据（pp. 84–88）
 > - **陪审团义务的制度对照** 陪审团义务同样繁重且常与工作冲突，按功利逻辑完全可以允许忙碌者雇替身，甚至建立市场化付费职业陪审团；且反对理由难以归咎于穷人陪审员拉低司法质量（富裕者未必更称职，且完全可效仿军队提高薪酬筛选高学历人才）。民主社会坚持抽签强征陪审员，正是把司法裁断当作全体公民共同分担的责任：陪审员凭各自迥异的生活经验集体审议证据与法律，既解决案件又构成公民教育与民主公民身份的表达，维系法庭与人民的纽带。同理，兵役（以及和平队、美国志愿队、为美国而教等国民服务）是表达并深化民主公民身份的[[Civic Obligation|公民义务]]，商品化会腐蚀其内在公民理想。（pp. 84–86）
 > - **戴维·肯尼迪论雇佣军属性与问责流失** 历史学家戴维·肯尼迪（David M. Kennedy）指出，当代美国武装力量已具备雇佣军的诸多特征（即与所代表社会显著脱节的受薪职业军队）。他并无意贬低士兵的从军动机，真正忧虑在于按人口比例折算，当代现役美军规模仅约为二战时期的 4%，这使绝大多数毫无上战场风险的公民得以置身事外，决策者无需赢得全社会广泛深入的同意即可把史上最强大的军队送上战场，令社会“几乎不流一滴汗”，以牺牲政治问责为代价换取免于共同牺牲的便利（Kennedy, 2005, 2006）。（p. 86）
-> - **[[Jean-Jacques Rousseau|让-雅克·卢梭]]颠覆国家强制与市场自由的常规直觉** 出生于日内瓦的启蒙政治理论家[[Jean-Jacques Rousseau|让-雅克·卢梭]]（Jean-Jacques Rousseau，1712–1778）在《[[Social Contract|社会契约]]论》（Rousseau, 1762，第三卷第 15 章）中指出，公民一旦宁愿掏钱雇兵而自己留在家中、拒绝亲身履行公共服务，国家便濒临衰亡，强制劳役反倒比花钱免役的赋税更不违背自由。当代社会习惯把国家与法律视为强制领域、把市场与自愿交换视为自由领域，卢梭则指出在涉及公民善的事务上这种看法恰恰把关系弄反了。即便在美国这样的市场社会，志愿军支持者仍极力否认美军是雇佣军，并反复强调士兵怀有爱国热忱；倘若兵役只是普通工作，只要干得好何必在意动机？这恰恰说明社会仍难以割舍爱国主义与公民德性。（pp. 87–88）
+> - **[[Jean-Jacques Rousseau|让-雅克·卢梭]]颠覆国家强制与市场自由的常规直觉** 出生于日内瓦的启蒙政治理论家[[Jean-Jacques Rousseau|让-雅克·卢梭]]（Jean-Jacques Rousseau，1712–1778）在《[[Social Contract|社会契约]]论》（Rousseau, 1762，第三卷第 15 章）中指出，公民一旦宁愿掏钱雇兵而自己留在家中、拒绝亲身履行公共服务，国家便濒临衰亡，强制劳役反倒比花钱免役的赋税更不违背自由。当代社会习惯把国家与法律视为强制领域、把市场与自愿交换视为自由领域，卢梭则指出在涉及公民善的事务上这种看法恰恰把关系弄反了。即便在美国这样的市场社会，志愿军支持者仍极力否认美军是雇佣军，并反复强调士兵怀有爱国热忱；倘若兵役只是普通工作，只要干得好何必在意动机？这恰恰说明社会仍难以割舍[[Patriotism|爱国主义]]与公民德性。（pp. 87–88）
 
 > [!row-contrast] 市场逻辑推向极致的三大现实延伸：国籍脱钩与战争商业外包（pp. 88–90）
 > | 市场延伸形态 | 具体实践与关键事实数据 | 暴露的道德与公民身份张力 |
@@ -225,7 +228,7 @@ updated: 2026-12-30
 > [!line-a] 高阶规范路径一：自由与[[Human Dignity|人格尊严]]（[[Immanuel Kant|伊曼努尔·康德]]，p. 98）
 > 着眼于人具有自由能力，主张把人当作值得尊严与尊重的主体，避免当作单纯物件来使用；将值得尊重的人格与可供使用的物件之分确立为道德的根本分界线。
 
-> [!line-b] 高阶规范路径二：目的论与社会实践固有目的（[[Aristotle|亚里士多德]]，pp. 98–99）
+> [!line-b] 高阶规范路径二：[[Teleological Reasoning|目的论]]与社会实践固有目的（[[Aristotle|亚里士多德]]，pp. 98–99）
 > 主张判定何种评价方式恰当取决于该社会实践所服务的特征性目的；正如安德森指出怀孕实践正当促进母婴情感联结，通过把握实践的固有目的来确立恰当规范，正是亚里士多德正义理论的核心。
 
 ---

@@ -7,7 +7,7 @@ title: "Argument_Anderson_2016_Verso"
 argument_key: "Argument_Anderson_2016_Verso"
 argument_display_title: "Imagined Communities: Reflections on the Origin and Spread of Nationalism"
 argument_kind: "book"
-argument_related_count: 84
+argument_related_count: 89
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -28,6 +28,7 @@ sources:
 related_concepts:
   - "[[Nationalism]]"
   - "[[Print-Capitalism]]"
+  - "[[Polis]]"
   - "[[Official Nationalism]]"
   - "[[Educational Pilgrimage]]"
   - "[[Horizontal Comradeship]]"
@@ -68,8 +69,10 @@ related_concepts:
   - "[[Nosotros los Americanos]]"
   - "[[Non-Arbitrariness of the Sign]]"
   - "[[Naturalization]]"
+  - "[[Mimesis]]"
   - "[[Incommensurability]]"
   - "[[Paradigm]]"
+  - "[[Interaction Effect]]"
 related_theories:
   - "[[Imagined Community]]"
   - "[[Law of Uneven and Combined Development]]"
@@ -77,6 +80,7 @@ related_theories:
   - "[[Colonial State Theory]]"
 related_persons:
   - "[[Hugh Seton-Watson]]"
+  - "[[Karl Marx]]"
   - "[[Tom Nairn]]"
   - "[[Ernest Gellner]]"
   - "[[Eric Hobsbawm]]"
@@ -100,6 +104,7 @@ related_facts:
   - "[[Edict of Villers-Cotterêts]]"
   - "[[Magyarization]]"
   - "[[Sumpah Pemuda]]"
+  - "[[Either Or]]"
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch01]]"
   - "[[Argument_Anderson_2016_Verso_Ch02]]"
@@ -117,13 +122,13 @@ related_methods:
   - "[[Fieldwork]]"
 status: "draft"
 created: "2026-11-10"
-updated: 2026-11-15
+updated: 2026-12-31
 ---
 
 > [!monograph-profile] 专著档案
 > - **核心对象** 近代[[Nationalism|民族主义]]如何从特定历史土壤中长出并传遍世界，涵盖美洲、欧洲、东亚以及东南亚殖民地与后殖民国家。
 > - **论证类型** 结合出版史统计、文学文本细读与跨区域历史比较的理论与历史研究。
-> - **对话对象** 批评自由主义将民族视为无法界定之物（[[Hugh Seton-Watson|塞顿-沃森]]），修正马克思主义将民族主义视为理论败笔或政治病症的观点（[[Tom Nairn|汤姆·内恩]]），反驳[[Ernest Gellner|欧内斯特·格尔纳]]（Ernest Gellner）将“想象”等同于“捏造”的论断，打破以19世纪欧洲语言民族主义为唯一模板的欧洲中心主义（包括[[Eric Hobsbawm|霍布斯鲍姆]]、[[Anthony D. Smith|安东尼·史密斯]]），并修正初版对殖民空间治理与勒南遗忘论的偏狭理解（第1章，pp. 3–7, xiii–xv；第10章，pp. 167–168；第11章，pp. 212–215）。
+> - **对话对象** 批评自由主义将民族视为无法界定之物（[[Hugh Seton-Watson|塞顿-沃森]]），修正[[Karl Marx|马克思]]主义将民族主义视为理论败笔或政治病症的观点（[[Tom Nairn|汤姆·内恩]]），反驳[[Ernest Gellner|欧内斯特·格尔纳]]（Ernest Gellner）将“想象”等同于“捏造”的论断，打破以19世纪欧洲语言民族主义为唯一模板的欧洲中心主义（包括[[Eric Hobsbawm|霍布斯鲍姆]]、[[Anthony D. Smith|安东尼·史密斯]]），并修正初版对殖民空间治理与勒南遗忘论的偏狭理解（第1章，pp. 3–7, xiii–xv；第10章，pp. 167–168；第11章，pp. 212–215）。
 
 ---
 
@@ -131,7 +136,7 @@ updated: 2026-11-15
 > 民族在人类历史上出现得并不算早，疆界也总是有限的，为什么却能压倒宗教信仰和阶级立场，让千百万人心甘情愿为素未谋面的同胞去死？这个现代人习以为常的“民族”，最初是在怎样的历史环境里长出来的，后来又如何像现成样板一样传遍全世界？
 
 > [!monograph-thesis] 全书核心主张
-> 过去维系人类秩序的两大支柱（靠神圣文字凝聚的宗教共同体、以王室血统为中心的世袭王朝）衰落之后，[[Print-Capitalism|印刷资本主义]]把人们带进了用钟表和日历衡量的共同时间。读同一份报纸、同一本小说的人，开始在心里想象出一个有限且享有主权的政治共同体。这套模式在18世纪末的美洲与欧洲成型后，变成谁都可以照搬的现成样板，随后又借助[[Official Nationalism|官方民族主义]]、殖民官员与学生的[[Educational Pilgrimage|教育朝圣]]路线、人口普查与地图测绘，以及对历史屠杀的选择性遗忘，在全球各地落地生根（第1–11章）。
+> 过去维系人类秩序的两大支柱（靠神圣文字凝聚的宗教共同体、以王室血统为中心的世袭王朝）衰落之后，[[Print-Capitalism|印刷资本主义]]把人们带进了用钟表和日历衡量的共同时间。读同一份报纸、同一本小说的人，开始在心里想象出一个有限且享有主权的[[Polis|政治共同体]]。这套模式在18世纪末的美洲与欧洲成型后，变成谁都可以照搬的现成样板，随后又借助[[Official Nationalism|官方民族主义]]、殖民官员与学生的[[Educational Pilgrimage|教育朝圣]]路线、人口普查与地图测绘，以及对历史屠杀的选择性遗忘，在全球各地落地生根（第1–11章）。
 
 ---
 
@@ -208,7 +213,7 @@ updated: 2026-11-15
 ---
 
 > [!citation-card] 民族作为[[Imagined Community|想象的政治共同体]]
-> 本着人类学的研究精神，民族被界定为一种想象的政治共同体，它在本质上既是有限的，同时也享有主权。（第1章，p. 6）
+> 本着人类学的研究精神，民族被界定为一种想象的[[Polis|政治共同体]]，它在本质上既是有限的，同时也享有主权。（第1章，p. 6）
 >
 > *In an anthropological spirit, then, I propose the following definition of the nation: it is an imagined political community – and imagined as both inherently limited and sovereign.*
 
@@ -236,7 +241,7 @@ updated: 2026-11-15
 
 > [!book-limits] 自述局限
 > - **东南亚田野的经验偏向** 经验推演主要扎根于印度尼西亚与暹罗的长期[[Fieldwork|田野研究]]，对西欧与美洲新大陆的历史储备相对有限，以此主动收住普遍化宣称（第1章，pp. ix, xv；第10章，p. 168）。
-> - **初版留下的两处盲区** 1983年初版只盯着时间观念和印刷资本主义，漏掉了人口普查、地图与博物馆这些空间治理手段，把亚非官方民族主义简单看成模仿欧洲王朝，也没看透勒南的遗忘论；再版受[[Thongchai Winichakul|通猜]]等人启发补上这些缺口，不过空间治理这套机制在东南亚之外是否普遍适用，仍待更多实证检验（第1章，pp. xiii–xv；第10章，pp. 167–168）。
+> - **初版留下的两处盲区** 1983年初版只盯着时间观念和印刷资本主义，漏掉了人口普查、地图与博物馆这些空间治理手段，把亚非官方民族主义简单看成[[Mimesis|模仿]]欧洲王朝，也没看透勒南的遗忘论；再版受[[Thongchai Winichakul|通猜]]等人启发补上这些缺口，不过空间治理这套机制在东南亚之外是否普遍适用，仍待更多实证检验（第1章，pp. xiii–xv；第10章，pp. 167–168）。
 > - **跨国翻译中的删改与走样** 书本一旦跨出国界进入不同语境，就逃不开政治审查的删改（例如删去讨论社会主义国家冲突的第九章），而且语言之间的[[Incommensurability|不可通约性]]让本土化翻译在激发批判力的同时，难免磨损原本的概念含义（第11章，pp. 228–235）。
 
 ---
@@ -246,13 +251,13 @@ updated: 2026-11-15
 > |---|---|
 > | **想象的共同体（Imagined Community）** | 界定为本质上有限且享有主权的想象政治共同体；“想象”指超越面对面村落的群体得以连结的方式，有别于虚假捏造 |
 > | **模块化（Modular）** | 民族与革命这类文化造物在18世纪末定型后脱离原初土壤，成为不设专利、可供不同社会形态按不同自觉程度移植和拼装的现成[[Paradigm\|范式]] |
-> | **[[Print-Capitalism\|印刷资本主义]]（Print-Capitalism）** | 追求利润最大化的印刷出版业与人类语言多样性宿命、印刷技术三者交互作用形成的动力机制，在世俗层面大规模催生了想象的共同体 |
+> | **[[Print-Capitalism\|印刷资本主义]]（Print-Capitalism）** | 追求利润最大化的印刷出版业与人类语言多样性宿命、印刷技术三者[[Interaction Effect\|交互作用]]形成的动力机制，在世俗层面大规模催生了想象的共同体 |
 > | **[[Print-Language\|印刷语言]]（Print-Language）** | 印刷资本主义把千百种口语方言收拢、筛选并固定下来的标准化书面语言；既在拉丁文之下、口语之上打通书面交流，又塑造古老感并重排权力等级 |
 > | **[[Administrative Pilgrimage\|行政朝圣]]（Administrative Pilgrimage）** | 指近代科层官僚在固定辖区内往返升迁的流动路线；路线边界与人事公文的可替换性把同僚的共同挫折转化为对辖区的祖国认同 |
 > | **[[Unisonance\|同声相应]]（Unisonance）** | 国定假日齐唱国歌时，互不相识的人们依循同一旋律唱出相同歌词所感受到的声波共鸣与同时性体验 |
 > | **[[Chancellory War\|密室战争]]（Chancellory War）** | 由极少数最高层精英在中枢闭门拍板发动的边境或地缘冲突，普通民众直到开战后才被自卫口号动员起来 |
 > | **[[Map-as-Logo\|地图标识]]（Map-as-Logo）** | 殖民与民族国家制图学演化出的纯粹符号形态：领土轮廓脱离经纬度与山川参照后，变成可印上徽章、邮票和出版物供大众效忠的图腾徽标 |
-> | **总括性分类网格（Totalizing Classificatory Grid）与序列化（Serialization）** | 分别比作殖民统治思维的经线与纬线：前者将人、地、物硬性归入非此即彼的排他格子，后者预设世界由成批可替换编号的复数单位构成 |
+> | **总括性分类网格（Totalizing Classificatory Grid）与序列化（Serialization）** | 分别比作殖民统治思维的经线与纬线：前者将人、地、物硬性归入[[Either Or\|非此即彼]]的排他格子，后者预设世界由成批可替换编号的复数单位构成 |
 > | **[[Reversed Ventriloquism\|反向腹语术]]（Reversed Ventriloquism）** | 19世纪史学家与第二代民族主义者以死者代言人自居，利用死者的沉默替语言不通或已消亡的古代文明发声，把现代建国诉求投射为先人遗愿 |
 > | **[[Reassurance of Fratricide\|兄弟残杀的抚慰]]（Reassurance of Fratricide）** | 国家通过学校历史教育不断提醒公众记住古代屠杀的名字，同时抹去异教或阶级冲突背景，改写为同一民族家庭内部的手足相残 |
 

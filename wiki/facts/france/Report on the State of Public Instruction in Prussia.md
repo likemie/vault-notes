@@ -15,7 +15,7 @@ subtype: policy
 region: france
 fact_region: "france"
 fact_kind: "policy"
-fact_related_count: 23
+fact_related_count: 28
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -37,9 +37,12 @@ related_concepts:
   - "[[Culture Générale]]"
   - "[[Foundational Literacy and Numeracy]]"
   - "[[Faculty Psychology]]"
+  - "[[Patriotism]]"
+  - "[[Aesthetic Shock]]"
   - "[[Positivism]]"
   - "[[Empiricism]]"
-related_theories: []
+related_theories:
+  - "[[Utilitarianism]]"
 related_methods:
   - "[[Fieldwork]]"
   - "[[Ethnography]]"
@@ -48,9 +51,11 @@ related_persons:
   - "[[Victor Cousin]]"
   - "[[Johann Wilhelm Süvern]]"
   - "[[François Guizot]]"
+  - "[[Jeremy Bentham]]"
   - "[[Calvin Stowe]]"
   - "[[Horace Mann]]"
   - "[[Henry Barnard]]"
+  - "[[John Stuart Mill]]"
 related_facts:
   - "[[Prussian Draft Education Law of 1819]]"
   - "[[Guizot Law of 1833]]"
@@ -60,7 +65,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-06
-updated: 2026-11-11
+updated: 2026-12-31
 ---
 
 ---
@@ -94,7 +99,7 @@ updated: 2026-11-11
 > - **初等师资培训与专业地位保障（Training and Status of Primary Schoolmasters）**
 >   报告以极长篇幅密集引述普鲁士 1819年[[Prussian Draft Education Law of 1819\|聚芬法案]] 关于初等[[Normal School\|师范学校]]（*Lehrerseminare*）的条文，强调“学校之优劣完全取决于教师之素养”；坚决要求法国在各省强制设立正规师范学校，推行国家资格认证、终身任用阶梯与法定最低俸禄制度，彻底淘汰游方兼差者。（pp. 27–28; Cousin, 1930:167–188）
 
-报告中关于“借用外国经验与真正的爱国主义”的哲学辩护，成为比较教育史上最常被征引的经典段落：
+报告中关于“借用外国经验与真正的[[Patriotism|爱国主义]]”的哲学辩护，成为比较教育史上最常被征引的经典段落：
 
 > [!citation-card] 经典引言：库森论[[Policy Borrowing\|政策借用]]与真正爱国主义
 > 真正的爱国主义不在于对邻邦的卓越制度视而不见，而在于勇敢地采纳其优点以造福祖国。普鲁士人虽为外邦，但人类智慧与公立教育的普遍法则属于全人类。若我研究普鲁士，我所心系者永远是法国……普鲁士 1819 年的教育法案在我看来卓越非凡。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|(Kaloyannaki & Kazamias, 2009, pp. 26–29)]]
@@ -110,10 +115,10 @@ updated: 2026-11-11
 > [!timeline] 报告时间线
 > - **1830** 法国爆发七月革命，[[François Guizot\|基佐]]与库森等立宪自由派入阁掌舵公共教育政策。
 > - **1831.05** 库森接受政府正式委派，启程前往法兰克福、魏玛、柏林等地开展教育行政调查。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|(Kaloyannaki & Kazamias, 2009, p. 26)]]
-> - **1831.11** 库森完成第一阶段调查，向法国公共教育部递交初步考察报告，引起政界强烈震撼。
+> - **1831.11** 库森完成第一阶段调查，向法国公共教育部递交初步考察报告，引起政界强烈[[Aesthetic Shock|震撼]]。
 > - **1832** 报告由法国皇家印刷局正式出版两卷本全书（*Rapport sur l'état de l'instruction publique*）。
 > - **1833** 库森基于该报告主笔起草《初等教育法》，国民议会顺利审议通过，史称 [[Guizot Law of 1833\|1833年基佐法案]]。（pp. 28–30）
-> - **1834** 英国著名女学者萨拉·奥斯汀将报告译为英文在伦敦出版，成为英国国会教育调查委员会与边沁功利主义法学派的必读[[Document|文献]]。（pp. 27, 31）
+> - **1834** 英国著名女学者萨拉·奥斯汀将报告译为英文在伦敦出版，成为英国国会教育调查委员会与[[Jeremy Bentham|边沁]][[Utilitarianism|功利主义]]法学派的必读[[Document|文献]]。（pp. 27, 31）
 > - **1835** 美国纽约州立大学联合委员会委员奥维尔·泰勒在纽约出版美版译本，全美教育改革家竞相研读。
 > - **1836–1844** 库森报告的英美版本直接启发了[[Calvin Stowe\|卡尔文·斯托]]（1837 年赴欧考察报告）、[[Horace Mann\|霍勒斯·曼]]（1843 年第七号年度报告）与[[Henry Barnard\|亨利·巴纳德]]（1854 年《国民教育》），掀起北美公学立法浪潮。（pp. 31–34）
 
@@ -125,7 +130,7 @@ updated: 2026-11-11
 
 > [!pathways] 跨国转译与制度扩散的三重路径
 > - **法国本土法制化路径** 库森不仅是考察者，更是立法起草者。他将报告中提炼的普鲁士 [[Prussian Draft Education Law of 1819\|聚芬法案]]四大支柱 毫无阻碍地转译为法国本土法典，使 [[Guizot Law of 1833\|基佐法案]] 成为近代法国公立教育制度的奠基石。（[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki & Kazamias, 2009, pp. 28–29]]; Brewer, 1971:58）
-> - **英国国会辩论与思想洗礼** 奥斯汀的英译本在英国掀起轩然大波。激进自由派与功利主义学者（如罗巴克与密尔）以库森报告为论据，严厉抨击英国完全放任教会与私人慈善办学的滞后文盲状态，推动国会设立枢密院教育委员会与官方常设督学制。（[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki & Kazamias, 2009, p. 31]]）
+> - **英国国会辩论与思想洗礼** 奥斯汀的英译本在英国掀起轩然大波。激进自由派与[[Utilitarianism|功利主义]]学者（如罗巴克与[[John Stuart Mill|密尔]]）以库森报告为论据，严厉抨击英国完全放任教会与私人慈善办学的滞后文盲状态，推动国会设立枢密院教育委员会与官方常设督学制。（[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki & Kazamias, 2009, p. 31]]）
 > - **北美[[Common School Movement\|公学运动]]的合法化神兵** 在合众国，[[Horace Mann\|霍勒斯·曼]]与斯托等人面临着极其顽固的加尔文教派与地方纳税人保守抵抗。库森报告通过确立“公共学校是现代繁荣文明之基”的普遍法则，为北美改革者提供了击碎国内保守阵营谎言的绝佳外部权威与合法性论据（legitimating rationales）。（pp. 31–34）
 
 ---

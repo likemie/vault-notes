@@ -5,7 +5,7 @@ aliases:
 summary: "Chen (2023) 提出的概念，政权以文化、历史和传统话语包装政治控制，替代公开的政治意识形态论证"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 13
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -22,6 +22,8 @@ related_concepts:
   - "[[Sinicisation]]"
   - "[[Multiculturalism]]"
   - "[[Filial Piety]]"
+  - "[[Moral Virtue]]"
+  - "[[Patriotism]]"
   - "[[Patriotic Education]]"
   - "[[Avatar]]"
 related_theories:
@@ -37,7 +39,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-05-25'
-updated: 2026-12-14
+updated: 2026-12-31
 ---
 
 ---
@@ -86,7 +88,7 @@ updated: 2026-12-14
 
 ---
 
-> [!concept-proposition] 命题一｜政治的文化化通过诉诸非政治的道德美德与共有血脉来重塑爱国臣民认同
+> [!concept-proposition] 命题一｜政治的文化化通过诉诸非政治的[[Moral Virtue|道德美德]]与共有血脉来重塑爱国臣民认同
 > **臣民重塑机制** 探析如何利用儒家道德特质和本质化历史叙事，接管并消解学校课程中原有的关于法治、权利与能动性的批判讨论。
 
 > [!claim] Vickers, 2024
@@ -97,7 +99,7 @@ updated: 2026-12-14
 ---
 
 > [!concept-proposition] 命题二｜政治的文化化在文化机构重组中采取显性宣传与柔性品味塑造的双轨协同策略
-> **文化垄断机制** 分析政权如何通过整合不同的文化博展机构，既推行直白的爱国主义历史宣传，又对先锋视觉艺术设置政治审查红线，实现对特区文化话语权的全面接管。
+> **文化垄断机制** 分析政权如何通过整合不同的文化博展机构，既推行直白的[[Patriotism|爱国主义]]历史宣传，又对先锋视觉艺术设置政治审查红线，实现对特区文化话语权的全面接管。
 
 > [!claim] Vickers, 2024
 > **文化博展机构的双轨接管与协同**

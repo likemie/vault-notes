@@ -6,7 +6,7 @@ aliases:
 summary: "本尼迪克特·安德森界定的近现代意识形态构念，指19世纪欧洲列强在海外扩张中为论证统治合法性而构建的种族优越论体系。安德森论证种族主义直接根植于封建贵族阶级血统优越论与官方民族主义的结合；宗主国资产阶级借此在殖民地扮演贵族，并依托雇佣化二元军队与跨国白人统治阶层互保，将政治服从伪装为生物宿命。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 22
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -18,6 +18,7 @@ tags:
   - political-philosophy
 related_concepts:
   - "[[Construct]]"
+  - "[[Class Consciousness]]"
   - "[[Ontology]]"
   - "[[Nationalism]]"
   - "[[Official Nationalism]]"
@@ -31,6 +32,7 @@ related_concepts:
   - "[[Pragmatic Paradigm]]"
   - "[[Tropical Gothic]]"
   - "[[Inlander]]"
+  - "[[Patriotism]]"
 related_theories:
   - "[[Organizational Culture]]"
   - "[[Imagined Community]]"
@@ -48,13 +50,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-31
 ---
 
 ---
 
 > [!def] Colonial Racism
-> 殖民种族主义（Colonial Racism）是[[Benedict Anderson|本尼迪克特·安德森]]（Benedict Anderson）在剖析帝国统治与爱国情感边界时确立的核心[[Construct|构念]]。安德森指出，现代种族主义深植于封建统治王朝与贵族阶级的阶级意识形态，源于对“蓝血”门第与天生统治特权的执念，并在[[Ontology|本体论]]上同追求历史命运的[[Nationalism|民族主义]]截然分野。19世纪欧洲帝国将这一封建阶级原则向海外殖民地推广，一方面通过[[Official Nationalism|官方民族主义]]将君主合法性与帝国臣民等级加以焊接，另一方面为宗主国平民文官提供了在海外领地“扮演贵族”的制度舞台。殖民种族主义将历史性政治压迫伪装为跨越历史时空的生物遗传污染，旨在为内部镇压与等级秩序提供免于道德审查的合法性外壳。[[Argument_Anderson_2016_Verso_Ch08|(Anderson, 2016, pp. 152–155)]]
+> 殖民种族主义（Colonial Racism）是[[Benedict Anderson|本尼迪克特·安德森]]（Benedict Anderson）在剖析帝国统治与爱国情感边界时确立的核心[[Construct|构念]]。安德森指出，现代种族主义深植于封建统治王朝与贵族阶级的[[Class Consciousness|阶级意识]]形态，源于对“蓝血”门第与天生统治特权的执念，并在[[Ontology|本体论]]上同追求历史命运的[[Nationalism|民族主义]]截然分野。19世纪欧洲帝国将这一封建阶级原则向海外殖民地推广，一方面通过[[Official Nationalism|官方民族主义]]将君主合法性与帝国臣民等级加以焊接，另一方面为宗主国平民文官提供了在海外领地“扮演贵族”的制度舞台。殖民种族主义将历史性政治压迫伪装为跨越历史时空的生物遗传污染，旨在为内部镇压与等级秩序提供免于道德审查的合法性外壳。[[Argument_Anderson_2016_Verso_Ch08|(Anderson, 2016, pp. 152–155)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向宗主国统治集团将封建贵族血统优越论[[Externalization|外化]]于海外殖民地、将阶级支配转化为跨种族生物等级的制度化意识形态。
@@ -153,7 +155,7 @@ updated: 2026-11-13
 > | [[Nationalism]] | 概念 | 理论对照概念；安德森在本体论范畴与阶级谱系上严格区分两者。 |
 > | [[Arthur de Gobineau]] | 人物 | 现代种族主义代表理论家；其贵族身份被安德森作为种族主义源自阶级反动而非民族主义的力证。 |
 > | [[Tom Nairn]] | 人物 | 其关于法西斯与种族主义源于民族主义的观点，构成安德森提出该概念的直接商榷对象。 |
-> | [[Benedict Anderson]] | 人物 | 在第八章系统阐发殖民种族主义构念，确立其与爱国主义的理论边界。 |
+> | [[Benedict Anderson]] | 人物 | 在第八章系统阐发殖民种族主义构念，确立其与[[Patriotism\|爱国主义]]的理论边界。 |
 
 ---
 

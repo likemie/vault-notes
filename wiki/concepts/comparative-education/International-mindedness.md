@@ -8,7 +8,7 @@ aliases:
 summary: "国际文凭组织在21世纪提出的教育理念与培养目标，围绕多语言学习、跨文化理解和参与全球事务建构学习者品质"
 type: concept
 domain: "comparative-education"
-related_count: 43
+related_count: 47
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -24,10 +24,12 @@ related_concepts:
   - "[[Intercultural Understanding]]"
   - "[[Transnational Education]]"
   - "[[Neoliberalism]]"
+  - "[[Intercultural Competence]]"
   - "[[International Understanding]]"
   - "[[Global Citizenship]]"
   - "[[Global Engagement]]"
   - "[[STEM Education]]"
+  - "[[Patriotism]]"
   - "[[Student Attitude]]"
   - "[[Planetary Education]]"
   - "[[International Education]]"
@@ -57,6 +59,7 @@ related_facts:
   - "[[National Education]]"
   - "[[Earth Charter]]"
   - "[[UNESCO]]"
+  - "[[PISA]]"
 related_arguments:
   - "[[Argument_Wu_2022_SFE]]"
   - "[[Argument_Peng_2023_TJE]]"
@@ -66,10 +69,11 @@ related_arguments:
   - "[[Argument_Zhang_2021_SFE]]"
   - "[[Argument_Bunnell_2019_Emerald]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch01]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch05]]"
 confidence: medium
 status: draft
 created: 2026-12-13
-updated: 2026-12-15
+updated: 2026-12-31
 ---
 
 ---
@@ -79,7 +83,7 @@ updated: 2026-12-15
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 国际情怀把[[Transnational Education|跨国教育]]理想转化为可观察的学习者品质与跨学科能力，强调在尊重文化多样性的同时参与全球事务并采取行动。
-> - **用途** 这一概念使国际文凭体系能够在后冷战与[[Neoliberalism|新自由主义]]全球化语境中，将跨国教育使命推广至各国公立与私立学校，同时满足全球劳动力市场对跨文化胜任力的需求。
+> - **用途** 这一概念使国际文凭体系能够在后冷战与[[Neoliberalism|新自由主义]]全球化语境中，将跨国教育使命推广至各国公立与私立学校，同时满足全球劳动力市场对[[Intercultural Competence|跨文化胜任力]]的需求。
 > - **边界** 与聚焦政治与历史视野的[[International Understanding|国际理解]]（international understanding）相比，国际情怀更偏重个人品质与实用技能，在实践中容易演变为去政治化的工具主义能力清单。
 
 > [!citation-card|notitle] 国际情怀与去政治化转向
@@ -95,7 +99,7 @@ updated: 2026-12-15
 > | **提出与普及语境** | 21 世纪初全球化与新自由主义教育改革 | 战后冷战格局与[[International Schools\|国际学校]]兴起时期 | 后冷战时期民族国家主权相对弱化阶段 |
 > | **核心关注** | 学习者十项品质、多语言学习、跨文化理解与[[Global Engagement\|全球参与]] | 自由人文主义理想、跨国流动学生和平共处 | 人权意识与跨越文化差异的社会行动责任 |
 > | **核心学科载体** | 科学、技术、工程和数学（Science, Technology, Engineering, and Mathematics，[[STEM Education\|STEM]]）与商科及跨学科学习 | 历史、外语与社会科 | 跨学科探究与社会服务体验 |
-> | **政治性取向** | 偏向去政治化、非历史化的个人品质与能力培养 | 涉及国家主权与爱国主义之间的政治张力 | 涉及公民权利、义务与全球政治秩序问题 |
+> | **政治性取向** | 偏向去政治化、非历史化的个人品质与能力培养 | 涉及国家主权与[[Patriotism\|爱国主义]]之间的政治张力 | 涉及公民权利、义务与全球政治秩序问题 |
 
 ---
 
@@ -144,5 +148,5 @@ updated: 2026-12-15
 > - [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] — 剖析国际情怀三大核心主题及《地球宪章》争议后的去政治化转向，揭示其理想主义取向与民族国家新自由主义逻辑的张力。
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 将具国际心灵的学校四类形态纳入国际主义与全球化趋同[[Champ|场域]]分析，说明国际教育如何从狭义国际学校扩展至体制内国内学校。
 > - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 剖析国际情怀的多元语言、跨文化理解与全球参与要素如何弥补美国本土标准对外语与[[Global Perspectives|全球视野]]的忽视，推动美国公立学校走向国际化。
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 指出 IB 国际情怀构成了规制护盾，但在新纪元常沦为掩盖逐利本质的生存叙事，而 PISA 测评转向或推升其供给价值（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]–[[Argument_Bunnell_2019_Emerald_Ch05|Ch. 5, p. 127]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 指出 IB 国际情怀构成了规制护盾，但在新纪元常沦为掩盖逐利本质的生存叙事，而 [[PISA]] 测评转向或推升其供给价值（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]–[[Argument_Bunnell_2019_Emerald_Ch05|Ch. 5, p. 127]]）。
 > - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 通过两名 [[IB Diploma Programme|IBDP]] 学生的个案对比，揭示国际情怀在实践中常滑向西方情怀并受东道国后殖民文化制约。

@@ -11,7 +11,7 @@ subtype: event
 region: us
 fact_region: "us"
 fact_kind: "event"
-fact_related_count: 13
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
@@ -23,6 +23,9 @@ tags:
   - region/us
 related_concepts:
   - "[[Grand Theory]]"
+  - "[[Patriotism]]"
+  - "[[Technopole]]"
+  - "[[Student Attitude]]"
   - "[[Counterculture Computing]]"
   - "[[Paradigm]]"
   - "[[Alienation]]"
@@ -44,7 +47,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-11-15
+updated: 2026-12-31
 ---
 
 ---
@@ -76,17 +79,17 @@ updated: 2026-11-15
 ---
 
 > [!actor-grid] 时代大断层两大阵营对比
-> - **传统腹地阵营（中间美国人 / 沉默的大多数）** 依附于传统宗教信仰、家庭伦理、爱国主义与实体制造业；视抗议学生与反文化嬉皮士为破坏秩序的激进分子。
+> - **传统腹地阵营（中间美国人 / 沉默的大多数）** 依附于传统宗教信仰、家庭伦理、[[Patriotism|爱国主义]]与实体制造业；视抗议学生与反文化嬉皮士为破坏秩序的激进分子。
 > - **沿海反文化与知识精英阵营** 盘踞于东西海岸顶尖大学与都市圈；批判传统建制为虚伪僵化的压迫机器，推动民权、反战与去中心化技术解放。
 > - **国家行政与军事建制** 陷入越战消耗与国内[[Legitimation Crisis|合法化危机]]，试图通过官僚程序与采购壁垒巩固权力。
-> - **早期数字技术极客** 拒绝充当国家军事机器与传统大企业的附庸，选择在车库与开源社团中自制微型电脑以赋权个体。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch08|(Karp & Zamiska, 2025, pp. 98–100)]]
+> - **早期数字[[Technopole|技术极]]客** 拒绝充当国家军事机器与传统大企业的附庸，选择在车库与开源社团中自制微型电脑以赋权个体。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch08|(Karp & Zamiska, 2025, pp. 98–100)]]
 
 > [!tension-table] 核心腹地 vs 沿海反文化的核心张力
 > | 比较维度 | 中间美国人（传统腹地核心） | 沿海激进派与反文化先驱（边缘反叛者） |
 > |---|---|---|
 > | **国家认同** | 尊崇国家权威、传统爱国主义与秩序稳定 | 深刻怀疑国家机器与军工体制，解构国家大叙事 |
 > | **文化审美** | 恪守保守清教伦理、家庭本位与实体工作 | 倡导个人自由、反叛权威、艺术排版与精神灵修 |
-> | **对技术态度** | 视技术为国家国防与大型工业生产的工具 | 视技术为个体摆脱政府与大企业束缚的解放武器 |
+> | **对技术[[Student Attitude\|态度]]** | 视技术为国家国防与大型工业生产的工具 | 视技术为个体摆脱政府与大企业束缚的解放武器 |
 
 ---
 

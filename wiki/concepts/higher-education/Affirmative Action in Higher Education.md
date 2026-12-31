@@ -10,10 +10,10 @@ aliases:
 summary: "国家或高校在招生录取与资源分配中为处于社会经济、族群、地域或性别劣势的特定弱势群体设立法定保留名额、降分录取或优先资助的制度化纠偏机制，旨在补偿历史累积不平等并拓展处境不利学生的升学通道。"
 type: concept
 domain: "higher-education"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 39
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - concept
   - theme/higher-education
@@ -26,7 +26,12 @@ related_concepts:
   - "[[Study Abroad]]"
   - "[[Regionness]]"
   - "[[Credential Inflation]]"
+  - "[[Common Good]]"
+  - "[[Teleological Reasoning]]"
   - "[[Standardized Tests]]"
+  - "[[Collective Responsibility]]"
+  - "[[Legacy Preferences]]"
+  - "[[Public Reason]]"
   - "[[Academic Achievement]]"
   - "[[Cultural Capital]]"
   - "[[Mentorship]]"
@@ -38,22 +43,27 @@ related_concepts:
   - "[[Proxy Indicator]]"
 related_theories:
   - "[[Human Capital Theory]]"
+  - "[[Aristotle's Theory of Justice]]"
   - "[[Maximally Maintained Inequality]]"
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Ronald Dworkin]]"
   - "[[Michael Sandel]]"
+  - "[[Aristotle]]"
 related_facts:
   - "[[ADIK Papua 3T Program]]"
   - "[[Bidikmisi Scholarship Program]]"
   - "[[SAT]]"
   - "[[Hopwood v. Texas]]"
+  - "[[Regents of the University of California v. Bakke]]"
+  - "[[Starrett City]]"
   - "[[Autonomous Admissions Reform Pilot]]"
   - "[[Indonesian Law No. 12 of 2012]]"
 related_arguments:
   - "[[Argument_Phyo_2025_SocSci]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch07]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch08]]"
   - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: medium
 status: draft
@@ -125,11 +135,11 @@ updated: 2026-12-31
 
 ---
 
-> [!concept-proposition] 命题三｜平权招生的道德辩护从测验纠偏与历史补偿转向共同善多样性，却仍受制于大学的固有目的与荣誉面向
-> **规范理据演进与目的论约束** 政治哲学将支持高校平权招生的理据区分为三类：纠正[[Standardized Tests|标准化测验]]偏差（结合家庭、社会与教育背景解读[[SAT]]或研究生入学考试分数）、补偿历史歧视不公（面临受益者与代偿者错位及集体责任难题）以及促进校园学习与公共领导力的多样性共同善。权利导向法哲学家[[Ronald Dworkin|罗纳德·德沃金]]（Ronald Dworkin）进而主张，高校使命先行界定相关才绩，只要招生不把种族当作劣等标志，便未侵犯落选者权利；但[[Michael Sandel|迈克尔·桑德尔]]（Michael J. Sandel）以拍卖 10% 新生席位与[[Legacy Preferences|校友子女优先录取]]、捐赠录取为反例，指出大学受制于教学与研究服务的学术及公民善，出售入学资格构成对大学宗旨的腐化，录取正义难以脱离荣誉与机构目的的争论。
+> [!concept-proposition] 命题三｜平权招生的道德辩护从测验纠偏与历史补偿转向[[Common Good|共同善]]多样性，却仍受制于大学的固有目的与荣誉面向
+> **规范理据演进与[[Teleological Reasoning|目的论]]约束** 政治哲学将支持高校平权招生的理据区分为三类：纠正[[Standardized Tests|标准化测验]]偏差（结合家庭、社会与教育背景解读[[SAT]]或研究生入学考试分数）、补偿历史歧视不公（面临受益者与代偿者错位及[[Collective Responsibility|集体责任]]难题）以及促进校园学习与公共领导力的多样性共同善。权利导向法哲学家[[Ronald Dworkin|罗纳德·德沃金]]（Ronald Dworkin）进而主张，高校使命先行界定相关才绩，只要招生不把种族当作劣等标志，便未侵犯落选者权利；但[[Michael Sandel|迈克尔·桑德尔]]（Michael J. Sandel）以拍卖 10% 新生席位与[[Legacy Preferences|校友子女优先录取]]、捐赠录取为反例，指出大学受制于教学与研究服务的学术及公民善，出售入学资格构成对大学宗旨的腐化，录取正义难以脱离荣誉与机构目的的争论。
 >
 > > [!claim] [[Argument_Sandel_2009_AllenLane_Ch07|Sandel (2009)]]
-> > **从权利中立辩护走向大学目的之争** 在[[Hopwood v. Texas|霍普伍德案]]、[[Regents of the University of California v. Bakke|巴克案]]与[[Starrett City|斯塔雷特城]]住房配额案的对照中，德沃金的无轻蔑偏见标准虽可区隔种族隔离排斥与平权包容，却因允许高校自由界定使命而难以从原则上否定高价拍卖入学名额；平权招生之争最终触及大学究竟应如何平衡学术卓越与公民公益，以及何种德性配得大学授予的荣誉。（[[Argument_Sandel_2009_AllenLane_Ch07|Sandel, 2009, pp. 169–183]]）在[[Aristotle's Theory of Justice|亚里士多德正义论]]视角下，平权招生争议直接呼应长笛分配的[[Teleological Reasoning|目的论推理]]：视学术卓越为大学唯一宗旨者倾向拒绝平权招生，视培育多元社会公民领导力同为宗旨者则倾向支持平权招生；同时，大学的固有目的既可通过公共理性持续辩论，也不为创始人初衷永久锁定（例如哈佛学院初创时旨在培养公理会牧师）。（[[Argument_Sandel_2009_AllenLane_Ch08|Sandel, 2009, pp. 190–191]]）
+> > **从权利中立辩护走向大学目的之争** 在[[Hopwood v. Texas|霍普伍德案]]、[[Regents of the University of California v. Bakke|巴克案]]与[[Starrett City|斯塔雷特城]]住房配额案的对照中，德沃金的无轻蔑偏见标准虽可区隔种族隔离排斥与平权包容，却因允许高校自由界定使命而难以从原则上否定高价拍卖入学名额；平权招生之争最终触及大学究竟应如何平衡学术卓越与公民公益，以及何种德性配得大学授予的荣誉。（[[Argument_Sandel_2009_AllenLane_Ch07|Sandel, 2009, pp. 169–183]]）在[[Aristotle's Theory of Justice|亚里士多德正义论]]视角下，平权招生争议直接呼应长笛分配的[[Teleological Reasoning|目的论推理]]：视学术卓越为大学唯一宗旨者倾向拒绝平权招生，视培育多元社会公民领导力同为宗旨者则倾向支持平权招生；同时，大学的固有目的既可通过[[Public Reason|公共理性]]持续辩论，也不为创始人初衷永久锁定（例如哈佛学院初创时旨在培养公理会牧师）。（[[Argument_Sandel_2009_AllenLane_Ch08|Sandel, 2009, pp. 190–191]]）
 
 ---
 
@@ -198,4 +208,4 @@ updated: 2026-12-31
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Phyo_2025_SocSci|Phyo and Ilie (2025)]] — 比较东南亚多国的高等教育平权干预（印尼 20% 配额、老挝省际配额、缅甸反向性别门槛与柬埔寨定向奖学金），揭示单纯入口端配额若脱离基础教育质量均等化则难以扭转阶层分化。
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch07|第 7 章]]辨析平权三重理据、德沃金权利辩护与席位拍卖，[[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]以亚里士多德目的论重构大学宗旨与荣誉之争（pp. 167–183, 190–191）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch07|第 7 章]]辨析平权三重理据、德沃金权利辩护与席位拍卖，[[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]以[[Aristotle|亚里士多德]]目的论重构大学宗旨与荣誉之争（pp. 167–183, 190–191）。

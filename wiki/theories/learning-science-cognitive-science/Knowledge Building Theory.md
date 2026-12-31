@@ -12,7 +12,7 @@ aliases:
 summary: "以学习者共同体持续改进作为公共制品的观点、行使集体认知责任与动态反思性结构化为核心的协作探究理论，适用于分析课堂话语认识深度、探究社群自组织演化与科学知识创造环境设计。"
 type: theory
 theory_field: "learning-science-cognitive-science"
-theory_related_count: 43
+theory_related_count: 45
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -24,6 +24,7 @@ tags:
   - cscl
 related_concepts:
   - "[[Constructivist Paradigm]]"
+  - "[[Creative Literacy]]"
   - "[[Epistemic Agency]]"
   - "[[Epistemology]]"
   - "[[Collaborative Learning]]"
@@ -37,6 +38,7 @@ related_concepts:
   - "[[Instructional Design]]"
   - "[[Epistemic Responsibility]]"
   - "[[Paradigm]]"
+  - "[[Collective Responsibility]]"
   - "[[Reflective Structuration]]"
   - "[[Research Universities]]"
   - "[[Opportunistic Collaboration]]"
@@ -75,12 +77,12 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-22
-updated: 2026-12-12
+updated: 2026-12-31
 ---
 
 > [!theory-position] 理论定位
 > - **解释对象** 学习者共同体如何在协作互动与数字化网络工具支持下，像专业科学研究团队一样创造、发展与持续改进公共知识产品。
-> - **理论问题** 批判传统学校教育将教学降格为向个体头脑灌输现成信息的信道传递模式（Transmission Model）或仅关注个体心智转变的狭隘[[Constructivist Paradigm|建构主义]]，回应如何在基础教育课堂中培育适应知识社会的核心创新素养与[[Epistemic Agency|认识能动性]]。
+> - **理论问题** 批判传统学校教育将教学降格为向个体头脑灌输现成信息的信道传递模式（Transmission Model）或仅关注个体心智转变的狭隘[[Constructivist Paradigm|建构主义]]，回应如何在基础教育课堂中培育适应知识社会的核心[[Creative Literacy|创新素养]]与[[Epistemic Agency|认识能动性]]。
 > - **理论类型** 整合教学法、社会[[Epistemology|认识论]]与学习环境设计的综合性学习科学理论与规范[[Analytic Framework|分析框架]]。
 > - **知识位置** 植根于社会文化历史学派（[[Lev Vygotsky|维果茨基]]）与波普尔（[[Karl Popper]]）的世界 3（客观知识世界）哲学，与情境学习（Situated Learning）、分布式认知（Distributed Cognition）及计算机支持的[[Collaborative Learning|协作学习]]（Computer-Supported Collaborative Learning, CSCL）深度交融。
 
@@ -97,7 +99,7 @@ updated: 2026-12-12
 
 > [!dev-timeline] 理论版本与贡献
 > - **1990s — CSILE 与意向性学习早期构建** [[Marlene Scardamalia]] 与 [[Carl Bereiter]] 提出早期概念与技术框架，强调将学生观点转化为屏幕上的公共制品，促发分布式讨论。
-> - **2002–2006 — 12 条原则与知识论坛（Knowledge Forum, KF）系统化** 提出涵盖观点真实性与改进、集体责任、对称性知识推进等 12 条知识建构经典设计原则，确立基于原则的创新路径。
+> - **2002–2006 — 12 条原则与知识论坛（Knowledge Forum, KF）系统化** 提出涵盖观点真实性与改进、[[Collective Responsibility|集体责任]]、对称性知识推进等 12 条知识建构经典设计原则，确立基于原则的创新路径。
 > - **2007–2011 — 探究线索分析与协作话语深入** [[Jianwei Zhang|张建伟]]（Jianwei Zhang）等学者开发探究线索分析法（Inquiry Threads Analysis），揭示科学课堂中跨时间维度的观点持续进化机制。
 > - **2018–2022 — [[Reflective Structuration|反思性结构化]]与[[Epistemic Agency|认识能动性]]突现** [[Jianwei Zhang]]、陶丹（Dan Tao）等学者将社会学结构化理论引入知识建构，提出[[Reflective Structuration|反思性结构化]]（Reflective Structuration）机制，系统阐明学生如何自主重塑集体探究方向与弹性组织构型。[[Argument_Zhang_2022_SE|(Zhang et al., 2022, pp. 892–895)]]
 > - **2020s — 高等教育科研人员专业发展与跨界知识建构拓展** 知识建构超越中小学课堂情境，拓展至高水平[[Research Universities|研究型大学]]应对国家重大科技战略的科研团队孵化；通过多轮次迭代的学者工作坊与结构化跨学科研讨，促成不同工程与科学系所学者在集体话语互动中实现协同知识建构与观点提升，有效打破学术孤岛并提升重大攻关项目承接就绪度。[[Argument_Murphy_2026_JTS|(Murphy Jr. et al., 2026, pp. 3, 6)]]

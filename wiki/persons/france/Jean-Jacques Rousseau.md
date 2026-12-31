@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 34
+person_related_count: 35
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Polis]]"
   - "[[Ideal Learner]]"
   - "[[Civic Obligation]]"
+  - "[[Patriotism]]"
   - "[[Obligations of Solidarity]]"
   - "[[Civic Virtue]]"
   - "[[Progressive Education]]"
@@ -130,7 +131,7 @@ updated: 2026-12-31
 > > *Everything is good as it leaves the hands of the Author of things; everything degenerates in the hands of man... The first education, then, ought to be purely negative.*
 
 > [!person-thesis] 主张三｜合法国家秩序基于公意契约，亲身履行[[Civic Obligation|公民义务]]方能维系道德与政治自由
-> 卢梭指出，唯一的合法政治权威必须源于全体社会成员自愿缔结的社会契约。个体通过将自身及其一切权利完全转让给整个共同体，形成了体现公共善与正义原则的公意（General Will）；由于每个成员共同构成主权者的一部分，个体服从公意本质上是服从自己所立的法则，由此克服自然状态下力量强制的脆弱性，迈向道德与政治自由。在《社会契约论》（第三卷第 15 章）中，卢梭进一步强调，一旦公民宁愿掏钱雇兵而不愿亲身履行[[Civic Obligation|公民义务]]，国家便濒临衰亡，强制劳役反倒比花钱免役的赋税更不违背自由。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, p. 87)]] 在《政治经济学论》（1755）中，卢梭亦为爱国主义与[[Obligations of Solidarity|团结义务]]提供经典辩护，认为若将人道情感无限泛化至全人类便会稀释无力，唯有将关切与同情凝聚于同胞共同体之中方能激发[[Civic Virtue|公民美德]]。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 232–233)]]
+> 卢梭指出，唯一的合法政治权威必须源于全体社会成员自愿缔结的社会契约。个体通过将自身及其一切权利完全转让给整个共同体，形成了体现公共善与正义原则的公意（General Will）；由于每个成员共同构成主权者的一部分，个体服从公意本质上是服从自己所立的法则，由此克服自然状态下力量强制的脆弱性，迈向道德与政治自由。在《社会契约论》（第三卷第 15 章）中，卢梭进一步强调，一旦公民宁愿掏钱雇兵而不愿亲身履行[[Civic Obligation|公民义务]]，国家便濒临衰亡，强制劳役反倒比花钱免役的赋税更不违背自由。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, p. 87)]] 在《政治经济学论》（1755）中，卢梭亦为[[Patriotism|爱国主义]]与[[Obligations of Solidarity|团结义务]]提供经典辩护，认为若将人道情感无限泛化至全人类便会稀释无力，唯有将关切与同情凝聚于同胞共同体之中方能激发[[Civic Virtue|公民美德]]。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 232–233)]]
 >
 > > [!thesis-quote] 《社会契约论》（1762）
 > > 我们每个人都将自己的人身与全部力量置于公意的最高指导之下；我们在集体中接纳每一个成员作为全体不可分割的一部分。

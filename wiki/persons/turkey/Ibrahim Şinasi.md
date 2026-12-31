@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: "turkey"
 person_region: "turkey"
-person_related_count: 5
+person_related_count: 9
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -26,6 +26,10 @@ tags:
 related_concepts:
   - "[[Print-Language]]"
   - "[[Reading Coalition]]"
+  - "[[Study Abroad]]"
+  - "[[Print-Capitalism]]"
+  - "[[Transnational Education]]"
+  - "[[Patriotism]]"
 related_theories:
   - "[[Imagined Community]]"
 related_methods: []
@@ -38,7 +42,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-31
 ---
 
 ---
@@ -57,7 +61,7 @@ updated: 2026-11-13
 
 > [!timeline] 生平与职涯
 > - **1826** 出生于伊斯坦布尔托普哈内区一个炮兵军官家庭，幼年丧父，后进入军械所文书部门任职。
-> - **1849–1854** 由穆斯塔法·雷希德帕夏资助前往法国巴黎留学，在财政部受训，并结识法国东方学家与文人，深受欧洲启蒙思想熏陶。
+> - **1849–1854** 由穆斯塔法·雷希德帕夏资助前往法国巴黎[[Study Abroad|留学]]，在财政部受训，并结识法国东方学家与文人，深受欧洲启蒙思想熏陶。
 > - **1854** 学成返回伊斯坦布尔，进入财政与教育委员会工作，开展译介欧洲文学与学术的活动。
 > - **1859** 出版从法国诗人拉封丹、拉马丁等人作品翻译而来的诗集《诗歌翻译》（*Tercüme-i Manzume*），并创作土耳其首部现代话剧《诗人的婚礼》（*Şair Evlenmesi*）。
 > - **1860** 与阿加·埃芬迪（Agah Efendi）合作创办土耳其历史上首家私营报纸《情况译报》（*Tercüman-ı Ahvâl*），在创刊发刊词中阐发公民表达政见的权利。[[Argument_Anderson_2016_Verso_Ch05|(Anderson, 2016, p. 77, n. 23)]]
@@ -91,13 +95,13 @@ updated: 2026-11-13
 > - **政治想象社群催化** 借助大众流通的廉价报纸，将分散孤立的读者日常连接在相同的时空格局中，为奥斯曼帝国晚期土耳其现代民族意识的萌发提供了必要的媒介载体。[[Argument_Anderson_2016_Verso_Ch05|(Anderson, 2016, p. 77, n. 23)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Anderson_2016_Verso_Ch05|Anderson (2016)]] — 引证西纳西创办报刊与白话散文改革，说明在印刷资本主义与跨国教育流动作用下，帝国晚期白话化浪潮如何迅速重塑公共舆论格局。
+> - [[Argument_Anderson_2016_Verso_Ch05|Anderson (2016)]] — 引证西纳西创办报刊与白话散文改革，说明在[[Print-Capitalism|印刷资本主义]]与[[Transnational Education|跨国教育]]流动作用下，帝国晚期白话化浪潮如何迅速重塑公共舆论格局。
 
 ---
 
 > [!person-network] 关系网络
-> - **启蒙后继者** 纳米克·凯末尔（Namık Kemal） — 接替主编《思想画报》，将西纳西开创的白话散文转化为激进爱国主义与宪政思潮的斗争工具。
-> - **理论对话** [[Benedict Anderson]] — 在《想象的共同体》中分析其白话报纸对公众知情权与印刷语言流通的奠基作用。
+> - **启蒙后继者** 纳米克·凯末尔（Namık Kemal） — 接替主编《思想画报》，将西纳西开创的白话散文转化为激进[[Patriotism|爱国主义]]与宪政思潮的斗争工具。
+> - **理论对话** [[Benedict Anderson]] — 在《[[Imagined Community|想象的共同体]]》中分析其白话报纸对公众知情权与印刷语言流通的奠基作用。
 
 ---
 

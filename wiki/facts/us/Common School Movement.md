@@ -12,7 +12,7 @@ subtype: event
 region: us
 fact_region: "us"
 fact_kind: "event"
-fact_related_count: 24
+fact_related_count: 29
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
@@ -29,10 +29,14 @@ tags:
   - theme/modernity
 related_concepts:
   - "[[Rote Learning]]"
+  - "[[Patriotism]]"
   - "[[Normal School]]"
+  - "[[Intellectual Equality]]"
   - "[[Foundational Literacy and Numeracy]]"
+  - "[[Public Reason]]"
   - "[[Discourse]]"
   - "[[Ontology]]"
+  - "[[Institutional Competition]]"
   - "[[Paradigm]]"
   - "[[Transnational Education]]"
   - "[[Policy Borrowing]]"
@@ -49,6 +53,7 @@ related_persons:
   - "[[Calvin Stowe]]"
   - "[[Henry Barnard]]"
   - "[[Val D. Rust]]"
+  - "[[Thomas Jefferson]]"
 related_facts:
   - "[[Grammar School]]"
   - "[[Report on Elementary Public Instruction in Europe]]"
@@ -61,7 +66,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-06
-updated: 2026-11-11
+updated: 2026-12-31
 ---
 
 ---
@@ -111,7 +116,7 @@ updated: 2026-11-11
 > [!feature] 核心要素
 > - **公共财政税收供养与免收学费保障** 彻底废除按学生人头缴费的“学差费（rate bill）”，确立由市镇与州级公共税收共同支撑的经常性财政预算，确保赤贫阶层儿童享有平等的入学权利。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009, pp. 31–32)]]
 > - **地方民主共治与州级行政督导** 打破单一寡头垄断，由社区全体选民选举学区委员会参与管理；同时设立州级教育委员会，由专职秘书开展全州巡回视察与统计汇总。
-> - **非宗派世俗化道德教化** 在多宗教移民社会中，坚决剔除特定教派的教理问答与神学信条，以普遍认同的基督文明人道道德与宪政爱国主义作为立德树人的共同精神基石。
+> - **非宗派世俗化道德教化** 在多宗教移民社会中，坚决剔除特定教派的教理问答与神学信条，以普遍认同的基督文明人道道德与宪政[[Patriotism|爱国主义]]作为立德树人的共同精神基石。
 > - **师资专业化培训与人道教学法** 建立州立公立[[Normal School\|师范学校]]，系统传授儿童身心发展规律与[[Johann Heinrich Pestalozzi\|裴斯泰洛齐]]直观教学法，以温和人道的纪律与内在求知欲取代残酷体罚。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|(Kaloyannaki & Kazamias, 2009, p. 31)]]
 
 > [!logic-map]- 公学运动四大支柱与共和国家维系逻辑
@@ -136,14 +141,14 @@ updated: 2026-11-11
 
 ### 命题一　自由民主共和政体的维系在本体论上以全民普及公共教育为唯一基石
 
-> [!concept-lens] 民主共和存续与公民智力平等的必然逻辑
+> [!concept-lens] 民主共和存续与公民[[Intellectual Equality|智力平等]]的必然逻辑
 > 探讨大众教育在现代宪政政体中的本体地位，揭示为何在缺乏中央官僚集权的联邦分权体制下，知识的普遍分配构成了抵御寡头僭政与民粹暴民统治的唯一防线。
 
 > [!claim] Cremin, L. A.
 > **知识分配作为自由前提** 劳伦斯·克雷明指出，[[Horace Mann\|霍勒斯·曼]]深刻理解自由、大众教育与共和政体之间的内在因果纽带：一个国家绝不可能在长久的愚昧无知中保有自由；任何宪政架构无论构想得多么精密，都无法天然保证公民的权利与自由，因为自由唯有在知识广泛普及于全体民众时才能牢固确立。因此，普遍的公共教育是共和政府赖以安身立命的唯一基石。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009, p. 32)]]；引自 Cremin (1957:7)
 
 > [!claim] Butts, R. F.
-> **公共学校与民主制度再生产** 弗里曼·巴茨论证，在北美独立后的一百年中，合众国选择公共学校不仅是为了传授[[Foundational Literacy and Numeracy|基础读写算]]，更核心的功能在于通过全体阶层子弟的共同就读，瓦解欧洲式的封建等级观念，培育现代公民参与民主审议所需的道德自制与公共理性，实现民主制度在代际间的稳定再生产。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009, p. 31)]]；引自 Butts (1973:408)
+> **公共学校与民主制度再生产** 弗里曼·巴茨论证，在北美独立后的一百年中，合众国选择公共学校不仅是为了传授[[Foundational Literacy and Numeracy|基础读写算]]，更核心的功能在于通过全体阶层子弟的共同就读，瓦解欧洲式的封建等级观念，培育现代公民参与民主审议所需的道德自制与[[Public Reason|公共理性]]，实现民主制度在代际间的稳定再生产。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009, p. 31)]]；引自 Butts (1973:408)
 
 ---
 
@@ -172,10 +177,10 @@ updated: 2026-11-11
 ---
 
 > [!note] 概念演变
-> 公学运动经历了一个世纪的思想酝酿与制度博弈，最终奠定了现代美国公立学校体系：
+> 公学运动经历了一个世纪的思想酝酿与[[Institutional Competition|制度博弈]]，最终奠定了现代美国公立学校体系：
 
 > [!dev-timeline] 概念演变
-> - **1760s–1820s — 共和教育思想萌发阶段** 杰斐逊（Thomas Jefferson）与拉什（Benjamin Rush）等开国先驱提出建立由政府保障的初等公立学校设想，但受制于极端地方自治与宗教势力，多停留在蓝图阶段。
+> - **1760s–1820s — 共和教育思想萌发阶段** [[Thomas Jefferson|杰斐逊]]（Thomas Jefferson）与拉什（Benjamin Rush）等开国先驱提出建立由政府保障的初等公立学校设想，但受制于极端地方自治与宗教势力，多停留在蓝图阶段。
 > - **1830s–1840s — 州级行政建制与大西洋考察高潮** 曼出任马萨诸塞州教委秘书，斯托赴欧并向俄亥俄州提交 1837 年《[[Report on Elementary Public Instruction in Europe\|欧洲初等公共教育报告]]》，全美首所公立[[Normal School\|师范学校]]于 1839 年在列克星敦设立；曼发表 1844 年《[[Seventh Annual Report of the Massachusetts Board of Education\|第七次年度报告]]》，大西洋跨国比较经验全面卷入国内立法论战。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009, pp. 31–32)]]
 > - **1844 — [[Boston Schoolmasters Controversy\|波士顿文法学校大论战]]** 31 位[[Grammar School\|文法学校]]校长联名反扑，猛烈抨击[[Horace Mann\|霍勒斯·曼]]倡导的温和人道管教；公学派动用普鲁士实绩与共和大义予以有力回击，确立了人道纪律与直观教学的合法性。
 > - **1850s–1860s — 制度法典化与全美普及** 北方各州相继废除学差费，通过强制就学法案；巴纳德出版《[[National Education in Europe\|欧洲国民教育]]》并创办《美国教育杂志》，公学理念扩展至全国并确立为现代公立教育的国家[[Paradigm\|范式]]。

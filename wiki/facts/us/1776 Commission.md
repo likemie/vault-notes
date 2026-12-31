@@ -9,7 +9,7 @@ subtype: organization
 region: "us"
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 10
+fact_related_count: 11
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -24,6 +24,7 @@ tags:
 related_concepts:
   - "[[Patriotic Education]]"
   - "[[Critical Junctures]]"
+  - "[[Patriotism]]"
   - "[[Multiculturalism]]"
   - "[[American Exceptionalism]]"
   - "[[International Baccalaureate]]"
@@ -41,7 +42,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-14
-updated: 2026-12-20
+updated: 2026-12-31
 ---
 
 ---
@@ -65,7 +66,7 @@ updated: 2026-12-20
 
 > [!debates] 核心争议交锋
 >
-> > [!axis] 爱国主义历史叙事 vs 专业史学与民权批判
+> > [!axis] [[Patriotism|爱国主义]]历史叙事 vs 专业史学与民权批判
 > > 围绕《1776 报告》的历史阐释及其对公共教育的政治介入，美国政界与史学界产生强烈对立。
 > >
 > > - **委员会与保守派立场** 主张公共教育应巩固国家认同与建国原则，反对 CRT、1619 项目及[[Multiculturalism|多元文化教育]]将美国描绘成邪恶的种族主义国家，视“亲美课程”为维系社会凝聚力的必要措施。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, p. 103)]]

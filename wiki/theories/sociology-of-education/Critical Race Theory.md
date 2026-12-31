@@ -7,10 +7,10 @@ aliases:
 summary: "批判性分析框架，主张种族歧视与白人特权深植于现代社会制度与法律结构之中，在美国基础教育课程与文化战争中引发广泛立法争议"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 8
-theory_related_level: 0
-theory_related_stars: "☆"
-theory_related_color: "#e5e7eb"
+theory_related_count: 12
+theory_related_level: 1
+theory_related_stars: "⭐"
+theory_related_color: "#dbeafe"
 tags:
   - region/us
   - theme/politics-of-education
@@ -21,19 +21,23 @@ related_concepts:
   - "[[Multiculturalism]]"
   - "[[Champ]]"
   - "[[Discourse]]"
+  - "[[Culture War]]"
   - "[[Patriotic Education]]"
+  - "[[Natural Order]]"
 related_theories:
   - "[[Critical Theory]]"
 related_methods: []
 related_instruments: []
 related_persons: []
-related_facts: []
+related_facts:
+  - "[[1619 Project]]"
+  - "[[1776 Commission]]"
 related_arguments:
   - "[[Argument_Peng_2023_TJE]]"
 confidence: medium
 status: draft
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-31
 ---
 
 ---
@@ -63,7 +67,7 @@ updated: 2026-12-14
 > 传统美国历史叙事强调白人美德与品格的主导地位，将种族主义视为少数“恶人”的个别偏见，从而论证现行制度无需根本改革。批判种族理论（Critical Race Theory，CRT）则将分析焦点转向法律、文化与日常制度中的系统性不平等，主张在教育与公共讨论中直面种族压迫史并推动制度变革。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 
 > [!example|notitle]
-> 2020 年弗洛伊德事件后，美国保守派发起大规模反 CRT 立法运动，指责部分[[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）学校（如德克萨斯州蒙哥马利郡两所 IB 学校）教授 CRT 或使用《纽约时报》“1619 项目”材料改写以白人为主体的历史叙事；截至 2021 年 7 月，美国已有 26 个州通过法案或其他途径限制教师教授 CRT 或在课堂讨论种族主义与性别歧视议题。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
+> 2020 年弗洛伊德事件后，美国保守派发起大规模反 CRT 立法运动，指责部分[[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）学校（如德克萨斯州蒙哥马利郡两所 IB 学校）教授 CRT 或使用《纽约时报》“[[1619 Project|1619 项目]]”材料改写以白人为主体的历史叙事；截至 2021 年 7 月，美国已有 26 个州通过法案或其他途径限制教师教授 CRT 或在课堂讨论种族主义与性别歧视议题。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 
 ---
 
@@ -89,11 +93,11 @@ updated: 2026-12-14
 
 > [!debates] 理论争议
 >
-> > [!axis] 美国教育文化战争中的“[[Patriotic Education|爱国主义教育]]”与批判历史叙事之争
+> > [!axis] 美国教育[[Culture War|文化战争]]中的“[[Patriotic Education|爱国主义教育]]”与批判历史叙事之争
 > > 围绕美国学校是否应在课堂探讨制度性种族主义，保守派与进步派形成尖锐对立。
 > >
-> > - **美国保守派与特朗普政府（2020–2021）** 指责 CRT 与多元文化教育是制造种族仇恨与国家分裂的“意识形态毒药”，成立“1776 委员会”推行“亲美课程”，并通过德克萨斯州等 26 个州的禁限措施禁止校园教授 CRT 及相关历史档案。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
-> > - **CRT 与多元文化教育支持者** 认为直面奴隶制后果与制度性种族歧视是实现社会正义与教育变革的前提，反 CRT 浪潮实质上反映了白人的种族焦虑以及以白人文化优越为预设的“自然秩序”观念。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
+> > - **美国保守派与特朗普政府（2020–2021）** 指责 CRT 与多元文化教育是制造种族仇恨与国家分裂的“意识形态毒药”，成立“[[1776 Commission|1776 委员会]]”推行“亲美课程”，并通过德克萨斯州等 26 个州的禁限措施禁止校园教授 CRT 及相关历史档案。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
+> > - **CRT 与多元文化教育支持者** 认为直面奴隶制后果与制度性种族歧视是实现社会正义与教育变革的前提，反 CRT 浪潮实质上反映了白人的种族焦虑以及以白人文化优越为预设的“[[Natural Order|自然秩序]]”观念。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 
 ---
 

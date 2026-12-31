@@ -9,7 +9,7 @@ aliases:
 summary: "政治哲学中论证合法政府与公共法律正当性的核心概念，涵盖洛克诉诸历史同意的传统路径与康德将其重构为理性理念、以全体国民联合意志检验公共立法的想象性原初契约转向。"
 type: concept
 domain: "educational-philosophy"
-related_count: 21
+related_count: 22
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Contractual Reciprocity]]"
   - "[[Harm Principle]]"
   - "[[Obligations of Solidarity]]"
+  - "[[Patriotism]]"
 related_theories:
   - "[[Utilitarianism]]"
   - "[[Communitarianism]]"
@@ -107,7 +108,7 @@ updated: 2026-12-31
 ---
 
 > [!critique|notitle] 外部批评
-> - **[[Communitarianism|社群主义]]对契约主义义务论边界的批评** 桑德尔从[[Obligations of Solidarity|叙事自我观]]指出，将所有道德责任限定于普遍自然职责与社会契约下的自愿义务，无法解释跨代历史道歉与赔偿、家庭照护、爱国主义以及亲友忠诚等不以同意为前提的[[Obligations of Solidarity|团结义务]]。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 223–225, 240–241)]]
+> - **[[Communitarianism|社群主义]]对契约主义义务论边界的批评** 桑德尔从[[Obligations of Solidarity|叙事自我观]]指出，将所有道德责任限定于普遍自然职责与社会契约下的自愿义务，无法解释跨代历史道歉与赔偿、家庭照护、[[Patriotism|爱国主义]]以及亲友忠诚等不以同意为前提的[[Obligations of Solidarity|团结义务]]。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 223–225, 240–241)]]
 
 ---
 

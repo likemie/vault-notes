@@ -15,10 +15,10 @@ cssclasses:
   - person-page
 nationality: "us"
 person_region: "us"
-person_related_count: 18
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 20
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "1802"
 died: "1886"
 lifespan: "1802–1886"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Transnational Education]]"
   - "[[Normal School]]"
   - "[[Pragmatic Paradigm]]"
+  - "[[Patriotism]]"
   - "[[Auslandspadagogik]]"
   - "[[Educational Meliorism]]"
   - "[[Discourse]]"
@@ -50,13 +51,14 @@ related_facts:
   - "[[Common School Movement]]"
   - "[[Report on Elementary Public Instruction in Europe]]"
   - "[[Seventh Annual Report of the Massachusetts Board of Education]]"
+  - "[[European Education]]"
 related_arguments:
   - "[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings]]"
   - "[[Argument_Rust_2009_Reflections]]"
 confidence: high
 status: draft
 created: 2026-09-06
-updated: 2026-11-11
+updated: 2026-12-31
 ---
 
 ---
@@ -110,7 +112,7 @@ updated: 2026-11-11
 > 斯托主张国家必须承担保障与督导初等公共教育的首要责任。平民公立学校是现代文明社会塑造爱国国民品格、促进社会整合的立国基石。慈善施舍是对这类学校的另一种定位。在跨国借用取向上，斯托确立了[[Pragmatic Paradigm\|实用主义]]的改良准则：欧洲专制君主制下的公立学校成功经验，能够为美利坚自由共和政体建立世俗[[Normal School\|师范学校]]与强制公学网络提供正当性论证。
 
 > [!note] 普鲁士教育的政治辩证
-> 在考察普鲁士专制政体下的公共教育成就时，斯托盛赞国家法律在唤醒青少年爱国情怀与国民凝聚力上的卓越成效：
+> 在考察普鲁士专制政体下的公共教育成就时，斯托盛赞国家法律在唤醒青少年[[Patriotism|爱国情怀]]与国民凝聚力上的卓越成效：
 
 > [!citation-card] 普鲁士法律在塑造国民精神上的卓越实绩
 > 斯托高度赞扬非共和政体的君主腓特烈·威廉在所有关涉教育的法律中所展现的坚定执着，即致力于唤醒民族精神，在青年一代的心灵中培育对祖国及其制度的热切依恋。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009, p. 32)]]；引自 Knight (1930:255)
@@ -161,7 +163,7 @@ updated: 2026-11-11
 
 > [!person-network] 关系网络
 > - **改革盟友** [[Horace Mann]] — 同为新英格兰出身的[[Common School Movement\|公学运动]]领袖，曼的《[[Seventh Annual Report of the Massachusetts Board of Education\|第七次年度报告]]》在论证普鲁士师资卓越性时深受斯托早期报告的启发与呼应。
-> - **同道学者** [[Henry Barnard]] — 共同在全美推动各州公立学校立法与专业教育杂志创办，分享关于欧洲教育制度的客观记述资料。
+> - **同道学者** [[Henry Barnard]] — 共同在全美推动各州公立学校立法与专业教育杂志创办，分享关于[[European Education|欧洲教育]]制度的客观记述资料。
 > - **思想共鸣者** [[Victor Cousin]] — 斯托与库森同样深入考察了普鲁士 1819 年教育法案草案与初等学校，并同样致力于将普鲁士经验转化为母国的初等教育立法实践。
 
 ---

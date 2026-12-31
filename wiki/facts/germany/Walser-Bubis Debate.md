@@ -11,7 +11,7 @@ subtype: event
 region: "germany"
 fact_region: "germany"
 fact_kind: "event"
-fact_related_count: 7
+fact_related_count: 8
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
@@ -23,6 +23,7 @@ tags:
   - region/germany
 related_concepts:
   - "[[Civic Obligation]]"
+  - "[[Patriotism]]"
   - "[[Hard Power]]"
 related_theories:
   - "[[Critical Theory]]"
@@ -38,7 +39,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
@@ -85,7 +86,7 @@ updated: 2026-12-30
 
 > [!indicators] 历史影响维度
 > - **记忆文化重构** 促使德国大屠杀纪念馆建设与国家记忆政策从纯粹的负罪感教育转向更为成熟的[[Civic Obligation|公民责任]]教育。
-> - **国家认同正常化** 为两德统一后德国重新参与国际维和行动及确立健康爱国主义打开了舆论讨论空间。
+> - **国家认同正常化** 为两德统一后德国重新参与国际维和行动及确立健康[[Patriotism|爱国主义]]打开了舆论讨论空间。
 > - **地缘战略反思** 揭示了过度压制国家意志导致欧洲长期在防卫与[[Hard Power|硬实力]]上陷入萎缩的深层文化根源。
 
 > [!finding-cards] 关键历史后果

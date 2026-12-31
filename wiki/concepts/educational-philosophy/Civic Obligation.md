@@ -7,17 +7,21 @@ aliases:
 summary: "民主社会成员基于公民身份共同承担的公共责任，如兵役、国民服务与陪审团义务；在公民共和传统中，此类义务体现民主自治与共同牺牲，不应通过货币支付或劳动力市场外包。"
 type: concept
 domain: "educational-philosophy"
-related_count: 8
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 15
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/justice
   - theme/political-philosophy
   - theme/citizenship
 related_concepts:
+  - "[[Polis]]"
   - "[[Commodification]]"
   - "[[Social Contract]]"
+  - "[[Patriotism]]"
+  - "[[Collective Responsibility]]"
+  - "[[Obligations of Solidarity]]"
   - "[[Civic Virtue]]"
 related_theories:
   - "[[Utilitarianism]]"
@@ -26,9 +30,12 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[Jean-Jacques Rousseau]]"
+  - "[[Michael Sandel]]"
+  - "[[John Rawls]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch04]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch09]]"
   - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: draft
@@ -39,7 +46,7 @@ updated: 2026-12-31
 ---
 
 > [!def] Civic Obligation
-> 公民义务（Civic Obligation）指民主政治共同体中的公民基于成员身份而对国家与同胞负有的公共责任，典型表现为服兵役、参与国民服务或履行陪审团义务。该立场认为，将此类公共责任转化为按酬雇佣的普通职业或允许公民花钱免役，会腐蚀公民理想并削弱政治问责。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, pp. 84–88, 90–91)]]
+> 公民义务（Civic Obligation）指民主[[Polis|政治共同体]]中的公民基于成员身份而对国家与同胞负有的公共责任，典型表现为服兵役、参与国民服务或履行陪审团义务。该立场认为，将此类公共责任转化为按酬雇佣的普通职业或允许公民花钱免役，会腐蚀公民理想并削弱政治问责。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, pp. 84–88, 90–91)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 将特定公共事务界定为全体公民共同分担的成员责任，区别于可在劳动力市场上按价购买的商业服务。
@@ -69,8 +76,8 @@ updated: 2026-12-31
 > [!claim] Kennedy, D. M.
 > **专业志愿军带有雇佣军属性** 肯尼迪指出，当代美国武装力量在一定程度上脱离了其所代表的社会；绝大多数毫无服役风险的美国人实质上雇佣了处境最为不利的一小部分同胞去执行最危险的任务，使社会在发动战争时几乎感受不到切身代价。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, p. 86)]]
 
-> [!claim] Sandel, M. J.
-> **同意伦理难以奠定一般公民的特殊政治义务** [[Michael Sandel|迈克尔·桑德尔]]（Michael J. Sandel）援引[[John Rawls|约翰·罗尔斯]]（John Rawls）《正义论》（1971）指出，在只承认普遍自然职责与自愿同意义务的自由主义框架下，除主动竞选公职者外，普通公民严格来说缺乏对同胞的特殊政治义务；要解释福利国家优先保障本国公民、爱国主义与历史集体责任，必须在契约同意之外承认源自共享历史的[[Obligations of Solidarity|团结义务]]。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 224–225, 228–234)]]
+> [!claim] [[Michael Sandel|Sandel, M. J.]]
+> **同意伦理难以奠定一般公民的特殊政治义务** [[Michael Sandel|迈克尔·桑德尔]]（Michael J. Sandel）援引[[John Rawls|约翰·罗尔斯]]（John Rawls）《正义论》（1971）指出，在只承认普遍自然职责与自愿同意义务的自由主义框架下，除主动竞选公职者外，普通公民严格来说缺乏对同胞的特殊政治义务；要解释福利国家优先保障本国公民、[[Patriotism|爱国主义]]与历史[[Collective Responsibility|集体责任]]，必须在契约同意之外承认源自共享历史的[[Obligations of Solidarity|团结义务]]。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 224–225, 228–234)]]
 
 ---
 

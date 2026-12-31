@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: philippines
 person_region: "philippines"
-person_related_count: 7
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 10
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: 1861
 died: 1896
 lifespan: "1861–1896"
@@ -23,6 +23,9 @@ tags:
   - theme/nationalism
   - theme/anti-colonialism
 related_concepts:
+  - "[[Nationalism]]"
+  - "[[Patriotism]]"
+  - "[[Community of Shared Future for Mankind]]"
   - "[[Homogeneous, Empty Time]]"
   - "[[Bilingual Intelligentsia]]"
 related_theories:
@@ -39,14 +42,14 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-11
-updated: 2026-12-07
+updated: 2026-12-31
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 菲律宾思想家、作家、眼科医生与爱国者，19世纪末菲律宾“宣传运动”（Propaganda Movement）精神领袖，被尊为菲律宾国父。
-> - **核心角色** 东南亚反殖民民族主义觉醒的关键象征，以犀利的政治杂文、历史考证与现实主义小说创作，唤醒菲律宾本土居民摆脱西班牙修道会殖民压迫的自主尊严与民族意识。
+> - **核心角色** 东南亚反殖民[[Nationalism|民族主义]]觉醒的关键象征，以犀利的政治杂文、历史考证与现实主义小说创作，唤醒菲律宾本土居民摆脱西班牙修道会殖民压迫的自主尊严与民族意识。
 > - **代表贡献** 创作长篇小说《不许犯我》（*Noli Me Tangere*）与续篇《贪婪的统治》（*El Filibusterismo*），被[[Benedict Anderson|本尼迪克特·安德森]]推崇为现代长篇小说借助“在此期间”（meanwhile）的多线共时技术表象[[Imagined Community|想象的共同体]]的典范范本。
 
 > [!citation-card] 安德森论黎刹小说开篇对民族想象的催生
@@ -57,7 +60,7 @@ updated: 2026-12-07
 > [!citation-card] 安德森论黎刹绝命诗中超越仇恨的爱国之爱
 > 黎刹在行刑前夕写下的名篇《最后的诀别》中，不仅暴君统治者的国籍全然未被提及，而且其炽热的爱国情感正是用暴君的语言写就的。这篇诗作见证了民族主义文化产物所激发的深沉自我牺牲之爱；即便是面对残酷压迫的被殖民者，其民族情感表述中对敌人的仇恨成分也微乎其微。[[Argument_Anderson_2016_Verso_Ch08|(Anderson, 2016, pp. 146–148)]]
 >
-> *Notice not only that the nationality of the ‘tyrants’ goes unmentioned, but that Rizal’s passionate patriotism is expressed superbly in ‘their’ language. . . . Even in the case of colonized peoples, who have every reason to feel hatred for their imperialist rulers, it is astonishing how insignificant the element of hatred is in these expressions of national feeling.*
+> *Notice not only that the nationality of the ‘tyrants’ goes unmentioned, but that Rizal’s passionate [[Patriotism|patriotism]] is expressed superbly in ‘their’ language. . . . Even in the case of colonized peoples, who have every reason to feel hatred for their imperialist rulers, it is astonishing how insignificant the element of hatred is in these expressions of national feeling.*
 
 ---
 
@@ -80,7 +83,7 @@ updated: 2026-12-07
 ---
 
 > [!claim] 核心思想
-> 反抗殖民压迫的起点在于民众自尊与历史记忆的觉醒；殖民者依靠制造愚昧与教士专制维持统治，本土民族经由科学教育、理性启蒙与共同的道德担当方能走向真正自立。长篇小说作为现代文学载体，通过描摹社会空间内部各阶层的共时联动，使互不相识的同胞在默会阅读中确认彼此同处一个不可分割的命运共同体。
+> 反抗殖民压迫的起点在于民众自尊与历史记忆的觉醒；殖民者依靠制造愚昧与教士专制维持统治，本土民族经由科学教育、理性启蒙与共同的道德担当方能走向真正自立。长篇小说作为现代文学载体，通过描摹社会空间内部各阶层的共时联动，使互不相识的同胞在默会阅读中确认彼此同处一个不可分割的[[Community of Shared Future for Mankind|命运共同体]]。
 
 ---
 

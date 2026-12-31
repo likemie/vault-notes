@@ -10,9 +10,9 @@ title: "Argument_Peterson_1987_OpenCourt_Ch08"
 argument_key: "Argument_Peterson_1987_OpenCourt_Ch08"
 argument_display_title: "Schools Across Frontiers: The Story of the International Baccalaureate and the United World Colleges · Ch08"
 argument_kind: "book-chapter"
-argument_related_count: 39
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 40
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
 book_title: "Schools Across Frontiers: The Story of the International Baccalaureate and the United World Colleges"
 publication_place: "La Salle, IL"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Internationalism]]"
   - "[[Student Attitude]]"
   - "[[Aesthetic Experience]]"
+  - "[[Patriotism]]"
   - "[[Civic Obligation]]"
   - "[[Academicity]]"
   - "[[Fine Art]]"
@@ -70,7 +71,7 @@ sources:
   - "[[books/Peterson_1987_OpenCourt/Peterson_1987_OpenCourt|Peterson_1987_OpenCourt]]"
 status: draft
 created: 2026-10-07
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 > [!question] [[International Education|国际教育]]的价值、教学与供给责任如何共同成立
 > 国际教育指什么，为什么值得追求？应怎样教、向谁提供？应由私人、国家政府还是国际机构承担？三个问题分别涉及价值分析、教育设计与政治供给，只有相互连接才能确定[[International Baccalaureate|国际文凭]]和[[United World Colleges|联合世界书院]]的未来方向。（p. 193）
@@ -163,7 +164,7 @@ updated: 2026-12-30
 
 ### 二、区分地方归属与国家责任，才能解释爱国教育与国际理解的相容性
 
-培养国际态度是否属于政治灌输的疑问，引出对爱国主义本身的历史分析。国家忠诚的教育对象会变化，个人根源和共同体义务却未必同步消失。（pp. 195–196）
+培养国际态度是否属于政治灌输的疑问，引出对[[Patriotism|爱国主义]]本身的历史分析。国家忠诚的教育对象会变化，个人根源和共同体义务却未必同步消失。（pp. 195–196）
 
 > [!evidence-grid] 归属对象随政治历史变化
 > - **民族身份需要历史塑造** 1862年法国洛泽尔村校学生不知道自己属于哪个国家，被用于说明民族国家认同不是无需教育的自然事实。（p. 195；Zeldin, 1980）

@@ -41,8 +41,10 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Magnet Schools]]"
   - "[[School Choice]]"
+  - "[[Patriotism]]"
   - "[[Intercultural Understanding]]"
   - "[[Multiculturalism]]"
+  - "[[Eudaimonia]]"
   - "[[Commodification]]"
   - "[[Competitiveness]]"
   - "[[Multilingualism]]"
@@ -93,21 +95,20 @@ related_facts:
   - "[[IB Career-related Programme]]"
   - "[[Title I of the Elementary and Secondary Education Act]]"
   - "[[National Center for Education Statistics]]"
-  - "[[EdStats]]"
 related_arguments: []
 sources:
   - "[[sources/Wu_2022_SFE|Wu_2022_SFE]]"
 part_of:
 status: draft
 created: 2026-12-13
-updated: 2026-12-30
+updated: 2026-12-31
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Wu_2022_SFE"
 argument_key: "Argument_Wu_2022_SFE"
 argument_display_title: "IB如何成长为最著名国际教育品牌：一种历史的考察"
 argument_kind: "journal-article"
-argument_related_count: 70
+argument_related_count: 71
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -188,13 +189,13 @@ issuing_organization: ""
 > [!case] 1982 年北美扩张中的表面矛盾
 > - **危机转机与四项条件** 20 世纪 70 年代中期全球经济衰退引发 IB 严重财政危机，1975 年成立的国际文凭北美分部（International Baccalaureate of North America，[[International Baccalaureate North America|IBNA]]）在 1980–1985 年间推动北美地区学校数量增长至原先的 300%。这一扩张依托美国松散的教育行政结构、与美国先修课程（[[Advanced Placement Program|Advanced Placement]]，AP）的合作、公众对北美高中卓越标准下降的不满以及 IBNA 的建立（Peterson, 2011, pp. 45–49），并借美国[[Neoliberalism|新自由主义]][[Magnet Schools|磁石学校]][[School Choice|择校]]改革进入公立系统。
 > - **1982 年的话语反差** IBO 在 1982 年年报中仍宣称 IB 首要特征是传播国际理解（IBO, 1982），同年 IBNA 文件却直言 IB 项目在设计上不以国际理解为专门目标（Tarc, 2009a, pp. 43–45）。雷米拉德（J. R. Remillard）由此指出，IB 漂浮在一种具有极强适应性的教育哲学之上，立场可根据所在情境改变（Remillard, 1979, p. 124）。
-> - **官方立场的本土化转向** 此后总干事[[Roger Peel|罗杰·皮尔]]（Roger Peel）明确强调国际性始于与本国身份建立联系，国际主义与爱国主义并行成为直至 90 年代的官方话语（Peel, 1997, p. 5）。
+> - **官方立场的本土化转向** 此后总干事[[Roger Peel|罗杰·皮尔]]（Roger Peel）明确强调国际性始于与本国身份建立联系，国际主义与[[Patriotism|爱国主义]]并行成为直至 90 年代的官方话语（Peel, 1997, p. 5）。
 
 > [!sub-claim] 3. 九十年代冷战结束后，IB 顺势改谈培养世界公民与[[Intercultural Understanding|跨文化理解]]
 
 > [!factors] 九十年代话语转向的三个推手
 > - **国家边界消解与跨文化转向** 柏林墙倒塌与苏联解体后，跨国公司与贸易协议限制了国家自主性，国家内部差异凸显使文化取代国家成为主要边界，IB 更多使用跨文化理解代替国际理解（Cambridge & Thompson, 2004, pp. 161–175；Hill, 2003, pp. 12–24）。如安迪·格林（Andy Green）所言，[[Multiculturalism|多元文化]]社会中政府在教育上的野心降低，唯有国家经济目标维持核心地位（Green, 1997, pp. 130–186）。
-> - **世界公民立场的迅速反转** 1988 年皮尔曾明确否认培养世界公民，但仅三年后 IBO 基金会主席托马斯·海格特（Thomas Hagoort）便主张把个体培养成社区、国家与世界的公民，将世界公民界定为带给世界和平与幸福的全球领导者，消除国家分离主义疑虑（Hill, 2007, pp. 25–37）。
+> - **世界公民立场的迅速反转** 1988 年皮尔曾明确否认培养世界公民，但仅三年后 IBO 基金会主席托马斯·海格特（Thomas Hagoort）便主张把个体培养成社区、国家与世界的公民，将世界公民界定为带给世界和平与[[Eudaimonia|幸福]]的全球领导者，消除国家分离主义疑虑（Hill, 2007, pp. 25–37）。
 > - **实用主义[[Commodification|商品化]]** 国际理解在理想主义层面趋于空乏的同时，在实用主义层面转化为全球劳动力市场中职业准备与晋升的稀缺商品（[[Competitiveness|竞争力]]）。
 
 > [!sub-claim] 4. 二十一世纪改用国际情怀聚焦个人能力，却也服务于跨国精英阶层
@@ -237,7 +238,7 @@ issuing_organization: ""
 
 > [!case] 美国 [[Title I of the Elementary and Secondary Education Act|Title I]] 公立校资助与厄瓜多尔全国推广的成效
 > - **早期的智识精英辩护与批判** 皮特森最初以培养智识精英回应只为富家子弟服务的批评（Peterson, 1977, pp. 55–57），但雷米拉德批判 IB 延续了资本主义社会分层与阶级筛选（Remillard, 1979, p. 232）。
-> - **美国公立校资助与弱势群体升学表现** 20 世纪 80 至 90 年代，美国和加拿大城区公立学校借助政府[[School Choice|择校]]经费引入 IB，至 1999 年美国政府年资助额已超过 1,200 万美元（IBO, 1999, pp. 5–7）。2001 年 IBO 成立发展基金，并在 2006 年将扩大教育机会设为优先战略目标，界定为增加学生人数、减少费用障碍及提升弱势群体相关性（IBO, 2001, p. 5；Walker, 2011b, pp. 1–17）。[[National Center for Education Statistics|美国国家教育统计中心]]（National Center for [[EdStats|Education Statistics]]，NCES）2012–2013 年数据显示，美国 88.8% 的 IB 学校为公立校，其中低收入学生占比 50%、少数族裔占 59%（西班牙裔 24%、非洲裔 25%）；低收入家庭 IB 学生大学入学率达 79%（高于全美平均 46%），非洲裔达 84%（高于全美平均 57%）（Gordon et al., 2015b）。
+> - **美国公立校资助与弱势群体升学表现** 20 世纪 80 至 90 年代，美国和加拿大城区公立学校借助政府[[School Choice|择校]]经费引入 IB，至 1999 年美国政府年资助额已超过 1,200 万美元（IBO, 1999, pp. 5–7）。2001 年 IBO 成立发展基金，并在 2006 年将扩大教育机会设为优先战略目标，界定为增加学生人数、减少费用障碍及提升弱势群体相关性（IBO, 2001, p. 5；Walker, 2011b, pp. 1–17）。[[National Center for Education Statistics|美国国家教育统计中心]]（National Center for Education Statistics，NCES）2012–2013 年数据显示，美国 88.8% 的 IB 学校为公立校，其中低收入学生占比 50%、少数族裔占 59%（西班牙裔 24%、非洲裔 25%）；低收入家庭 IB 学生大学入学率达 79%（高于全美平均 46%），非洲裔达 84%（高于全美平均 57%）（Gordon et al., 2015b）。
 > - **厄瓜多尔国家改革与全球普及边界** 在发展中国家，厄瓜多尔政府将 IB 嵌入国家教育改革，使大多数公立高中采用 DP，公立占比达 68.6%，每百万人口拥有 13.64 所 IB 学校（Barnett, 2013, pp. 5–6）。然而从全球范围看，该策略高度依赖政府财政，欠发达国家 IB 仍集中于私立领域。
 
 > [!ref-table] 主要国家或地区 IB 课程学校性质分布情况（截至 2021 年 6 月）

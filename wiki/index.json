@@ -6363,6 +6363,18 @@
     ]
   },
   {
+    "title": "Collective Responsibility",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Collective Responsibility.md",
+    "aliases": [
+      "集体责任",
+      "跨代历史责任",
+      "Historical Responsibility",
+      "公共道歉与历史赔偿",
+      "Public Apology and Reparations"
+    ]
+  },
+  {
     "title": "Commercial Surrogacy",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Commercial Surrogacy.md",
@@ -8142,6 +8154,16 @@
       "爱国主义教育",
       "爱国教育",
       "education for patriotism"
+    ]
+  },
+  {
+    "title": "Patriotism",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Patriotism.md",
+    "aliases": [
+      "爱国主义",
+      "爱国情怀",
+      "Civic Patriotism"
     ]
   },
   {
@@ -45665,6 +45687,16 @@
       "迈克尔·W·阿普尔",
       "阿普尔",
       "Apple, M. W."
+    ]
+  },
+  {
+    "title": "Michael Walzer",
+    "type": "person",
+    "path": "wiki/persons/us/Michael Walzer.md",
+    "aliases": [
+      "迈克尔·沃尔泽",
+      "沃尔泽",
+      "Walzer, M."
     ]
   },
   {

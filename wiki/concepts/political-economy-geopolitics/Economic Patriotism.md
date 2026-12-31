@@ -5,7 +5,7 @@ aliases:
 summary: "将爱国情感与特定领土利益绑定并通过政策把资源集中于关键产业、城市或机构的国家战略实践。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 11
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -16,12 +16,14 @@ tags:
 - urbanization
 - region/global
 related_concepts:
+  - "[[Patriotism]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Knowledge-Based Economization]]"
   - "[[Discourse]]"
   - "[[National Competitive Advantage]]"
   - "[[Spatial Sortings]]"
   - "[[Selectivity]]"
+  - "[[Entrepreneurial Ecosystem]]"
   - "[[Competitiveness]]"
   - "[[Hub and Flow Imaginaries]]"
   - "[[Flow]]"
@@ -35,11 +37,11 @@ related_arguments:
 confidence: low
 status: draft
 created: '2026-05-07'
-updated: 2026-10-22
+updated: 2026-12-31
 ---
 
 > [!info] 定义
-> 经济爱国主义（Economic Patriotism）是 Crouch & Le Galès（2012）提出的概念，指国家将资源和投资大规模集中于特定领土部分（尤其是首都城市和大都市区）以提升其在全球[[Knowledge-Based Economy\|知识经济]]中的竞争地位，并将爱国情感与这些特定领土利益的推进绑定在一起的政策实践([[Argument_Moisio_2022_Springer\|Moisio, 2022, pp.28–29]])。
+> 经济[[Patriotism|爱国主义]]（Economic Patriotism）是 Crouch & Le Galès（2012）提出的概念，指国家将资源和投资大规模集中于特定领土部分（尤其是首都城市和大都市区）以提升其在全球[[Knowledge-Based Economy\|知识经济]]中的竞争地位，并将爱国情感与这些特定领土利益的推进绑定在一起的政策实践([[Argument_Moisio_2022_Springer\|Moisio, 2022, pp.28–29]])。
 >
 > Crouch & Le Galès（2012, p.406）的经典描述：
 >
@@ -64,7 +66,7 @@ updated: 2026-10-22
 ## 实证表现
 
 
-- **战略性城市化**[[Argument_Moisio_2022_Springer|Moisio (2022, p.30)]]论证"支持创业生态系统形成的政策实际上生产了民族国家的战略性城市化"——经济爱国主义是这一过程的核心驱动力
+- **战略性城市化**[[Argument_Moisio_2022_Springer|Moisio (2022, p.30)]]论证"支持[[Entrepreneurial Ecosystem|创业生态系统]]形成的政策实际上生产了民族国家的战略性城市化"——经济[[Patriotism|爱国主义]]是这一过程的核心驱动力
 - **冠军城市现象** 各国竞相发展"国家冠军城市或区域"——如伦敦（金融科技）、硅谷（科技）、深圳（硬件创新）——将国家资源集中于少数枢纽
 - **城市规划的重构** 大型城市日益体现[[Competitiveness|国家竞争力]]和吸引力，城市规划从社会服务导向转向全球竞争导向([[Argument_Moisio_2022_Springer|Moisio, 2022, pp.28–29]])
 

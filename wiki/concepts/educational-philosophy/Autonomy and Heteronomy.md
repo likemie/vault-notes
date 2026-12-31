@@ -9,7 +9,7 @@ aliases:
 summary: "康德区分真正自由与外在支配的核心二元概念：自律指理性主体依据自我赋予的道德法则为自身目的而行动，他律指受生理欲望、自然因果律、市场偏好或社会习俗等外在规定支配的行为。"
 type: concept
 domain: "educational-philosophy"
-related_count: 13
+related_count: 17
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -26,8 +26,11 @@ related_concepts:
   - "[[Falsification]]"
   - "[[Determinism]]"
   - "[[Scientific Method]]"
+  - "[[Moral Individualism]]"
+  - "[[Obligations of Solidarity]]"
 related_theories:
   - "[[Libertarianism]]"
+  - "[[Communitarianism]]"
   - "[[Kantian Ethics]]"
 related_methods: []
 related_instruments: []
@@ -37,17 +40,18 @@ related_persons:
 related_facts: []
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch05]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch09]]"
   - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: active
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
 
 > [!def] Autonomy and Heteronomy
-> 自律与他律（Autonomy and Heteronomy）是[[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）用以界定人类自由本质的一对核心对照概念：自律（autonomy）指行动者依据自己通过纯粹实践理性赋予自身的法则行动，为目的本身而选择目的；他律（heteronomy）指行动者的意志受外在于自身的规定支配，包括自然物理法则、未经自主选择的生理欲望、消费者偏好或社会习俗。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 108–110, 117)]]
+> 自律与他律（Autonomy and Heteronomy）是[[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）用以界定人类自由本质的一对核心对照概念：自律（autonomy）指行动者依据自己通过纯粹[[Phronesis|实践理性]]赋予自身的法则行动，为目的本身而选择目的；他律（heteronomy）指行动者的意志受外在于自身的规定支配，包括自然物理法则、未经自主选择的生理欲望、消费者偏好或社会习俗。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 108–110, 117)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 以意志的立法来源区分自由与受制：唯有自我立法才构成自由，顺从任何既定外部目的皆属他律。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 109–110, 117–118)]]
@@ -98,7 +102,7 @@ updated: 2026-12-30
 ---
 
 > [!critique|notitle] 外部批评
-> - **社群主义对自律主体抽离历史归属的批评** 桑德尔将康德式自律置于[[Moral Individualism|道德个人主义]]谱系中指出，要求行动者跳出特定依恋、角色与历史身份来为自己立法，虽高于日常实际同意，却同样将道德主体抽离于共同体叙事之外，因而难以解释跨代历史道歉与赔偿以及非自愿的[[Obligations of Solidarity|团结义务]]。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 214–215, 220–225)]]
+> - **[[Communitarianism|社群主义]]对自律主体抽离历史归属的批评** 桑德尔将康德式自律置于[[Moral Individualism|道德个人主义]]谱系中指出，要求行动者跳出特定依恋、角色与历史身份来为自己立法，虽高于日常实际同意，却同样将道德主体抽离于共同体叙事之外，因而难以解释跨代历史道歉与赔偿以及非自愿的[[Obligations of Solidarity|团结义务]]。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 214–215, 220–225)]]
 
 ---
 

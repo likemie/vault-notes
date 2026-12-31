@@ -6,7 +6,7 @@ aliases:
 summary: "将社会政治不满重新框定为个体心理调适问题的治理策略，通过课程去政治化、课外感恩教育和个体化归因三条路径运作"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 11
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -18,12 +18,15 @@ tags:
   - region/hong-kong
   - region/china
 related_concepts:
+  - "[[Eudaimonia]]"
   - "[[Discourse]]"
   - "[[Alienation]]"
   - "[[Social-Emotional Learning]]"
   - "[[Neoliberalism]]"
   - "[[Progressive Education]]"
+  - "[[Moral Virtue]]"
   - "[[Patriotic Education]]"
+  - "[[Patriotism]]"
 related_theories: []
 related_methods: []
 related_persons: []
@@ -37,7 +40,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-05-25'
-updated: 2026-11-19
+updated: 2026-12-31
 ---
 
 ---
@@ -47,7 +50,7 @@ updated: 2026-11-19
 
 > [!concept-lens] 概念透镜
 > - **指向对象** 威权政府在面临合法性挑战时所采用的去政治化规训机制，特别关注教育与青年政策中的情感习惯重塑。
-> - **分析用途** 帮助研究者透视官方如何将政治归属转化为道德责任，以及如何利用幸福、感恩和积极心理学[[Discourse|话语]]消解公众问责与抗争。
+> - **分析用途** 帮助研究者透视官方如何将政治归属转化为道德责任，以及如何利用[[Eudaimonia|幸福]]、感恩和积极心理学[[Discourse|话语]]消解公众问责与抗争。
 > - **概念边界** 心理化不仅是心理学知识的普及，更是将心理学词汇作为行政控制和去政治化稳压器的制度性实践。
 
 > [!citation-card] 关键表述
@@ -94,7 +97,7 @@ updated: 2026-11-19
 > [!claim] Vickers, 2024
 > **全球[[Social-Emotional Learning\|社会情感学习]]与传统文化清单的工具化共谋**
 > - **社会情感学习概念的工具化挪用** 借用新自由主义框架下强调心态调适的社会情感学习运动，将其与内地的感恩教育逻辑并置，从而为威权性的情感控制提供全球流行概念的伪装（[[Argument_Vickers_2024_CE\|Vickers, 2024, p.153]]）。
-> - **传统美德清单的降维利用** 将中华文化本质化提炼为孝、仁、义、礼等一组特定的个人道德美德，忽略文化的流变与反思功能，用以教育学生接受中国身份是不可抗拒的血脉与宿命（pp.150–151）。
+> - **传统美德清单的降维利用** 将中华文化本质化提炼为孝、仁、义、礼等一组特定的个人[[Moral Virtue|道德美德]]，忽略文化的流变与反思功能，用以教育学生接受中国身份是不可抗拒的血脉与宿命（pp.150–151）。
 
 ---
 
@@ -118,7 +121,7 @@ updated: 2026-11-19
 > > [!axis] 政治问题去政治化 vs. 个人心理健康促进
 > > 争论焦点在于心理化是将结构性矛盾转化为个人适应不良的控制手段，还是促进青年学生在逆境中建立心理韧性的必要举措。
 > > - **[[Argument_Vickers_2024_CE\|Vickers（2024）]]** 心理化治理通过强加快乐与感恩规训，消解了青年对社会安排的问责与能动性，是对政治问题的去政治化行动（p.153）。
-> > - **香港特区政府局长（2022）** 坚信青年政策的目标是培养具备爱国情怀、抱负和积极思维的年轻人，使他们通过自强实现自我发展。
+> > - **香港特区政府局长（2022）** 坚信青年政策的目标是培养具备[[Patriotism|爱国情怀]]、抱负和积极思维的年轻人，使他们通过自强实现自我发展。
 > 
 > > [!axis] 结构性症结定位 vs. 心理调试优先定位
 > > 争论在于青年政策是否需要直面政治能动性与制度性参与空间缺失的根本问题。

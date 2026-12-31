@@ -5,10 +5,10 @@ aliases:
 summary: "规范政治哲学中评判社会基本结构如何公正配置收入、财富、权力、机会与基本权利的核心概念；通过比较封建世袭制、自由至上主义、公平唯才制与罗尔斯差异原则四种体制，揭示道德任意性、道德应得与正当期望资格之间的深层规范分歧。"
 type: concept
 domain: "educational-philosophy"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 24
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - theme/justice
   - theme/political-philosophy
@@ -20,10 +20,14 @@ related_concepts:
   - "[[Difference Principle]]"
   - "[[Teleological Reasoning]]"
   - "[[Affirmative Action in Higher Education]]"
+  - "[[Polis]]"
   - "[[Civic Virtue]]"
+  - "[[Common Good]]"
+  - "[[Veil of Ignorance]]"
 related_theories:
   - "[[Justice as Fairness]]"
   - "[[Libertarianism]]"
+  - "[[Utilitarianism]]"
   - "[[Aristotle's Theory of Justice]]"
 related_methods: []
 related_instruments: []
@@ -38,6 +42,7 @@ related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch06]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch07]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch08]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch10]]"
   - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: draft
@@ -114,7 +119,15 @@ updated: 2026-12-31
 > **从收入财富扩展至公职、荣誉与物品目的** 区别于当代聚焦收入与财富再分配的平等主义视野，古典分配正义将关注点置于公职、荣誉以及具体社会实践中各类物品的恰当归属。
 
 > [!claim] [[Aristotle]]
-> **依据物品与城邦目的决定平等维度** [[Aristotle|亚里士多德]]（Aristotle）指出一切分配正义理论都必然做出区分，关键在于辨明何种区分合乎正义。平等者理应分得平等之物，而判定人在何种维度上平等，取决于被分配对象的固有目的（telos）：最好的长笛应配给最佳吹笛手（因为长笛旨在演奏卓越音乐，优于财富、门第、美貌或抽签），城邦最高公职与荣誉则应授予在[[Civic Virtue|公民德性]]与共同善审议中最为卓越的公民（如伯里克利）。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 186–188, 192–195)]]
+> **依据物品与[[Polis|城邦]]目的决定平等维度** [[Aristotle|亚里士多德]]（Aristotle）指出一切分配正义理论都必然做出区分，关键在于辨明何种区分合乎正义。平等者理应分得平等之物，而判定人在何种维度上平等，取决于被分配对象的固有目的（telos）：最好的长笛应配给最佳吹笛手（因为长笛旨在演奏卓越音乐，优于财富、门第、美貌或抽签），城邦最高公职与荣誉则应授予在[[Civic Virtue|公民德性]]与[[Common Good|共同善]]审议中最为卓越的公民（如伯里克利）。[[Argument_Sandel_2009_AllenLane_Ch08|(Sandel, 2009, pp. 186–188, 192–195)]]
+
+---
+
+> [!concept-proposition] 命题五｜分配正义超越功利增进与假设同意，须通过重建共享公共基础设施维系公民团结
+> **分配正义与共同善的公民联结** 贫富差距过大除影响消费能力外，更通过割裂不同阶层的日常公共生活侵蚀民主公民身份。
+
+> [!claim] Sandel, M. J.
+> **抵御特权阶层退出与投资公民基础设施** 政治哲学界常以[[Utilitarianism|功利主义]]（向富人征税百元给予穷人增进总效用）或罗尔斯[[Veil of Ignorance|原初状态]]假设同意辩护再分配，却忽略了更具公民感召力的理由：贫富悬殊诱发特权阶层退出公立学校、市政康乐中心、公共警力与公共交通（Reich, 1991），既导致公共服务失去财政支持而恶化，又使公共空间丧失非正式公民德性学校的功能。[[Common Good|共同善政治]]由此主张将分配正义的重心从扩大私人消费的再分配，转向向富裕群体征税重建贫富阶层共同愿意使用的公立学校、公共交通、公园、图书馆与博物馆等公民复兴基础设施。[[Argument_Sandel_2009_AllenLane_Ch10|(Sandel, 2009, pp. 265–268)]]
 
 ---
 
@@ -137,10 +150,11 @@ updated: 2026-12-31
 > | [[Moral Desert]] | 概念 | 日常常识中与分配正义紧密相连的德性标准，被罗尔斯以正当期望资格取代（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 160–164]]）。 |
 > | [[Affirmative Action in Higher Education]] | 概念 | 高校平权招生与席位拍卖争议是检验分配正义能否剥离道德应得与机构目的的关键场域（[[Argument_Sandel_2009_AllenLane_Ch07\|Sandel, 2009, pp. 173–183]]）。 |
 > | [[Teleological Reasoning]] | 概念 | 亚里士多德从物品与社会实践固有目的反推正当分配标准的推理进路（[[Argument_Sandel_2009_AllenLane_Ch08\|Sandel, 2009, pp. 187–192]]）。 |
+> | [[Common Good]] | 概念 | 共同善政治将分配正义从私人消费再分配拓展至征税重建共享公共基础设施以维系民主团结（[[Argument_Sandel_2009_AllenLane_Ch10\|Sandel, 2009, pp. 265–268]]）。 |
 > | [[Ronald Dworkin]] | 人物 | 将罗尔斯无应得分配正义逻辑延伸至大学招生，主张高校使命先行界定相关才绩（[[Argument_Sandel_2009_AllenLane_Ch07\|Sandel, 2009, pp. 173–177]]）。 |
 > | [[Aristotle]] | 人物 | 提出古典目的论分配正义，主张依据相关卓越分配长笛、公职与公共荣誉（[[Argument_Sandel_2009_AllenLane_Ch08\|Sandel, 2009, pp. 187–195]]）。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch06|第 6 章]]析四种分配正义与资格应得之争，[[Argument_Sandel_2009_AllenLane_Ch07|第 7 章]]论高校招生荣誉面向，[[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]阐释亚里士多德目的论公职与荣誉分配（pp. 152–207）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch06|第 6 章]]至[[Argument_Sandel_2009_AllenLane_Ch08|第 8 章]]析罗尔斯、高校招生与亚里士多德分配正义，[[Argument_Sandel_2009_AllenLane_Ch10|第 10 章]]论反特权退出公共基础设施与共同善联结（pp. 152–207, 265–268）。

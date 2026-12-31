@@ -8,7 +8,7 @@ aliases:
 summary: "本尼迪克特·安德森对欧内斯特·勒南民族遗忘论述的批判性阐释。指现代民族国家通过官方历史编纂学与公共教育体系，将历史上异质群体间残酷的宗教仇杀、族群征服与领土内战，重写为同一民族家庭内部具有悲剧色彩但维系血缘连带的‘兄弟相残’，从而借由必须‘已经遗忘’的修辞命令确立民族的超历史古老性。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 10
+related_count: 11
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -19,6 +19,7 @@ tags:
   - theme/historiography
 related_concepts:
   - "[[Heterogeneity]]"
+  - "[[Patriotism]]"
   - "[[Discourse]]"
   - "[[National Biography]]"
   - "[[Reversed Ventriloquism]]"
@@ -37,7 +38,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-13
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
@@ -67,7 +68,7 @@ updated: 2026-12-30
 > |---|---|---|---|
 > | **修辞结构** | 必须已经遗忘（doit avoir oublié）：常态化提醒但重塑性质 | 审查封锁：禁止提及与记录 | 严密考证：厘清主犯与受害者界限 |
 > | **身份定性** | 同一民族家庭内部悲剧性冲突的同胞手足 | 敌对异质群体或分裂分子 | 侵略者、战争罪犯与被侵害平民 |
-> | **教育功能** | 通过国家教科书转化为凝聚爱国主义的共同苦难资产 | 抹除历史痕迹，消除对抗记忆 | 警示国家暴力，维护人权规范 |
+> | **教育功能** | 通过国家教科书转化为凝聚[[Patriotism\|爱国主义]]的共同苦难资产 | 抹除历史痕迹，消除对抗记忆 | 警示国家暴力，维护人权规范 |
 > | **情感效果** | 抚慰历史伤痕，强化跨派系连带 | 压抑社会情绪，维系表层稳定 | 实现法律正义，确认创伤真相 |
 
 ---

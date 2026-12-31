@@ -9,10 +9,10 @@ aliases:
 summary: "本尼迪克特·安德森界定的现代民族认同具象化机制，指通过在节庆典礼中齐声唱诵国歌或仪式诗歌，使互不相识的个体在同一瞬间用相同旋律与韵律发声，在物理声波与身体共鸣中具象感知齐一空洞时间中的共时存在，将抽象的民族想象转化为无私的集体手足情谊体验。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 9
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 10
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 concept_field: "political-economy-geopolitics"
 tags:
   - concept/nationalism
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Champ]]"
   - "[[The Sublime]]"
   - "[[Presence]]"
+  - "[[Patriotism]]"
   - "[[Homogeneous, Empty Time]]"
   - "[[Horizontal Comradeship]]"
 related_theories:
@@ -38,7 +39,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-13
-updated: 2026-11-14
+updated: 2026-12-31
 ---
 
 ---
@@ -104,7 +105,7 @@ updated: 2026-11-14
 ---
 
 > [!dev-timeline] 概念演变
-> - **1983 — 人类学定义与声音仪式构想** 本尼迪克特·安德森出版《想象的共同体》，在第八章“爱国主义与种族主义”中正式提出“同声相应”（Unisonance）构念，揭示齐唱国歌与仪式颂读如何通过声波共振将抽象民族转化为身心可感的无私崇高实体。[[Argument_Anderson_2016_Verso_Ch08|(Anderson, 2016, pp. 148–149)]]
+> - **1983 — 人类学定义与声音仪式构想** 本尼迪克特·安德森出版《想象的共同体》，在第八章“[[Patriotism|爱国主义]]与种族主义”中正式提出“同声相应”（Unisonance）构念，揭示齐唱国歌与仪式颂读如何通过声波共振将抽象民族转化为身心可感的无私崇高实体。[[Argument_Anderson_2016_Verso_Ch08|(Anderson, 2016, pp. 148–149)]]
 
 ---
 

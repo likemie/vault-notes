@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: indonesia
 person_region: "indonesia"
-person_related_count: 15
+person_related_count: 18
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -26,6 +26,7 @@ tags:
   - theme/southeast-asia
 related_concepts:
   - "[[Paradigm]]"
+  - "[[Patriotism]]"
   - "[[Nationalism]]"
   - "[[Document]]"
   - "[[Serialization]]"
@@ -39,6 +40,7 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[Benedict Anderson]]"
+  - "[[Jeremy Bentham]]"
   - "[[Peter Thiel]]"
   - "[[Michel Foucault]]"
 related_facts:
@@ -46,10 +48,11 @@ related_facts:
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch08]]"
   - "[[Argument_Anderson_2016_Verso_Ch10]]"
+  - "[[Argument_Anderson_2016_Verso]]"
 confidence: high
 status: active
 created: 2026-11-13
-updated: 2026-12-29
+updated: 2026-12-31
 ---
 
 ---
@@ -60,7 +63,7 @@ updated: 2026-12-29
 > - **代表贡献** 创作《布洛拉的故事》（*Tjerita dari Blora*）与《布鲁岛四部曲》（*Buru Quartet*）；被[[Benedict Anderson|本尼迪克特·安德森]]作为解剖民族语言情感隐秘性与《玻璃屋》全景监视治理[[Paradigm|范式]]的核心文学与思想资源。
 
 > [!citation-card] 安德森论普拉姆迪亚对母语私密感官体验的文学呈现
-> 印度尼西亚作家普拉姆迪亚·阿南达·杜尔在自传体小说《逝去之物》中，以无可比拟的细腻笔触描摹了人与语言相逢时的私密感官体验。正如母亲的声音在最幽暗的时刻抚慰着游子，民族语言通过儿时在母亲膝前的初次相逢，与故土的水土、气味与家庭温馨牢固交织在一起。这种不可替代的感官依恋，构成了爱国主义深情超脱功利算计与免于理性化规训的原初动力。[[Argument_Anderson_2016_Verso_Ch08|(Anderson, 2016, pp. 151–152)]]
+> 印度尼西亚作家普拉姆迪亚·阿南达·杜尔在自传体小说《逝去之物》中，以无可比拟的细腻笔触描摹了人与语言相逢时的私密感官体验。正如母亲的声音在最幽暗的时刻抚慰着游子，民族语言通过儿时在母亲膝前的初次相逢，与故土的水土、气味与家庭温馨牢固交织在一起。这种不可替代的感官依恋，构成了[[Patriotism|爱国主义]]深情超脱功利算计与免于理性化规训的原初动力。[[Argument_Anderson_2016_Verso_Ch08|(Anderson, 2016, pp. 151–152)]]
 >
 > *No one has described the private, sensory experience of this encounter better than the Indonesian writer Pramoedya Ananta Toer in his autobiographical story ‘Yang Sudah Hilang’ [Things That Are Gone].*
 
@@ -94,7 +97,7 @@ updated: 2026-12-29
 ---
 
 > [!claim] 核心思想
-> 普拉姆迪亚的核心思想在于确立了民族语言与庶民日常感知作为现代国族认同的根本发源地。普拉姆迪亚揭示，国家与民族认同依托母语在童年家庭体验中积累的私密感官、气味、歌谣与亲属深情得以具象确证。这种通过母语传导的纯真依恋，赋予了被压迫民族坚韧不拔的生存尊严与反抗反动的精神力量。[[Argument_Anderson_2016_Verso_Ch08|(Anderson, 2016, pp. 151–152)]] 同时，他在《玻璃之屋》中洞察到现代国家治理的心智秘密：殖民国家通过分类网格与人身序列号将全社会置于彻底的能见度之下，构成了如同边沁全景敞视建筑一般的全景监视网络。[[Argument_Anderson_2016_Verso_Ch10|(Anderson, 2016, pp. 188–189)]]
+> 普拉姆迪亚的核心思想在于确立了民族语言与庶民日常感知作为现代国族认同的根本发源地。普拉姆迪亚揭示，国家与民族认同依托母语在童年家庭体验中积累的私密感官、气味、歌谣与亲属深情得以具象确证。这种通过母语传导的纯真依恋，赋予了被压迫民族坚韧不拔的生存尊严与反抗反动的精神力量。[[Argument_Anderson_2016_Verso_Ch08|(Anderson, 2016, pp. 151–152)]] 同时，他在《玻璃之屋》中洞察到现代国家治理的心智秘密：殖民国家通过分类网格与人身序列号将全社会置于彻底的能见度之下，构成了如同[[Jeremy Bentham|边沁]]全景敞视建筑一般的全景监视网络。[[Argument_Anderson_2016_Verso_Ch10|(Anderson, 2016, pp. 188–189)]]
 
 > [!citation-card] 普拉姆迪亚论母语作为逝去童年与家园的私密声波
 > 逝去的声音是不可追回的，但在那些声音的隐秘回荡中，我们初次感知了世界与自身的边界。在母亲低语与故乡土壤的芬芳里，语言悄无声息地镌刻进生命，成为日后无论漂泊至何处都无法磨灭的故土印记。正是这种无私而脆弱的依恋，守护着每一个普通人免遭时代洪流彻底抹杀的尊严。[[Argument_Anderson_2016_Verso_Ch08|(Anderson, 2016, pp. 151–152)]]

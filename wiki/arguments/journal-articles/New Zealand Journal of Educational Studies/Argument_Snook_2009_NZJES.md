@@ -46,6 +46,7 @@ related_concepts:
   - "[[Homework]]"
   - "[[Interaction Effect]]"
   - "[[Ecological Validity]]"
+  - "[[Contextual Variability]]"
   - "[[Causality]]"
   - "[[Socioeconomic Status]]"
   - "[[Educational Level]]"
@@ -62,6 +63,7 @@ related_concepts:
   - "[[School Vouchers]]"
   - "[[Teaching Test Taking and Coaching]]"
   - "[[Peer-Supported Learning]]"
+  - "[[Collective Responsibility]]"
   - "[[Effective Teaching]]"
   - "[[Neoliberalism]]"
   - "[[Alienation]]"
@@ -101,14 +103,14 @@ sources:
 part_of: ""
 status: completed
 created: 2026-05-03
-updated: 2026-12-09
+updated: 2026-12-31
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Snook_2009_NZJES"
 argument_key: "Argument_Snook_2009_NZJES"
 argument_display_title: "Invisible Learnings? A Commentary on John Hattie's book: Visible Learning: A synthesis of over 800 meta-analyses relating to achievement"
 argument_kind: "journal-article"
-argument_related_count: 66
+argument_related_count: 68
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -228,7 +230,7 @@ journal: "New Zealand Journal of Educational Studies"
 
 除了细分调节效应被抹杀外，这类基于海外文献的统计平均数在跨国推广时还面临严峻的[[Ecological Validity|生态效度]]壁垒。
 
-> [!boundary]- 跨国制度情境差异与生态效度外推边界
+> [!boundary]- 跨国制度[[Contextual Variability|情境差异]]与生态效度外推边界
 > - **样本多集中于美英发达国家** 哈蒂汇总的元分析绝大多数来自美英等英语发达国家（主要是美国），不能想当然地推及非英语国家或发展中国家。
 > - **发展中国家学校效应远大于教师** 国际研究表明，在办学条件极度不均的发展中国家，学校办学资源与设施对成绩的影响远远超过单个教师；直接套用发达国家的比例会造成误判。
 > - **新西兰独特的学校文化与生源结构** 新西兰公立学校的小班传统、多元族群（毛利族与太平洋岛民）以及国家课程标准与美国存在明显不同，不加甄别地照搬海外统计结论很容易出现水土不服。
@@ -351,7 +353,7 @@ journal: "New Zealand Journal of Educational Studies"
 > | **对待教学失误** | 严厉惩罚低分；失误直接导致薪酬扣减与考核排位落后。 | 把错误当成难得的学习机会，营造安全的探索与改进环境。 | 教师不敢暴露真实的教学困惑，掩盖不足，阻碍教学反思与成长。 |
 > | **同行交流合作** | 零和博弈；教师之间沦为争夺有限奖金和排名名额的竞争对手。 | 营造互相关爱与支持的教研室，倡导[[Peer-Supported Learning\|同伴互助]]与彼此信任。 | 教师彼此防备、私藏经验，教研协作破裂，难以形成团队合力。 |
 > | **考核指标工具** | 严重依赖标准化笔试成绩，无法剔除不同班级生源基础的天然差距。 | 依靠多元评价、及时的形成性语言反馈与师生日常深度互动。 | 引发猜题押题和应试操练，挫伤接手薄弱班级教师的工作积极性。 |
-> | **学校组织氛围** | 滋生戒备心理、职场焦虑与防御性教学，加剧优秀师资流失。 | 激发教师团队的专业自主权、集体责任感与持续探索活力。 | 破坏促进[[Effective Teaching\|有效教学]]的专业信任土壤，阻碍学校的长远发展。 |
+> | **学校组织氛围** | 滋生戒备心理、职场焦虑与防御性教学，加剧优秀师资流失。 | 激发教师团队的专业自主权、[[Collective Responsibility\|集体责任]]感与持续探索活力。 | 破坏促进[[Effective Teaching\|有效教学]]的专业信任土壤，阻碍学校的长远发展。 |
 
 将去情境化的宏观元分析数据直接转化为削减经费与问责教师的公共政策，体现了一条完整的[[Neoliberalism|新自由主义]]挪用链条：
 

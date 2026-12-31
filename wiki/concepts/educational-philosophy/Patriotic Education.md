@@ -4,16 +4,18 @@ aliases: [爱国主义教育, 爱国教育, education for patriotism]
 summary: "培养地方文化归属和国家公民责任的教育，两种忠诚需要区分，并以跨文化理解限制排他与战争动员。"
 type: concept
 domain: "educational-philosophy"
-related_count: 8
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 10
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags: [theme/civic-education, theme/international-education]
 related_concepts:
+  - "[[Patriotism]]"
   - "[[International Education]]"
   - "[[Civic Obligation]]"
   - "[[International Understanding]]"
   - "[[Student Attitude]]"
+  - "[[Polis]]"
   - "[[Transnational Education]]"
 related_persons:
   - "[[Alec Peterson]]"
@@ -24,13 +26,13 @@ related_facts:
 confidence: medium
 status: draft
 created: 2026-10-07
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
 
 > [!def] Patriotic Education
-> 爱国主义教育（Patriotic Education）培养对地方、文化共同体及政治国家的理解、情感承诺和责任。地方文化归属联系自身群体、故乡和根源，具有相对持久性；国家公民忠诚联系政治制度和公民的道德、法律义务，会随国界与国家制度变化。两者可以相互支持，但承担不同的教育任务。[[Argument_Peterson_1987_OpenCourt_Ch08|(Peterson, 1987, pp. 195–197)]]
+> [[Patriotism|爱国主义]]教育（Patriotic Education）培养对地方、文化共同体及政治国家的理解、情感承诺和责任。地方文化归属联系自身群体、故乡和根源，具有相对持久性；国家公民忠诚联系政治制度和公民的道德、法律义务，会随国界与国家制度变化。两者可以相互支持，但承担不同的教育任务。[[Argument_Peterson_1987_OpenCourt_Ch08|(Peterson, 1987, pp. 195–197)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 地方文化的情感归属与国家公民的制度责任共同构成需要协调的教育内容。
@@ -50,7 +52,7 @@ updated: 2026-12-30
 > | **归属对象** | 自身群体、故乡、文化与个人根源 | 政治国家、公民制度及其法律义务 |
 > | **教育任务** | 形成理解、同情、情感承诺和对具体共同体的责任 | 理解并承担公民的道德与法律责任 |
 > | **历史条件** | 故乡承诺可以跨越国界变化而持续 | 战争、帝国结束和国界变化可能改变效忠对象 |
-> | **积极作用** | 抵抗现代生活的孤立，维系人与共同体的联系 | 使政治共同体的责任成为可理解的公民要求 |
+> | **积极作用** | 抵抗现代生活的孤立，维系人与共同体的联系 | 使[[Polis\|政治共同体]]的责任成为可理解的公民要求 |
 > | **失衡风险** | 浪漫化地方忠诚可能转为恐怖主义和暴力排他 | 频繁改换国家可能滋生犬儒主义与道德空虚；好战舆论可能迫使决策者采取不愿采取的行动 |
 >
 > 两种任务都应进入教育，[[International Understanding|国际理解]]则为各层归属提供对他者的认识与制衡。[[Argument_Peterson_1987_OpenCourt_Ch08|(Peterson, 1987, pp. 196–198)]]

@@ -9,7 +9,7 @@ summary: "通过识别行动者、关系、节点和连接来测量社会与学�
 type: method
 method_type: mixed
 method_family: "mixed"
-method_related_count: 80
+method_related_count: 81
 method_related_level: 8
 method_related_stars: "💎💎⭐⭐"
 method_related_color: "#fef3c7"
@@ -50,6 +50,7 @@ related_concepts:
   - "[[Clustering Coefficient]]"
   - "[[Gatekeepers]]"
   - "[[Knowledge Mediation]]"
+  - "[[Collective Responsibility]]"
   - "[[School Leadership]]"
   - "[[Collaborative Learning]]"
   - "[[Knowledge Production]]"
@@ -112,7 +113,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-22
-updated: 2026-12-21
+updated: 2026-12-31
 ---
 
 ---
@@ -197,7 +198,7 @@ updated: 2026-12-21
 >
 > **数学直觉** 衡量整体网络的连通紧密度与关系丰富程度，取值介于 0 到 1 之间。
 >
-> **结果怎么读** 密度过低意味着网络松散碎片化，存在大量孤岛；在[[Knowledge Building Theory|协作知识建构]]中，高密度且去中心化的网络图谱表明全班形成了高水平的分布式认知与集体责任。[[Argument_Zhang_2022_SE|(Zhang et al., 2022, pp. 903–905)]]
+> **结果怎么读** 密度过低意味着网络松散碎片化，存在大量孤岛；在[[Knowledge Building Theory|协作知识建构]]中，高密度且去中心化的网络图谱表明全班形成了高水平的分布式认知与[[Collective Responsibility|集体责任]]。[[Argument_Zhang_2022_SE|(Zhang et al., 2022, pp. 903–905)]]
 
 ---
 

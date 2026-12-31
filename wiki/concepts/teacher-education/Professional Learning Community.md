@@ -10,7 +10,7 @@ aliases:
 summary: "以改善学生学业与福祉为共享愿景、依托合作探究与反思性对话深化教学实践并制度化研读转化外部证据的学校协同组织形态。"
 type: concept
 domain: "teacher-education"
-related_count: 62
+related_count: 63
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Teacher Professional Agency]]"
   - "[[Alienation]]"
   - "[[Reflexivity]]"
+  - "[[Collective Responsibility]]"
   - "[[Learning Organization]]"
   - "[[Document]]"
   - "[[Learning Gain]]"
@@ -91,7 +92,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-09-14
-updated: 2026-12-08
+updated: 2026-12-31
 ---
 
 > [!def] Professional Learning Community
@@ -146,7 +147,7 @@ updated: 2026-12-08
 
 > [!feature] 斯托尔等论有效学习环境之 PLC 五大判定特征（Stoll et al., 2006）
 > - **聚焦学生学习的共享价值观与愿景（Shared values and vision）** 共同体所有成员秉持以学生实质学业进步与发展为核心的共同专业追求。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, p. 124)]]
-> - **对学生学业成效的集体责任（Collective responsibility for pupil learning）** 打破各扫门前雪的孤岛心态，全员对学校所有学生的成效承担连带专业责任。
+> - **对学生学业成效的[[Collective Responsibility|集体责任]]（Collective responsibility for pupil learning）** 打破各扫门前雪的孤岛心态，全员对学校所有学生的成效承担连带专业责任。
 > - **[[Reflexivity\|反思性]]专业探究（Reflective professional inquiry）** 围绕严肃教育议题开展反思性对话，主动搜寻新知识，将默会经验转化为解决实际问题的显性共享知识。
 > - **超越表层互助的深度协作（Collaboration beyond mere assistance）** 超越礼节性协助或教案分工，深入微观课堂教学开展共同设计、互评与攻关。
 > - **群体与个体学习的共同促进（Promotion of group and individual learning）** 将教师个体的专业成长深度嵌入集体知识创新与组织学习的有机循环中。

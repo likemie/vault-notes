@@ -7,7 +7,7 @@ aliases:
 summary: "学习者在知识建构、标准评估与探究决策中作为认知主体深度参与的能动权能，强调超越机械遵循预设程序，共同协商并塑造共同体的认识论准则，是指导式探究区别于直接讲授的核心标志"
 type: concept
 domain: "educational-psychology"
-related_count: 74
+related_count: 75
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -57,6 +57,7 @@ related_concepts:
   - "[[Multiculturalism]]"
   - "[[Problem Solving]]"
   - "[[Collaborative Learning]]"
+  - "[[Collective Responsibility]]"
   - "[[Epistemic Ideals]]"
   - "[[Reliable Epistemic Processes]]"
   - "[[Operationalization]]"
@@ -100,7 +101,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-10
-updated: 2026-12-14
+updated: 2026-12-31
 ---
 
 ---
@@ -243,7 +244,7 @@ updated: 2026-12-14
 ---
 
 > [!dev-timeline] 概念演变
-> - **2000 年代初 — [[Knowledge Building Theory\|协作知识建构]]初涉** 计算机支持的[[Collaborative Learning|协作学习]]（CSCL）学者探讨学习者对知识共同体认知产物的集体责任，初步提出分布式认识能动性假说。
+> - **2000 年代初 — [[Knowledge Building Theory\|协作知识建构]]初涉** 计算机支持的[[Collaborative Learning|协作学习]]（CSCL）学者探讨学习者对知识共同体认知产物的[[Collective Responsibility|集体责任]]，初步提出分布式认识能动性假说。
 > - **2014 年 — 科学实践行动赋权确立** 科学教育学者系统界定课堂语境下的认识能动性，强调学生必须在科学实践中被赋予提出探究问题、[[Design-Based Research\|设计实验]]调查与修正理论模型的行动裁决权。
 > - **2018–2023 年 — 探究教学六要素核心支柱定位** [[Clark A. Chinn\|克拉克·钦]]（Clark A. Chinn）与拉维特·戈兰·邓肯（Ravit Golan Duncan）将认识能动性提炼为有效科学探究六要素的核心枢纽，并在 [[Argument_DeJong_2023_ERR\|De Jong et al. (2023)]] 中作为反击极简指导污名化的理论支点。
 > - **2021 年 — [[Epistemology\|认识论]]干预[[Meta-analysis\|元分析]]确立支架对能动性行使的奠基作用** [[Argument_Cartiff_2021_JEP\|Cartiff et al. (2021)]] 针对 26 项实验与准[[Experimental Research\|实验研究]]的元分析证实，放任自流的纯自主辩论与无指导[[Problem Solving\|问题解决]]无法带来稳定的学业增益，唯有在结构化指导与证据评估支架下行使认识主体性，才能有效推动认识论发展与深层成就提升。

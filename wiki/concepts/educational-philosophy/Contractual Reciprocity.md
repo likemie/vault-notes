@@ -10,7 +10,7 @@ aliases:
 summary: "契约伦理与正义理论中的核心规范概念，指基于回报他人所提供实际益处而产生的道德义务；与基于自愿同意的自律理想共同构成实际契约的双重道德支柱，并在棒球卡交易、修马桶诈骗、休谟爱丁堡修房案、纽约擦车人、萨姆修车厢与婚姻忠诚案例中揭示同意与互惠的独立边界。"
 type: concept
 domain: "educational-philosophy"
-related_count: 10
+related_count: 11
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,6 +21,7 @@ tags:
 related_concepts:
   - "[[Veil of Ignorance]]"
   - "[[Social Contract]]"
+  - "[[Patriotism]]"
   - "[[Obligations of Solidarity]]"
 related_theories: []
 related_methods: []
@@ -95,7 +96,7 @@ updated: 2026-12-31
 ---
 
 > [!warning|limits] 适用局限
-> 互惠与受益计算无法覆盖所有特殊道德责任：在家庭领域，子女照料失职或冷漠的年迈父母超出养育回报的互惠逻辑；在全球化经济时代，人们在商品与服务交换中对万里之外他国劳动者的依赖不亚于本国同胞，因此难以用国民经济互依中的默示互惠来解释爱国主义与同胞福利优先，须诉诸[[Obligations of Solidarity|团结义务]]。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 226, 233–234)]]
+> 互惠与受益计算无法覆盖所有特殊道德责任：在家庭领域，子女照料失职或冷漠的年迈父母超出养育回报的互惠逻辑；在全球化经济时代，人们在商品与服务交换中对万里之外他国劳动者的依赖不亚于本国同胞，因此难以用国民经济互依中的默示互惠来解释[[Patriotism|爱国主义]]与同胞福利优先，须诉诸[[Obligations of Solidarity|团结义务]]。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 226, 233–234)]]
 
 ---
 

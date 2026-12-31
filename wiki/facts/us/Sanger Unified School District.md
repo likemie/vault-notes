@@ -8,7 +8,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 16
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -24,6 +24,7 @@ tags:
 related_concepts:
   - "[[Document]]"
   - "[[Professional Learning Community]]"
+  - "[[Collective Responsibility]]"
   - "[[Professional Judgment]]"
   - "[[Discourse]]"
   - "[[Academic Achievement]]"
@@ -37,7 +38,8 @@ related_theories:
 related_methods:
   - "[[Cohort Study]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Richard E. Snow]]"
 related_facts:
   - "[[No Child Left Behind Act 2001]]"
   - "[[Adequate Yearly Progress]]"
@@ -47,7 +49,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-12-31
 ---
 
 ---
@@ -56,7 +58,7 @@ updated: 2026-11-11
 > 桑格联合学区（Sanger Unified School District）是美国加利福尼亚州中央谷地的一所农村农业型学区，因在面临严峻贫困与联邦问责制裁的危局下，通过[[Organizational Culture|组织文化]]深层再造与分布式领导力重塑实现全系统教学质量突围，成为当代教育领导学[[Document|文献]]中被深度剖析的学区逆转（District Turnaround）典范。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, pp. 482, 491)]]
 
 > [!org-context] 机构背景
-> - **区域环境与生源构成** 地处弗雷斯诺县农业种植带，下辖 20 余所公立中小学校，服务约 13,000 名学生。在校生中超过 75% 属于低收入家庭，拉美裔学生占比超过 80%，近三分之一为初学英语的语言学习者（English Learners），家庭社会资本极度薄弱。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 482)]]
+> - **区域环境与生源构成** 地处弗雷[[Richard E. Snow|斯诺]]县农业种植带，下辖 20 余所公立中小学校，服务约 13,000 名学生。在校生中超过 75% 属于低收入家庭，拉美裔学生占比超过 80%，近三分之一为初学英语的语言学习者（English Learners），家庭社会资本极度薄弱。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 482)]]
 > - **制度生存危机** 2004 年因在全州标准化统测中持续无法达到联邦《不让一个孩子掉队法》（[[No Child Left Behind Act 2001|NCLB]]）年度充足学业进展（[[Adequate Yearly Progress|AYP]]）要求，桑格学区被加州教育部正式裁定为首批“受惩戒改进学区”（Program Improvement District），面临州政府强行剥夺办学自主权乃至接管重组的系统性合法性危机。
 > - **领导层转型决策** 新任学区总监马库斯·约翰逊（Marcus Johnson）与领导团队避免采用开除教师或购买现成商业题库等短期应试手段，坚定确立了依靠全员专业能力建设与组织信任重构的长期突围路线。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 491)]]
 
@@ -86,7 +88,7 @@ updated: 2026-11-11
 > [!actor-grid] 组织治理架构
 > - **学区领导团队** 从传统发号施令的科层事务官转型为“学习引领者”（Leaders of Learning），常态化深入教室与教师共同研讨教学难题。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 491)]]
 > - **学校管理层** 校长承担首席教学引领责任，协调排课时间确保教师每周拥有固定完整的集体研讨时段。
-> - **年级与学科教研团队** 一线教师在专业学习共同体内全面实行集体责任制，围绕“希望学生学会什么、如何知道他们已学会、未学会如何干预”三大核心问题协同作战。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 491)]]
+> - **年级与学科教研团队** 一线教师在专业学习共同体内全面实行[[Collective Responsibility|集体责任]]制，围绕“希望学生学会什么、如何知道他们已学会、未学会如何干预”三大核心问题协同作战。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 491)]]
 
 > [!pathways] 业务运行机制
 > - **领导力形态网络化分布** 推行分布式领导，打破行政职级与[[Professional Judgment|专业判断]]的等级脱节，依据学科知识专长配置教研[[Discourse|话语]]权。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 491)]]

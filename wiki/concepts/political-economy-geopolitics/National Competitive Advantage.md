@@ -8,10 +8,10 @@ aliases:
 summary: "波特提出的经典战略经济学理论，认为国家竞争优势是通过高度本地化的产业集群、有效国内竞争、高标准需求与创新生态所共同创造与维持，有别于由先天生产要素禀赋决定；在当代地缘经济学与现代产业政策中，该理论被进一步拓展为国家通过战略性干预主动重塑关键供应链韧性与科技主权的核心地缘想象与政策基石。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 37
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - national-competitive-advantage
   - porter
@@ -25,8 +25,10 @@ related_concepts:
   - "[[Knowledge-Based Economization]]"
   - "[[Spatial Sortings]]"
   - "[[Innovation Hub]]"
+  - "[[Knowledge Legitimacy]]"
   - "[[Neoliberalism]]"
   - "[[Paradigm]]"
+  - "[[De-risking]]"
   - "[[Market Shaping and Creating]]"
   - "[[Agglomeration Externalities]]"
   - "[[Total Factor Productivity]]"
@@ -35,6 +37,7 @@ related_concepts:
   - "[[Modern Industrial Policy]]"
   - "[[Discourse]]"
   - "[[Economic Patriotism]]"
+  - "[[Patriotism]]"
   - "[[Innovation Park]]"
   - "[[Hub and Flow Imaginaries]]"
   - "[[Learning by Doing]]"
@@ -67,7 +70,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-07
-updated: 2026-11-19
+updated: 2026-12-31
 ---
 
 ---
@@ -78,7 +81,7 @@ updated: 2026-11-19
 > [!concept-lens] 概念透镜
 > - **微观企业与集群视阈** 强调企业生产率的持续提升依赖于稠密的地理集聚网络、上游专业供应商配套以及高强度的本地对手良性竞争。
 > - **中观政策与制度视阈** 指引政府从被动的贸易关税保护转向通过前沿研发支持、基础设施升级与严格标准规制主动创造高级生产要素。
-> - **宏观地缘政治与空间视阈** 将国家竞争优势解析为一种具有建构性与履行性功能的“地缘政治想象”，既驱动了国家对“冠军城市与[[Innovation Hub|创新枢纽]]”的资源倾斜，也为当代现代产业战略中通过立法干预重塑国家安全资产提供了认知合法性。
+> - **宏观地缘政治与空间视阈** 将国家竞争优势解析为一种具有建构性与履行性功能的“地缘政治想象”，既驱动了国家对“冠军城市与[[Innovation Hub|创新枢纽]]”的资源倾斜，也为当代现代产业战略中通过立法干预重塑国家安全资产提供了[[Knowledge Legitimacy|认知合法性]]。
 
 > [!citation-card] 波特论全球化强化国家角色的核心悖论
 > 全球化非但没有削弱国家的重要性，反而使国家作为竞争优势创造场所的角色变得更加核心；虽然现代跨国企业的资源可以在全球范围内流动，但决定企业持续创新与生产率升级能力的竞争优势，始终植根于高度本地化的制度、文化与产业生态之中。(Porter, 1990, p. 19; 引自 [[Argument_Moisio_2022_Springer|Moisio, 2022, p. 27]])
@@ -96,7 +99,7 @@ updated: 2026-11-19
 >
 > | 比较维度 | 李嘉图比较优势[[Paradigm\|范式]]（Comparative Advantage） | 波特经典国家竞争优势（Porter Diamond Model） | 现代产业战略国家竞争优势（21st Century Practice） |
 > |:---|:---|:---|:---|
-> | **核心基础** | 静态先天要素禀赋（土地、自然资源、劳动力成本）。 | 动态高级要素创造、产业集群、苛刻需求与国内竞争。 | 战略供应链韧性、关键技术主权、去风险与制造基础重建。 |
+> | **核心基础** | 静态先天要素禀赋（土地、自然资源、劳动力成本）。 | 动态高级要素创造、产业集群、苛刻需求与国内竞争。 | 战略供应链韧性、关键技术主权、[[De-risking\|去风险]]与制造基础重建。 |
 > | **国家角色** | 消极中立，消除贸易壁垒以实现自由分工。 | 规则与要素催化剂，改善营商环境，避免直接挑选赢家。 | 积极的[[Market Shaping and Creating\|市场塑造]]者与战略资本注资者，通过立法实施定向干预。 |
 > | **空间逻辑** | 全球要素价格均等化与国际专业化分工。 | 本地化稠密集聚、[[Agglomeration Externalities\|集聚经济]]与创新集群。 | 兼顾本土制造产能回流与友岸外包（Friendshoring）空间分散。 |
 > | **政策工具** | 降低关税、自由贸易协定、促进要素自由流动。 | 资助基础科研、强化竞争规制、升级基础设施与教育。 | 巨额资本补贴（CHIPS/[[International Reading Association\|IRA]]）、技术出口管制、采购加成与护栏条款。 |
@@ -126,7 +129,7 @@ updated: 2026-11-19
 > **[[Critical Geopolitics|批判地缘政治学]]与空间治理维度** 剖析竞争力[[Discourse|话语]]如何被国家权力工具化，用于重构领土政策与调动国家认同。
 
 > [!claim] [[Argument_Moisio_2022_Springer|Moisio (2022)]]
-> **[[Geopolitics|地缘政治]]想象与空间极化机制** [[Sami Moisio|萨米·莫伊西奥]]（Sami Moisio）指出，波特的国家竞争优势理论在本质上扮演了具有“构成性与履行性角色”的地缘政治想象。政策制定者将国家竞争叙事与领土空间绑定，催生了[[Economic Patriotism|经济爱国主义]]（Economic Patriotism），并将巨额公共财政与科技资源优先注入特定的“国家冠军城市”、超级[[Innovation Park|创新园区]]与核心枢纽（[[Hub and Flow Imaginaries]]），从而引发了被选中的[[Innovation Hub|创新枢纽]]与边缘区域之间深刻的空间极化。[[Argument_Moisio_2022_Springer|(Moisio, 2022, pp. 26–31)]]
+> **[[Geopolitics|地缘政治]]想象与空间极化机制** [[Sami Moisio|萨米·莫伊西奥]]（Sami Moisio）指出，波特的国家竞争优势理论在本质上扮演了具有“构成性与履行性角色”的地缘政治想象。政策制定者将国家竞争叙事与领土空间绑定，催生了[[Economic Patriotism|经济爱国主义]]（Economic [[Patriotism]]），并将巨额公共财政与科技资源优先注入特定的“国家冠军城市”、超级[[Innovation Park|创新园区]]与核心枢纽（[[Hub and Flow Imaginaries]]），从而引发了被选中的[[Innovation Hub|创新枢纽]]与边缘区域之间深刻的空间极化。[[Argument_Moisio_2022_Springer|(Moisio, 2022, pp. 26–31)]]
 
 ---
 

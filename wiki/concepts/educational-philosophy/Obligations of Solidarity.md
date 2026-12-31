@@ -11,10 +11,10 @@ aliases:
 summary: "区别于普遍自然职责与自愿契约义务的第三类道德责任，指个体因身处家庭、社群、民族或共享历史叙事而承担的特殊且不以同意为前提的道德义务。"
 type: concept
 domain: "educational-philosophy"
-related_count: 16
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 22
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - concept/educational-philosophy
   - concept/political-philosophy
@@ -22,11 +22,15 @@ tags:
   - theme/ethics
   - theme/communitarianism
 related_concepts:
-  - "[[Typicality]]"
-  - "[[Personal Myth]]"
+  - "[[Patriotism]]"
   - "[[Moral Individualism]]"
+  - "[[Typicality]]"
   - "[[Moral Reasoning]]"
+  - "[[Personal Myth]]"
   - "[[Sense of Shame]]"
+  - "[[Public Reason]]"
+  - "[[Common Good]]"
+  - "[[Collective Responsibility]]"
   - "[[Reflexivity]]"
   - "[[Civic Obligation]]"
 related_theories:
@@ -40,9 +44,11 @@ related_persons:
   - "[[John Rawls]]"
   - "[[Alasdair MacIntyre]]"
   - "[[Jean-Jacques Rousseau]]"
+  - "[[Michael Walzer]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch09]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch10]]"
   - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: draft
@@ -57,11 +63,11 @@ updated: 2026-12-31
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 承认人为负载自我（encumbered self）与讲故事的存在者，个体人生故事与所属共同体历史相互交织，由此生发超越契约同意的忠诚与归属责任。
-> - **用途** 解释家庭照护、历史道歉与赔偿、爱国主义、福利国家边界以及忠诚与普遍正义正面冲突等难以被[[Moral Individualism|道德个人主义]]吸纳的道德经验。
+> - **用途** 解释家庭照护、历史道歉与赔偿、[[Patriotism|爱国主义]]、福利国家边界以及忠诚与普遍正义正面冲突等难以被[[Moral Individualism|道德个人主义]]吸纳的道德经验。
 > - **边界** 团结义务既指向共同体内部成员，也向外指向与本共同体存在道德负累历史的外部群体；它具有真实道德分量，但在与反奴隶制、缉凶等普遍道德原则冲突时，如何权衡仍需具体情境下的品格反思。
 
-> [!citation-card|notitle] 桑德尔界定团结义务的特殊性与非契约特征
-> 不同于自然职责，团结义务是特殊的、面向特定对象的；它关乎我们对共享特定历史之人的道德责任，而不面向抽象的理性存在者。不同于自愿义务，它不取决于同意行为，其道德分量源自[[Moral Reasoning|道德反思]]的情境化特征，源自认识到我的生命故事与他人故事相互交织。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, p. 225)]]
+> [!citation-card|notitle] 桑德尔界定团结义务的[[Typicality|特殊性]]与非契约特征
+> 不同于自然职责，团结义务是特殊的、面向特定对象的；它关乎我们对共享特定历史之人的道德责任，而不面向抽象的理性存在者。不同于自愿义务，它不取决于同意行为，其道德分量源自[[Moral Reasoning|道德反思]]的情境化特征，源自认识到我的[[Personal Myth|生命故事]]与他人故事相互交织。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, p. 225)]]
 >
 > *Unlike natural duties, obligations of solidarity are particular, not universal; they involve moral responsibilities we owe, not to rational beings as such, but to those with whom we share a certain history. But unlike voluntary obligations, they do not depend on an act of consent. Their moral weight derives instead from the situated aspect of moral reflection, from a recognition that my life story is implicated in the stories of others.*
 
@@ -85,7 +91,7 @@ updated: 2026-12-31
 
 ---
 
-> [!concept-proposition] 命题一｜民族自豪感与历史集体责任以同一种跨代共同体归属为道德前提
+> [!concept-proposition] 命题一｜民族自豪感与历史[[Collective Responsibility|集体责任]]以同一种跨代共同体归属为道德前提
 > **荣耻情感与集体责任的对称性** 揭示个人主义者在拒斥历史道歉的同时捍卫爱国自豪感所陷入的内在矛盾。
 
 > [!claim] Sandel, M. J.
@@ -102,7 +108,7 @@ updated: 2026-12-31
 ---
 
 > [!tension|notitle] 共同体团结义务 vs 全球平等与普遍正义
-> - **共同体成员优先立场** 援引[[Jean-Jacques Rousseau|让-雅克·卢梭]]（Jean-Jacques Rousseau）《政治经济学论》（1755）与迈克尔·沃尔泽（Michael Walzer）《正义诸领域》（*Spheres of Justice*, 1983），主张人类同情心需要共同体边界加以凝聚，调节成员准入与排斥是维系稳定品格共同体与公共福利体系的核心前提。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 228–232)]]
+> - **共同体成员优先立场** 援引[[Jean-Jacques Rousseau|让-雅克·卢梭]]（Jean-Jacques Rousseau）《政治经济学论》（1755）与[[Michael Walzer|迈克尔·沃尔泽]]（Michael Walzer）《正义诸领域》（*Spheres of Justice*, 1983），主张人类同情心需要共同体边界加以凝聚，调节成员准入与排斥是维系稳定品格共同体与公共福利体系的核心前提。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 228–232)]]
 > - **全球平等与开放边界质疑** 指出在贫富悬殊的世界（如格兰德河两岸美国拉雷多与墨西哥华雷斯新生儿截然不同的命运）中，限制移民客观上保护了富裕国家居民因出身偶然性获得的特权，从扶助最不利者出发存在支持开放移民的平等主义理由；此外，家庭或乡土忠诚亦可能与反奴隶制、缉拿嫌犯等普遍正义职责正面冲突。[[Argument_Sandel_2009_AllenLane_Ch09|(Sandel, 2009, pp. 230–232, 236–240)]]
 
 ---

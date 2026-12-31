@@ -10,7 +10,7 @@ title: "Argument_Sandel_2009_AllenLane_Ch07"
 argument_key: "Argument_Sandel_2009_AllenLane_Ch07"
 argument_display_title: "Justice: What’s the right thing to do? Allen Lane"
 argument_kind: "book-chapter"
-argument_related_count: 21
+argument_related_count: 23
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#fef3c7"
@@ -35,30 +35,32 @@ related_concepts:
   - "[[Distributive Justice]]"
   - "[[Moral Desert]]"
   - "[[Standardized Tests]]"
+  - "[[Collective Responsibility]]"
+  - "[[Common Good]]"
+  - "[[Teleological Reasoning]]"
   - "[[Academic Achievement]]"
   - "[[Extracurricular Activities]]"
+  - "[[Legacy Preferences]]"
+  - "[[Polis]]"
 related_theories:
+  - "[[Aristotle's Theory of Justice]]"
   - "[[Utilitarianism]]"
   - "[[Justice as Fairness]]"
-related_methods:
-  - "[[Accounts]]"
+related_methods: []
 related_persons:
   - "[[John Rawls]]"
   - "[[Ronald Dworkin]]"
-  - "[[Martin Luther]]"
   - "[[Michael Sandel]]"
   - "[[Immanuel Kant]]"
   - "[[Aristotle]]"
-  - "[[Bronwyn Davies]]"
 related_facts:
   - "[[Hopwood v. Texas]]"
+  - "[[Regents of the University of California v. Bakke]]"
+  - "[[Starrett City]]"
   - "[[SAT]]"
-  - "[[Taixue]]"
-  - "[[Zhongkao]]"
-  - "[[Achieve]]"
 status: draft
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 ---
@@ -67,12 +69,12 @@ updated: 2026-12-30
 > 在大学招生与雇佣中将种族和族裔纳入考量是否构成不正义？围绕[[Affirmative Action in Higher Education|高等教育平权行动]]的道德争辩，能否验证[[John Rawls|约翰·罗尔斯]]（John Rawls）与[[Ronald Dworkin|罗纳德·德沃金]]（Ronald Dworkin）把[[Distributive Justice|分配正义]]同[[Moral Desert|道德应得]]彻底切割的自由主义规划？（pp. 168–169, 178–179, 183）
 
 > [!claim] 核心主张
-> 支持[[Affirmative Action in Higher Education|高等教育平权行动]]的三项理由逐层深入：纠正[[Standardized Tests|标准化测验]]偏差仍在择优录取的框架内校准分数，补偿历史不公因受益者与买单者错位而牵出集体责任难题，促进多样性则诉诸校园学习活力与公共领导力的共同善。面对种族偏好侵犯个体权利的原则性反驳，[[Ronald Dworkin|德沃金]]论证申请者无权要求高校仅凭可控因素或纯学业标准录取，唯有高校先确立办学使命，相关才绩与正当期望资格才能界定；同时，当代平权招生把种族视作无污名的社会有用特质，与基于劣等偏见的种族隔离和反犹配额划清界线。然而，顺着这条剥离道德应得与机构目的的思路推到尽头，就会撞上两道难关：改写自《自由主义与正义的局限》的假想坦诚拒信与录信照出大学录取内嵌的荣誉与嘉奖面向，而从校友子女优先、捐赠录取推演至拍卖 10% 新生席位则表明，高校受制于教学、研究与公民培育等独特善，出售入学资格会腐化大学宗旨，正义与权利的判断难以脱离荣誉、德性与机构目的的争辩。（pp. 169–183）
+> 支持[[Affirmative Action in Higher Education|高等教育平权行动]]的三项理由逐层深入：纠正[[Standardized Tests|标准化测验]]偏差仍在择优录取的框架内校准分数，补偿历史不公因受益者与买单者错位而牵出[[Collective Responsibility|集体责任]]难题，促进多样性则诉诸校园学习活力与公共领导力的[[Common Good|共同善]]。面对种族偏好侵犯个体权利的原则性反驳，[[Ronald Dworkin|德沃金]]论证申请者无权要求高校仅凭可控因素或纯学业标准录取，唯有高校先确立办学使命，相关才绩与正当期望资格才能界定；同时，当代平权招生把种族视作无污名的社会有用特质，与基于劣等偏见的种族隔离和反犹配额划清界线。然而，顺着这条剥离道德应得与机构目的的思路推到尽头，就会撞上两道难关：改写自《自由主义与正义的局限》的假想坦诚拒信与录信照出大学录取内嵌的荣誉与嘉奖面向，而从校友子女优先、捐赠录取推演至拍卖 10% 新生席位则表明，高校受制于教学、研究与公民培育等独特善，出售入学资格会腐化大学宗旨，正义与权利的判断难以脱离荣誉、德性与机构目的的争辩。（pp. 169–183）
 
 > [!concept-lens] 阅读透镜
-> - **考察对象** 四桩联邦平权与种族隔离诉讼（[[Hopwood v. Texas|霍普伍德案]]、*Regents of University of California v. Bakke*、*Grutter v. Bollinger*、*Sweatt v. Painter*）、加州/华盛顿州/密歇根州反种族偏好公投、[[Martin Luther|马丁·路德]]·金（Martin Luther King, Jr.）1951 年波士顿大学博士申请史料（Bronner, 1997, pp. A1, A12）、哈佛学院巴克案法庭之友意见书、美国南方私营午餐柜台静坐抗议与《1964 年民权法案》、1920–1940 年代哈佛与达特茅斯学院反犹配额史料（New York Times, 1922, p. 3; Honan, 1997, p. A16）、布鲁克林斯塔雷特城（Starrett City）住房配额案（Morley, 1984, pp. 14–18; Prial, 1984）、[[Ronald Dworkin|德沃金]]《为何巴克败诉有理》（Dworkin, 1977），以及[[Michael Sandel|迈克尔·桑德尔]]（Michael J. Sandel）的假想坦诚拒信/录信（Sandel, 1998）与拍卖高校席位设想。（pp. 167–183, 271, 284）
+> - **考察对象** 四桩联邦平权与种族隔离诉讼（[[Hopwood v. Texas|霍普伍德案]]、*[[Regents of the University of California v. Bakke|Regents of University of California v. Bakke]]*、*Grutter v. Bollinger*、*Sweatt v. Painter*）、加州/华盛顿州/密歇根州反种族偏好公投、马丁·路德·金（Martin Luther King, Jr.）1951 年波士顿大学博士申请史料（Bronner, 1997, pp. A1, A12）、哈佛学院巴克案法庭之友意见书、美国南方私营午餐柜台静坐抗议与《1964 年民权法案》、1920–1940 年代哈佛与达特茅斯学院反犹配额史料（New York Times, 1922, p. 3; Honan, 1997, p. A16）、布鲁克林[[Starrett City|斯塔雷特城]]（Starrett City）住房配额案（Morley, 1984, pp. 14–18; Prial, 1984）、[[Ronald Dworkin|德沃金]]《为何巴克败诉有理》（Dworkin, 1977），以及[[Michael Sandel|迈克尔·桑德尔]]（Michael J. Sandel）的假想坦诚拒信/录信（Sandel, 1998）与拍卖高校席位设想。（pp. 167–183, 271, 284）
 > - **内在张力** 放弃道德应得有助于瓦解唯才制社会成功即德性之冠的自满假定，并使平权招生免受侵犯个体权利的指控；但过于宽松的使命才绩观也同时失去了谴责商业化出售大学名额的依据，难以解释人们对大学录取与学位荣誉感的持久期待。（pp. 178–183）
-> - **论证定位** 上承第 6 章[[John Rawls|罗尔斯]]以正当期望资格取代道德应得的平等主义方案，借大学招生这一现实公共争议检验[[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）与罗尔斯中立权利哲学的边界，顺势引出第 8 章[[Aristotle|亚里士多德]]（Aristotle）目的论正义与第 9 章集体责任的讨论。（pp. 170–171, 175, 183）
+> - **论证定位** 上承第 6 章[[John Rawls|罗尔斯]]以正当期望资格取代道德应得的平等主义方案，借大学招生这一现实公共争议检验[[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）与罗尔斯中立权利哲学的边界，顺势引出第 8 章[[Aristotle|亚里士多德]]（Aristotle）[[Aristotle's Theory of Justice|目的论正义]]与第 9 章集体责任的讨论。（pp. 170–171, 175, 183）
 
 ---
 
@@ -85,7 +87,7 @@ updated: 2026-12-30
 > | **正义的荣誉面向**<br>[[Michael Sandel\|Sandel (1998)]] 假想拒信与录信 | 借剔除一切祝贺与荣誉修辞的录取通知书，反衬高校难以彻底舍弃褒奖特定德性的荣誉功能（pp. 179–181）。 |
 > | **机构独特善与腐化判准**<br>拍卖新生席位思想实验 | 论证大学、军队与乐团等社会机构受其所推进的独特善约束，金钱竞价主导招生构成对教育宗旨的腐化（pp. 179, 181–183）。 |
 
-> [!chain-link] 平权招生从权利中立辩护走向目的论追问的五步推演（pp. 167–183）
+> [!chain-link] 平权招生从权利中立辩护走向[[Teleological Reasoning|目的论]]追问的五步推演（pp. 167–183）
 > - **一、辨析三项平权理据并锁定多样性争议**
 >   测验纠偏维持择优前提，历史补偿受制于受益者与代偿者错位及集体责任争议，促进校园互学与公共领导力的多样性共同善成为高校核心辩护，同时也引发实效与原则两重反驳。
 > - **二、以德沃金使命才绩观化解权利侵犯指控**
@@ -101,7 +103,7 @@ updated: 2026-12-30
 > - **3.8 / 83rd** 谢丽尔·霍普伍德本科平均绩点（Grade Point Average, [[Academic Achievement|GPA]]）与法学院入学考试（Law School Admission Test, LSAT）百分位（仍低于 1992 级非少数族裔入学中位数）。
 > - **40% / 15%** 非裔与墨西哥裔占得克萨斯州总人口比例，以及得州大学法学院平权招生设定的少数族裔新生目标比例。
 > - **700** 标准化测验背景校正示例：南布朗克斯薄弱公立中学学生与曼哈顿上东区精英私立中学学生考出同等 700 分学术能力测验（[[SAT|Scholastic Aptitude Test]], SAT）所反映的潜力差异。
-> - **12% / 5%–6%** 1922 年哈佛校长洛厄尔提议的犹[[Taixue|太学]]生上限比例，以及 1930 年代达特茅斯招生主任警告 1938 届不得突破的犹太生比例。
+> - **12% / 5%–6%** 1922 年哈佛校长洛厄尔提议的犹太学生上限比例，以及 1930 年代达特茅斯招生主任警告 1938 届不得突破的犹太生比例。
 > - **40% · 3–4m / 2y** 斯塔雷特城住房项目设定的非裔与拉丁裔居民上限，以及 1980 年代中期白人家庭（3–4 个月）与黑人家庭（2 年）的平均轮候时间差距。
 > - **10% / $10M** 桑德尔极端思想实验中公开拍卖的新生席位比例，以及用于资助新建校园图书馆的假想 1,000 万美元高额捐赠。
 
@@ -144,8 +146,8 @@ updated: 2026-12-30
 > | 辩护理据 | 核心道德逻辑 | 典型案例与院校表述 | 规范边界与核心挑战 |
 > |---|---|---|---|
 > | **一、纠正[[Standardized Tests\|标准化测验]]偏差** | [[SAT]] 与研究生入学考试（Graduate Record Exam, GRE）预测学业与职业成就的能力历来存疑；多项研究显示，即便控制经济阶层，黑人与拉丁裔整体得分仍低于白人，须结合家庭、社会、文化与教育背景解读分数。 | 1951 年年轻的马丁·路德·金（Martin Luther King, Jr.）申请波士顿大学宗教学院博士项目时，GRE 成绩平平、言语能力低于平均水平，幸仍获录，后来成为美国史上最伟大的演说家之一（Bronner, 1997, pp. A1, A12）。此外，在纽约南布朗克斯薄弱公立中学就读的学生考出 700 分 SAT，比曼哈顿上东区精英私立中学毕业生考出同等 700 分更具潜力含金量（p. 169）。 | 仍完全接受高校应录取最具学术潜力申请者的择优前提，只力求找到更精准衡量个体学术潜力的标尺，因而位于核心争论外围（pp. 169–170）。 |
-> | **二、补偿历史不公** | 将大学录取主要视作给予受益者的利益，以优先录取弥补历史上长期歧视（奴隶制与种族隔离）及其遗留效应造成的不公平劣势。 | 针对历史歧视造成的结构性不利处境实施回溯性救济（p. 170）。 | **受益者与代偿者错位** 许多平权受益者是未曾经历内城困苦的中产少数族裔（例如休斯敦富裕郊区的非裔学生），而承担代价的落选白人（例如自幼半工半读、经济处境更艰难且从未参与历史压迫的霍普伍德）却与历史罪错毫无干系。批评者主张若意在帮扶弱势应以阶层划线；该论证能否站住脚，取决于个体是否因历史共同体身份承担**集体责任**（留待第 9 章专论）（pp. 170–171）。 |
-> | **三、促进多样性共同善** | 摆脱集体责任与证明个人受歧视的负担，将录取视为推进学校自身及更广泛社会共同善的手段，包含**课堂同伴互学**与**培育公共及专业领导力**双层目标。 | 得州大学法学院代理院长夏洛特指出，得州重要公职、民选官员、州议会、联邦法官席与知名律所中的少数族裔往往是该校毕业生（Bernstein, 1994; pp. 171–172）。哈佛学院在巴克案法庭之友意见书（438 U.S. 265, pp. 321–324）中声明，成绩与分数从未成为唯一或压倒性标准，否则哈佛将丧失大量活力与智识卓越；过去哈佛珍视的多样性涵盖加州/纽约/马萨诸塞各地学生、城市居民与农家少年、小提琴手/画家/橄榄球手、生物学家/历史学家/古典学者、潜在股票经纪人/学者/政治家，如今同样重视种族与族裔多样性，正如爱达荷州农家少年能带来波士顿人无法提供的视野，黑人学生通常也能带来白人学生无法提供的体验（p. 172）。 | 高校最常援引的核心辩护，却正面遭遇**实效反驳**与**原则反驳**两类挑战（pp. 172–173）。 |
+> | **二、补偿历史不公** | 将大学录取主要视作给予受益者的利益，以优先录取弥补历史上长期歧视（奴隶制与种族隔离）及其遗留效应造成的不公平劣势。 | 针对历史歧视造成的结构性不利处境实施回溯性救济（p. 170）。 | **受益者与代偿者错位** 许多平权受益者是未曾经历内城困苦的中产少数族裔（例如休斯敦富裕郊区的非裔学生），而承担代价的落选白人（例如自幼半工半读、经济处境更艰难且从未参与历史压迫的霍普伍德）却与历史罪错毫无干系。批评者主张若意在帮扶弱势应以阶层划线；该论证能否站住脚，取决于个体是否因历史共同体身份承担 **[[Collective Responsibility\|集体责任]]**（留待第 9 章专论）（pp. 170–171）。 |
+> | **三、促进多样性[[Common Good\|共同善]]** | 摆脱集体责任与证明个人受歧视的负担，将录取视为推进学校自身及更广泛社会共同善的手段，包含**课堂同伴互学**与**培育公共及专业领导力**双层目标。 | 得州大学法学院代理院长夏洛特指出，得州重要公职、民选官员、州议会、联邦法官席与知名律所中的少数族裔往往是该校毕业生（Bernstein, 1994; pp. 171–172）。哈佛学院在巴克案法庭之友意见书（438 U.S. 265, pp. 321–324）中声明，成绩与分数从未成为唯一或压倒性标准，否则哈佛将丧失大量活力与智识卓越；过去哈佛珍视的多样性涵盖加州/纽约/马萨诸塞各地学生、城市居民与农家少年、小提琴手/画家/橄榄球手、生物学家/历史学家/古典学者、潜在股票经纪人/学者/政治家，如今同样重视种族与族裔多样性，正如爱达荷州农家少年能带来波士顿人无法提供的视野，黑人学生通常也能带来白人学生无法提供的体验（p. 172）。 | 高校最常援引的核心辩护，却正面遭遇**实效反驳**与**原则反驳**两类挑战（pp. 172–173）。 |
 
 > [!sub-claim] 3. 讲多样性绕开了历史债，却撞上实效质疑和权利反驳
 
@@ -170,7 +172,7 @@ updated: 2026-12-30
 > [!case] 检验高校自主界定使命边界的三组历史排斥案例（pp. 175–176, 284）
 > - **1946 年得克萨斯大学法学院种族隔离案（*Sweatt v. Painter*, 1950）** 富有讽刺意味的是，得克萨斯大学法学院早在半个世纪前便卷入另一桩宪政诉讼：1946 年该校尚实行种族隔离，以不招收黑人为由拒绝黑人申请者赫曼·马里昂·斯威特（Heman Marion Sweatt）。校方当时同样诉诸办学使命，辩称法学院的使命是为得州律所培养律师，既然得州律所不雇佣黑人，招收黑人便无助于实现该校使命。斯威特的诉讼最终促成 1950 年最高法院里程碑判例 *Sweatt v. Painter*，重创美国高等教育种族隔离制度。
 > - **公立与私立的道德非决定性：南方午餐柜台静坐抗议** 尽管最具代表性的平权宪政诉讼均指向公立州立大学（加州大学戴维斯分校的巴克案、得克萨斯大学的霍普伍德案、密歇根大学的格鲁特案），但在辨别正义与不正义的道德层面，公私属性不具决定性：美国南方种族隔离时期由私人经营的午餐柜台拒绝服务黑人，引发民权运动静坐抗议，尽管其属私营场所，所实行的种族歧视依然是不正义的，随后《1964 年民权法案》亦将其定为非法。
-> - **1920–1940 年代常春藤高校反犹配额史料** 私立名校同样可以因自定使命而行不义。1922 年，哈佛校长劳伦斯·洛厄尔（A. Lawrence Lowell）以遏制校园反犹情绪为名，提议对犹[[Taixue|太学]]生设置 12% 的入学上限，宣称“学生中的反犹情绪正在上升，且随犹太人数的增加按比例增长”（New York Times, 1922, p. 3）。1930 年代，达特茅斯学院招生主任致信一名抱怨校园犹太生增多的校友：“很高兴收到您关于犹太问题的意见；如果我们 1938 届犹太生比例超过 5% 或 6%，我将痛心疾首到无以言表。”1945 年，达特茅斯校长更公开援引办学使命为限制辩护：“达特茅斯是一所为使学生基督教化而建立的基督教学院”（Honan, 1997, p. A16）。
+> - **1920–1940 年代常春藤高校反犹配额史料** 私立名校同样可以因自定使命而行不义。1922 年，哈佛校长劳伦斯·洛厄尔（A. Lawrence Lowell）以遏制校园反犹情绪为名，提议对犹太学生设置 12% 的入学上限，宣称“学生中的反犹情绪正在上升，且随犹太人数的增加按比例增长”（New York Times, 1922, p. 3）。1930 年代，达特茅斯学院招生主任致信一名抱怨校园犹太生增多的校友：“很高兴收到您关于犹太问题的意见；如果我们 1938 届犹太生比例超过 5% 或 6%，我将痛心疾首到无以言表。”1945 年，达特茅斯校长更公开援引办学使命为限制辩护：“达特茅斯是一所为使学生基督教化而建立的基督教学院”（Honan, 1997, p. A16）。
 
 > [!tension] 德沃金划分种族隔离排斥与平权招生的道德界线（Dworkin, 1977; pp. 176–177）
 > - **种族隔离与反犹排斥（劣等标志与轻蔑偏见）** 1946 年得州法学院的种族隔离及常春藤反犹配额把族群身份当作劣等标志，依赖“某种族天生比另一族群更有价值”的卑劣偏见，向被排斥群体表达仇恨、轻蔑或污名。
@@ -179,7 +181,7 @@ updated: 2026-12-30
 ---
 
 > [!claim|step] 论证步骤三　真按多样性逻辑算账，偏向白人的社区配额也能成立
-> 为了检验多样性这套说辞是否站得住脚，[[Michael Sandel|桑德尔]]提出了一项反向测试：多样性理据在某些情境下能否为偏向白人的种族配额辩护？纽约布鲁克林斯塔雷特城（Starrett City）住房配额案表明，在不含偏见轻蔑且以共同善界定机构使命的框架内，偏向白人的社区融合配额与高校平权招生在公平原则上休戚与共。（pp. 177–178）
+> 为了检验多样性这套说辞是否站得住脚，[[Michael Sandel|桑德尔]]提出了一项反向测试：多样性理据在某些情境下能否为偏向白人的种族配额辩护？纽约布鲁克林[[Starrett City|斯塔雷特城]]（Starrett City）住房配额案表明，在不含偏见轻蔑且以共同善界定机构使命的框架内，偏向白人的社区融合配额与高校平权招生在公平原则上休戚与共。（pp. 177–178）
 
 > [!sub-claim] 1. 为防白人搬走限制黑人入住，斯塔雷特城配额与高校平权同进退
 
@@ -231,13 +233,13 @@ updated: 2026-12-30
 ---
 
 > [!claim|step] 论证步骤五　学校不能拿一成名额去拍卖，大学宗旨管着怎么招生
-> 切断正义与应得的第二道难关，在于社会机构并不能随心所欲地自定使命：学校、大学、职业群体、军队、乐团与公共职位，都在一定程度上由它们所推进的独特善界定。尽管法学院、军队或乐团的具体宗旨存在讨论空间，却不能毫无约束地随心界定；无视机构固有善来配置角色会构成一种**腐化**。从校友子女优先录取与捐赠录取推演至公开拍卖 10% 新生席位，可以清楚暴露德沃金无偏见且符合自定使命标准的过度宽松。（pp. 179, 181–183）
+> 切断正义与应得的第二道难关，在于社会机构并不能随心所欲地自定使命：学校、大学、职业群体、军队、乐团与公共职位，都在一定程度上由它们所推进的独特善界定。尽管法学院、军队或乐团的具体宗旨存在讨论空间，却不能毫无约束地随心界定；无视机构固有善来配置角色会构成一种**腐化**。从[[Legacy Preferences|校友子女优先录取]]与捐赠录取推演至公开拍卖 10% 新生席位，可以清楚暴露德沃金无偏见且符合自定使命标准的过度宽松。（pp. 179, 181–183）
 
 > [!sub-claim] 1. 从校友子女优待推到拍卖名额，德沃金的标准拦不住拿钱买学位
 
 > [!proc] 逐级剥离财政动因、检验高校使命边界的三阶案例（pp. 181–182）
 >
-> 1. **[[Legacy Preferences|校友子女优先录取（Legacy Preferences）]]**
+> 1. **校友子女优先录取（Legacy Preferences）**
 >
 >    许多美国大学在招生中给予校友子女优待。校方通常提出两项理由：一是跨越代际培育校园共同体与校友精神；二是期盼心怀感激的校友家长为母校提供慷慨财政支持。
 >
@@ -262,16 +264,16 @@ updated: 2026-12-30
 > [!warrant]- 从独特善到荣誉学位：为什么出售席位构成腐化（pp. 182–183）
 > 富裕父母花钱为子女买下常春藤入场券之所以令人感到明显不公，主要指向它对**大学完整品格**的损害，超出了贫寒与中产申请者因不可控因素处于劣势的问题。分配某种善的公正方式，取决于该善本身的性质与目的；平权行动之争实质上折射出关于大学宗旨的竞争观念，即高校应在多大程度上追求学术卓越、在多大程度上服务公民善以及如何平衡二者。大学授予荣誉学位以表彰展现其所倡导德性者，而在某种意义上，大学颁发的每一个学位都是荣誉学位。
 
-> [!implication]- 迈向目的论正义：检验康德与罗尔斯的中立权利规划（p. 183）
-> 将正义争论同荣誉、德性与善的意义相连，看似会陷入无休止的分歧：人们对荣誉与德性持不同见解，大学、企业、军队、专业领域与政治共同体的恰当使命也充满争议。正因如此，[[Immanuel Kant|康德]]与[[John Rawls|罗尔斯]]等现代政治哲学家才大胆尝试在各种相互竞争的善生活观念之间寻找保持中立的正义与权利根基；接下来便需要正面检验这一宏大的中立规划究竟能否成功（衔接第 8 章[[Aristotle|亚里士多德]]目的论正义）。
+> [!implication]- 迈向[[Aristotle's Theory of Justice|目的论正义]]：检验康德与罗尔斯的中立权利规划（p. 183）
+> 将正义争论同荣誉、德性与善的意义相连，看似会陷入无休止的分歧：人们对荣誉与德性持不同见解，大学、企业、军队、专业领域与[[Polis|政治共同体]]的恰当使命也充满争议。正因如此，[[Immanuel Kant|康德]]与[[John Rawls|罗尔斯]]等现代政治哲学家才大胆尝试在各种相互竞争的善生活观念之间寻找保持中立的正义与权利根基；接下来便需要正面检验这一宏大的中立规划究竟能否成功（衔接第 8 章[[Aristotle|亚里士多德]]目的论正义）。
 
 ---
 
 ## 主要发现
 
 > [!finding-cards] 第 7 章核心结论
-> 1. **平权招生三重理据的纵深分化** 纠正[[Standardized Tests|标准化测验]]偏差（如马丁·路德·金 1951 年低 GRE 获录与南布朗克斯/曼哈顿 700 分 SAT 对照）仍保留择优前提；历史补偿因中产少数族裔受益者与单亲工薪白人代偿者的错位而牵出集体责任难题；以校园互学与公共领导力为核心的多样性共同善成为高校主要辩护，同时引发实效反驳与自由主义原则反驳。（pp. 167–173）
-> 2. **[[Ronald Dworkin|德沃金]]权利中立辩护及其一致性检验** [[Ronald Dworkin|德沃金]]论证申请者既无权排除不可控因素、亦无权要求纯学业录取，由高校使命先行界定相关才绩与正当期望资格，并以劣等标志与轻蔑对社会有用特质区隔种族隔离（*Sweatt v. Painter*）、常春藤反犹配额（哈佛 12%、达特茅斯 5%–6%）与当代平权；布鲁克林斯塔雷特城住房配额案表明，在无偏见共同善框架下，偏向白人的融合配额与高校平权在公平逻辑上同进退。（pp. 173–178）
+> 1. **平权招生三重理据的纵深分化** 纠正[[Standardized Tests|标准化测验]]偏差（如马丁·路德·金 1951 年低 GRE 获录与南布朗克斯/曼哈顿 700 分 SAT 对照）仍保留择优前提；历史补偿因中产少数族裔受益者与单亲工薪白人代偿者的错位而牵出[[Collective Responsibility|集体责任]]难题；以校园互学与公共领导力为核心的多样性[[Common Good|共同善]]成为高校主要辩护，同时引发实效反驳与自由主义原则反驳。（pp. 167–173）
+> 2. **[[Ronald Dworkin|德沃金]]权利中立辩护及其一致性检验** [[Ronald Dworkin|德沃金]]论证申请者既无权排除不可控因素、亦无权要求纯学业录取，由高校使命先行界定相关才绩与正当期望资格，并以劣等标志与轻蔑对社会有用特质区隔种族隔离（*Sweatt v. Painter*）、常春藤反犹配额（哈佛 12%、达特茅斯 5%–6%）与当代平权；布鲁克林[[Starrett City|斯塔雷特城住房配额案]]表明，在无偏见共同善框架下，偏向白人的融合配额与高校平权在公平逻辑上同进退。（pp. 173–178）
 > 3. **荣誉面向与机构固有目的对无应得正义观的双重限制** 改写自《自由主义与正义的局限》的两封坦诚书信揭示出[[Distributive Justice|分配正义]]内嵌荣誉嘉奖面向；从校友子女优先、捐赠录取推演至拍卖 10% 新生席位换取千万美元图书馆捐款，则暴露德沃金宽松才绩观无法谴责教育商业化腐化，凸显分配正义须直面大学的学术与公民宗旨（每个学位都是荣誉学位）。（pp. 178–183）
 
 ---
@@ -281,7 +283,7 @@ updated: 2026-12-30
 > [!citation-card] 迈克尔·夏洛特论法律界族裔多样性与司法公信力
 > 公民社会里的法律，极大程度上要靠公众愿意服从它的裁决。要是司法体系里看不到各个群体的身影，大家就更难买账了。（Walker, 1997, p. 4; pp. 167–168）
 >
-> *“Law in a civil society depends overwhelmingly on the willingness of society to accept its judgment,” said Michael Sharlot, dean of the law school. “It becomes harder to [[Achieve|achieve]] that if we don’t see members of all groups playing roles in the administration of justice.”*
+> *“Law in a civil society depends overwhelmingly on the willingness of society to accept its judgment,” said Michael Sharlot, dean of the law school. “It becomes harder to achieve that if we don’t see members of all groups playing roles in the administration of justice.”*
 
 > [!citation-card] 哈佛学院法庭之友意见书论多元背景对教育质量的贡献
 > 爱达荷州来的农家小伙，能给哈佛学院带来波士顿本地人给不了的东西。同样，一名黑人学生通常也能带来白人学生给不了的体验。哈佛全体学生享受到的教育质量，有赖于大家各自带来的这些背景与眼光差异。（*Regents of University of California v. Bakke*, 1978, p. 323; p. 172）
@@ -291,7 +293,7 @@ updated: 2026-12-30
 > [!citation-card] [[Ronald Dworkin|德沃金]]论高校使命先行界定才绩与录取正义
 > 德沃金的要害在于，招生公不公平跟奖赏才绩或德性无关；只有大学先亮明自己的办学使命，我们才说得清怎样分派新生席位才算公平。是使命决定了什么算相关才绩，顺序不能反过来。德沃金论大学招生正义的思路，和[[John Rawls|罗尔斯]]论收入[[Distributive Justice|分配正义]]如出一辙：这事跟[[Moral Desert|道德应得]]没关系。（p. 175）
 >
-> *Dworkin’s point is that justice in admissions is not a matter of rewarding merit or virtue; we can know what counts as a fair way of allocating seats in the freshman class only once the university defines its mission. The mission defines the relevant merits, not the other way around. Dworkin’s [[Accounts|account]] of justice in university admissions runs parallel to Rawls’s account of justice in income distribution: It is not a matter of moral desert.*
+> *Dworkin’s point is that justice in admissions is not a matter of rewarding merit or virtue; we can know what counts as a fair way of allocating seats in the freshman class only once the university defines its mission. The mission defines the relevant merits, not the other way around. Dworkin’s account of justice in university admissions runs parallel to Rawls’s account of justice in income distribution: It is not a matter of moral desert.*
 
 > [!citation-card] 德沃金论种族隔离排斥与平权招生的原则分野
 > 种族隔离年代的排斥，靠的是“某个种族天生比别的种族更高贵”这种卑劣念头；平权行动则不含这类偏见。它只是说，既然关键职业需要多样性，身为黑人或拉丁裔在这件事上就算一种对社会有用的特质。（Dworkin, 1977; p. 176）
@@ -299,7 +301,7 @@ updated: 2026-12-30
 > *Segregation-era racial exclusion depended on “the despicable idea that one race may be inherently more worthy than another,” whereas affirmative action involves no such prejudice. It simply asserts that, given the importance of promoting diversity in key professions, being black or Hispanic “may be a socially useful trait.”*
 
 > [!citation-card] [[Michael Sandel|桑德尔]]论大学宗旨、商业化腐化与荣誉学位
-> 哈佛不同于沃尔玛，也不同于布鲁明代尔百货。大学的本分在于靠教学和研究服务共同善。教学科研固然花钱，学校也免不了花大力气筹款；可一旦赚钱成了主业、反过来左右招生，大学就彻底偏离了赖以立身的学术与公民宗旨。大学颁发荣誉学位，是为了表彰那些展现出大学所推崇德性的人。可说到底，大学颁发的每一个学位，其实都是荣誉学位。（p. 183）
+> 哈佛不同于沃尔玛，也不同于布鲁明代尔百货。大学的本分在于靠教学和研究服务[[Common Good|共同善]]。教学科研固然花钱，学校也免不了花大力气筹款；可一旦赚钱成了主业、反过来左右招生，大学就彻底偏离了赖以立身的学术与公民宗旨。大学颁发荣誉学位，是为了表彰那些展现出大学所推崇德性的人。可说到底，大学颁发的每一个学位，其实都是荣誉学位。（p. 183）
 >
 > *Harvard is not Wal-Mart—or even Bloomingdales. Its purpose is not to maximize revenue but to serve the common good through teaching and research. It is true that teaching and research are expensive, and universities devote much effort to fund-raising. But when the goal of money-making predominates to the point of governing admission, the university has strayed far from the scholarly and civic goods that are its primary reason for being. … Universities give honorary degrees to celebrate those who display the virtues universities exist to promote. But in a way, every degree a university confers is an honorary degree.*
 

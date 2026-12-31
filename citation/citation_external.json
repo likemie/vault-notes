@@ -76108,6 +76108,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch09.md",
+        "wiki/concepts/educational-philosophy/Patriotism.md",
+        "wiki/persons/us/Michael Walzer.md",
         "wiki/theories/educational-philosophy/Communitarianism.md"
       ],
       "title": "Aliens and Citizens: The Case for Open Borders"
@@ -101828,6 +101830,7 @@
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch07.md",
         "wiki/facts/us/Regents of the University of California v. Bakke.md",
         "wiki/facts/us/SAT.md",
+        "wiki/persons/us/John Rawls.md",
         "wiki/persons/us/Ronald Dworkin.md",
         "wiki/theories/educational-philosophy/Justice as Fairness.md"
       ],
@@ -184150,6 +184153,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch09.md",
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md",
+        "wiki/concepts/educational-philosophy/Collective Responsibility.md",
         "wiki/persons/uk/Alasdair MacIntyre.md",
         "wiki/persons/us/John Rawls.md",
         "wiki/theories/educational-philosophy/Communitarianism.md"
@@ -227704,6 +227708,7 @@
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md",
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md",
         "wiki/concepts/educational-philosophy/Moral Individualism.md",
+        "wiki/concepts/educational-philosophy/Obligations of Solidarity.md",
         "wiki/concepts/educational-philosophy/Overlapping Consensus.md",
         "wiki/concepts/educational-philosophy/Public Reason.md",
         "wiki/persons/us/John Rawls.md"
@@ -228719,7 +228724,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md"
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md",
+        "wiki/concepts/educational-philosophy/Distributive Justice.md"
       ],
       "title": "The Work of Nations"
     },
@@ -280417,7 +280423,9 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch09.md",
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch10.md",
+        "wiki/concepts/educational-philosophy/Patriotism.md",
         "wiki/persons/us/John Rawls.md",
+        "wiki/persons/us/Michael Walzer.md",
         "wiki/theories/educational-philosophy/Communitarianism.md"
       ],
       "title": "Spheres of Justice"

@@ -10,7 +10,7 @@ aliases:
 summary: "指认知主体在知识建构中主动审视信念合法性与社会后果的理性伦理责任；在知识建构学派中体现为共同体成员不仅对个人理解负责，更对全班公共知识推进承担的集体认知责任；在人机共生中体现为审问算法输出、拒绝盲目认知卸载的终极求证底线。"
 type: concept
 domain: "educational-philosophy"
-related_count: 41
+related_count: 45
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -22,6 +22,7 @@ tags:
   - ai-in-education
   - knowledge-building
 related_concepts:
+  - "[[Knowledge Legitimacy]]"
   - "[[Critical Pedagogy]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Man-Computer Symbiosis]]"
@@ -36,6 +37,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[AI Hallucination]]"
   - "[[Dialogue in Education]]"
+  - "[[Creative Literacy]]"
   - "[[Theory of Knowledge]]"
   - "[[Praxis]]"
   - "[[AI Agent in Education]]"
@@ -45,8 +47,10 @@ related_concepts:
   - "[[Primary and Secondary Documents]]"
   - "[[Community of Inquiry]]"
   - "[[Liberal Education]]"
+  - "[[Student Attitude]]"
   - "[[Open-Mindedness]]"
   - "[[Reflective Structuration]]"
+  - "[[Collective Responsibility]]"
   - "[[Metacognition]]"
   - "[[Variable]]"
   - "[[Epistemic Stances]]"
@@ -72,13 +76,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-02
-updated: 2026-11-19
+updated: 2026-12-31
 ---
 
 ---
 
 > [!def] Epistemic Responsibility
-> [[Epistemic Responsibility|认识论责任]]（Epistemic Responsibility，亦作认知责任、集体认知责任、认识问责）指学习者与教育者在[[Knowledge Building Theory|知识建构]]、接收与转译过程中，主动审查知识合法性、权力立场、证据因果链以及集体认知进展的理性伦理义务。在[[Critical Pedagogy|批判教育学]]脉络中，它强调拒绝盲从既定意识形态教条；在[[Knowledge Building Theory|协作知识建构]]脉络中，它深化为**集体认知责任（Collective Cognitive Responsibility）**，即共同体成员不仅对个人理解负责，更对整个班级公共知识前沿的充实、知识缺口的填补与观点的持续改进承担实质责任；在[[Generative Artificial Intelligence|生成式人工智能]]（GenAI）[[Man-Computer Symbiosis|人机共生]]环境中，它特指学习者坚决守持对算法生成推论的多源求证权，拒绝将核心认识裁决盲目外包给算法。[[Argument_Darwish_2009_Queens|(Darwish, 2009, pp. 54, 57)]]; [[Argument_Zhang_2022_SE|(Zhang et al., 2022, pp. 892–893)]]; [[Argument_Wu_2025_ER|(Wu et al., 2025, pp. 360–366)]]
+> [[Epistemic Responsibility|认识论责任]]（Epistemic Responsibility，亦作认知责任、集体认知责任、认识问责）指学习者与教育者在[[Knowledge Building Theory|知识建构]]、接收与转译过程中，主动审查[[Knowledge Legitimacy|知识合法性]]、权力立场、证据因果链以及集体认知进展的理性伦理义务。在[[Critical Pedagogy|批判教育学]]脉络中，它强调拒绝盲从既定意识形态教条；在[[Knowledge Building Theory|协作知识建构]]脉络中，它深化为**集体认知责任（Collective Cognitive Responsibility）**，即共同体成员不仅对个人理解负责，更对整个班级公共知识前沿的充实、知识缺口的填补与观点的持续改进承担实质责任；在[[Generative Artificial Intelligence|生成式人工智能]]（GenAI）[[Man-Computer Symbiosis|人机共生]]环境中，它特指学习者坚决守持对算法生成推论的多源求证权，拒绝将核心认识裁决盲目外包给算法。[[Argument_Darwish_2009_Queens|(Darwish, 2009, pp. 54, 57)]]; [[Argument_Zhang_2022_SE|(Zhang et al., 2022, pp. 892–893)]]; [[Argument_Wu_2025_ER|(Wu et al., 2025, pp. 360–366)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向认知主体审查[[Knowledge Production|知识生成]]机制、对自身所持信念与共同体公共知识进展承担证成义务的理智与道德双重承诺。
@@ -109,7 +113,7 @@ updated: 2026-11-19
 > | **审查核心** | 官方教材、霸权[[Discourse\|话语]]与意识形态偏见 | 共同体观点局限、知识缺口与因果逻辑漏洞 | 大模型生成推论、[[AI Hallucination\|算法幻觉]]与提示词漏洞 |
 > | **责任归属** | 师生作为[[Dialogue in Education\|对话]]主体共同承担解放责任 | 全班成员共同承担推进集体知识前沿的社会责任 | 学习者维持终极求证权与知识真实性责任 |
 > | **典型实践行动** | 提问式对话、批判性重述现实生活经验 | 跨小组知识流动、贡献 KF 观点提升（[[Research in Schools Evaluation\|RISE]]-above） | 交叉信源核验、因果机制审问、拒绝盲目依从 |
-> | **育人指向** | 培育具备批判觉醒意识的民主公民 | 培育具备团队创新素养的知识创造者 | 培育具备高阶[[Epistemic Agency\|认识能动性]]的终身学习者 |
+> | **育人指向** | 培育具备批判觉醒意识的民主公民 | 培育具备团队[[Creative Literacy\|创新素养]]的知识创造者 | 培育具备高阶[[Epistemic Agency\|认识能动性]]的终身学习者 |
 
 ---
 
@@ -173,10 +177,10 @@ updated: 2026-11-19
 ---
 
 > [!dev-timeline] 概念演变
-> - **1998 — [[Liberal Education|自由教育]]学提炼** [[Paulo Freire|弗莱雷]]在《自由教育学》中阐明教育者与学习者的[[Epistemology|认识论]]态度、审慎质疑与伦理[[Open-Mindedness|开放性]]。[[Argument_Darwish_2009_Queens|(Freire, 1998a, p. 49, 引自 Darwish, 2009)]]
+> - **1998 — [[Liberal Education|自由教育]]学提炼** [[Paulo Freire|弗莱雷]]在《自由教育学》中阐明教育者与学习者的[[Epistemology|认识论]][[Student Attitude|态度]]、审慎质疑与伦理[[Open-Mindedness|开放性]]。[[Argument_Darwish_2009_Queens|(Freire, 1998a, p. 49, 引自 Darwish, 2009)]]
 > - **2002–2006 — [[Knowledge Building Theory|知识建构理论]]中的集体认知责任确立** [[Marlene Scardamalia]] 与 [[Carl Bereiter]] 提炼集体认知责任作为 12 条经典知识建构设计原则的核心，强调对公共观点制品的共同照料与推进。
 > - **2009 — [[Conscientization|批判意识觉醒]]的认识论维度确立** 达维什明确将认识论责任作为解构批判意识觉醒的核心支柱，指出其与道德责任相辅相成。[[Argument_Darwish_2009_Queens|(Darwish, 2009, p. 54)]]
-> - **2022 — [[Reflective Structuration|反思性结构化]]中的集体责任实证** [[Argument_Zhang_2022_SE|Zhang et al. (2022)]] 证实五年级学生在人体系统长周期探究中，能主动跨越小组边界行使集体认知责任，驱动全班分布式网络互联。
+> - **2022 — [[Reflective Structuration|反思性结构化]]中的[[Collective Responsibility|集体责任]]实证** [[Argument_Zhang_2022_SE|Zhang et al. (2022)]] 证实五年级学生在人体系统长周期探究中，能主动跨越小组边界行使集体认知责任，驱动全班分布式网络互联。
 > - **2025 — [[Man-Computer Symbiosis|人机共生]]时代的认识问责与主体性重构** [[Argument_Wu_2025_ER|Wu et al. (2025)]] 将认识论责任引入[[Symbiotic Framework of Adaptive Epistemic Stances|人机共生学习框架]]，界定为学生在算法交互中抵御消极[[Cognitive Offloading|认知卸载]]与审问算法幻觉的核心伦理机制。
 
 ---

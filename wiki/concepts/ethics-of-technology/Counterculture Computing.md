@@ -8,7 +8,7 @@ aliases:
 summary: "指1960至1970年代美国反文化运动与计算机软件革命深度融合所形成的技术范式，以斯图尔特·布兰德（Stewart Brand）与李·费尔森斯坦（Lee Felsenstein）等为代表，主张将计算技术从冷战军事官僚机器的垄断中夺回，重塑为赋权个体、抵御中央集权与实现精神自由的解放性媒介；在卡普与扎米斯卡（2025）的科技政治批判中，这一范式颠覆了战后布什与奥本海默的国家战略科技动员传统，但也因过度解构国家共同体认同而最终滑向消费主义与政治冷漠。"
 type: concept
 domain: "ethics-of-technology"
-related_count: 23
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -24,6 +24,8 @@ related_concepts:
   - "[[Technological Agnosticism]]"
   - "[[Philosophical Aesthetics]]"
   - "[[Big Science]]"
+  - "[[Student Attitude]]"
+  - "[[Patriotism]]"
   - "[[Alienation]]"
   - "[[Problematisation]]"
   - "[[Hard Power]]"
@@ -51,7 +53,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-15
+updated: 2026-12-31
 ---
 
 ---
@@ -80,7 +82,7 @@ updated: 2026-11-15
 > |---|---|---|---|
 > | **核心目的** | 赋权个体、抵御集权官僚、实现精神解放 | 捍卫国家地缘优势、赢得冷战、提供公共繁荣 | 追求资本估值最大化、算法变现与用户注意力占有 |
 > | **技术形态** | 自制微型电脑、开源社群分享、个人工具 | 国防[[Big Science\|大科学工程]]、大型机网络、国家实验室 | 社交网络、广告投放平台、即时配送与消费应用 |
-> | **政治态度** | 激进反体制、反战、反国家垄断 | 爱国主义、政产学研深度协同、国家安全优先 | 政治不可知论、全球化脱嵌、监管套利 |
+> | **政治[[Student Attitude\|态度]]** | 激进反体制、反战、反国家垄断 | [[Patriotism\|爱国主义]]、政产学研深度协同、国家安全优先 | 政治不可知论、全球化脱嵌、监管套利 |
 
 ---
 

@@ -7,9 +7,9 @@ aliases:
 summary: "主张政治单位与民族文化单位保持一致、将民族确立为至高政治忠诚与集体认同基石的意识形态与文化人造物。学术史呈现出原初主义、现代主义与族群象征主义的多重论争：欧内斯特·格尔纳视其为工业化对均质文化的功能性需求，本尼迪克特·安德森将其确立为依托印刷资本主义生成的想象政治共同体与模块化文化模型，艾瑞克·霍布斯鲍姆则揭示其作为统治精英发明传统以维系社会整合的制度技术。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 69
-related_level: 6
-related_stars: "💎💎"
+related_count: 76
+related_level: 7
+related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
 concept_field: "political-economy-geopolitics"
 concept_related_count: 12
@@ -22,6 +22,7 @@ tags:
   - theme/geopolitics
   - theme/nation-building
 related_concepts:
+  - "[[Polis]]"
   - "[[Cosmopolitanism]]"
   - "[[Network Governance]]"
   - "[[Tomb of the Unknown Soldier]]"
@@ -40,6 +41,7 @@ related_concepts:
   - "[[Soft Power]]"
   - "[[Discourse]]"
   - "[[Foreign Languages]]"
+  - "[[Japanese New Nationalism]]"
   - "[[International Baccalaureate]]"
   - "[[Administrative Pilgrimage]]"
   - "[[Creole Nationalism]]"
@@ -49,6 +51,7 @@ related_concepts:
   - "[[Barmecide Feast]]"
   - "[[Bilingual Intelligentsia]]"
   - "[[Educational Pilgrimage]]"
+  - "[[Patriotism]]"
   - "[[The Sublime]]"
   - "[[Unisonance]]"
   - "[[Naturalization]]"
@@ -67,6 +70,8 @@ related_concepts:
   - "[[Internationalism]]"
   - "[[Reassurance of Fratricide]]"
   - "[[Everyday Plebiscite]]"
+  - "[[Global Citizenship]]"
+  - "[[International-mindedness]]"
 related_theories:
   - "[[Imagined Community]]"
   - "[[International Education Ideology Framework]]"
@@ -97,16 +102,18 @@ related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch09]]"
   - "[[Argument_Anderson_2016_Verso_Ch11]]"
   - "[[Argument_Anderson_2016_Verso]]"
+  - "[[Argument_Bunnell_2019_Emerald]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
 confidence: high
 status: active
 created: 2026-11-11
-updated: 2026-12-15
+updated: 2026-12-31
 ---
 
 ---
 
 > [!def] Nationalism
-> 民族主义是一条主张国家政治疆界必须与民族文化疆界保持一致的根本政治原则与集体认同体系。它确立民族作为国家主权合法性的终极源泉，将公民个体的终极政治忠诚定向于特定的民族政治共同体。在现代性演进视阈下，民族主义具备类似亲属与宗教的文化人造物属性，依靠匿名社会中的同质时间想象与平等手足纽带，成为近代全球政治动员与制度建构的核心驱动力量。[[Argument_Anderson_2016_Verso_Ch01|(Anderson, 2016, pp. 3–5)]]
+> 民族主义是一条主张国家政治疆界必须与民族文化疆界保持一致的根本政治原则与集体认同体系。它确立民族作为国家主权合法性的终极源泉，将公民个体的终极政治忠诚定向于特定的民族[[Polis|政治共同体]]。在现代性演进视阈下，民族主义具备类似亲属与宗教的文化人造物属性，依靠匿名社会中的同质时间想象与平等手足纽带，成为近代全球政治动员与制度建构的核心驱动力量。[[Argument_Anderson_2016_Verso_Ch01|(Anderson, 2016, pp. 3–5)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向领土政治主权与集体文化边界高度同构化的制度诉求，以及跨越阶级分层的心理归属机制。
@@ -180,7 +187,7 @@ updated: 2026-12-15
 > **国际教育与全球化反作用维度** 面对非国家行动体兴起与有条件忠诚社会对国家中心认同的挑战，主权国家反而借助[[International Educational Policy|国际教育政策]]与跨国课程机制强化国家安全、经济[[Competitiveness|竞争力]]与文化影响力。
 
 > [!claim] [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]]
-> **国际教育中的民族主义反动与跨国渗透** 综合 Parker (2008)、Trilokekar (2010)、Qi and Zhang (2008)、Spring (2004) 与 Taylor and Porath (2006) 的研究指出，民族主义在[[International Education|国际教育]]中以国家安全、爱国情操、国家利益与外交[[Soft Power|软实力]]为典型[[Discourse|话语]]：美国将[[Foreign Languages|外语学习]]、[[Fulbright Program|富布赖特计划]]与迈向巅峰方案服务于经济竞争与军事战备；加拿大以高教国际化作为海外发展援助与国际文化关系的外交软实力；日本在 1980—1990 年代课程改革中推行先日本化再国际化的新民族主义；新加坡将国家忠诚与多语经济规划整合进教育体制。即便在宣称超国家的非国家机构（如[[International Baccalaureate|国际文凭组织]]）中，亦因课程西方化与单一化而渗入特定国家导向的民族主义影响。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
+> **国际教育中的民族主义反动与跨国渗透** 综合 Parker (2008)、Trilokekar (2010)、Qi and Zhang (2008)、Spring (2004) 与 Taylor and Porath (2006) 的研究指出，民族主义在[[International Education|国际教育]]中以国家安全、爱国情操、国家利益与外交[[Soft Power|软实力]]为典型[[Discourse|话语]]：美国将[[Foreign Languages|外语学习]]、[[Fulbright Program|富布赖特计划]]与迈向巅峰方案服务于经济竞争与军事战备；加拿大以高教国际化作为海外发展援助与国际文化关系的外交软实力；日本在 1980—1990 年代课程改革中推行先日本化再国际化的[[Japanese New Nationalism|新民族主义]]；新加坡将国家忠诚与多语经济规划整合进教育体制。即便在宣称超国家的非国家机构（如[[International Baccalaureate|国际文凭组织]]）中，亦因课程西方化与单一化而渗入特定国家导向的民族主义影响。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 
 ---
 
@@ -199,7 +206,7 @@ updated: 2026-12-15
 > - **19世纪 — 欧洲群众性语言民族主义与蓝图盗版** 比较语文学与[[Philological Revolution|词典编纂革命]]打破圣语垄断并将方言升格为印刷国语；工商业资产阶级依托印刷语言达成横向阶级团结；美法革命经验被提炼为可供自由盗版的模块化国家蓝图，迫使统治阶层废除农奴制与普及大众教育。[[Argument_Anderson_2016_Verso_Ch05|(Anderson, 2016, pp. 69–84)]]
 > - **19世纪中叶–20世纪初 — [[Official Nationalism|官方民族主义]]与帝国主义自卫反动** 世袭王朝与反动寡头面对大众通俗民族主义冲击，自上而下将民族皮囊套于帝国身躯之上；沙皇推行俄罗斯化、英国推行[[Macaulayism|麦考利主义]]、日本推进明治维新军工赶超、暹罗与匈牙利发动排他同化；但帝国等级服从与民族主权平等的根本排他性使同化承诺沦为[[Barmecide Feast|虚幻盛宴]]，反向催生了20世纪席卷殖民地的反殖民民族主义。[[Argument_Anderson_2016_Verso_Ch06|(Anderson, 2016, pp. 85–113)]]
 > - **20世纪初至中叶 — 最后一波民族主义与模块化主权建构** 第一次世界大战彻底摧毁四大世袭王朝，民族国家确立为国际公认唯一合法形态；[[Bilingual Intelligentsia|殖民地双语知识分子]]凭借现代公立学校教育与[[Educational Pilgrimage|教育朝圣]]崛起为反抗先锋，拼装美洲共和体制、欧洲通俗语言动员与帝国官方同化三大成熟历史模块，在无需统一样本母语的前提下完成领土主权建构。[[Argument_Anderson_2016_Verso_Ch07|(Anderson, 2016, pp. 115–143)]]
-> - **1983/2016 — 爱国主义情感动力与种族主义本质解构** 安德森在第八章系统阐明爱国主义以亲属与家园隐喻为基底，赋予民族不可选择的天然无私性与[[The Sublime|崇高]]感；通过国歌齐唱中的[[Unisonance|同声相应]]（Unisonance）将想象共同体转化为声波共鸣的身体化存在；论证语言的历史宿命演化与开放[[Naturalization|归化]]品格，从发生学层面将民族主义的历史命运与前现代封建贵族的种族阶级神话彻底剥离。[[Argument_Anderson_2016_Verso_Ch08|(Anderson, 2016, pp. 145–158)]]
+> - **1983/2016 — [[Patriotism|爱国主义]]情感动力与种族主义本质解构** 安德森在第八章系统阐明爱国主义以亲属与家园隐喻为基底，赋予民族不可选择的天然无私性与[[The Sublime|崇高]]感；通过国歌齐唱中的[[Unisonance|同声相应]]（Unisonance）将想象共同体转化为声波共鸣的身体化存在；论证语言的历史宿命演化与开放[[Naturalization|归化]]品格，从发生学层面将民族主义的历史命运与前现代封建贵族的种族阶级神话彻底剥离。[[Argument_Anderson_2016_Verso_Ch08|(Anderson, 2016, pp. 145–158)]]
 > - **20世纪中期–冷战时期 — 反殖民浪潮与社会主义政权固化** 亚洲与非洲后殖民社会普遍移植模块化民族国家模型；中越与柬越武装冲突证明社会主义革命政权全面退守民族疆域。[[Argument_Anderson_2016_Verso_Ch01|(Anderson, 2016, pp. 1–3)]]
 > - **1983年 — 模块化海盗式盗版与后革命政权[[Chancellory War|密室战争]]** 安德森在第9章指出革命与民族主义属于无法保留专利的模块化发明；落后农业国跨阶段夺权后全盘接管旧国家电网并逆向归化古代君主，在官方民族主义与国家马基雅维利主义支配下演变为中枢策划的密室战争。[[Argument_Anderson_2016_Verso_Ch09|(Anderson, 2016, pp. 159–166)]]
 > - **1991/2006/2016 — 记忆与遗忘的自传叙事手术与去欧洲中心化传播** 安德森在第11章与后记中指出，现代民族主义为弥补革命断裂造成的集体历史失忆，借由自传技术构建溯流而上的[[National Biography|民族传记]]；通过国家教育机器的日常提醒实践勒南式“必须已经遗忘”的语法规训，将野蛮异质杀戮重构为抚慰性的兄弟相残；美洲克里奥尔社会则开创生者代言沉默死者的[[Reversed Ventriloquism|反向腹语术]]以确立[[Indigenismo|土著主义]]深度；后记追踪该书跨国旅行轨迹，揭示边缘学者出于本土政治抗争的主动引介与[[Creativity|创造性]]背叛机制。[[Argument_Anderson_2016_Verso_Ch11|(Anderson, 2016, pp. 187–235)]]
@@ -271,4 +278,4 @@ updated: 2026-12-15
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Anderson_2016_Verso|Anderson (2016)]] — 系统阐释民族起源与扩散，涵盖印刷资本主义与官方同化，并在第7章、第8章（[[Argument_Anderson_2016_Verso_Ch08]]）、第9章（[[Argument_Anderson_2016_Verso_Ch09]]）与第11章（[[Argument_Anderson_2016_Verso_Ch11]]）解构双重朝圣、种族主义本质分野、社会主义密室战争以及记忆与遗忘的自传叙事手术。
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 分析全球化下民族主义如何通过美加日新等国国际教育政策及非国家机构渗透获得强化。
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 以英国脱欧及“无乡之民”政治演讲为例，揭示民粹民族主义话语对全球公民与国际情怀理念的冲击（[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2, pp. 72–74]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 以英国脱欧及“无乡之民”政治演讲为例，揭示民粹民族主义话语对[[Global Citizenship|全球公民]]与[[International-mindedness|国际情怀]]理念的冲击（[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2, pp. 72–74]]）。

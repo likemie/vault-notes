@@ -7,10 +7,10 @@ aliases:
 summary: "中国对香港和澳门特别行政区的宪制框架；国安法后官方解释向单一制授权与主权绝对从属转变，同时在粤港澳大湾区跨越三个关税区与三种法律体系，依托四螺旋协同探索高教集群与要素跨境流动创新。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 21
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - region/hong-kong
   - region/china
@@ -20,6 +20,7 @@ tags:
   - theme/transnational-education
   - theme/regional-development
 related_concepts:
+  - "[[Patriotism]]"
   - "[[International Branch Campus]]"
   - "[[General Education]]"
   - "[[Heterogeneity]]"
@@ -29,6 +30,7 @@ related_concepts:
   - "[[Theoretical Standpoint]]"
   - "[[International Education Hubs]]"
   - "[[Transnational Education]]"
+  - "[[Alienation]]"
 related_theories:
   - "[[Triple Helix]]"
 related_methods:
@@ -48,7 +50,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-25'
-updated: 2026-11-11
+updated: 2026-12-31
 ---
 
 ---
@@ -58,7 +60,7 @@ updated: 2026-11-11
 
 > [!concept-lens|notitle] 概念透镜
 > - **指向机制** 探讨单一制国家如何通过非对称授权与行政关税边界安排，一方面实现主权政治重塑，另一方面跨越制度差异整合全球高端智力与产业创新要素。
-> - **分析用途** 帮助研究者透视特区教育自主权收缩与爱国主义课程重构，同时解析粤港澳高水平大学[[International Branch Campus|跨境合作办学]]、科研资金流动与资质互认的协同机制。
+> - **分析用途** 帮助研究者透视特区教育自主权收缩与[[Patriotism|爱国主义]]课程重构，同时解析粤港澳高水平大学[[International Branch Campus|跨境合作办学]]、科研资金流动与资质互认的协同机制。
 > - **概念边界** 该制度不授予特区固有的独立或自决权，其高度自治权派生于中央授权；在区域协同中，三地法律与关税体制差异对要素自由流通仍构成制度性摩擦。
 
 > [!citation-card|notitle] 宪法第 31 条与基本法授权
@@ -175,4 +177,4 @@ updated: 2026-11-11
 > - [[Argument_Qu_2024_IJED|Qu and Dai (2024)]] — 阐述一国两制、三个关税区与三种法律体系下大湾区如何依托四螺旋协同突破制度摩擦，构建多核协同的高教与科技创新枢纽。
 > - [[Argument_Vickers_2024_CE|Vickers (2024)]] — 详细剖析一国两制解释在 2020 年后通识科向公社科教材演化过程中由契约自治向单一制绝对授权的重构逻辑。
 > - [[Argument_Xu_2024_CE|Xu (2024)]] — 运用中心-边缘治理框架，梳理一国两制下香港中国历史课程自主权在实质与形式自治间的演变史。
-> - [[Argument_Yan_2025_JCS|Yan and Morris (2025)]] — 探讨一国两制制度收紧下特区青年的政治认同疏离与社会化应对机制。
+> - [[Argument_Yan_2025_JCS|Yan and Morris (2025)]] — 探讨一国两制制度收紧下特区青年的政治认同[[Alienation|疏离]]与社会化应对机制。
