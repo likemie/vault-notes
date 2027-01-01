@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 0
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 15
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "c. 571 BCE"
 died: ""
 lifespan: "c. 571 BCE"
@@ -22,13 +22,28 @@ tags:
   - field/chinese-philosophy
   - theme/chinese-philosophy
   - theory/taoism
-related_concepts: []
+related_concepts:
+  - "[[Wu Wei]]"
+  - "[[Datong]]"
+  - "[[Xiaokang]]"
+  - "[[Ritual Propriety]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Confucius]]"
+  - "[[Zhuangzi]]"
+  - "[[Mozi]]"
+  - "[[Plato]]"
+  - "[[Han Fei]]"
+  - "[[Mencius]]"
+  - "[[Xunzi]]"
+related_facts:
+  - "[[Hundred Schools of Thought]]"
+related_arguments:
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
 created: 2027-01-01
@@ -59,7 +74,7 @@ updated: 2027-01-01
 > > 我无为而民自化，我好静而民自正，我无事而民自富，我无欲而民自朴。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 55)]]
 
 > [!person-thesis] 主张二｜社会从道的时代逐级滑落为德、仁、义、礼，礼治标志着忠信之薄与祸乱之始
-> 面对从[[Datong|大同]]到[[Xiaokang|小康]]的历史变迁，老子拒绝将其视为文明进步，认为道德一旦滑坡便无法止住。自“大道既隐”之后，社会依次经历失道而后德、失德而后仁、失仁而后义、失义而后礼的退化过程，与周公讲德、孔子讲仁、[[Mencius|孟子]]讲义、[[Xunzi|荀子]]讲礼的先秦思想演进相呼应。在老子看来，最高治理境界应如“太上，下知有之”（或“不知有之”），一旦落入亲誉、畏惧乃至相互侮辱的层面，便已步入乱世。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 52–53, 72)]]
+> 面对从[[Datong|大同]]到小康的历史变迁，老子拒绝将其视为文明进步，认为道德一旦滑坡便无法止住。自“大道既隐”之后，社会依次经历失道而后德、失德而后仁、失仁而后义、失义而后礼的退化过程，与周公讲德、孔子讲仁、[[Mencius|孟子]]讲义、[[Xunzi|荀子]]讲礼的先秦思想演进相呼应。在老子看来，最高治理境界应如“太上，下知有之”（或“不知有之”），一旦落入亲誉、畏惧乃至相互侮辱的层面，便已步入乱世。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 52–53, 72)]]
 >
 > > [!thesis-quote] 《老子·第三十八章》（易中天转引）
 > > 失道而后德，失德而后仁，失仁而后义，失义而后礼；夫礼者，忠信之薄，而乱之首。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 72)]]

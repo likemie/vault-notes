@@ -8,22 +8,33 @@ aliases:
 summary: "先秦政治哲学中关于统治者克制干预的治理原则，在老子、庄子、孔子与韩非体系中分别演化为小政府大社会、无政府自然自由、道德垂拱而治与集权法治专制四种形态。"
 type: concept
 domain: "chinese-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 11
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - region/china
   - field/chinese-philosophy
   - theme/chinese-philosophy
   - theme/political-philosophy
-related_concepts: []
+related_concepts:
+  - "[[Xiaokang]]"
+  - "[[Datong]]"
+  - "[[Shangtong]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Laozi]]"
+  - "[[Zhuangzi]]"
+  - "[[Confucius]]"
+  - "[[Han Fei]]"
+  - "[[Mozi]]"
+related_facts:
+  - "[[Hundred Schools of Thought]]"
+related_arguments:
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
 created: 2027-01-01
@@ -33,7 +44,7 @@ updated: 2027-01-01
 ---
 
 > [!def] Wu Wei
-> 无为（Wu Wei）是先秦诸子围绕最高统治者如何施政而形成的核心政治理念，字面指统治者克制具体作为与行政干预，但在道、儒、法三家内部指向截然不同的权力结构与社会目标，分别表现为[[Laozi|老子]]的“不治之治”、[[Zhuangzi|庄子]]的“无政府自然”、[[Confucius|孔子]]的“垂拱而治”与[[Han Fei|韩非]]的“无为的专制”。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 52–62)]]
+> 无为（Wu Wei）是[[Hundred Schools of Thought|先秦诸子]]围绕最高统治者如何施政而形成的核心政治理念，字面指统治者克制具体作为与行政干预，但在道、儒、法三家内部指向截然不同的权力结构与社会目标，分别表现为[[Laozi|老子]]的“不治之治”、[[Zhuangzi|庄子]]的“无政府自然”、[[Confucius|孔子]]的“垂拱而治”与[[Han Fei|韩非]]的“无为的专制”。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 52–62)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 统治者减少或放弃亲力亲为的直接干预，使社会秩序依靠民众自治、自然本性、道德感召或既定法令自行运转。
@@ -41,7 +52,7 @@ updated: 2027-01-01
 > - **边界** 无为在不同学派中对应不同制度前提，脱离权力结构与目标取向笼统谈论无为，容易混淆道家自由主义与法家极权专制。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 57, 60–62)]]
 
 > [!citation-card|notitle] 关键表述
-> 老子是“以无为求有为”，庄子是“以无为求无为”，墨子是“以有为求有为”。至于“以有为求无为”，则将由禅宗来代表。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 57)]]
+> 老子是“以无为求有为”，庄子是“以无为求无为”，[[Mozi|墨子]]是“以有为求有为”。至于“以有为求无为”，则将由禅宗来代表。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 57)]]
 
 > [!boundary]- 概念边界
 > - 不等于单纯的放任不管 — 在老子与韩非那里，君主无为分别是为了换取民众自治大治或维系君主绝对权威与安全，具有明确的政治目的。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 55–60)]]
@@ -55,7 +66,7 @@ updated: 2027-01-01
 > | 核心表述 | 无为而治、无为而无不为 | 上如标枝，民如野鹿 | 垂拱而治、为政以德 | 明君无为于上，群臣悚惧乎下 |
 > | 政府与中心 | 有政府无作为，无中心 | 无政府，抗拒权力中心 | 道德中心（北极星） | 权力中心（中央集权） |
 > | 运转机制 | 寡欲、三不原则、愚民以致民自化 | 顺应自然与自由，彻底不干预 | 执政者道德表率感召民众 | 寄治乱于法术，人不治而法来治 |
-> | 社会形态 | 小政府，大社会 | 自然自由的无政府状态 | 礼乐教化的宗法小康社会 | 蜂王与工蜂式的蜂蚁社会 |
+> | 社会形态 | 小政府，大社会 | 自然自由的无政府状态 | 礼乐教化的宗法[[Xiaokang\|小康社会]] | 蜂王与工蜂式的蜂蚁社会 |
 
 ---
 

@@ -1,0 +1,115 @@
+---
+title: Mohism
+aliases:
+  - 墨家
+  - 墨家学派
+summary: "战国初期由墨子创立的先秦核心学派，认同儒家以爱救世的使命，但痛斥礼乐虚伪与差等仁爱，以功利实用与严密逻辑倡导无差别兼爱，终因缺乏信仰与常情根基而衰落。"
+type: person
+subtype: school
+person_region: "china"
+person_related_count: 12
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
+cssclasses:
+  - person-page
+nationality: china
+born: "c. 450 BCE"
+died: ""
+lifespan: "c. 450 BCE"
+tags:
+  - school-of-thought
+  - region/china
+  - field/chinese-philosophy
+  - theme/chinese-philosophy
+related_concepts:
+  - "[[Axial Age]]"
+  - "[[Impartial Love]]"
+  - "[[Benevolence]]"
+  - "[[Ritual Propriety]]"
+related_theories: []
+related_methods: []
+related_instruments: []
+related_persons:
+  - "[[Mozi]]"
+  - "[[Confucius]]"
+  - "[[Mencius]]"
+  - "[[Zhuangzi]]"
+  - "[[Han Fei]]"
+related_facts:
+  - "[[Hundred Schools of Thought]]"
+related_arguments:
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
+confidence: medium
+status: draft
+created: 2027-01-01
+updated: 2027-01-01
+---
+
+---
+
+> [!person-profile] 学派档案
+> - **学术重镇与发源** 战国初期兴起于[[Axial Age|轴心时代]]第二阶段，为[[Hundred Schools of Thought|先秦诸子]]影响最大的四大学派之一，率先向儒家发起正面挑战。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 25)]]
+> - **领军人物与代表学者** 创始人为[[Mozi|墨子]]（约前 468–约前 379），后学继承其逻辑辩难与反儒传统并编撰《墨子》部分篇目（如《非儒》）。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 25–26, 29)]]
+> - **核心研究纲领** 与儒家共享世界有救、药方是爱、以救世为己任三点前提，但坚决反对礼乐与有差等的仁爱；立足功利与实用（天下之利、庶民之用），以严密逻辑推演主张不分亲疏尊卑的兼爱。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 25–28, 36)]]
+> - **代表性理论贡献** 提出[[Impartial Love|兼爱]]与兼相爱、交相利的社会秩序方案，形成《非乐》《非命》《非儒》三大批判。
+
+> [!citation-card] 学派定位的关键来源
+> 墨子跟孔子有三点相同：这世界有救，救世的药方就是爱，应该以救世为己任。这是墨家与道家和法家的不同。但，墨子反对仁爱，也反对礼乐。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 25)]]
+
+---
+
+> [!timeline] 学派演进里程碑
+> - **战国初期（轴心时代第二阶段）** [[Mozi|墨子]]创立墨家，与苏格拉底同时代，率先反孔并提出无差别兼爱，开启儒墨正面交锋。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 25–26)]]
+> - **战国中后期** 墨家后学以巫马子之辩与陈蔡困厄故事强化对儒家逻辑漏洞与礼乐虚伪的批判；同时在重实用、讲功利层面上与法家形成跨阵营同情。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 25–28, 36, 38)]]
+> - **秦汉之际** 因兼爱缺乏终极信仰与人之常情支撑而一落千丈，在历史竞争中败给儒家，但其社会理想仍留存于华夏集体思想遗产之中。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 28, 38)]]
+
+---
+
+> [!ref-table] 墨家核心理论基石与解释逻辑
+> | 理论基石 | 核心论断与假设 | 解释机制与运作逻辑 | 经验表征与现实映射 |
+> |:---|:---|:---|:---|
+> | **无差别兼爱（[[Impartial Love]]）** | 爱应不分男女老少、亲疏远近、尊卑贵贱，一视同仁 | 以普遍互爱替代血缘差等，避免由近及远滑向自私自利 | 与儒家亲亲之爱形成直接对立（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 26–27]]） |
+> | **天下之利与庶民之用** | 兼爱之所以必需，在于其实用功效而非空洞道德说教 | 做到兼相爱、交相利，则诸侯不战、大夫不掠、庶民不相残 | 语言质朴重实用，连韩非亦借秦伯嫁女、买椟还珠为其辩护（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 36, 38]]） |
+> | **反礼乐与逻辑归谬** | 礼乐繁琐虚伪，差等之爱在逻辑上必然导致自我毁灭 | 通过巫马子之辩将差等仁爱推至爱己胜亲、损人利己与宣扬必死 | 《非乐》《非命》《非儒》三大批判与陈蔡吃猪换酒故事（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 25–28]]） |
+
+> [!work-line] 学派代表性经典文献
+> - **战国时期 — 《墨子》** 收录墨子及后学思想；《非乐》《非命》《非儒》构成三大批判，《耕柱》载巫马子之辩，《兼爱中》阐发兼相爱、交相利。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 26, 28–29, 36, 38)]]
+
+---
+
+> [!person-network] 学术网络与师承
+> - **开创者** [[Mozi|墨子]] — 墨家创始人，反孔三剑客之首。
+> - **主要论敌** [[Confucius|孔子]]、[[Mencius|孟子]] — 围绕礼乐存废与仁爱／兼爱展开核心论战。
+> - **跨学派对照者** [[Zhuangzi|庄子]]、[[Han Fei|韩非]] — 庄子一并批判儒墨救世道德，韩非与墨家共享功利实用取向但否定兼爱之治国实效。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 31, 36–37)]]
+
+---
+
+> [!debates] 学术争议
+>
+> > [!axis] 逻辑自洽 vs 人性常情根基
+> > 围绕墨家兼爱为何逻辑严密却在历史上迅速衰落展开讨论。
+> >
+> > - **墨家逻辑推演** 借巫马子之辩直击儒家差等之爱可能滑向爱己胜亲的死穴。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 27–28)]]
+> > - **[[Mencius|孟子]]与易中天** 指出兼爱既无西方博爱所依凭的上帝信仰，又违背爱兄之子胜于邻人之子的人之常情，沦为无根之木。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 26–28)]]
+
+> [!warning] 解释局限与未解问题
+> 墨家始终未能说清人们凭什么必须毫无差别地爱所有人；脱离天然亲情与终极信仰支撑，使其学说在历史实践中难以为继，同时亦遭法家质疑无法制止现实犯罪与杀戮。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 27–28, 37)]]
+
+---
+
+> [!entry-map] 条目关联
+> | 条目 | 类型 | 贡献与关联 |
+> |:-----|:-----|:-----------|
+> | [[Impartial Love]] | 概念 | 墨家核心伦理与社会救世主张 |
+> | [[Benevolence]] | 概念 | 墨家集中批判的儒家差等之爱 |
+> | [[Ritual Propriety]] | 概念 | 墨家以《非乐》《非儒》猛烈抨击的礼乐制度 |
+> | [[Mozi]] | 人物 | 墨家学派创始人 |
+> | [[Confucius]] | 人物 | 墨家首要批判对象 |
+> | [[Mencius]] | 人物 | 从人之常情反击墨家兼爱的儒家代表 |
+> | [[Han Fei]] | 人物 | 与墨家共享功利实用立场却否定兼爱实效的法家代表 |
+> | [[Hundred Schools of Thought]] | 事件 | 墨家率先反孔并推动先秦诸子争鸣展开 |
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]分析墨家与儒家的共识分歧、兼爱的逻辑优势及因脱离常情而衰落的原因。

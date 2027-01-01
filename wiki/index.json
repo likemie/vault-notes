@@ -224,6 +224,15 @@
     ]
   },
   {
+    "title": "Collapse of Ritual and Music",
+    "type": "concept",
+    "path": "wiki/concepts/chinese-philosophy/Collapse of Ritual and Music.md",
+    "aliases": [
+      "礼坏乐崩",
+      "三年之丧"
+    ]
+  },
+  {
     "title": "Confucian Tutoring Style",
     "type": "concept",
     "path": "wiki/concepts/chinese-philosophy/Confucian Tutoring Style.md",
@@ -38652,6 +38661,14 @@
     ]
   },
   {
+    "title": "Yang Zhu",
+    "type": "person",
+    "path": "wiki/persons/china/Yang Zhu.md",
+    "aliases": [
+      "杨朱"
+    ]
+  },
+  {
     "title": "Yu Wei",
     "type": "person",
     "path": "wiki/persons/china/Yu Wei.md",
@@ -38687,6 +38704,24 @@
       "庄子",
       "庄周",
       "Chuang Tzu"
+    ]
+  },
+  {
+    "title": "Zigong",
+    "type": "person",
+    "path": "wiki/persons/china/Zigong.md",
+    "aliases": [
+      "子贡",
+      "端木赐"
+    ]
+  },
+  {
+    "title": "Zilu",
+    "type": "person",
+    "path": "wiki/persons/china/Zilu.md",
+    "aliases": [
+      "子路",
+      "仲由"
     ]
   },
   {
@@ -41390,6 +41425,25 @@
     ]
   },
   {
+    "title": "Confucianism",
+    "type": "person",
+    "path": "wiki/persons/schools/Confucianism.md",
+    "aliases": [
+      "儒家",
+      "儒学",
+      "儒家学派"
+    ]
+  },
+  {
+    "title": "Daoism",
+    "type": "person",
+    "path": "wiki/persons/schools/Daoism.md",
+    "aliases": [
+      "道家",
+      "道家学派"
+    ]
+  },
+  {
     "title": "Frankfurt School",
     "type": "person",
     "path": "wiki/persons/schools/Frankfurt School.md",
@@ -41397,6 +41451,24 @@
       "法兰克福学派",
       "法兰克福社会研究所",
       "Institut für Sozialforschung"
+    ]
+  },
+  {
+    "title": "Legalism",
+    "type": "person",
+    "path": "wiki/persons/schools/Legalism.md",
+    "aliases": [
+      "法家",
+      "法家学派"
+    ]
+  },
+  {
+    "title": "Mohism",
+    "type": "person",
+    "path": "wiki/persons/schools/Mohism.md",
+    "aliases": [
+      "墨家",
+      "墨家学派"
     ]
   },
   {
@@ -48286,6 +48358,17 @@
     "path": "wiki/facts/china/Wuhu Ruhua.md",
     "aliases": [
       "五胡入华"
+    ],
+    "subtype": "event"
+  },
+  {
+    "title": "Zhou Ding-Gui System",
+    "type": "fact",
+    "path": "wiki/facts/china/Zhou Ding-Gui System.md",
+    "aliases": [
+      "周代列鼎列簋制度",
+      "列鼎列簋制度",
+      "周代鼎簋制度"
     ],
     "subtype": "event"
   },

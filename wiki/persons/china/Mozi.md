@@ -8,7 +8,7 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 15
+person_related_count: 17
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Axial Age]]"
   - "[[Impartial Love]]"
   - "[[Benevolence]]"
+  - "[[Shangtong]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Red Tape]]"
   - "[[Ritual Propriety]]"
@@ -40,6 +41,7 @@ related_facts:
   - "[[Hundred Schools of Thought]]"
 related_arguments:
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
@@ -60,7 +62,7 @@ updated: 2027-01-01
 ---
 
 > [!work-line] 主要著作
-> - **先秦 — 《墨子》** 收录墨子及墨家后学言论，其中《非乐》《非命》《非儒》构成对礼乐、天命与儒学的三大批判（学界普遍认为《非儒》非墨子本人所作），《兼爱中》阐述“兼相爱，交相利”，《耕柱》记载巫马子之辩[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 26, 28–29, 36, 38)]]；《公输》《非攻上》《鲁问》记述止楚攻宋与批判侵略战争，《非乐上》《天志下》《尚贤上》《尚贤下》《节用中》阐述按劳分配与机会均等，《尚同上》《尚同中》建构逐级尚同机制，《备城门》《备高临》《备梯》记载城守器械与弟子禽滑釐事迹[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 41–51, 67–69)]]。
+> - **先秦 — 《墨子》** 收录墨子及墨家后学言论，其中《非乐》《非命》《非儒》构成对礼乐、天命与儒学的三大批判（学界普遍认为《非儒》非墨子本人所作），《兼爱中》阐述“兼相爱，交相利”，《耕柱》记载巫马子之辩[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 26, 28–29, 36, 38)]]；《公输》《非攻上》《鲁问》记述止楚攻宋与批判侵略战争，《非乐上》《天志下》《尚贤上》《尚贤下》《节用中》阐述按劳分配与机会均等，《[[Shangtong|尚同]]上》《尚同中》建构逐级尚同机制，《备城门》《备高临》《备梯》记载城守器械与弟子禽滑釐事迹[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 41–51, 67–69)]]。
 
 ---
 

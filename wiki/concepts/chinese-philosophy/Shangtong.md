@@ -8,7 +8,7 @@ aliases:
 summary: "墨家为解决平等社会中意见分歧而设计的自下而上统一思想与权威机制，要求下级绝对服从上级并最终统一于天子，导致墨家准军事团体滑向极权专制与蜂蚁社会。"
 type: concept
 domain: "chinese-philosophy"
-related_count: 0
+related_count: 8
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -17,13 +17,21 @@ tags:
   - field/chinese-philosophy
   - theme/chinese-philosophy
   - theme/political-philosophy
-related_concepts: []
+related_concepts:
+  - "[[Discourse]]"
+  - "[[Wu Wei]]"
+  - "[[Impartial Love]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Mozi]]"
+  - "[[Han Fei]]"
+related_facts:
+  - "[[Hundred Schools of Thought]]"
+related_arguments:
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
 created: 2027-01-01
@@ -38,7 +46,7 @@ updated: 2027-01-01
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 以层层向上统一意志的方式消解社会分歧，形成绝对服从的垂直权力链条。
 > - **用途** 用于解释墨家何以从追求公平正义与人人平等的“社会主义”理想出发，却在组织实践上滑向独裁与蜂蚁社会。
-> - **边界** 虽然允许下级向上级反映意见，但最高思想权、话语权与裁判权完全垄断于最高领袖，实质上属于强制义务而非民主权利。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 68–69)]]
+> - **边界** 虽然允许下级向上级反映意见，但最高思想权、[[Discourse|话语]]权与裁判权完全垄断于最高领袖，实质上属于强制义务而非民主权利。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 68–69)]]
 
 > [!citation-card|notitle] 关键表述
 > 墨法两家，终于殊途同归。尽管那蜂蚁社会，墨家的是民间团体，法家的是国家组织；墨家是为了平等，法家是为了集权。但最终会走向专制，是一样的。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 69)]]
@@ -55,7 +63,7 @@ updated: 2027-01-01
 > | 裁决依据 | 逐级统一于上级意志，最终服从天子与上天 | 奉公法、废私术，君臣上下动无非法 |
 > | 实践载体 | 民间准军事团体（巨子与墨者） | 中央集权国家组织（君主与官僚） |
 > | 价值初衷 | 维护公平正义与人人平等 | 维护中央集权与军国秩序 |
-> | 最终形态 | 极权主义与绝对权威下的蜂蚁社会 | 无为专制下的蜂蚁社会 |
+> | 最终形态 | 极权主义与绝对权威下的蜂蚁社会 | [[Wu Wei\|无为]]专制下的蜂蚁社会 |
 
 ---
 

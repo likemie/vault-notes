@@ -8,7 +8,7 @@ aliases:
 summary: "《礼记·礼运》提出的先秦理想公有社会图景，以天下为公、选贤与能、无为安宁为特征，为儒、墨、道三家所共同向往，但在历史进程中因物质匮乏与文明演进让位于小康社会。"
 type: concept
 domain: "chinese-philosophy"
-related_count: 0
+related_count: 8
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -17,13 +17,21 @@ tags:
   - field/chinese-philosophy
   - theme/confucian-political-thought
   - theme/social-ideal
-related_concepts: []
+related_concepts:
+  - "[[Social Imaginary]]"
+  - "[[Xiaokang]]"
+  - "[[Wu Wei]]"
+  - "[[Impartial Love]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Laozi]]"
+related_facts:
+  - "[[Hundred Schools of Thought]]"
+related_arguments:
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
 created: 2027-01-01
@@ -36,7 +44,7 @@ updated: 2027-01-01
 > 大同（Datong）是出自《礼记·礼运》的中国古典理想社会图景，以“大道之行也，天下为公”为核心原则，描绘了一个财产与权力公有、人们讲诚信爱和平、选贤与能、弱势群体有所照料、路不拾遗且夜不闭户的“道的时代”。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 70–72)]]
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 以公有制与自然和谐为特征的前国家理想社会，代表先秦儒、墨、道三家能够产生共鸣的最高社会想象。
+> - **含义** 以公有制与自然和谐为特征的前国家理想社会，代表先秦儒、墨、道三家能够产生共鸣的最高[[Social Imaginary|社会想象]]。
 > - **用途** 用于对照[[Xiaokang|小康社会]]（天下为家），分析中国古典思想如何理解从原始公有到文明国家的演进及其道德代价。
 > - **边界** 大同在现实历史中伴随极度物质匮乏，既缺乏现实复归条件，也被法家和儒家视作一去不复返的远古阶段。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 71–74)]]
 
@@ -44,7 +52,7 @@ updated: 2027-01-01
 > 什么是大同？什么是小康？按照儒家的说法，前者“天下为公”，后者“天下为家”。天下为公，就是公有；天下为家，就是家有。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 71)]]
 
 > [!boundary]- 概念边界
-> - 区别于 [[Xiaokang|小康]] — 大同是“天下为公”的道的时代；小康则是夏以后财产家有、职位世袭、筑城制礼的“天下为家”文明时代。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 71–72)]]
+> - 区别于 小康 — 大同是“天下为公”的道的时代；小康则是夏以后财产家有、职位世袭、筑城制礼的“天下为家”文明时代。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 71–72)]]
 > - 区别于后世理想化的富足乌托邦 — 原始大同之世之所以路不拾遗、夜不闭户，现实原因在于物质极度匮乏，无物可偷。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 73)]]
 
 ---
@@ -54,7 +62,7 @@ updated: 2027-01-01
 > |---|---|---|
 > | 所有制与权力归属 | 天下为公（财产与权力公有） | 天下为家（财产家有、职位世袭，家天下） |
 > | 道德与时代定位 | 道的时代（大道之行） | 德的时代（大道既隐），文明时代 |
-> | 秩序维系方式 | 讲信修睦、选贤与能、无为自安 | 筑城池、立礼义、分领地、家国一体 |
+> | 秩序维系方式 | 讲信修睦、选贤与能、[[Wu Wei\|无为]]自安 | 筑城池、立礼义、分领地、家国一体 |
 > | 历史评价张力 | 道德纯朴但物质匮乏且难以复归 | 伴随阴谋、战争与道德代价，却是进入文明的进步与现实中道 |
 
 ---

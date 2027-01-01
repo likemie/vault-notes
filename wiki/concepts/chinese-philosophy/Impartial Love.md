@@ -7,7 +7,7 @@ aliases:
 summary: "墨家学派核心伦理与社会主张，倡导不分亲疏远近、尊卑贵贱的无差别之爱，以兼相爱、交相利实现天下太平，但因缺乏先验信仰或人性常情根基而在与儒家仁爱的历史竞争中衰落。"
 type: concept
 domain: "chinese-philosophy"
-related_count: 11
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -20,6 +20,7 @@ related_concepts:
   - "[[Benevolence]]"
   - "[[Difference Principle]]"
   - "[[Sage]]"
+  - "[[Wu Wei]]"
   - "[[Ritual Propriety]]"
 related_theories: []
 related_methods: []
@@ -33,6 +34,7 @@ related_facts:
   - "[[Hundred Schools of Thought]]"
 related_arguments:
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
@@ -95,7 +97,7 @@ updated: 2027-01-01
 > [!critique|notitle] 外部批评
 > - **儒家常情反驳** [[Mencius|孟子]]质问墨家信徒是否真能像爱兄长之子那样爱邻人之子，指出无差别之爱违背人之常情。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 28)]]
 > - **法家实效否定** [[Han Fei|韩非]]指出，即便先王爱民如子，民众依然犯罪、君王依然杀人，无论兼爱还是仁爱在治国实践中均无实效，唯有威胁利诱与严刑峻法管用。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 37)]]
-> - **道家根源与常情批评** [[Zhuangzi|庄子]]将儒墨道德一并视为引发盗贼与世道大乱的根源，提出“[[Sage|圣人]]不死，大盗不止”，主张不爱与无为[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 31–32)]]；庄子学派进一步批评墨家苦行践履“反天下之心”，强行推行则“天下不堪”[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 50)]]。
+> - **道家根源与常情批评** [[Zhuangzi|庄子]]将儒墨道德一并视为引发盗贼与世道大乱的根源，提出“[[Sage|圣人]]不死，大盗不止”，主张不爱与[[Wu Wei|无为]][[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 31–32)]]；庄子学派进一步批评墨家苦行践履“反天下之心”，强行推行则“天下不堪”[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 50)]]。
 
 ---
 

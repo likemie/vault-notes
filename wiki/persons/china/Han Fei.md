@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 14
+person_related_count: 19
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -23,16 +23,20 @@ tags:
 related_concepts:
   - "[[Axial Age]]"
   - "[[Benevolence]]"
+  - "[[Wu Wei]]"
   - "[[Impartial Love]]"
   - "[[Pragmatic Paradigm]]"
+  - "[[Sage]]"
   - "[[Junzi]]"
   - "[[Ritual Propriety]]"
+  - "[[Shangtong]]"
 related_theories:
   - "[[Utilitarianism]]"
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Xunzi]]"
+  - "[[Laozi]]"
   - "[[Mozi]]"
   - "[[Zhuangzi]]"
   - "[[Confucius]]"
@@ -40,6 +44,7 @@ related_facts:
   - "[[Hundred Schools of Thought]]"
 related_arguments:
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
@@ -51,7 +56,7 @@ updated: 2027-01-01
 
 > [!person-profile] 人物档案
 > - **身份位置** 战国晚期法家代表人物，[[Axial Age|轴心时代]]第三阶段思想家，与[[Xunzi|荀子]]同处于古希腊退出后的先秦收尾阶段。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 38)]]
-> - **核心角色** 老子思想向下分流形成的狭义法家代表，与[[Mozi|墨子]]、[[Zhuangzi|庄子]]并称为反孔三剑客，在平民与功利成为主旋律的时代举起庶人剑。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 12, 33, 37–38)]]
+> - **核心角色** [[Laozi|老子]]思想向下分流形成的狭义法家代表，与[[Mozi|墨子]]、[[Zhuangzi|庄子]]并称为反孔三剑客，在平民与功利成为主旋律的时代举起庶人剑。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 12, 33, 37–38)]]
 > - **代表贡献** 提出内容与形式的矛盾论以否定[[Benevolence|仁爱]]和礼乐；以军国之利与君主之用为尺度，论证威胁利诱与严刑峻法的治国实效。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 34–38)]]
 
 > [!citation-card] 人物定位的关键来源
@@ -60,7 +65,7 @@ updated: 2027-01-01
 ---
 
 > [!work-line] 主要著作
-> - **战国晚期 — 《韩非子》** 善用寓言与逻辑推演阐述法家治国主张；《难一》载矛盾故事，《外储说左上》载秦伯嫁女、买椟还珠，《解老》论和氏之璧与隋侯之珠，《五蠹》以楚良民、鲁孝子与不成器浪子批判仁爱孝悌并主张清除“五蠹之民”，《说林上》载伍子胥脱身故事[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 34–38)]]；《扬权》《主道》《大体》《有度》系统阐发君主无为、中央集权、寄治乱于法术与“动无非法”的法治专制[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 59–63, 68)]]。
+> - **战国晚期 — 《韩非子》** 善用寓言与逻辑推演阐述法家治国主张；《难一》载矛盾故事，《外储说左上》载秦伯嫁女、买椟还珠，《解老》论和氏之璧与隋侯之珠，《五蠹》以楚良民、鲁孝子与不成器浪子批判仁爱孝悌并主张清除“五蠹之民”，《说林上》载伍子胥脱身故事[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 34–38)]]；《扬权》《主道》《大体》《有度》系统阐发君主[[Wu Wei|无为]]、中央集权、寄治乱于法术与“动无非法”的法治专制[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 59–63, 68)]]。
 
 ---
 
@@ -80,7 +85,7 @@ updated: 2027-01-01
 > 韩非吸收[[Laozi|老子]]的权谋并将其转化为中央集权下的强者权谋，提出君主[[Wu Wei|无为]]的三大理由：无为方能独尊（裁判员不当运动员）、明智（君闲而臣忙）且安全（掩藏底牌令群臣战战兢兢，即“明君无为于上，群臣悚惧乎下”）。与[[Confucius|孔子]]“道德中心”不同，韩非以君主为“权力中心”（“事在四方，要在中央”），主张清除儒生、侠士、食客、纵横家与工商业者“五蠹之民”，仅留农民、战士与管理官员，并“寄治乱于法术，托是非于赏罚”，实现“人不专制，法来专制”与“法律及君主面前人人平等”。这一国家主义体制最终塑造成君主如蜂王蚁后、臣民如工蜂工蚁的蜂蚁社会。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 59–66, 68)]]
 >
 > > [!thesis-quote] 《韩非子·扬权》《韩非子·主道》（易中天转引）
-> > 事在四方，要在中央。圣人执要，四方来效。……明君无为于上，群臣竦（悚）惧乎下。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 60)]]
+> > 事在四方，要在中央。[[Sage|圣人]]执要，四方来效。……明君无为于上，群臣竦（悚）惧乎下。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 60)]]
 
 ---
 

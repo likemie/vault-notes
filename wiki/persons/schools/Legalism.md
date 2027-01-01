@@ -1,0 +1,113 @@
+---
+title: Legalism
+aliases:
+  - 法家
+  - 法家学派
+summary: "战国时期兴起并由韩非集大成的先秦核心学派，从老子思想反向分流而出；以内容与形式矛盾论及忠孝冲突彻底否定仁爱、兼爱与礼乐，主张在平民功利时代以军国之利、威胁利诱与严刑峻法治国。"
+type: person
+subtype: school
+person_region: "china"
+person_related_count: 12
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
+cssclasses:
+  - person-page
+nationality: china
+born: "c. 350 BCE"
+died: ""
+lifespan: "c. 350 BCE"
+tags:
+  - school-of-thought
+  - region/china
+  - field/chinese-philosophy
+  - theme/chinese-philosophy
+related_concepts:
+  - "[[Axial Age]]"
+  - "[[Benevolence]]"
+  - "[[Ritual Propriety]]"
+  - "[[Impartial Love]]"
+related_theories: []
+related_methods: []
+related_instruments: []
+related_persons:
+  - "[[Han Fei]]"
+  - "[[Laozi]]"
+  - "[[Zhuangzi]]"
+  - "[[Confucius]]"
+  - "[[Mozi]]"
+related_facts:
+  - "[[Hundred Schools of Thought]]"
+related_arguments:
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
+confidence: medium
+status: draft
+created: 2027-01-01
+updated: 2027-01-01
+---
+
+---
+
+> [!person-profile] 学派档案
+> - **学术重镇与发源** 战国时期由商鞅至[[Han Fei|韩非]]逐步成熟，于[[Axial Age|轴心时代]]第三阶段（古希腊退出后）后来居上，为[[Hundred Schools of Thought|先秦诸子]]影响最大的四大学派之一。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 38)]]
+> - **领军人物与代表学者** 先驱包括商鞅，狭义法家代表人物为[[Han Fei|韩非]]（约前 280–前 233），在思想渊源上系承[[Laozi|老子]]思想朝与杨朱、[[Zhuangzi|庄子]]相反方向分流而成。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 33, 38)]]
+> - **核心研究纲领** 立足战国晚期平民与功利时代精神，讲军国之利与君主之用；以内容与形式矛盾论否定儒家仁礼，以忠孝冲突与犯罪事实否定一切道德之爱，主张以威胁利诱与严刑峻法的庶人剑治国。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 34–38)]]
+> - **代表性理论贡献** 确立内容与形式矛盾论、国家利益高于家庭孝悌的忠孝冲突诊断，以及基于人性畏惧心理的法治威慑路线。
+
+> [!citation-card] 学派定位的关键来源
+> 因为韩非之所处，已是战国晚期。这时，历史已经从贵族和君子的时代，变成了平民和小人的时代。理想主义成为绝响，功利主义和实用主义才是主旋律。从商鞅到韩非，法家后来居上成为新时代的代言人，正是时代精神所使然。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 38)]]
+
+---
+
+> [!timeline] 学派演进里程碑
+> - **战国中前期** 商鞅开启法家变革实践，推动功利与实用取向在列国竞争中崛起。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 38)]]
+> - **战国晚期（轴心时代第三阶段）** [[Han Fei|韩非]]作为狭义法家代表，承老子思想反向分流并融合寓言与逻辑，彻底否定仁爱、兼爱与礼乐，以严刑峻法的庶人剑成为战国晚期时代精神代言人。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 33–38)]]
+
+---
+
+> [!ref-table] 法家核心理论基石与解释逻辑
+> | 理论基石 | 核心论断与假设 | 解释机制与运作逻辑 | 经验表征与现实映射 |
+> |:---|:---|:---|:---|
+> | **内容与形式矛盾论** | 内容与形式互为矛盾，本质至美之物无需外饰 | 仁爱越需礼乐装饰越证明其丑陋，礼乐只是给仁爱遮丑的虚假工具 | 矛盾、秦伯嫁女、买椟还珠、和氏之璧与隋侯之珠（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 34–36]]） |
+> | **军国之利与忠孝冲突** | 仁爱与兼爱既无法止罪，又直接损害国家军政利益 | 家庭孝悌与国家忠诚根本对立，国之忠臣反为父之逆子、父之孝子反为国之叛徒 | 楚良民举报父偷羊被杀、鲁孝子临阵逃脱反获举荐（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 36–37]]） |
+> | **威慑治国（庶人剑）** | 驱使民众守法的关键在于让人害怕与利益权衡，而非道德感化 | 以威胁利诱与严刑峻法约束行为，实现军国之利与君主之用 | 浪子畏官府抓捕变乖、伍子胥以构陷威胁迫使守关吏放人（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, p. 37]]） |
+
+> [!work-line] 学派代表性经典文献
+> - **战国晚期 — 《韩非子》** 法家集大成之作，《难一》《外储说左上》《解老》阐发内容与形式矛盾论，《五蠹》《说林上》以忠孝冲突与威慑事例论证严刑峻法之实效。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 34–38)]]
+
+---
+
+> [!person-network] 学术网络与师承
+> - **核心代表** [[Han Fei|韩非]] — 狭义法家代表人物，反孔三剑客之一。
+> - **思想源头与分流者** [[Laozi|老子]]、[[Zhuangzi|庄子]] — 法家与狭义道家同承老子思想而流向相反方向。
+> - **主要论敌与跨阵营对照** [[Confucius|孔子]]、[[Mozi|墨子]] — 与儒家在内容形式前提及忠孝立场上彻底对立；与墨家虽立场对立却因共享功利实用取向而相互同情。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 33–38)]]
+
+---
+
+> [!debates] 学术争议
+>
+> > [!axis] 军国法治实用 vs 道德理想主义维系
+> > 围绕战国晚期法家后来居上后，实用法治与儒墨道理想主义各自承担何种历史功能展开评估。
+> >
+> > - **法家实用立场** 指出战国晚期已变为平民与小人的时代，唯有军国之利与严刑峻法切中现实需求。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 37–38)]]
+> > - **易中天的文明史评价** 肯定法家主张同为华夏集体智慧组成部分，但强调正是儒、墨、道三家未必实现的理想主义，才保证中华文明免于像亚述与罗马文明那样随帝国崩溃而消亡。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 38)]]
+
+> [!warning] 解释局限与未解问题
+> 法家将治国完全诉诸威胁利诱、严刑峻法与君主之用，虽契合战国晚期的现实竞争，却脱离了维系文明长久存续的理想主义价值支撑；在逻辑上亦与儒家内容形式统一论前提错位而难以对话。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 36–38)]]
+
+---
+
+> [!entry-map] 条目关联
+> | 条目 | 类型 | 贡献与关联 |
+> |:-----|:-----|:-----------|
+> | [[Benevolence]] | 概念 | 法家以内容形式矛盾论与忠孝冲突彻底否定的儒家核心价值 |
+> | [[Ritual Propriety]] | 概念 | 法家斥为给仁爱遮丑的虚假形式装饰 |
+> | [[Impartial Love]] | 概念 | 与法家共享功利实用取向但被韩非否定其实效的墨家主张 |
+> | [[Han Fei]] | 人物 | 狭义法家代表人物 |
+> | [[Laozi]] | 人物 | 法家与狭义道家共同的思想源头 |
+> | [[Mozi]] | 人物 | 与法家在功利实用层面上相互同情的墨家创始人 |
+> | [[Hundred Schools of Thought]] | 事件 | 法家在战国晚期后来居上、举起庶人剑参与思想争鸣 |
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]以庶人剑定位法家，分析韩非的矛盾论、忠孝冲突批判及战国晚期法家后来居上的时代动因。
