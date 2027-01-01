@@ -45,7 +45,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2027-01-01
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 ---
@@ -69,9 +69,9 @@ updated: 2027-01-01
 ---
 
 > [!actor-grid] 权力—立场矩阵
-> - **儒家（[[Confucius|孔子]]、[[Mencius|孟子]]、[[Xunzi|荀子]]）** 主张世界有救，以出于天性的[[Benevolence|仁爱]]为药方、以礼乐为制度保证，秉持“知其不可而为之”的士人担当[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 17, 19–23)]]；在权力归属上，孟子提出[[People Above the Ruler|民贵君轻]]与“名为天授，实为民授”，坚决捍卫民权[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 82–86, 105)]]。
-> - **墨家（[[Mozi|墨子]]）** 认同以爱救世，但反对礼乐与有差等的仁爱，以功利实用立场主张无差别的[[Impartial Love|兼爱]]与“兼相爱，交相利”[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 25–28, 36)]]；在公私权之争中主张公权、为天下谋，却因人治尚同忽视个人权利而滑向全民特务社会[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 94–96, 105)]]。
-> - **道家（[[Yang Zhu|杨朱]]、老子、[[Zhuangzi|庄子]]）** 认为治为乱之源、越救越没救，主张不救才有救、相忘于江湖与先存诸己而后存诸人[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 30–33)]]；其中杨朱以[[Yang Zhu's Doctrine of Private Rights|一毛不拔]]与墨子针锋相对，维护个人私权并反对横私，最终在天下为公处与墨子殊途同归[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 98, 103–105)]]。
+> - **儒家（[[Confucius|孔子]]、[[Mencius|孟子]]、[[Xunzi|荀子]]）** 主张世界有救，以出于天性的[[Benevolence|仁爱]]为药方、以礼乐为制度保证，秉持“知其不可而为之”的士人担当[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 17, 19–23)]]；在权力归属上，孟子提出[[People Above the Ruler|民贵君轻]]与“名为天授，实为民授”，坚决捍卫民权[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 82–86, 105)]]；在人生意义上，孟子倡[[Dazhangfu|大丈夫]]傲骨与养浩然之气，孔子以[[Tianming|天命]]为道义使命、践行有为而无求[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 114–118, 123–128)]]。
+> - **墨家（[[Mozi|墨子]]）** 认同以爱救世，但反对礼乐与有差等的仁爱，以功利实用立场主张无差别的[[Impartial Love|兼爱]]与“兼相爱，交相利”[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 25–28, 36)]]；在公私权之争中主张公权、为天下谋，却因人治尚同忽视个人权利而滑向全民特务社会[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 94–96, 105)]]；在人生观上秉持万事莫贵于义，并借[[Minggui|明鬼]]赏罚威慑不义之人[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 119–122, 127)]]。
+> - **道家（[[Yang Zhu|杨朱]]、老子、[[Zhuangzi|庄子]]）** 认为治为乱之源、越救越没救，主张不救才有救、相忘于江湖与先存诸己而后存诸人[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 30–33)]]；其中杨朱以[[Yang Zhu's Doctrine of Private Rights|一毛不拔]]与墨子针锋相对，维护个人私权并反对横私，最终在天下为公处与墨子殊途同归[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 98, 103–105)]]；在人生意义上，杨朱看透生死、主张且趣当生，庄子则跳出孔墨求有用前提，以[[Usefulness of the Useless|无用之用]]与率性自由确立生命与自由的最高价值[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 109–113, 129–136)]]。
 > - **法家（[[Han Fei|韩非]]）** 否定仁爱、兼爱与礼乐的治国实效，主张以威胁利诱和严刑峻法实现军国之利[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 34–38)]]；在权力归属上坚决保护君权至上，以[[Fa Shu Shi|刑德二柄与势术法]]两面三刀建成无民权的蜂蚁社会[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 90–92, 105)]]。
 
 ---
@@ -92,11 +92,16 @@ updated: 2027-01-01
 > | [[People Above the Ruler]] | Concept | 孟子捍卫民权高于君权与民授合法性的核心主张 |
 > | [[Fa Shu Shi]] | Concept | 韩非法家护持君权至上的刑德二柄与势术法治术体系 |
 > | [[Yang Zhu's Doctrine of Private Rights]] | Concept | 杨朱维护个人私权与反对横私的早期人权宣言，激发杨墨之争 |
+> | [[Dazhangfu]] | Concept | 孟子以天下三达尊、士人傲骨与养浩然之气确立的大丈夫人格理想（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04\|易中天, 2016, pp. 114–118]]） |
+> | [[Minggui]] | Concept | 墨子以鬼神赏贤罚暴护持万事莫贵于义的外在威慑学说（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04\|易中天, 2016, pp. 119–122]]） |
+> | [[Tianming]] | Concept | 孔子将天命界定为道义使命与有为而无求的人生观（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04\|易中天, 2016, pp. 123–128]]） |
+> | [[Usefulness of the Useless]] | Concept | 庄子超功利的无用保生与率性自由生命哲学（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04\|易中天, 2016, pp. 129–136]]） |
 > | [[Confucius]] | Person | 百家争鸣的思想起点与共同辩难对象 |
 > | [[Mozi]] | Person | 墨家创始人，反孔三剑客之一 |
 > | [[Yang Zhu]] | Person | 道家开山鼻祖，与墨子构成公权与私权的正反两面 |
 > | [[Zhuangzi]] | Person | 狭义道家代表，反孔三剑客之一 |
+> | [[Hui Shi]] | Person | 名家代表人物，与庄子在濠梁之辩等对话中展开哲学交锋（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04\|易中天, 2016, pp. 110–112, 131]]） |
 > | [[Han Fei]] | Person | 狭义法家代表，反孔三剑客之一 |
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]梳理儒墨道法救世交锋，在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|第三章]]剖析孟韩（民权与君权）及墨杨（公权与私权）两组对立。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]、[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|第三章]]与[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|第四章]]梳理儒墨道法救世交锋、君民公私权对立，以及诸子围绕活着为什么的人生观争鸣。

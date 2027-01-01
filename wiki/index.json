@@ -484,6 +484,17 @@
     ]
   },
   {
+    "title": "Qiwulun",
+    "type": "concept",
+    "path": "wiki/concepts/chinese-philosophy/Qiwulun.md",
+    "aliases": [
+      "齐物论",
+      "齐物",
+      "物无贵贱",
+      "Equalization of Things"
+    ]
+  },
+  {
     "title": "Refined Mastery",
     "type": "concept",
     "path": "wiki/concepts/chinese-philosophy/Refined Mastery.md",
@@ -600,6 +611,19 @@
     ]
   },
   {
+    "title": "Tiandao",
+    "type": "concept",
+    "path": "wiki/concepts/chinese-philosophy/Tiandao.md",
+    "aliases": [
+      "天道",
+      "天道无为",
+      "天道自为",
+      "天行有常",
+      "制天命而用之",
+      "Way of Heaven"
+    ]
+  },
+  {
     "title": "Tianming",
     "type": "concept",
     "path": "wiki/concepts/chinese-philosophy/Tianming.md",
@@ -633,6 +657,20 @@
     ]
   },
   {
+    "title": "Weakness Overcoming Strength",
+    "type": "concept",
+    "path": "wiki/concepts/chinese-philosophy/Weakness Overcoming Strength.md",
+    "aliases": [
+      "弱者生存",
+      "柔弱胜刚强",
+      "刚亡而弱存",
+      "弱之胜强",
+      "上善若水",
+      "为之下",
+      "正言若反"
+    ]
+  },
+  {
     "title": "Wu Wei",
     "type": "concept",
     "path": "wiki/concepts/chinese-philosophy/Wu Wei.md",
@@ -652,6 +690,15 @@
       "小康之家",
       "xiaokang society",
       "peaceful and prosperous society"
+    ]
+  },
+  {
+    "title": "Xiaoyaoyou",
+    "type": "concept",
+    "path": "wiki/concepts/chinese-philosophy/Xiaoyaoyou.md",
+    "aliases": [
+      "逍遥游",
+      "Free and Easy Wandering"
     ]
   },
   {
@@ -38779,6 +38826,17 @@
     ]
   },
   {
+    "title": "Sunzi",
+    "type": "person",
+    "path": "wiki/persons/china/Sunzi.md",
+    "aliases": [
+      "孙子",
+      "孙武",
+      "Sun Wu",
+      "Sun Tzu"
+    ]
+  },
+  {
     "title": "Suyan Pan",
     "type": "person",
     "path": "wiki/persons/china/Suyan Pan.md",
@@ -48459,6 +48517,17 @@
       "诸子百家",
       "先秦诸子",
       "九流十家"
+    ],
+    "subtype": "event"
+  },
+  {
+    "title": "Imperial Posthumous Honors of Confucius",
+    "type": "fact",
+    "path": "wiki/facts/china/Imperial Posthumous Honors of Confucius.md",
+    "aliases": [
+      "历代帝王追封孔子",
+      "孔子历代追封",
+      "至圣先师追封史"
     ],
     "subtype": "event"
   },
@@ -65677,6 +65746,11 @@
     "title": "Argument_Yi_2016_ZhejiangLiteratureArt_Ch04",
     "type": "argument",
     "path": "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch04.md"
+  },
+  {
+    "title": "Argument_Yi_2016_ZhejiangLiteratureArt_Ch05",
+    "type": "argument",
+    "path": "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch05.md"
   },
   {
     "title": "Argument_Zhang_2023_PHEI",

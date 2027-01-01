@@ -57,6 +57,7 @@ updated: 2027-01-02
 > 天命是使命，不是宿命。……儒家虽然主张“有为”，却并不主张“有求”。他们是“有为而无求”。……总之，成事在天，谋事在人。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 125–126)]]
 
 > [!boundary]- 概念边界
+> - 区别于[[Tiandao|天道]] — 孔子讲天命而只关心“命”（包括表现为生死的性命，以及表现为贫富、贵贱、穷达的命运），不讨论自然规律层面的天道；战国晚期[[Xunzi|荀子]]进一步提出“制天命而用之”，主张人类主动掌控和利用自然。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 161–162, 165)]]
 > - 区别于消极宿命论 — 墨子在《非命中》《公孟》中指责天命论是暴君与懒汉推卸责任的借口、会导致统治者不听治与百姓不从事；孔子天命观恰恰催生“知其不可而为之”的强烈使命感。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 123–125)]]
 > - 区别于墨子[[Minggui|明鬼]]论 — 孔子对鬼神“敬鬼神而远之”，把命运交给天、只求问心无愧；墨子重功利实用、追求必成，把结果交给鬼神。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 123, 127)]]
 
@@ -97,9 +98,10 @@ updated: 2027-01-02
 > | [[Minggui]] | 概念 | 墨子批天命而讲明鬼，与孔子敬鬼神而远之、讲天命形成人生观对照 |
 > | [[Junzi]] | 概念 | 孔子以“不知命，无以为君子也”将知天命列为君子人格的必备条件 |
 > | [[Usefulness of the Useless]] | 概念 | 孔墨皆主张入世做事、追求有用，[[Zhuangzi\|庄子]]则以无用与自由超脱二者 |
+> | [[Tiandao]] | 概念 | 孔子讲天命不讲天道，荀子以“天道自为”与“制天命而用之”拓展儒家天人观（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天, 2016, pp. 161–165]]） |
 > | [[Confucianism]] | 学派 | 儒家核心人生观与道义担当精神的思想基石 |
 > | [[Confucius]] | 人物 | 该天命使命观的提出者与践行者 |
 > | [[Mozi]] | 人物 | 从功利与治世立场严厉批判天命论的先秦思想家 |
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|第四章]]辨析孔子天命观与墨子非命批判，阐明“天命即使命”“有为而无求”并梳理历代追封年表。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|第四章]]辨析孔子天命使命与有为无求，在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五章]]厘清性命/命运之别及与天道、荀子制天命的关系。

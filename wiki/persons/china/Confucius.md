@@ -224,3 +224,4 @@ updated: 2027-01-02
 > | [[Recontextualization]] | 概念 | 充当跨文化[[Policy Borrowing]]中[[Selective Affinity]]的思想资源。 |
 > | [[Confucian Learning Tradition]] | 理论 | 奠定东亚 2,500 年学习传统与社会伦理。 |
 > | [[Confucius Institute]] | 机构 | 以后世孔子之名建立的跨国语言文化与[[Educational Diplomacy\|教育外交]]旗舰载体。[[Argument_Custer_2021_AidData\|(Custer et al., 2021, pp. 24–27, 30–32)]] |
+> | [[Imperial Posthumous Honors of Confucius]] | 事件 | 汉平帝至清世祖十二朝历代追封，由褒成宣尼公、文宣王定格为至圣先师。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04\|(易中天, 2016, pp. 126–127)]] |

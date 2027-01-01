@@ -38,7 +38,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2027-01-01
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 ---
@@ -71,7 +71,7 @@ updated: 2027-01-01
 ---
 
 > [!feature] 核心要素
-> - **道家老子式无为（以无为求有为）** 认为天下大乱源于统治者多欲有为，主张以“不尚贤、不贵难得之货、不见可欲”三不原则与“虚其心，实其腹”压低社会欲望，通过“君不治则民自治”实现大治。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 53–57)]]
+> - **道家老子式无为（以无为求有为）** 认为天下大乱源于统治者多欲有为，主张以“不尚贤、不贵难得之货、不见可欲”三不原则与“虚其心，实其腹”压低社会欲望，通过“君不治则民自治”实现大治[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 53–57)]]。这一立场在“圣人不仁，以百姓为刍狗”中表述得更为冷峻：君主效法无情天地，对百姓不爱不恨、撒手不管（有别于践踏迫害），从而达成“君无为，则民自治；君无情，则民自富；君无能，则民自由”[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 153–154)]]。
 > - **道家庄子式无为（以无为求无为）** 将政府与领导视作树顶枝叶（“上如标枝”），存在却不管事，以此保证民众如野鹿般自然与自由，构成彻底的无政府主义。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 52, 57, 61)]]
 > - **儒家孔子式无为（道德垂拱）** 主张执政者以德为政、做出道德表率，如同北极星居其所而众星拱之，使良政自然而然形成。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 61)]]
 > - **法家韩非式无为（无为的专制）** 以中央集权与绝对权力为前提，君主为保持尊贵、明智与神秘安全而高居无为，仅行“使鸡司夜，令狸执鼠”的用人控权之责，具体治理悉数交由法令与赏罚执行。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 59–62)]]
@@ -105,4 +105,4 @@ updated: 2027-01-01
 > | [[Hundred Schools of Thought]] | 事件 | 围绕无为与有为的争论构成先秦诸子探讨理想社会的核心脉络 |
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|第二章]]辨析老子、庄子、孔子与韩非四种无为观，揭示道家无为如何转化为法家无为专制。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|第二章]]辨析四家无为观及道法转化，在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五章]]借“以百姓为刍狗”阐释老子君无为不管则民自治。
