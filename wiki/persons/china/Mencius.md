@@ -57,7 +57,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-22
-updated: 2026-12-14
+updated: 2027-01-01
 ---
 
 ---
@@ -83,28 +83,22 @@ updated: 2026-12-14
 
 ---
 
-> [!work-line] 主要著作
-> | 年份 | 著作 | 核心贡献 | 关联条目 |
-> |------|------|----------|----------|
-> | 战国时期 | 《孟子》（*Mencius*） | 由孟子及其弟子共同编纂，记录其治国与伦理辩论。被[[Zhu Xi\|朱熹]]编入“四书”，成为 1949 年以前每个中国学生和学者的必读书，亦为当代语文必修教材的核心语料[[Argument_Li_2012_Cambridge\|(Li, 2012, pp. 43–44)]][[Argument_Yu_2024_CE\|(Yu & Zhao, 2024, p. 67)]]。 | [[Confucian Learning Tradition]] |
-
 > [!thought-timeline] 思想发展
-> - **早期修养与承袭孔学 — 确立人性论问题意识** — 认为孔学预设了人与禽兽的本质区别，即人类内含的道德感，由此展开对性善论的系统论证[[Argument_Li_2012_Cambridge\|(Li, 2012, p. 42)]]。
-> - **游历诸侯与[[Four Sprouts\|四端]]说体系化 — 提出“自得之”与仁政** — 总结四种先天道德萌芽（[[Four Sprouts\|四端]]），主张道德自我完善对所有人开放，呼吁君主以仁义替代功利。
-> - **晚年著书立说 — 确立“[[Take the World Upon Oneself\|以天下为己任]]”的知识分子天职** — 将[[Self-Cultivation\|修身]]推扩展至政治与社会担当，奠定了儒家知识分子独立批判的精神传统[[Argument_Li_2012_Cambridge\|(Li, 2012, pp. 45–46)]]。
+> - **早期修养与承袭孔学 — 确立人性论问题意识** 认为孔学预设了人与禽兽的本质区别，即人类内含的道德感，由此展开对性善论的系统论证[[Argument_Li_2012_Cambridge|(Li, 2012, p. 42)]]。
+> - **游历诸侯与[[Four Sprouts|四端]]说体系化 — 提出“自得之”与仁政** 总结四种先天道德萌芽（[[Four Sprouts|四端]]），主张道德自我完善对所有人开放，呼吁君主以仁义替代功利；在与墨家信徒辩论时以常情反问捍卫儒家仁爱[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 28)]]。
+> - **晚年著书立说 — 确立“[[Take the World Upon Oneself|以天下为己任]]”的知识分子天职** 与弟子编纂《孟子》（*Mencius*），后被[[Zhu Xi|朱熹]]列入四书、成为科举必读与当代语文必修教材核心语料，将[[Self-Cultivation|修身]]推展至政治与社会担当，确立儒家知识分子独立批判的精神传统[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 43–46)]]; [[Argument_Yu_2024_CE|(Yu & Zhao, 2024, p. 67)]]。
 
 ---
 
-> [!claim] 核心思想
-> 孟子在三个关键维度上深化了[[Confucius\|孔子]]的学说：第一，提出“性善论”，将[[Self-Cultivation\|修身]]建立在人类先天的道德感之上；第二，归纳“[[Four Sprouts\|四端]]说”（恻隐、羞恶、辞让、是非），论证道德卓越并非精英特权，而是“人人皆可为尧舜”；第三，主张“[[Junzi\|君子]]深造之以道，欲其自得之也”，强调个人自主努力的终极责任，并确立了“[[Take the World Upon Oneself\|以天下为己任]]”的社会[[Critical Thinking Disposition\|批判精神]][[Argument_Li_2012_Cambridge\|(Li, 2012, pp. 42–46)]]。
-
-> [!citation-card] 关键表述：梁惠王问利与四端之说
-> 王何必曰利？亦有仁义而已矣。（《孟子·梁惠王上》）[[Argument_Li_2012_Cambridge\|(Li, 2012, p. 45)]]
-> 恻隐之心，人皆有之；羞恶之心，人皆有之；恭敬之心，人皆有之；是非之心，人皆有之。（《孟子·告子上》）[[Argument_Li_2012_Cambridge\|(Li, 2012, p. 42)]]
+> [!person-thesis] 主张一｜人性先天蕴含四端道德萌芽，人人皆可通过修身自得成圣
+> 孟子将[[Confucius|孔子]]学说建立在性善论的人性基础之上，归纳恻隐（仁）、羞恶（义）、辞让（礼）、是非（智）四种先天道德萌芽（[[Four Sprouts|四端]]），论证道德卓越向所有人开放（“人人皆可为尧舜”）；并主张“[[Junzi|君子]]深造之以道，欲其自得之也”，强调个体自主修身与“[[Take the World Upon Oneself|以天下为己任]]”的社会[[Critical Thinking Disposition|批判精神]]，在游说诸侯时痛批治国求利、倡导仁义。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 42–46)]]
 >
-> *“Why must your Majesty use the word 'profit'? What I have to offer are simply [[Benevolence]] and [[Rightness]].”*
+> > [!thesis-quote] 《孟子·梁惠王上》《孟子·告子上》（Li, 2012 转引）
+> > 王何必曰利？亦有仁义而已矣。恻隐之心，人皆有之；羞恶之心，人皆有之；恭敬之心，人皆有之；是非之心，人皆有之。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 42, 45)]]
+> >
+> > *“Why must your Majesty use the word 'profit'? What I have to offer are simply [[Benevolence]] and [[Rightness]].”*
 
-> [!framework-table] 孟子“四端说”与德目映射
+> [!framework-table] 孟子四端说与德目映射
 > | 先天萌芽（四端） | 心理表现 | 导出德目 |
 > |------------------|----------|----------|
 > | 恻隐之心 | 对他人苦难的同理共情（compassion） | → [[Benevolence]]（仁） |
@@ -121,7 +115,7 @@ updated: 2026-12-14
 > - **跨文化反思路径** — “[[Take the World Upon Oneself\|以天下为己任]]”的士人精神影响了后世知识分子；然而在当代[[Multiculturalism|多元文化]]研究中，少数民族与信教学生指出教材所渲染的“[[Self-Cultivation\|修身]]、齐家、治国、平天下”[[Discourse|话语]]带有强烈的男性主导（male-dominant）与政治精英压迫色彩，忽视了女性与少数族群的主体价值[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024, p. 69)]]。
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Li_2012_Cambridge\|Li (2012)]] — 系统分析孟子的性善论、四端说与自得之思想对东亚学习模型的奠基作用。
+> - [[Argument_Li_2012_Cambridge|Li (2012)]] — 系统分析孟子的性善论、四端说与自得之思想对东亚学习模型的深远影响。
 > - [[Argument_Yu_2024_CE\|Yu and Zhao (2024)]] — 揭示《孟子》在当代语文教材中作为[[Official Knowledge\|官方知识]]的呈现方式，以及少数民族与信教学生对其男权精英取向的批判解构。
 
 ---
@@ -129,8 +123,9 @@ updated: 2026-12-14
 > [!person-network] 关系网络
 > - **师承与精神宗师** — [[Confucius\|孔子]] — 继承并深化其仁学与[[Self-Cultivation\|修身]]思想。
 > - **理论继承者与阐发者** — [[Zhu Xi\|朱熹]] — 将《孟子》升格为“四书”之一，确立其在理学中的正统地位。
-> - **学术论敌** — [[Xunzi\|荀子]] — 提出“性恶论”，与孟子“性善论”构成中国思想史上最核心的人性论对立。
-> - **跨文化独立镜像** — [[Socrates\|苏格拉底]] — 均坚持独立教师身份，拒绝政治收编，以道德批评介入公共空间[[Argument_Li_2012_Cambridge\|(Li, 2012, p. 45)]]。
+> - **学术论敌** [[Xunzi|荀子]] — 提出性恶论，与孟子性善论构成中国思想史上最核心的人性论对立。
+> - **墨家论敌** [[Mozi|墨子]] — 孟子在《孟子·滕文公上》反问墨家信徒爱邻人之子能否同于爱兄之子，以人之常情反击墨家[[Impartial Love|兼爱]][[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 28)]]。
+> - **跨文化独立镜像** [[Socrates|苏格拉底]] — 均坚持独立教师身份，拒绝政治收编，以道德批评介入公共空间[[Argument_Li_2012_Cambridge|(Li, 2012, p. 45)]]。
 
 ---
 
@@ -139,8 +134,14 @@ updated: 2026-12-14
 > > [!axis] 人性善 vs 人性恶
 > > 围绕人性究竟是先天向善（内生发展）还是先天有恶（依赖外部教化）展开的古今大辩论。
 > >
-> > - **孟子（战国）** — 主张“性善论”，认为道德是人类天生的“[[Four Sprouts\|四端]]”萌芽，只需[[Self-Cultivation\|修身]]自得即可实现[[Argument_Li_2012_Cambridge\|(Li, 2012, p. 42)]]。
-> > - **[[Xunzi\|荀子]]（战国）** — 主张“性恶论”，认为人性充满趋利欲望，道德必须通过外部教化与礼法约束强行矫正。
+> > - **孟子（战国）** 主张性善论，认为道德是人类天生的[[Four Sprouts|四端]]萌芽，只需[[Self-Cultivation|修身]]自得即可实现[[Argument_Li_2012_Cambridge|(Li, 2012, p. 42)]]。
+> > - **[[Xunzi|荀子]]（战国）** 主张性恶论，认为人性充满趋利欲望，道德必须通过外部教化与礼法约束强行矫正。
+>
+> > [!axis] 儒家仁爱 vs 墨家兼爱
+> > 围绕救世之爱应以血缘亲情为起点的差等之爱，还是不分亲疏的无差别之爱展开辩论。
+> >
+> > - **孟子（战国）** 反问墨家信徒是否真能像爱兄长之子那样爱邻人之子，以人之常情维护儒家有源之水的仁爱[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 28)]]。
+> > - **[[Mozi|墨子]]（战国）** 主张不分亲疏尊卑的[[Impartial Love|兼爱]]，批判儒家差等之爱存在滑向自利的逻辑漏洞[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 26–28)]]。
 
 > [!critique] 批评索引
 > - [[Argument_Yu_2024_CE\|Yu and Zhao (2024)]] — 边缘学生批判指出，教材中宣传的孟子式“修身齐家治国平天下”构成了男权精英政治[[Discourse|话语]]，漠视女性角色，且将汉族精英的政治抱负包装为普遍的国族规范。

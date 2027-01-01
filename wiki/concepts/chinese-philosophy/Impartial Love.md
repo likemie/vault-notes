@@ -71,6 +71,7 @@ updated: 2027-01-01
 
 > [!feature] 核心要素
 > - **无[[Difference Principle|差别原则]]** 不分男女老少、亲疏远近、尊卑贵贱，要求以同等尺度对待所有社会成员。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 26–27)]]
+> - **公平正义与互爱互利** 兼爱拆解为“兼”（一视同仁，讲平等，平等即公平）与“交”（有来有往，讲互利，互利即正义），构成墨家反对侵略战争、倡导按劳分配与机会均等的价值旗帜。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 45–49)]]
 > - **功利与实用导向** 兼爱之所以必要，在于其能够实现“兼相爱，交相利”，从而制止诸侯征战、大夫掠夺与庶民相残，追求天下之利与庶民之用。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 36)]]
 > - **反礼乐立场** 墨家以兼爱救世的同时，拒斥儒家繁琐虚伪的礼乐制度，形成对礼乐、天命与儒学的系统批判。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 25–26)]]
 
@@ -94,7 +95,7 @@ updated: 2027-01-01
 > [!critique|notitle] 外部批评
 > - **儒家常情反驳** [[Mencius|孟子]]质问墨家信徒是否真能像爱兄长之子那样爱邻人之子，指出无差别之爱违背人之常情。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 28)]]
 > - **法家实效否定** [[Han Fei|韩非]]指出，即便先王爱民如子，民众依然犯罪、君王依然杀人，无论兼爱还是仁爱在治国实践中均无实效，唯有威胁利诱与严刑峻法管用。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 37)]]
-> - **道家根源批评** [[Zhuangzi|庄子]]将儒墨道德一并视为引发盗贼与世道大乱的根源，提出“[[Sage|圣人]]不死，大盗不止”，主张不爱与无为。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 31–32)]]
+> - **道家根源与常情批评** [[Zhuangzi|庄子]]将儒墨道德一并视为引发盗贼与世道大乱的根源，提出“[[Sage|圣人]]不死，大盗不止”，主张不爱与无为[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 31–32)]]；庄子学派进一步批评墨家苦行践履“反天下之心”，强行推行则“天下不堪”[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 50)]]。
 
 ---
 
@@ -110,4 +111,4 @@ updated: 2027-01-01
 > | [[Hundred Schools of Thought]] | 事件 | 兼爱与仁爱之争构成先秦诸子百家争鸣的重要理论交锋 |
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]比较兼爱与仁爱的起点、逻辑推演与人性根基，并解释墨家衰落的原因。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]比较兼爱与仁爱的逻辑与人性根基，在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|第二章]]阐发兼爱如何支撑墨家公平正义与平等社会理想。

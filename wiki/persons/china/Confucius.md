@@ -125,15 +125,19 @@ updated: 2027-01-01
 
 ---
 
-> [!claim] 核心思想
-> 孔子思想的核心主张聚焦于回答“如何成为一个人与达成人性卓越”。他将学习的终极目的定义为[[Self-Cultivation|修身]]，以仁为最高道德境界，以[[Junzi|君子]]为[[Paradigm|范式]]人格；在学习动能上将[[Heart and Mind for Wanting to Learn|好學心]]置于纯粹认知之上，在社会实践中以礼、孝与[[Action Better Than Words|行勝於言]]为纽带，构成了独立于政治体制的持久文化传统。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 37–41, 52–55)]]
+> [!person-thesis] 主张一｜学习的终极目的是修身成仁，以好学心与孝敬礼乐达成人性卓越
+> 孔子思想的核心主张聚焦于回答如何成为一个人与达成人性卓越。他将学习的终极目的定义为[[Self-Cultivation|修身]]，以仁为最高道德境界，以[[Junzi|君子]]为[[Paradigm|范式]]人格；在学习动能上将[[Heart and Mind for Wanting to Learn|好學心]]置于纯粹认知之上，在社会实践中以礼、孝与[[Action Better Than Words|行勝於言]]为纽带，构成了独立于政治体制的持久文化传统。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 37–41, 52–55)]]
+>
+> > [!thesis-quote] 《论语·雍也》《论语·为政》（Li, 2012 转引）
+> > 知之者不如好之者，好之者不如乐之者。今之孝者，是谓能养。至于犬马，皆能有养；不敬，何以别乎？[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 38, 52)]]
+> >
+> > *“They who know the truth are not equal to those who love it, and they who love it are not equal to those who delight in it.”*
 
-> [!citation-card] 乐学动能与孝敬伦理
-> 知之者不如好之者，好之者不如乐之者。（《论语·雍也》）[[Argument_Li_2012_Cambridge|(Li, 2012, p. 52)]]
+> [!person-thesis] 主张二｜以克己复礼为救世纲领，以出自天性的亲亲之爱作为礼乐的人性根据
+> 面对周制衰微与礼坏乐崩，孔子向颜回提出“克己复礼为仁；一日克己复礼，天下归仁焉”，以仁为核心价值、以礼为政治主张，并借宰予关于三年之丧的辩论指出爱必须得到回报（三年乃免于父母之怀），确立仁为礼乐之本、礼为仁之制度保证；即便明知“道之不行”，仍以“知其不可而为之”的士人担当周游列国。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 17, 19–23)]]
 >
-> 今之孝者，是谓能养。至于犬马，皆能有养；不敬，何以别乎？（《论语·为政》）[[Argument_Li_2012_Cambridge|(Li, 2012, p. 38)]]
->
-> *“They who know the truth are not equal to those who love it, and they who love it are not equal to those who delight in it.”*
+> > [!thesis-quote] 《论语·八佾》（易中天转引）
+> > 人而不仁，如礼何？人而不仁，如乐何？[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 23)]]
 
 ---
 
@@ -198,7 +202,7 @@ updated: 2027-01-01
 > | [[Heart and Mind for Wanting to Learn]] | 概念 | 确立好学心高于纯粹知之的情感动能。 |
 > | [[Action Better Than Words]] | 概念 | 提出讷言敏行与语言的社会协调性。 |
 > | [[Filial Piety]] | 概念 | 区分能养与有敬，确立孝为道德起点。 |
-> | [[Confucian Learning Tradition]] | 理论 | 奠定东亚 2,500 年学习传统与社会伦理。 |
 > | [[Official Knowledge]] | 概念 | 在当代教科书中被塑造成国家认同的正统基石。 |
 > | [[Recontextualization]] | 概念 | 充当跨文化[[Policy Borrowing]]中[[Selective Affinity]]的思想资源。 |
+> | [[Confucian Learning Tradition]] | 理论 | 奠定东亚 2,500 年学习传统与社会伦理。 |
 > | [[Confucius Institute]] | 机构 | 以后世孔子之名建立的跨国语言文化与[[Educational Diplomacy\|教育外交]]旗舰载体。[[Argument_Custer_2021_AidData\|(Custer et al., 2021, pp. 24–27, 30–32)]] |

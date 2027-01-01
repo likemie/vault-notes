@@ -234,6 +234,17 @@
     ]
   },
   {
+    "title": "Datong",
+    "type": "concept",
+    "path": "wiki/concepts/chinese-philosophy/Datong.md",
+    "aliases": [
+      "大同社会",
+      "大同",
+      "Great Unity",
+      "天下为公"
+    ]
+  },
+  {
     "title": "Establishing One's Will",
     "type": "concept",
     "path": "wiki/concepts/chinese-philosophy/Establishing One's Will.md",
@@ -438,6 +449,17 @@
     ]
   },
   {
+    "title": "Shangtong",
+    "type": "concept",
+    "path": "wiki/concepts/chinese-philosophy/Shangtong.md",
+    "aliases": [
+      "尚同",
+      "逐级尚同",
+      "identifying upward",
+      "conforming upward"
+    ]
+  },
+  {
     "title": "Take the World Upon Oneself",
     "type": "concept",
     "path": "wiki/concepts/chinese-philosophy/Take the World Upon Oneself.md",
@@ -474,6 +496,17 @@
       "同學",
       "learning peer",
       "learning friend"
+    ]
+  },
+  {
+    "title": "Wu Wei",
+    "type": "concept",
+    "path": "wiki/concepts/chinese-philosophy/Wu Wei.md",
+    "aliases": [
+      "无为而治",
+      "无为",
+      "effortless action",
+      "non-action"
     ]
   },
   {
@@ -38484,6 +38517,16 @@
     ]
   },
   {
+    "title": "Laozi",
+    "type": "person",
+    "path": "wiki/persons/china/Laozi.md",
+    "aliases": [
+      "老子",
+      "Lao Tzu",
+      "老聃"
+    ]
+  },
+  {
     "title": "Lu Liu",
     "type": "person",
     "path": "wiki/persons/china/Lu Liu.md",
@@ -65358,6 +65401,11 @@
     "title": "Argument_Yi_2016_ZhejiangLiteratureArt_Ch01",
     "type": "argument",
     "path": "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch01.md"
+  },
+  {
+    "title": "Argument_Yi_2016_ZhejiangLiteratureArt_Ch02",
+    "type": "argument",
+    "path": "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch02.md"
   },
   {
     "title": "Argument_Zhang_2023_PHEI",

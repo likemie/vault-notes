@@ -68,7 +68,7 @@ updated: 2027-01-01
 > |---|---|---|
 > | 章节 | 阅读线索 | 本地文件 |
 > | [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|第一章 这世界有救吗（6–38 页）]] | 从《[[Zhuangzi\|庄子]]·说剑》与[[Axial Age\|轴心时代]]切入，比较儒家[[Benevolence\|仁爱]]礼乐、墨家[[Impartial Love\|兼爱]]、庄子不救与[[Han Fei\|韩非]]严刑峻法四种救世与治国方案。 | [PDF](../../../../books/Yi_2016_ZhejiangLiteratureArt/Ch01.pdf) · [TXT](../../../../output/Yi_2016_ZhejiangLiteratureArt/Ch01.txt) |
-> | 第二章 哪个社会好（39–74 页） | 比较诸子关于公平、平等与社会秩序的构想。 | [PDF](../../../../books/Yi_2016_ZhejiangLiteratureArt/Ch02.pdf) · [TXT](../../../../output/Yi_2016_ZhejiangLiteratureArt/Ch02.txt) |
+> | [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02\|第二章 哪个社会好（39–74 页）]] | 比较墨家社会主义与[[Shangtong\|逐级尚同]]、[[Laozi\|老子]]与[[Zhuangzi\|庄子]]两种[[Wu Wei\|无为]]无政府、[[Han Fei\|韩非]]无为专制蜂蚁社会，以及儒家[[Datong\|大同]]与[[Xiaokang\|小康]]的中道构想。 | [PDF](../../../../books/Yi_2016_ZhejiangLiteratureArt/Ch02.pdf) · [TXT](../../../../output/Yi_2016_ZhejiangLiteratureArt/Ch02.txt) |
 > | 第三章 君权，民权，人权（75–107 页） | 围绕君主的权力与责任，讨论民众和个人在政治秩序中的位置。 | [PDF](../../../../books/Yi_2016_ZhejiangLiteratureArt/Ch03.pdf) · [TXT](../../../../output/Yi_2016_ZhejiangLiteratureArt/Ch03.txt) |
 > | 第四章 活着为什么（108–136 页） | 从不同的人生[[Student Attitude\|态度]]出发，比较行义、使命和个人自由。 | [PDF](../../../../books/Yi_2016_ZhejiangLiteratureArt/Ch04.pdf) · [TXT](../../../../output/Yi_2016_ZhejiangLiteratureArt/Ch04.txt) |
 > | 第五章 生存之道（137–169 页） | 从柔弱、用兵和自强等线索讨论诸子对生存处境的回答。 | [PDF](../../../../books/Yi_2016_ZhejiangLiteratureArt/Ch05.pdf) · [TXT](../../../../output/Yi_2016_ZhejiangLiteratureArt/Ch05.txt) |

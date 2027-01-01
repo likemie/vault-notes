@@ -5,6 +5,10 @@ aliases:
 summary: "儒学四项超越德目之一，指涵盖祭祀仪式、等级制度与日常人际交往的社会语法与行为规范，以仁爱为内在根本，通过个人化内化实现彼此承认、尊重与关怀。"
 type: concept
 domain: "chinese-philosophy"
+related_count: 0
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - region/china
   - theory/confucianism

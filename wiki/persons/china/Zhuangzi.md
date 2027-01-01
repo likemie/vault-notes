@@ -64,7 +64,7 @@ updated: 2027-01-01
 ---
 
 > [!work-line] 主要著作
-> - **战国时期 — 《庄子》** 以寓言与故事阐述道家哲学，其中《养生主》庖丁解牛等篇目成为东亚学习与技艺修养传统的核心思想资源[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 134–135)]]；《说剑》以天子剑、诸侯剑、庶人剑寓言成为[[Hundred Schools of Thought|先秦诸子]]争鸣的象征，《外物》《胠箧》《天运》《大宗师》《人间世》《在宥》则集中表达对儒墨礼乐道德的批判与无为救世观[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 8–9, 30–33)]]。
+> - **战国时期 — 《庄子》** 以寓言与故事阐述道家哲学，其中《养生主》庖丁解牛等篇目成为东亚学习与技艺修养传统的核心思想资源[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 134–135)]]；《说剑》以天子剑、诸侯剑、庶人剑寓言成为[[Hundred Schools of Thought|先秦诸子]]争鸣的象征，《外物》《胠箧》《天运》《大宗师》《人间世》《在宥》集中表达对儒墨礼乐道德的批判与无为救世观[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 8–9, 30–33)]]；《天地》以“上如标枝，民如野鹿”阐发彻底的无政府理想，《天下》批评墨家苦行“反天下之心”[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 50–52)]]。
 
 ---
 
@@ -80,6 +80,12 @@ updated: 2027-01-01
 > > [!thesis-quote] 《庄子·胠箧》《庄子·在宥》（易中天转引）
 > > 圣人不死，大盗不止。……贵以身于为天下，则可以托天下；爱以身于为天下，则可以寄天下。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 31, 33)]]
 
+> [!person-thesis] 主张三｜主张彻底无政府主义，以“上如标枝，民如野鹿”的无为保障自然与自由
+> 庄子及庄子学派反感并抗拒一切政府干预与权力中心，认为政府和领导最好不存在，即便无法取消也应形同虚设，如同树顶枝叶般存在却不管事，使民众像野鹿一样顺应自然、享有自由。与[[Laozi|老子]]“有政府，无作为”的“以无为求有为”不同，庄子追求的是“以无为求无为”的彻底无政府主义，并以“道的面前人人平等”回应平等问题。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 52, 57, 61, 66)]]
+>
+> > [!thesis-quote] 《庄子·天地》（易中天转引）
+> > 上如标枝，民如野鹿。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 52)]]
+
 ---
 
 > [!influence-path] 影响路径
@@ -91,7 +97,7 @@ updated: 2027-01-01
 > [!person-network] 关系网络
 > - **同时代思想家** [[Mencius|孟子]] — 同处于战国时期与[[Axial Age|轴心时代]]第二阶段，各自代表道家与儒家对人性、学习与修养路径的阐发。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 134)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 10)]]
 > - **批判对象** [[Confucius|孔子]]、[[Mozi|墨子]] — 庄子为反孔“三剑客”之一，并将儒墨救世道德一并斥为引发大乱的根源。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 12, 30–31)]]
-> - **同源分流者** [[Han Fei|韩非]] — 二者皆承老子思想而向相反方向分流，庄子沿杨朱方向形成狭义道家，韩非则形成狭义法家。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 33)]]
+> - **同源分流者** [[Laozi|老子]]、[[Han Fei|韩非]] — 庄子与韩非皆承老子思想而向相反方向分流；庄子沿杨朱方向形成狭义道家并主张无政府的“以无为求无为”，区别于老子“小政府，大社会”的“以无为求有为”，更与韩非的中央集权法家针锋相对。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 33)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 57, 61)]]
 
 ---
 
@@ -103,10 +109,11 @@ updated: 2027-01-01
 > | [[Learning Virtues]] | 概念 | 儒家学习美德与庄子技艺求道观在东亚学习传统中形成互补（[[Argument_Li_2012_Cambridge\|Li, 2012, p. 134]]）。 |
 > | [[Benevolence]] | 概念 | 指出亲亲之爱导致有亲有疏、有爱有恨，从根源否定儒家救世药方（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 31–32]]）。 |
 > | [[Ritual Propriety]] | 概念 | 借儒生盗墓寓言与“圣人不死，大盗不止”批判礼乐虚伪（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 30–31]]）。 |
+| [[Wu Wei]] | 概念 | 提出“上如标枝，民如野鹿”的彻底无政府主义与“以无为求无为”理想（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02\|易中天, 2016, pp. 52, 57]]）。 |
 > | [[Hundred Schools of Thought]] | 事件 | 反孔“三剑客”之一，在先秦救世之争中代表“不救才有救”的道家立场（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 12, 30–33]]）。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Li_2012_Cambridge|Li (2012)]] — 以《庄子》庖丁解牛寓言为核心案例，剖析东亚学习传统中通过长期专注实践达致“精”（Refined Mastery）的哲学根源（pp. 134–136）。
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]剖析庄子对儒墨礼乐道德的批判、“不救才有救”的逻辑及“先存诸己”的道家立场。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]剖析庄子批判儒墨与“不救才有救”立场，在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|第二章]]辨析其“上如标枝，民如野鹿”的彻底无政府主义。

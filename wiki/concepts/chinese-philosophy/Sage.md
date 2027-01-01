@@ -66,7 +66,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-22
-updated: 2026-12-03
+updated: 2027-01-01
 ---
 
 ---
@@ -196,6 +196,9 @@ updated: 2026-12-03
 > > - **传统政治道德主义** 认为执政者必须具备[[The Sublime|崇高]]的无私献身精神与清贫操守，道德教化是良政的根本保障。
 > > - **卡普与[[Lee Kuan Yew|李光耀]]的现代现实主义** 指出将公职人员预设为圣人是脱离实际的虚伪道德主义，必然导致平庸官僚盛行与富豪寡头垄断；唯有对标市场、给予公正回报才能吸纳顶尖实干人才。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|(Karp & Zamiska, 2025, pp. 180–183)]]
 
+> [!critique|notitle] 外部批评
+> - **道家对圣智道德的反讽批判** [[Zhuangzi|庄子]]在《庄子·胠箧》中借江洋大盗自称具备圣、勇、义、智、仁五德的寓言，指出世俗智慧与儒墨道德反为强盗所用，盗贼恰由圣人培养，提出“圣人不死，大盗不止”的激进批判。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 30–31)]]
+
 > [!warning|limits] 适用局限
 > 圣人概念在个体德性追求、精神成人与文化传统研究中具备深厚的感召力与解释力；但在设计现代公共政策、官僚薪酬体系与法律问责制度时，切忌直接以“圣人假设”替代制度性的监督、问责与权责对称机制。
 
@@ -228,6 +231,7 @@ updated: 2026-12-03
 > | [[Neo-Confucianism]] | 理论 | 理论推进[[Paradigm\|范式]]：程朱理学与陆王心学推动了圣人概念的平民化与心性化。 |
 > | [[Confucius]] | 人物 | 儒家学派创立者：确立圣人作为最高道德典范的经典地位。 |
 > | [[Mencius]] | 人物 | 性善论阐发者：提出“人皆可以为尧舜”，奠定人人成圣的内在潜能。 |
+> | [[Zhuangzi]] | 人物 | 道家批判者：以“圣人不死，大盗不止”反讽儒墨圣人道德为大盗所用（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 30–31]]）。 |
 > | [[Zhu Xi]] | 人物 | 理学集大成者：编纂《四书》并将大学八条目整合为普遍成圣的工夫体系。 |
 > | [[Wang Yangming]] | 人物 | 心学集大成者：以致良知与知行合一打破门第学问壁垒，实现平民化成圣。 |
 > | [[John Dewey]] | 人物 | 现代圣人典范：在五四时期被蔡元培等重塑为科学与民主[[Creativity\|创造力]]的现代圣人。 |
@@ -241,4 +245,5 @@ updated: 2026-12-03
 > - [[Argument_Li_2012_Cambridge|Li (2012)]] — 系统剖析儒家传统中圣人作为最高德性追求的[[Epistemology|认识论]]演进及其对东亚学习心理的影响（pp. 41–47, 144）。
 > - [[Argument_Schulte_2009_EncuentrosEducacion|Schulte (2009)]] — 探讨蔡元培等学者在跨文化交流中将[[John Dewey|杜威]]重塑为象征民主与科学的“现代圣人”（p. 75）。
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|Karp & Zamiska (2025, Ch. 16)]] — 批判将公职人员预设为圣人或神职人员的禁欲假设，论证权责对称薪酬的制度必要性（pp. 179–189）。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]解析《庄子·胠箧》“圣人不死，大盗不止”对儒墨圣人道德的激进批判（pp. 30–31）。
 
