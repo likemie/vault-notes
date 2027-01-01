@@ -267,6 +267,19 @@
     ]
   },
   {
+    "title": "Fa Shu Shi",
+    "type": "concept",
+    "path": "wiki/concepts/chinese-philosophy/Fa Shu Shi.md",
+    "aliases": [
+      "法术势",
+      "势术法",
+      "二柄",
+      "两面三刀",
+      "韩非治术",
+      "Legalist statecraft"
+    ]
+  },
+  {
     "title": "Familiarization",
     "type": "concept",
     "path": "wiki/concepts/chinese-philosophy/Familiarization.md",
@@ -378,6 +391,18 @@
       "学习美德",
       "Confucian learning virtues",
       "seven learning virtues"
+    ]
+  },
+  {
+    "title": "People Above the Ruler",
+    "type": "concept",
+    "path": "wiki/concepts/chinese-philosophy/People Above the Ruler.md",
+    "aliases": [
+      "民贵君轻",
+      "民为贵社稷次之君为轻",
+      "孟子民权观",
+      "名为天授实为民授",
+      "双重授权"
     ]
   },
   {
@@ -527,6 +552,17 @@
       "小康之家",
       "xiaokang society",
       "peaceful and prosperous society"
+    ]
+  },
+  {
+    "title": "Yang Zhu's Doctrine of Private Rights",
+    "type": "concept",
+    "path": "wiki/concepts/chinese-philosophy/Yang Zhu's Doctrine of Private Rights.md",
+    "aliases": [
+      "杨朱私权论",
+      "一毛不拔",
+      "存我为贵",
+      "横私"
     ]
   },
   {
@@ -65489,6 +65525,11 @@
     "title": "Argument_Yi_2016_ZhejiangLiteratureArt_Ch02",
     "type": "argument",
     "path": "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch02.md"
+  },
+  {
+    "title": "Argument_Yi_2016_ZhejiangLiteratureArt_Ch03",
+    "type": "argument",
+    "path": "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch03.md"
   },
   {
     "title": "Argument_Zhang_2023_PHEI",

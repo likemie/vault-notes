@@ -84,6 +84,12 @@ updated: 2027-01-01
 > > [!thesis-quote] 《墨子·尚贤上》《墨子·尚同中》（易中天转引）
 > > 官无常贵而民无终贱……上之所是，必亦是之；上之所非，必亦非之。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 49, 68)]]
 
+> [!person-thesis] 主张四｜以“为天下谋”反战求公却寄秩序于圣明人治，借“使人之耳目助己视听”滑向全民特务社会
+> 墨子与法家存在本质分歧：法家“为君主谋”，墨家则以“兴天下之利，除天下之害”为总纲“为天下谋”，曾以试刀砍头之喻警醒田和不要轻易动刀兼并他国（《墨子·鲁问》）。然而，墨子将天下大乱归结为“不相爱”与“无政长”两因，在以兼爱回应前者之余，以[[Shangtong|尚同]]回应后者，寄望于英明领导人统一全民意志。这一人治设计预先假设天子必然圣明兼爱，并称“天子之视听也神”；为解释天子如何知晓村民隐秘善恶，墨子又补充“使人之耳目助己视听”，在逻辑上必然导出卧底密报与全民特务社会，忽视个体权利与尊严。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 93–97)]]
+>
+> > [!thesis-quote] 《墨子·尚同中》（易中天转引）
+> > 天子之视听也神……使人之耳目助己视听。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, p. 96)]]
+
 ---
 
 > [!influence-path] 影响路径
@@ -91,7 +97,7 @@ updated: 2027-01-01
 > - **跨学派共振路径** 其功利主义与实用主义取向与[[Han Fei|韩非]]所代表的法家形成跨阵营同情，二者分别讲天下之利／庶民之用与军国之利／君主之用，韩非亦曾为《墨子》文风质朴重实用辩护。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 36, 38)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]分析墨子反孔与兼爱逻辑，在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|第二章]]剖析墨家社会主义理想、苦行衰落与逐级尚同导向蜂蚁社会的过程。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|第三章]]依次剖析墨子兼爱逻辑、墨家社会主义与逐级尚同，以及人治与“使人之耳目助己视听”何以导向特务社会。
 
 ---
 
@@ -99,11 +105,12 @@ updated: 2027-01-01
 > - **主要论敌** [[Confucius|孔子]] — 共享救世信念，但在礼乐制度与仁爱／兼爱问题上尖锐对立。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 25–27)]]
 > - **儒家辩驳者** [[Mencius|孟子]] — 通过反问爱邻人之子与爱兄之子是否相同，从人之常情反击墨家兼爱。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 28)]]
 > - **反孔同道与异途者** [[Zhuangzi|庄子]]、[[Han Fei|韩非]] — 同为直指孔子的三剑客；庄子反对救世并一并批判儒墨，韩非与墨子共享功利实用立场但否定兼爱之效。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 12, 31, 36–37)]]
+> - **公权与私权对立面** [[Yang Zhu|杨朱]] — 墨子为天下“一毛不留”主张公权，杨朱“一毛不拔”维护私权，墨家大弟子禽滑釐曾当面挑战杨朱；二者分道扬镳却在“天下为公”处殊途同归。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 98–100, 105)]]
 
 ---
 
 > [!critique] 批评索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|易中天 (2016)]] — 指出兼爱缺乏信仰与常情支撑成为无根之木（p. 28）；在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|第二章]]进一步指出墨家主张既无历史与人性依据又过于苦行“反天下之心”，且逐级尚同将平等诉求推向独裁与蜂蚁社会（pp. 50, 68–69）。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|易中天 (2016)]] — 指出兼爱缺乏信仰与常情支撑成为无根之木（p. 28）；在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|第二章]]指出墨家苦行“反天下之心”且逐级尚同滑向独裁（pp. 50, 68–69）；在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|第三章]]进一步指出墨子人治缺乏个人权利与尊严意识，“使人之耳目助己视听”在逻辑上导出全民特务社会（pp. 95–96）。
 
 ---
 
