@@ -88,7 +88,7 @@ updated: 2027-01-01
 > **无差别之爱的逻辑优势与人性困境** 围绕救世药方之争，墨家从逻辑自洽与社会实效论证兼爱优于仁爱，但儒家与后世思想史分析指出，脱离天然亲情与终极信仰的兼爱缺乏持久的人性支撑。
 
 > [!claim] 易中天
-> **无根之木的困境** 易中天指出，墨家通过巫马子之辩揭示了儒家差等之爱可能滑向爱自己超过爱双亲的逻辑死穴，展现出强大的推演能力；但[[Mencius|孟子]]以爱邻居的孩子能否与爱哥哥的孩子一样反问[[Mohist Juzi System|墨者]]，直击兼爱缺乏人性常情支撑的软肋。由于既无西方博爱所依赖的上帝信仰，又脱离亲亲之爱的天然情感基础，兼爱成为无根之木，最终导致墨家衰落而儒家胜出。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 27–28)]]
+> **无根之木的困境与人治尚同局限** 易中天指出，墨家通过巫马子之辩揭示了儒家差等之爱可能滑向爱自己超过爱双亲的逻辑死穴，展现出强大的推演能力；但[[Mencius|孟子]]以爱邻居的孩子能否与爱哥哥的孩子一样反问[[Mohist Juzi System|墨者]]，直击兼爱缺乏人性常情支撑的软肋。由于既无西方博爱所依赖的上帝信仰，又脱离亲亲之爱的天然情感基础，兼爱成为无根之木，最终导致墨家衰落而儒家胜出[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 27–28)]]。在社会治理层面，墨子虽以试刀之喻劝诫田和反战并针对“不相爱”开出兼爱药方，却同步针对“无政长”推出[[Shangtong|尚同]]人治，因只讲社会公平正义而忽视个人权利与尊严，最终仍滑向无民权的蜂蚁与特务社会[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 93–96)]]。
 
 ---
 
@@ -118,4 +118,4 @@ updated: 2027-01-01
 > | [[Hundred Schools of Thought]] | 事件 | 兼爱与仁爱之争构成先秦诸子百家争鸣的重要理论交锋 |
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]比较兼爱与仁爱的逻辑与人性根基，在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|第二章]]阐发兼爱如何支撑墨家公平正义与平等社会理想。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|第三章]]依次辨析兼爱与仁爱之争、公平正义理想，以及兼爱配尚同人治何以忽视个体权利。
