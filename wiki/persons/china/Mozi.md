@@ -8,10 +8,10 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 17
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 25
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "c. 468 BCE"
 died: "c. 379 BCE"
 lifespan: "c. 468 BCE – c. 379 BCE"
@@ -26,22 +26,30 @@ related_concepts:
   - "[[Shangtong]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Red Tape]]"
+  - "[[Yang Zhu's Doctrine of Private Rights]]"
+  - "[[Datong]]"
   - "[[Ritual Propriety]]"
 related_theories:
   - "[[Utilitarianism]]"
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Mohism]]"
   - "[[Socrates]]"
   - "[[Zhuangzi]]"
   - "[[Han Fei]]"
   - "[[Confucius]]"
+  - "[[Confucianism]]"
+  - "[[Daoism]]"
+  - "[[Legalism]]"
   - "[[Mencius]]"
+  - "[[Yang Zhu]]"
 related_facts:
   - "[[Hundred Schools of Thought]]"
 related_arguments:
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
@@ -52,12 +60,12 @@ updated: 2027-01-01
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 先秦墨家学派创始人，[[Axial Age|轴心时代]]第二阶段思想家，与[[Socrates|苏格拉底]]同时代。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 25)]]
+> - **身份位置** 先秦[[Mohism|墨家学派]]创始人，[[Axial Age|轴心时代]]第二阶段思想家，与[[Socrates|苏格拉底]]同时代。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 25)]]
 > - **核心角色** [[Hundred Schools of Thought|百家争鸣]]中第一个站出来公开反孔的挑战者，与[[Zhuangzi|庄子]]、[[Han Fei|韩非]]并称为直指[[Confucius|孔丘]]的三剑客。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 12, 25)]]
-> - **代表贡献** 提出无差别的[[Impartial Love|兼爱]]与“兼相爱，交相利”主张；在《墨子》中形成对礼乐、天命与儒学的三大批判。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 26, 36)]]
+> - **代表贡献** 提出无差别的[[Impartial Love|兼爱]]与“兼相爱，交相利”主张；在《墨子》中形成对礼乐、天命与[[Confucianism|儒学]]的三大批判。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 26, 36)]]
 
 > [!citation-card] 人物定位的关键来源
-> 墨子跟孔子有三点相同：这世界有救，救世的药方就是爱，应该以救世为己任。这是墨家与道家和法家的不同。但，墨子反对[[Benevolence|仁爱]]，也反对礼乐。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 25)]]
+> 墨子跟孔子有三点相同：这世界有救，救世的药方就是爱，应该以救世为己任。这是墨家与[[Daoism|道家]]和[[Legalism|法家]]的不同。但，墨子反对[[Benevolence|仁爱]]，也反对礼乐。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 25)]]
 
 ---
 
@@ -105,7 +113,7 @@ updated: 2027-01-01
 > - **主要论敌** [[Confucius|孔子]] — 共享救世信念，但在礼乐制度与仁爱／兼爱问题上尖锐对立。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 25–27)]]
 > - **儒家辩驳者** [[Mencius|孟子]] — 通过反问爱邻人之子与爱兄之子是否相同，从人之常情反击墨家兼爱。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 28)]]
 > - **反孔同道与异途者** [[Zhuangzi|庄子]]、[[Han Fei|韩非]] — 同为直指孔子的三剑客；庄子反对救世并一并批判儒墨，韩非与墨子共享功利实用立场但否定兼爱之效。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 12, 31, 36–37)]]
-> - **公权与私权对立面** [[Yang Zhu|杨朱]] — 墨子为天下“一毛不留”主张公权，杨朱“一毛不拔”维护私权，墨家大弟子禽滑釐曾当面挑战杨朱；二者分道扬镳却在“天下为公”处殊途同归。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 98–100, 105)]]
+> - **公权与私权对立面** [[Yang Zhu|杨朱]] — 墨子为天下“一毛不留”主张公权，杨朱“[[Yang Zhu's Doctrine of Private Rights|一毛不拔]]”维护私权，墨家大弟子禽滑釐曾当面挑战杨朱；二者分道扬镳却在“[[Datong|天下为公]]”处殊途同归。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 98–100, 105)]]
 
 ---
 

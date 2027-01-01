@@ -8,22 +8,34 @@ aliases:
 summary: "杨朱以“损一毫利天下不与也，悉天下奉一身不取也”为核心表述的个人权利与维权思想，主张保护未让渡的私权利、反对公权侵夺与“横私”霸占，并经由“公天下之身、公天下之物”通向天下为公。"
 type: concept
 domain: "chinese-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 12
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - region/china
   - field/chinese-philosophy
   - theme/chinese-philosophy
   - theme/political-philosophy
-related_concepts: []
+related_concepts:
+  - "[[Datong]]"
+  - "[[People Above the Ruler]]"
+  - "[[Shangtong]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Yang Zhu]]"
+  - "[[Mozi]]"
+  - "[[Mencius]]"
+  - "[[Mohism]]"
+  - "[[Han Fei]]"
+  - "[[Zhuangzi]]"
+related_facts:
+  - "[[Hundred Schools of Thought]]"
+related_arguments:
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
 created: 2027-01-01
@@ -33,11 +45,11 @@ updated: 2027-01-01
 ---
 
 > [!def] Yang Zhu's Doctrine of Private Rights
-> 杨朱私权论（Yang Zhu's Doctrine of Private Rights）是先秦思想家[[Yang Zhu|杨朱]]以“损一毫利天下不与也，悉天下奉一身不取也。人人不损一毫，人人不利天下，天下治矣”凝练而成的个体权利主张。该学说既拒绝统治者以天下名义侵犯个人私权（“一毛不拔”），也拒绝侵占他人与自然（“一毛不取”、反对“横私”），构成中国乃至世界历史上早期的人权宣言与维权声明。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 98–106)]]
+> [[Yang Zhu|杨朱]]私权论（Yang Zhu's Doctrine of Private Rights）是先秦思想家[[Yang Zhu|杨朱]]以“损一毫利天下不与也，悉天下奉一身不取也。人人不损一毫，人人不利天下，天下治矣”凝练而成的个体权利主张。该学说既拒绝统治者以天下名义侵犯个人私权（“一毛不拔”），也拒绝侵占他人与自然（“一毛不取”、反对“横私”），构成中国乃至世界历史上早期的人权宣言与维权声明。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 98–106)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 以个体生命与财产权益不可任意剥夺为底线，划定公权力与私权利的边界，同时禁止任何人蛮横占有天下之身与天下之物。
-> - **用途** 用于重估先秦“一毛不拔”所受的长期误解，解释为何公权力合法性源自私权利让渡，以及杨朱与墨子何以在公私权对立之外殊途同归于天下为公。
+> - **用途** 用于重估先秦“一毛不拔”所受的长期误解，解释为何公权力合法性源自私权利让渡，以及杨朱与[[Mozi|墨子]]何以在公私权对立之外殊途同归于[[Datong|天下为公]]。
 > - **边界** 该学说主张既不损己也不损人，反对公权力越界强夺，同时承认公民自愿奉献及按协议让渡部分权利（如军人、刑警、消防队员等职责）。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 101, 104–105)]]
 
 > [!citation-card|notitle] 关键表述
@@ -45,8 +57,8 @@ updated: 2027-01-01
 
 > [!boundary]- 概念边界
 > - 区别于狭隘自私 — 杨朱虽然“毫不利人”，但也“毫不损人”甚至“不损物”，主张“智之所贵，存我为贵；力之所贱，侵物为贱”，并反对“横私”霸占。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 104–105)]]
-> - 区别于[[People Above the Ruler|孟子民权观]] — 孟子捍卫笼而统之的整体民权，杨朱则进一步维护每个具体个人的私权利。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, p. 105)]]
-> - 区别于墨家公权观 — [[Mozi|墨子]]为天下“一毛不留”主张公权却忽视个体权利与尊严，杨朱“一毛不拔”则坚守私权底线。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 96, 98, 105)]]
+> - 区别于[[People Above the Ruler|孟子民权观]] — [[Mencius|孟子]]捍卫笼而统之的整体民权，杨朱则进一步维护每个具体个人的私权利。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, p. 105)]]
+> - 区别于[[Mohism|墨家]]公权观 — [[Mozi|墨子]]为天下“一毛不留”主张公权却忽视个体权利与尊严，杨朱“一毛不拔”则坚守私权底线。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 96, 98, 105)]]
 
 ---
 

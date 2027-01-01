@@ -8,10 +8,10 @@ aliases:
 summary: "墨家为解决平等社会中意见分歧而设计的自下而上统一思想与权威机制，要求下级绝对服从上级并最终统一于天子，导致墨家准军事团体滑向极权专制与蜂蚁社会。"
 type: concept
 domain: "chinese-philosophy"
-related_count: 8
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 13
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - region/china
   - field/chinese-philosophy
@@ -26,11 +26,16 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[Mozi]]"
+  - "[[Mohism]]"
+  - "[[Legalism]]"
   - "[[Han Fei]]"
+  - "[[Daoism]]"
+  - "[[Confucianism]]"
 related_facts:
   - "[[Hundred Schools of Thought]]"
 related_arguments:
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
@@ -45,11 +50,11 @@ updated: 2027-01-01
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 以层层向上统一意志的方式消解社会分歧，形成绝对服从的垂直权力链条。
-> - **用途** 用于解释墨家何以从追求公平正义与人人平等的“社会主义”理想出发，却在组织实践上滑向独裁与蜂蚁社会。
+> - **用途** 用于解释[[Mohism|墨家]]何以从追求公平正义与人人平等的“社会主义”理想出发，却在组织实践上滑向独裁与蜂蚁社会。
 > - **边界** 虽然允许下级向上级反映意见，但最高思想权、[[Discourse|话语]]权与裁判权完全垄断于最高领袖，实质上属于强制义务而非民主权利。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 68–69)]]
 
 > [!citation-card|notitle] 关键表述
-> 墨法两家，终于殊途同归。尽管那蜂蚁社会，墨家的是民间团体，法家的是国家组织；墨家是为了平等，法家是为了集权。但最终会走向专制，是一样的。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 69)]]
+> 墨法两家，终于殊途同归。尽管那蜂蚁社会，墨家的是民间团体，[[Legalism|法家]]的是国家组织；墨家是为了平等，法家是为了集权。但最终会走向专制，是一样的。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 69)]]
 
 > [!boundary]- 概念边界
 > - 区别于法家“唯法” — [[Han Fei|韩非]]依靠客观法令与公法解决分歧（“动无非法”），墨子则依靠逐级尚同于人格化的上级领袖直至天子。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 68)]]
@@ -78,7 +83,7 @@ updated: 2027-01-01
 > **平等理想与极权组织的悖论** 围绕平等社会如何统一意志这一现实难题，思想史分析指出，缺乏权利保障的逐级尚同最终把追求平等的民间团体塑造成极权组织。
 
 > [!claim] 易中天
-> **墨法殊途同归于蜂蚁社会与人治特务化** 易中天参考冯友兰《中国哲学简史》指出，道家讲“道的面前人人平等”、法家讲“法律与君主面前人人平等”、儒家讲对等而不讲平等，唯独墨家在追求现实人人平等时必须回答“意见分歧怎么办”的问题。墨子给出的“逐级尚同”方案，在现实中对应墨家准军事团体的巨子绝对权威（对弟子握有生杀予夺之权，墨者“赴火蹈刃，死不还踵”）。一旦最高思想权、话语权、决策权与裁判权全部集中于天子或巨子，基层群众沦为只有义务没有权利的工蜂和工蚁，各级官员沦为包工头，名为民主实为独裁，从而与韩非的中央集权法家国家殊途同归[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 64–69)]]。易中天进一步指出，尚同本质上是以英明领导人统一意志的人治设计，预先假设天子必然圣明兼爱并称“天子之视听也神”；为解释天子如何洞察村民隐秘善恶，墨子补充“使人之耳目助己视听”，在逻辑上必然导出卧底密报与全民特务社会，比商鞅治下秦国的全民战士或警察更具恐怖色彩，其根源在于只顾社会公平正义而忽视个人权利与尊严[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 94–96)]]。
+> **墨法殊途同归于蜂蚁社会与人治特务化** 易中天参考冯友兰《中国哲学简史》指出，[[Daoism|道家]]讲“道的面前人人平等”、法家讲“法律与君主面前人人平等”、[[Confucianism|儒家]]讲对等而不讲平等，唯独墨家在追求现实人人平等时必须回答“意见分歧怎么办”的问题。墨子给出的“逐级尚同”方案，在现实中对应墨家准军事团体的巨子绝对权威（对弟子握有生杀予夺之权，墨者“赴火蹈刃，死不还踵”）。一旦最高思想权、话语权、决策权与裁判权全部集中于天子或巨子，基层群众沦为只有义务没有权利的工蜂和工蚁，各级官员沦为包工头，名为民主实为独裁，从而与韩非的中央集权法家国家殊途同归[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 64–69)]]。易中天进一步指出，尚同本质上是以英明领导人统一意志的人治设计，预先假设天子必然圣明[[Impartial Love|兼爱]]并称“天子之视听也神”；为解释天子如何洞察村民隐秘善恶，墨子补充“使人之耳目助己视听”，在逻辑上必然导出卧底密报与全民特务社会，比商鞅治下秦国的全民战士或警察更具恐怖色彩，其根源在于只顾社会公平正义而忽视个人权利与尊严[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 94–96)]]。
 
 ---
 

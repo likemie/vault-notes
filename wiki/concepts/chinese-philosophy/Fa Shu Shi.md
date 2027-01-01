@@ -10,22 +10,35 @@ aliases:
 summary: "韩非为护持君主王冠与君权至上而构建的法家治术体系，以赏罚（刑德二柄）为“两面”，以威势立威、权术驭臣、法规制民为“三刀”，旨在将臣民塑造成服从君主的蜂蚁社会。"
 type: concept
 domain: "chinese-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 13
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - region/china
   - field/chinese-philosophy
   - theme/chinese-philosophy
   - theme/political-philosophy
-related_concepts: []
+related_concepts:
+  - "[[People Above the Ruler]]"
+  - "[[Wu Wei]]"
+  - "[[Shangtong]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Han Fei]]"
+  - "[[Legalism]]"
+  - "[[Confucianism]]"
+  - "[[Mencius]]"
+  - "[[Mohism]]"
+  - "[[Mozi]]"
+  - "[[Zigong]]"
+related_facts:
+  - "[[Hundred Schools of Thought]]"
+related_arguments:
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
 created: 2027-01-01
@@ -39,7 +52,7 @@ updated: 2027-01-01
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 将利益激励、刑罚威慑、权力威势、隐秘驭臣术与公开成文法编织为一套软硬兼施、明暗配合的君主控制技术。
-> - **用途** 用于分析法家如何在“争于气力”的战国时代替代儒家仁义忠孝，以纯利益计算与制度程序防范臣下篡位并统御民众。
+> - **用途** 用于分析法家如何在“争于气力”的战国时代替代[[Confucianism|儒家]]仁义忠孝，以纯利益计算与制度程序防范臣下篡位并统御民众。
 > - **边界** 该治术的服务对象唯一指向君主本人，体系中排斥民权，最终导向君主如蜂王、臣民如工蜂工蚁的专制蜂蚁社会。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 91–92)]]
 
 > [!citation-card|notitle] 关键表述
@@ -47,7 +60,7 @@ updated: 2027-01-01
 
 > [!boundary]- 概念边界
 > - 区别于儒家王道仁政 — [[Mencius|孟子]]讲王道仁政与[[People Above the Ruler|民贵君轻]]，韩非则断言“君不仁，臣不忠，则可以霸王矣”，彻底剥离道德温情。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 89–90)]]
-> - 区别于墨家“为天下谋” — [[Mozi|墨子]]以“兴天下之利，除天下之害”反对轻易动刀，法家则完全“为君主谋”，专为君主提供“两面三刀”。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 93–94)]]
+> - 区别于[[Mohism|墨家]]“为天下谋” — [[Mozi|墨子]]以“兴天下之利，除天下之害”反对轻易动刀，法家则完全“为君主谋”，专为君主提供“两面三刀”。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 93–94)]]
 
 ---
 
@@ -72,7 +85,7 @@ updated: 2027-01-01
 > **利益驱动与专制治术** 围绕战国君主如何防范弑君篡位、守住王冠这一现实困境，法家把人际与君臣关系还原为利益交换，借二柄与势术法实现无民权的绝对集权。
 
 > [!claim] 易中天
-> **从利益最大化到蜂蚁社会的治术机制** 易中天指出，韩非借子贡外交斡旋失败与“上古竞于道德，中世逐于智谋，当今争于气力”判断时代已进入赤裸裸的豪夺阶段，并举楚成王为子逼死、齐桓公杀兄反驳儒家父子兄弟伦理，断言“君不仁，臣不忠，则可以霸王矣”。然而既然天底下最大的利益莫过于为君为主，臣下便天然存在篡位冲动；韩非由此推出刑德二柄与势、术、法“两面三刀”，以明暗配合、软硬兼施把臣民程序化为工蜂和工蚁，确保君权至上与君主唯一，彻底排除了民权空间。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 89–92)]]
+> **从利益最大化到蜂蚁社会的治术机制** 易中天指出，韩非借[[Zigong|子贡]]外交斡旋失败与“上古竞于道德，中世逐于智谋，当今争于气力”判断时代已进入赤裸裸的豪夺阶段，并举楚成王为子逼死、齐桓公杀兄反驳儒家父子兄弟伦理，断言“君不仁，臣不忠，则可以霸王矣”。然而既然天底下最大的利益莫过于为君为主，臣下便天然存在篡位冲动；韩非由此推出刑德二柄与势、术、法“两面三刀”，以明暗配合、软硬兼施把臣民程序化为工蜂和工蚁，确保君权至上与君主唯一，彻底排除了民权空间。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 89–92)]]
 
 ---
 

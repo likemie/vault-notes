@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 19
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 26
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "c. 280 BCE"
 died: "233 BCE"
 lifespan: "c. 280 BCE – 233 BCE"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Axial Age]]"
   - "[[Benevolence]]"
   - "[[Wu Wei]]"
+  - "[[Fa Shu Shi]]"
   - "[[Impartial Love]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Sage]]"
@@ -35,16 +36,22 @@ related_theories:
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Legalism]]"
   - "[[Xunzi]]"
   - "[[Laozi]]"
   - "[[Mozi]]"
   - "[[Zhuangzi]]"
+  - "[[Confucianism]]"
   - "[[Confucius]]"
+  - "[[Zigong]]"
+  - "[[Mencius]]"
+  - "[[Mohism]]"
 related_facts:
   - "[[Hundred Schools of Thought]]"
 related_arguments:
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
@@ -55,7 +62,7 @@ updated: 2027-01-01
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 战国晚期法家代表人物，[[Axial Age|轴心时代]]第三阶段思想家，与[[Xunzi|荀子]]同处于古希腊退出后的先秦收尾阶段。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 38)]]
+> - **身份位置** 战国晚期[[Legalism|法家]]代表人物，[[Axial Age|轴心时代]]第三阶段思想家，与[[Xunzi|荀子]]同处于古希腊退出后的先秦收尾阶段。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 38)]]
 > - **核心角色** [[Laozi|老子]]思想向下分流形成的狭义法家代表，与[[Mozi|墨子]]、[[Zhuangzi|庄子]]并称为反孔三剑客，在平民与功利成为主旋律的时代举起庶人剑。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 12, 33, 37–38)]]
 > - **代表贡献** 提出内容与形式的矛盾论以否定[[Benevolence|仁爱]]和礼乐；以军国之利与君主之用为尺度，论证威胁利诱与严刑峻法的治国实效。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 34–38)]]
 
@@ -65,12 +72,12 @@ updated: 2027-01-01
 ---
 
 > [!work-line] 主要著作
-> - **战国晚期 — 《韩非子》** 善用寓言与逻辑推演阐述法家治国主张；《难一》载矛盾故事，《外储说左上》载秦伯嫁女、买椟还珠，《解老》论和氏之璧与隋侯之珠，《五蠹》以楚良民、鲁孝子与不成器浪子批判仁爱孝悌并主张清除“五蠹之民”以及概括“上古竞于道德，中世逐于智谋，当今争于气力”，《说林上》载伍子胥脱身故事[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 34–38)]]；《扬权》《主道》《大体》《有度》阐发君主[[Wu Wei|无为]]、中央集权、寄治乱于法术与“动无非法”的法治专制[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 59–63, 68)]]；《内储说上》《内储说下》《难四》《六反》《二柄》《难势》《定法》《难三》进一步提出“君不仁，臣不忠，则可以霸王矣”及刑德二柄与势、术、法治术[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 88–92)]]。
+> - **战国晚期 — 《韩非子》** 善用寓言与逻辑推演阐述法家治国主张；《难一》载矛盾故事，《外储说左上》载秦伯嫁女、买椟还珠，《解老》论和氏之璧与隋侯之珠，《五蠹》以楚良民、鲁孝子与不成器浪子批判仁爱孝悌并主张清除“五蠹之民”以及概括“上古竞于道德，中世逐于智谋，当今争于气力”，《说林上》载伍子胥脱身故事[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 34–38)]]；《扬权》《主道》《大体》《有度》阐发君主[[Wu Wei|无为]]、中央集权、寄治乱于法术与“动无非法”的法治专制[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 59–63, 68)]]；《内储说上》《内储说下》《难四》《六反》《[[Fa Shu Shi|二柄]]》《难势》《定法》《难三》进一步提出“君不仁，臣不忠，则可以霸王矣”及刑德二柄与势、术、法治术[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 88–92)]]。
 
 ---
 
 > [!person-thesis] 主张一｜内容与形式互为矛盾，需借礼乐装饰的仁爱本质不良
-> 韩非兼擅寓言与逻辑推演，通过矛盾、秦伯嫁女与买椟还珠提出内容与形式是一对矛盾的判断，认为如同和氏之璧与隋侯之珠无需纹饰，凡需借助外在装饰才能通行的事物，其本质必不美善。既然儒家视[[Benevolence|仁爱]]为内容、礼乐为形式，仁爱越依赖礼乐修饰便越显其丑陋，礼乐则是给仁爱遮丑的虚假工具，由此一并否定仁爱与礼乐。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 34–36)]]
+> 韩非兼擅寓言与逻辑推演，通过矛盾、秦伯嫁女与买椟还珠提出内容与形式是一对矛盾的判断，认为如同和氏之璧与隋侯之珠无需纹饰，凡需借助外在装饰才能通行的事物，其本质必不美善。既然[[Confucianism|儒家]]视[[Benevolence|仁爱]]为内容、礼乐为形式，仁爱越依赖礼乐修饰便越显其丑陋，礼乐则是给仁爱遮丑的虚假工具，由此一并否定仁爱与礼乐。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 34–36)]]
 >
 > > [!thesis-quote] 《韩非子·解老》（易中天转引）
 > > 其质至美，物不足以饰之……物之待饰而后行者，其质不美也。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 35)]]
@@ -105,7 +112,7 @@ updated: 2027-01-01
 ---
 
 > [!person-network] 关系网络
-> - **核心批判对象** [[Confucius|孔子]] — 韩非以内容与形式矛盾论否定仁爱与礼乐，与孔子和子贡的内容与形式统一论针锋相对。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 34–36)]]
+> - **核心批判对象** [[Confucius|孔子]] — 韩非以内容与形式矛盾论否定仁爱与礼乐，与孔子和[[Zigong|子贡]]的内容与形式统一论针锋相对。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 34–36)]]
 > - **功利实用同道与论敌** [[Mozi|墨子]] — 墨法立场对立却共享功利主义与实用主义，韩非曾为《墨子》重实用而质朴辩护，但否定兼爱的治国实效。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 36–38)]]
 > - **同源分流与权谋转化者** [[Laozi|老子]]、[[Zhuangzi|庄子]] — 韩非从老子的弱者权谋中结出强者权谋与中央集权果实，与沿老子另一分支走向无政府自由的庄子形成鲜明分流。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 33)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 57–61)]]
 > - **君权与民权对立面** [[Mencius|孟子]] — 韩非主张霸道与君权至上，孟子主张王道仁政与民权高于君权，二人如同一枚硬币的正反两面。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 86, 89, 105)]]
@@ -117,7 +124,7 @@ updated: 2027-01-01
 > |:-----|:-----|:-----|
 > | [[Benevolence]] | 概念 | 以内容与形式矛盾论及忠孝冲突批判仁爱无用且误国 |
 > | [[Ritual Propriety]] | 概念 | 将礼乐斥为给仁爱遮丑的虚假装饰 |
-> | [[Impartial Love]] | 概念 | 肯定墨家重实用取向，但指出兼爱同样无法止罪治国 |
+> | [[Impartial Love]] | 概念 | 肯定[[Mohism\|墨家]]重实用取向，但指出兼爱同样无法止罪治国 |
 > | [[Wu Wei]] | 概念 | 将君主无为与中央集权、严密法治结合，建构“无为的专制” |
 > | [[Fa Shu Shi]] | 概念 | 提出刑德二柄与势、术、法“两面三刀”治术，服务于君权至上与蜂蚁社会 |
 > | [[Shangtong]] | 概念 | 以“唯法”与中央集权建构的蜂蚁社会，与墨家逐级尚同殊途同归 |

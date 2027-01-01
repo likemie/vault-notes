@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 24
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 35
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: c. 372 BCE
 died: 289 BCE
 lifespan: c. 372 BCE – 289 BCE
@@ -29,31 +29,42 @@ related_concepts:
   - "[[Self-Cultivation]]"
   - "[[Take the World Upon Oneself]]"
   - "[[Critical Thinking Disposition]]"
-  - "[[Junzi]]"
   - "[[Benevolence]]"
+  - "[[Junzi]]"
   - "[[Rightness]]"
   - "[[Sense of Shame]]"
   - "[[Humility]]"
   - "[[Ritual Propriety]]"
+  - "[[People Above the Ruler]]"
   - "[[Multiculturalism]]"
   - "[[Discourse]]"
+  - "[[Impartial Love]]"
   - "[[Alienation]]"
 related_theories:
   - "[[Confucian Learning Tradition]]"
+  - "[[Utilitarianism]]"
   - "[[Neo-Confucianism]]"
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Confucianism]]"
   - "[[Confucius]]"
   - "[[Zhu Xi]]"
   - "[[Socrates]]"
+  - "[[Mohism]]"
   - "[[Wang Yangming]]"
   - "[[Xunzi]]"
+  - "[[Mozi]]"
+  - "[[Legalism]]"
+  - "[[Han Fei]]"
 related_facts:
   - "[[Civil Service Examination]]"
 related_arguments:
   - "[[Argument_Li_2012_Cambridge]]"
   - "[[Argument_Yu_2024_CE]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: high
 status: active
 created: 2026-05-22
@@ -63,7 +74,7 @@ updated: 2027-01-01
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 战国时期儒家思想家，[[Confucius\|孔子]]学说的直接继承者，被后世尊为“亚圣”。
+> - **身份位置** 战国时期[[Confucianism|儒家]]思想家，[[Confucius\|孔子]]学说的直接继承者，被后世尊为“亚圣”。
 > - **核心角色** 为[[Confucian Learning Tradition\|儒家学习传统]]建立人性论哲学基础的节点；其著作《孟子》被宋代[[Zhu Xi\|朱熹]]列入“四书”，在当代国家课程中作为正统[[Official Knowledge\|官方知识]]被广泛选编。
 > - **代表贡献** 提出“性善论”与“[[Four Sprouts\|四端]]说”；主张“人人皆可为尧舜”，将道德修养开放给所有人；确立“自得之”的[[Self-Cultivation\|修身]]责任与“[[Take the World Upon Oneself\|以天下为己任]]”的独立[[Critical Thinking Disposition\|批判精神]]。
 
@@ -77,7 +88,7 @@ updated: 2027-01-01
 > [!timeline] 生平与职涯
 > - **约 372 BCE** — 出生于邹国（今山东邹城）[[Argument_Li_2012_Cambridge\|(Li, 2012, p. 42)]]。
 > - **战国中期** — 曾短暂在齐国任大夫数年，但拒绝被任何国君“收买”或在不合道德原则的体制下服务[[Argument_Li_2012_Cambridge\|(Li, 2012, p. 45)]]。
-> - **游说诸侯时期** — 坚持作为独立教师与独立思想者的身份（在独立性上与[[Socrates\|苏格拉底]]遥相呼应），游说魏国（梁惠王）、齐国等诸侯，痛批“治国求利”的功利主义，主张施行仁政。
+> - **游说诸侯时期** — 坚持作为独立教师与独立思想者的身份（在独立性上与[[Socrates\|苏格拉底]]遥相呼应），游说魏国（梁惠王）、齐国等诸侯，痛批“治国求利”的[[Utilitarianism|功利主义]]，主张施行仁政。
 > - **约 289 BCE** — 逝世。后世与[[Confucius\|孔子]]并称“孔孟”，元代被官方封为“亚圣”。
 > - **当代课程选编** — 《孟子》选段在当代中小学语文与历史必修教材中被大量引入，作为“中华优秀传统文化”的[[Official Knowledge\|官方知识]]范本[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024, p. 67)]]。
 
@@ -85,8 +96,8 @@ updated: 2027-01-01
 
 > [!thought-timeline] 思想发展
 > - **早期修养与承袭孔学 — 确立人性论问题意识** 认为孔学预设了人与禽兽的本质区别，即人类内含的道德感，由此展开对性善论的系统论证[[Argument_Li_2012_Cambridge|(Li, 2012, p. 42)]]。
-> - **游历诸侯与[[Four Sprouts|四端]]说体系化 — 提出“自得之”与仁政** 总结四种先天道德萌芽（[[Four Sprouts|四端]]），主张道德自我完善对所有人开放，呼吁君主以仁义替代功利；在与墨家信徒辩论时以常情反问捍卫儒家仁爱[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 28)]]。
-> - **晚年著书立说 — 确立“[[Take the World Upon Oneself|以天下为己任]]”的知识分子天职** 与弟子编纂《孟子》（*Mencius*），后被[[Zhu Xi|朱熹]]列入四书、成为科举必读与当代语文必修教材核心语料，将[[Self-Cultivation|修身]]推展至政治与社会担当，确立儒家知识分子独立批判的精神传统[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 43–46)]]; [[Argument_Yu_2024_CE|(Yu & Zhao, 2024, p. 67)]]。
+> - **游历诸侯与[[Four Sprouts|四端]]说体系化 — 提出“自得之”与仁政** 总结四种先天道德萌芽（[[Four Sprouts|四端]]），主张道德自我完善对所有人开放，呼吁君主以仁义替代功利；在与[[Mohism|墨家]]信徒辩论时以常情反问捍卫儒家[[Benevolence|仁爱]][[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 28)]]。
+> - **晚年著书立说 — 确立“[[Take the World Upon Oneself|以天下为己任]]”的知识分子天职** 与弟子编纂《孟子》（*Mencius*），后被[[Zhu Xi|朱熹]]列入四书、成为[[Civil Service Examination|科举]]必读与当代语文必修教材核心语料，将[[Self-Cultivation|修身]]推展至政治与社会担当，确立儒家知识分子独立批判的精神传统[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 43–46)]]; [[Argument_Yu_2024_CE|(Yu & Zhao, 2024, p. 67)]]。
 
 ---
 
@@ -107,7 +118,7 @@ updated: 2027-01-01
 > | 是非之心 | 辨别善恶对错的能力（distinguishing right/wrong） | → 智（wisdom） |
 
 > [!person-thesis] 主张二｜君权来自民权且民权高于君权，君主失格时人民与同宗之卿有权革命与废君
-> 孟子怀有“使先知觉后知，使先觉觉后觉”与“当今之世，舍我其谁也”的精英使命感，奔走齐、魏等国开设“国王培训班”，向齐宣王讲“与民同乐”的王道仁政，向梁惠王痛斥“率兽食人”的苛政。在政治合法性上，孟子明确确立“[[People Above the Ruler|民为贵，社稷次之，君为轻]]”的次序，将民权置于政权与君权之上；同时主张君臣虽不平等但须对等（“君之视臣如手足，则臣视君如腹心”），并借尧舜禅让与《尚书·泰誓》“天视自我民视，天听自我民听”阐明“天与之，人与之”的双重授权，使君权“名为天授，实为民授”。据此，君主若贼仁残义便沦为独夫，武王伐纣属于打倒独夫而无所谓弑君，同宗之卿在反复劝谏无效时亦可废君。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 77–86)]]
+> 孟子怀有“使先知觉后知，使先觉觉后觉”与“当今之世，舍我其谁也”的精英使命感，奔走齐、魏等国开设“国王培训班”，向齐宣王讲“与民同乐”的王道仁政，向梁惠王痛斥“率兽食人”的苛政。在政治合法性上，孟子明确确立“民为贵，社稷次之，君为轻”的次序，将民权置于政权与君权之上；同时主张君臣虽不平等但须对等（“君之视臣如手足，则臣视君如腹心”），并借尧舜禅让与《尚书·泰誓》“天视自我民视，天听自我民听”阐明“天与之，人与之”的[[People Above the Ruler|双重授权]]，使君权“名为天授，实为民授”。据此，君主若贼仁残义便沦为独夫，武王伐纣属于打倒独夫而无所谓弑君，同宗之卿在反复劝谏无效时亦可废君。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 77–86)]]
 >
 > > [!thesis-quote] 《孟子·尽心下》《孟子·万章上》（易中天转引）
 > > 民为贵，社稷次之，君为轻。……天与之，人与之。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 82, 86)]]
@@ -132,7 +143,7 @@ updated: 2027-01-01
 > - **理论继承者与阐发者** — [[Zhu Xi\|朱熹]] — 将《孟子》升格为“四书”之一，确立其在理学中的正统地位。
 > - **学术论敌** [[Xunzi|荀子]] — 提出性恶论，与孟子性善论构成中国思想史上最核心的人性论对立。
 > - **墨家论敌** [[Mozi|墨子]] — 孟子在《孟子·滕文公上》反问墨家信徒爱邻人之子能否同于爱兄之子，以人之常情反击墨家[[Impartial Love|兼爱]][[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 28)]]。
-> - **法家政治对立面** [[Han Fei|韩非]] — 孟子捍卫民权、主张君权来自民权，韩非保护君权至上，二者如同一枚硬币的正反两面[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 86, 105)]]。
+> - **[[Legalism|法家]]政治对立面** [[Han Fei|韩非]] — 孟子捍卫民权、主张君权来自民权，韩非保护君权至上，二者如同一枚硬币的正反两面[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 86, 105)]]。
 > - **跨文化独立镜像** [[Socrates|苏格拉底]] — 均坚持独立教师身份，拒绝政治收编，以道德批评介入公共空间[[Argument_Li_2012_Cambridge|(Li, 2012, p. 45)]]。
 
 ---

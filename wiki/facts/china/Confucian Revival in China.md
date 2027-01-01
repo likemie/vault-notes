@@ -10,15 +10,15 @@ subtype: event
 region: china
 fact_region: "china"
 fact_kind: "event"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 21
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
 issuing_organization: ''
 confidence: high
 status: active
 created: '2026-05-21'
-updated: 2026-12-14
+updated: 2027-01-01
 tags:
   - region/china
   - theme/confucianism
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Beijing Consensus]]"
   - "[[Academic Freedom]]"
   - "[[Alienation]]"
+  - "[[People Above the Ruler]]"
   - "[[Performance Indicators]]"
   - "[[Cultural Hierarchy]]"
   - "[[Cultural Disembedding]]"
@@ -46,6 +47,7 @@ related_methods: []
 related_persons:
   - "[[Confucius]]"
   - "[[Karl Marx]]"
+  - "[[Confucianism]]"
 related_facts:
   - "[[Confucius Institute]]"
 related_arguments:
@@ -63,7 +65,7 @@ related_arguments:
 ---
 
 > [!claim] 事件核心
-> 中国儒家复兴经历了从 1980 年代末民间半独立的“国学热”，演变为国家战略性收编儒家伦理以对冲西化冲击、填补意识形态真空、构建[[Soft Power\|软实力]]，并在习近平时代与复仇主义[[Nationalism|民族主义]]（Revanchist Nationalism）深深绑定，最终在 2017 年后随着意识形态收紧而重新服从于党国统一控制[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024, pp. 63, 72)]]。
+> 中国[[Confucianism|儒家]]复兴经历了从 1980 年代末民间半独立的“国学热”，演变为国家战略性收编儒家伦理以对冲西化冲击、填补意识形态真空、构建[[Soft Power\|软实力]]，并在习近平时代与复仇主义[[Nationalism|民族主义]]（Revanchist Nationalism）深深绑定，最终在 2017 年后随着意识形态收紧而重新服从于党国统一控制[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024, pp. 63, 72)]]。
 
 > [!dev-timeline] 复兴阶段图谱
 > - **1980s末–2000s初 — 民间自发与半独立拓展** — 1989 年后复兴加速，民间儒家书院与“国学热”兴起，学者呼吁回归传统伦理[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024, p. 63)]]。
@@ -96,7 +98,7 @@ related_arguments:
 
 > [!pathways] 关键策略与机制
 > - **去宗教化定位（De-religionisation）** — 将儒学严密剥离宗教色彩，定性为“文化与伦理传统”，从而避开与中共无神论意识形态的正面冲突[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024, p. 63)]]。
-> - **选择性删减与过滤（Selective Filtering）** — 精心筛选儒家文本，突出家庭伦理、社会秩序与服从意识，过滤民贵君轻或对抗统治权力的批判性元素[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024, pp. 59–60)]]。
+> - **选择性删减与过滤（Selective Filtering）** — 精心筛选儒家文本，突出家庭伦理、社会秩序与服从意识，过滤[[People Above the Ruler|民贵君轻]]或对抗统治权力的批判性元素[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024, pp. 59–60)]]。
 > - **边疆教化与同化工具** — 将儒家伦理注入边疆教育与“思想改造”中，要求少数民族效仿汉儒礼制[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024, p. 64)]]。
 
 ---

@@ -9,22 +9,38 @@ aliases:
 summary: "孟子提出的先秦儒家政治合法性原则，以民权高于政权与君权、君权源自上天与人民双重授权（实为民授）为依据，确立君臣对等以及人民革命与同宗之卿废君的正当性。"
 type: concept
 domain: "chinese-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 16
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - region/china
   - field/chinese-philosophy
   - theme/chinese-philosophy
   - theme/political-philosophy
-related_concepts: []
+related_concepts:
+  - "[[Yang Zhu's Doctrine of Private Rights]]"
+  - "[[Fa Shu Shi]]"
+  - "[[Shangtong]]"
+  - "[[Wu Wei]]"
+  - "[[Benevolence]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Mencius]]"
+  - "[[Confucius]]"
+  - "[[Yang Zhu]]"
+  - "[[Han Fei]]"
+  - "[[Mozi]]"
+  - "[[Laozi]]"
+  - "[[Zhuangzi]]"
+  - "[[Legalism]]"
+related_facts:
+  - "[[Hundred Schools of Thought]]"
+related_arguments:
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
 created: 2027-01-01
@@ -38,7 +54,7 @@ updated: 2027-01-01
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 以民众作为国家政治合法性的最高尺度与最终授权主体，将君主尊崇严格限定在称职履责的条件之内。
-> - **用途** 用于区分先秦诸子对君权与民权关系的不同立场，识别古代中华思想史中明确将政权授权主体界定为人民的民主传统节点。
+> - **用途** 用于区分[[Hundred Schools of Thought|先秦诸子]]对君权与民权关系的不同立场，识别古代中华思想史中明确将政权授权主体界定为人民的民主传统节点。
 > - **边界** 该原则肯定君主制存在与“天无二日，民无二王”的君主独尊地位，主张君臣对等而不主张现代意义上的人人平等。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 82, 85–86)]]
 
 > [!citation-card|notitle] 关键表述
@@ -47,14 +63,14 @@ updated: 2027-01-01
 > [!boundary]- 概念边界
 > - 区别于现代平等观 — 孟子与[[Confucius|孔子]]一样承认君主制，不主张君臣平等，而主张权利与义务相互对应的“对等”。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, p. 85)]]
 > - 区别于周代“君权天授” — 周人确立“君权天授”后授权问题一度被视为终结，孟子借《尚书·泰誓》“天视自我民视，天听自我民听”将天授转化为实为民授。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, p. 86)]]
-> - 区别于[[Yang Zhu's Doctrine of Private Rights|杨朱私权论]] — 孟子捍卫的是整体层面的民权，杨朱则进一步聚焦每个个体不可侵犯的私权利。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 105–106)]]
+> - 区别于[[Yang Zhu's Doctrine of Private Rights|杨朱私权论]] — 孟子捍卫的是整体层面的民权，[[Yang Zhu|杨朱]]则进一步聚焦每个个体不可侵犯的私权利。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 105–106)]]
 
 ---
 
 > [!contrast-table|notitle] 先秦四家对君权与民权的立场对照
 > | 维度 | [[Mencius\|孟子]]（民贵君轻） | [[Han Fei\|韩非]]（[[Fa Shu Shi\|君权至上]]） | [[Mozi\|墨子]]（[[Shangtong\|尚同]]集权） | [[Laozi\|老子]]与[[Zhuangzi\|庄子]]（道家） |
 > |---|---|---|---|---|
-> | 授权与权力来源 | 上天与人民共同授权，实为民授 | 君主凭借威势、权术与法规自保王冠 | 预设圣明天子统一天下意志 | 否定君权干预，主张无为或无政府 |
+> | 授权与权力来源 | 上天与人民共同授权，实为民授 | 君主凭借威势、权术与法规自保王冠 | 预设圣明天子统一天下意志 | 否定君权干预，主张[[Wu Wei\|无为]]或无政府 |
 > | 君民权排序 | 民权高于君权 | 只有君权，没有民权 | 集权人治，君权高于民权 | 不要君权，也无所谓民权 |
 > | 君主失格后果 | 沦为独夫，人民可革命，同宗之卿可废君 | 严防臣下篡位，以刑德二柄掌控臣民 | 下级须绝对服从上级是非 | 君主应形同虚设或自然无为 |
 
@@ -87,7 +103,7 @@ updated: 2027-01-01
 > | 条目 | 类型 | 关系 |
 > |---|---|---|
 > | [[Benevolence]] | 概念 | 孟子“国王培训班”所讲王道仁政的价值基石，贼仁残义即丧失君主资格 |
-> | [[Fa Shu Shi]] | 概念 | 韩非法家护持君权至上的治术体系，与孟子民贵君轻构成直接对立 |
+> | [[Fa Shu Shi]] | 概念 | 韩非[[Legalism\|法家]]护持君权至上的治术体系，与孟子民贵君轻构成直接对立 |
 > | [[Yang Zhu's Doctrine of Private Rights]] | 概念 | 杨朱从个体私权切入维权，与孟子整体层面的民权主张形成呼应与推进 |
 > | [[Mencius]] | 人物 | 民贵君轻、君臣对等与“名为天授、实为民授”原则的提出者 |
 > | [[Confucius]] | 人物 | 提出“君使臣以礼，臣事君以忠”的对等原则，为孟子君臣观的直接源头 |

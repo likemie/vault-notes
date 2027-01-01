@@ -8,10 +8,10 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 7
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 12
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "c. 450 BCE"
 died: ""
 lifespan: "c. 450 BCE"
@@ -19,18 +19,23 @@ tags:
   - region/china
   - field/chinese-philosophy
   - theme/chinese-philosophy
-related_concepts: []
+related_concepts:
+  - "[[Yang Zhu's Doctrine of Private Rights]]"
+  - "[[Datong]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Mozi]]"
+  - "[[Mencius]]"
   - "[[Daoism]]"
   - "[[Laozi]]"
   - "[[Zhuangzi]]"
+  - "[[Mohism]]"
 related_facts:
   - "[[Hundred Schools of Thought]]"
 related_arguments:
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
@@ -43,7 +48,7 @@ updated: 2027-01-01
 
 > [!person-profile] 人物档案
 > - **身份位置** 战国时期思想家，生活年代介于[[Mozi|墨子]]之后、[[Mencius|孟子]]之前，生平已不可考，却是先秦影响与墨子并驾齐驱的显学代表（《孟子·滕文公下》称“天下之言不归杨，则归墨”），也是[[Daoism|道家]]学派的开山鼻祖。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 98, 102)]]
-> - **核心角色** 与[[Laozi|老子]]、[[Zhuangzi|庄子]]并称为道家三剑客，确立了个人优先于天下、贵身爱身的思想源头；在先秦诸子论争中，与主张公权的墨子构成公权与私权的正反两面。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 33)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, p. 105)]]
+> - **核心角色** 与[[Laozi|老子]]、[[Zhuangzi|庄子]]并称为道家三剑客，确立了个人优先于天下、贵身爱身的思想源头；在[[Hundred Schools of Thought|先秦诸子]]论争中，与主张公权的墨子构成公权与私权的正反两面。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 33)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, p. 105)]]
 > - **代表贡献** 提出“损一毫利天下不与也，悉天下奉一身不取也。人人不损一毫，人人不利天下，天下治矣”的[[Yang Zhu's Doctrine of Private Rights|杨朱私权论]]，反对以公权名义侵犯个人私权及“横私”霸占，被称为中国乃至世界历史上的第一份人权宣言。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 33, 38)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 102–106)]]
 
 > [!citation-card] 人物定位的关键来源
@@ -57,8 +62,8 @@ updated: 2027-01-01
 > > [!thesis-quote] 《列子·杨朱》（易中天转引）
 > > 人人不损一毫，人人不利天下，天下治矣。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 33)]]
 
-> [!person-thesis] 主张二｜维护个人私权而“一毛不拔”，反对“横私”而“一毛不取”，最终通向“天下为公”
-> 杨朱最具误解的主张是“拔一毛而利天下，不为也”。面对墨家大弟子禽滑釐的质疑，杨朱以“世固非一毛之所济”回应，其弟子孟孙阳进一步借肌肤、肢体与生命的类比论证整体利益由局部之和构成，绝不能以国家天下名义任意剥夺小民的个人权利（私权）。杨朱思想的完整表述是“损一毫利天下不与也，悉天下奉一身不取也”：既反对公权力侵犯未让渡的个人生命权与财产权，又主张“一毛不取”“智之所贵，存我为贵；力之所贱，侵物为贱”，既不损人亦不损物。杨朱进而指出人只能利用而不能霸占（“横私”），反对“横私天下之身”与“横私天下之物”，主张“公天下之身，公天下之物”，从而与墨子分道扬镳后在“[[Datong|天下为公]]”处殊途同归。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 98–106)]]
+> [!person-thesis] 主张二｜维护个人私权而“一毛不拔”，反对“横私”而“一毛不取”，最终通向“[[Datong|天下为公]]”
+> 杨朱最具误解的主张是“拔一毛而利天下，不为也”。面对[[Mohism|墨家]]大弟子禽滑釐的质疑，杨朱以“世固非一毛之所济”回应，其弟子孟孙阳进一步借肌肤、肢体与生命的类比论证整体利益由局部之和构成，绝不能以国家天下名义任意剥夺小民的个人权利（私权）。杨朱思想的完整表述是“损一毫利天下不与也，悉天下奉一身不取也”：既反对公权力侵犯未让渡的个人生命权与财产权，又主张“一毛不取”“智之所贵，存我为贵；力之所贱，侵物为贱”，既不损人亦不损物。杨朱进而指出人只能利用而不能霸占（“横私”），反对“横私天下之身”与“横私天下之物”，主张“公天下之身，公天下之物”，从而与墨子分道扬镳后在“[[Datong|天下为公]]”处殊途同归。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 98–106)]]
 >
 > > [!thesis-quote] 《列子·杨朱》（易中天转引）
 > > 损一毫利天下不与也，悉天下奉一身不取也。……智之所贵，存我为贵；力之所贱，侵物为贱。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 103–104)]]
