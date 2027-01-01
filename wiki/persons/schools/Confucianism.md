@@ -76,10 +76,12 @@ updated: 2027-01-01
 > | **亲亲仁爱（[[Benevolence]]）** | 爱父母子女的亲亲之爱出自天性与天良，不证自明 | 将心比心、由近及远推己及人，由双亲推及乡亲、华夏乃至蛮夷 | 构成有源之水，凭借人之常情在历史竞争中胜过墨家（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 23, 26–28]]） |
 > | **仁礼互为表里（[[Ritual Propriety]]）** | 爱必须得到回报，仁为礼乐之本、礼是仁的制度保证 | 无形内在之仁孝须借外在礼乐行为彰显与培养，内容与形式如同皮毛相依 | 三年之丧（三年乃免于父母之怀）、周代列鼎列簋等级制度（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 20–23, 36]]） |
 > | **士人担当精神** | 天下无道更需挺身而出，明知不可为仍尽君子之责 | 以克己复礼重建社会秩序，以道义担当对抗乱世冷漠 | 孔子周游列国、子路问津遇长沮桀溺后的坚守（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 14–17]]） |
+> | **宗法[[Xiaokang\|小康]]与中道王道** | 远古[[Datong\|大同]]物质匮乏且难返，天下为家的小康是以道德代价换取的文明进步 | 以亲亲与尊尊拟制父子君臣、讲伦理对等，由道德中心垂拱而治，避开极权与无政府 | 西周宗法封建家国一体秩序与《礼记·礼运》大同小康之辨（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02\|易中天, 2016, pp. 61, 66, 70–74]]） |
 
 > [!work-line] 学派代表性经典文献
-> - **春秋战国 — 《论语》** 记录孔子及门生言行，《颜渊》载克己复礼与子贡皮毛之喻，《阳货》载宰予三年之丧之辩，《微子》《宪问》《八佾》载子路问津、知其不可而为之与仁礼关系。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 17–24, 36)]]
-> - **战国中期 — 《孟子》** 记录孟子捍卫儒学与辩驳墨家之言论，《滕文公上》载孟子以常情反问驳斥墨家兼爱。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 28–29)]]
+> - **春秋战国 — 《论语》** 记录孔子及门生言行，《颜渊》《阳货》《微子》《宪问》《八佾》载克己复礼、三年之丧、子路问津与皮毛之喻[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 17–24, 36)]]；《为政》以北辰喻道德中心与垂拱而治[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 61)]]。
+> - **战国中期 — 《孟子》** 记录孟子捍卫儒学与辩驳墨家之言论，《滕文公上》驳斥兼爱[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 28–29)]]，《尽心下》提出“春秋无义战”[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 46)]]。
+> - **先秦至汉 — 《礼记·礼运》** 系统对照天下为公的大同与天下为家的小康社会，确立儒家家国一体文明观与中道政治理想。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 70–74)]]
 
 ---
 
@@ -115,11 +117,14 @@ updated: 2027-01-01
 > | [[Confucian Learning Tradition]] | 理论 | 儒家学派长期塑造的东亚修身与学习传统 |
 > | [[Benevolence]] | 概念 | 儒家核心道德价值与救世药方 |
 > | [[Ritual Propriety]] | 概念 | 儒家政治主张与仁爱的制度保证 |
+> | [[Xiaokang]] | 概念 | 儒家天下为家、家国一体且兼顾君权与民权的现实中道社会理想 |
+> | [[Datong]] | 概念 | 《礼记·礼运》中与小康对举的天下为公远古公有社会图景 |
+> | [[Wu Wei]] | 概念 | 孔子以道德中心与为政以德阐发儒家垂拱而治 |
 > | [[Impartial Love]] | 概念 | 墨家针对儒家差等仁爱提出的直接对立学说 |
 > | [[Confucius]] | 人物 | 儒家学派创始人 |
-> | [[Mencius]] | 人物 | 战国儒家代表，以常情反击墨家兼爱 |
+> | [[Mencius]] | 人物 | 战国儒家代表，以常情反击墨家兼爱并深入阐发君权与民权 |
 > | [[Xunzi]] | 人物 | 轴心时代第三阶段儒家代表 |
 > | [[Hundred Schools of Thought]] | 事件 | 儒家作为核心靶标与主角参与的先秦思想大争鸣 |
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]剖析儒家克己复礼、亲亲仁爱的人性根基，及其在先秦诸子争鸣中胜出的原因。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]剖析儒家仁礼救世逻辑，在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|第二章]]阐发宗法小康社会、大同小康之辨及兼顾君民权的中道定位。
