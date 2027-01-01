@@ -44,7 +44,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2027-01-01
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 ---
@@ -110,6 +110,7 @@ updated: 2027-01-01
 > | 条目 | 类型 | 关联说明 |
 > |---|---|---|
 > | [[Benevolence]] | 概念 | 儒家以血缘亲情为起点的差等之爱，是兼爱直接对立与批判的核心对象 |
+> | [[Minggui]] | 概念 | 墨子以鬼神赏贤罚暴作为推行兼爱的外在威慑手段（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04\|易中天, 2016, pp. 119–121]]） |
 > | [[Ritual Propriety]] | 概念 | 墨家在提倡兼爱的同时坚决反对的儒家礼乐制度 |
 > | [[Mozi]] | 人物 | 兼爱学说的提出者，以天下之利与庶民之用论证兼爱的实用价值 |
 > | [[Mencius]] | 人物 | 以常情反问质疑兼爱，维护儒家有源之水的亲亲之爱 |
@@ -118,4 +119,4 @@ updated: 2027-01-01
 > | [[Hundred Schools of Thought]] | 事件 | 兼爱与仁爱之争构成先秦诸子百家争鸣的重要理论交锋 |
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|第三章]]依次辨析兼爱与仁爱之争、公平正义理想，以及兼爱配尚同人治何以忽视个体权利。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|第四章]]辨析兼爱与仁爱之争、公平正义理想、尚同人治局限及明鬼赏罚威慑。

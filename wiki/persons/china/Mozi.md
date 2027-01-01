@@ -125,7 +125,7 @@ updated: 2027-01-02
 ---
 
 > [!critique] 批评索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|易中天 (2016)]] — 指出兼爱缺乏信仰与常情支撑成为无根之木（p. 28）；在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|第二章]]指出墨家苦行“反天下之心”且逐级尚同滑向独裁（pp. 50, 68–69）；在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|第三章]]进一步指出墨子人治缺乏个人权利与尊严意识，“使人之耳目助己视听”在逻辑上导出全民特务社会（pp. 95–96）。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|易中天 (2016)]] — 指出兼爱缺乏信仰与常情支撑成为无根之木（p. 28）；在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|第二章]]指出墨家苦行“反天下之心”且逐级尚同滑向独裁（pp. 50, 68–69）；在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|第三章]]指出墨子人治缺乏个人权利与尊严意识，“使人之耳目助己视听”在逻辑上导出全民特务社会（pp. 95–96）；在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|第四章]]剖析[[Minggui|明鬼]]论在跌鼻问病（百门关一扇）与信鬼防乱上的因果漏洞，指出其实质是约束不义之人、护持“万事莫贵于义”的功利手段（pp. 119–122, 127）。
 
 ---
 

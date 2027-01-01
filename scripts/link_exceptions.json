@@ -5092,5 +5092,19 @@
       "sentence": "例如《老子·第四十一章》（高明编为第四十章）通行本作“大器晚成”，长沙马王堆出土帛书《老子》乙本则作“大器免成”，意为最大的器物无需人为制造，更契合老子辩证法。",
       "target": "wiki/concepts/research-methodology/Artefact.md"
     }
+  ],
+  "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch04.md": [
+    {
+      "sentence": "横向比照杨朱、孟子、墨子、孔子与庄子五家人生态度，并汇总汉平帝至清世祖十二朝追封孔子年表，呈现孔子生前碰壁与后世素王的双重天命。",
+      "target": "wiki/concepts/educational-psychology/Student Attitude.md"
+    },
+    {
+      "sentence": "人不可有傲气，不可无傲骨：有傲气则骄人，无傲骨则媚人；既不骄傲凌人、也不低眉谄媚，不骄不媚，方为大丈夫。",
+      "target": "wiki/concepts/chinese-philosophy/Pride in Learning.md"
+    },
+    {
+      "sentence": "**因果边界断裂且自我消解威慑** 若墨子生病源于劳累而无关鬼神惩罚，便根本无法证明张三生病是太累、李四生病是鬼神惩罚的因果关系；何况即便能证明，既然人的幸与不幸有上百种原因、鬼神赏罚仅居其一，鬼神本身又有什么可怕？",
+      "target": "wiki/concepts/educational-philosophy/Causality.md"
+    }
   ]
 }
