@@ -14,9 +14,9 @@ person_related_count: 0
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
-born: ""
+born: "c. 571 BCE"
 died: ""
-lifespan: ""
+lifespan: "c. 571 BCE"
 tags:
   - region/china
   - field/chinese-philosophy
