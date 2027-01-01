@@ -153,12 +153,13 @@ updated: 2027-01-01
 > - [[Argument_Schulte_2009_EncuentrosEducacion|Schulte (2009)]] — 记录蔡元培等学者在[[John Dewey|杜威]]访华与 1950 年代批评中对孔子权威符号的跨文化[[Recontextualization|再脉络化]]与反转调用。
 > - [[Argument_Yu_2024_CE|Yu and Zhao (2024)]] — 实证揭示当代 217 册必修教材如何将孔子塑造为中华文化等价物，以及少数民族与信教学生对其男权等级性与人类中心主义的解构。
 > - [[Argument_Ryan_2010_ChineseLearner|Ryan (2010)]] — 剖析政治[[Discourse|话语]]（如新加坡“儒家社会”）对孔子标签的过度泛化与剥离。
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]将孔子定位为周制落日的“金边”，剖析“知其不可而为之”、克己复礼及反孔三剑客的挑战。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]以落日金边与克己复礼定位孔子，在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|第二章]]对比其道德中心垂拱而治与老子、韩非的分歧。
 
 ---
 
 > [!person-network] 关系网络
 > - **继承者／理论阐发者** [[Mencius|孟子]]、[[Zhu Xi|朱熹]]、[[Wang Yangming|王阳明]] — 继承并深化仁学与性善论/理学/心学体系。
+> - **问礼与施政分歧者** [[Laozi|老子]] — 史载孔子曾赴周都向老子问礼，但二人在施政方法上分歧巨大；孔子主张“为政以德”的道德中心垂拱而治，区别于老子无中心无为与韩非权力中心专制。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 56, 61)]]
 > - **先秦挑战者** [[Mozi|墨子]]、[[Zhuangzi|庄子]]、[[Han Fei|韩非]] — 分别从[[Impartial Love|兼爱]]、无为与严刑峻法立场挑战孔子的仁爱与礼乐主张，构成反孔“三剑客”。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 12, 24–37)]]
 > - **跨文化对话与异质镜像** [[John Dewey]] — 1919 年蔡元培将其塑造为“替代性现代[[Sage|圣人]]”与孔子对比。[[Argument_Schulte_2009_EncuentrosEducacion|(Schulte, 2009, p. 75)]]
 > - **理论共振视角** [[Lev Vygotsky]] — 社会文化理论与孔子启发式对话在当代 [[Learner-Centred Education|LCE]] 改革中产生[[Selective Affinity|选择性亲和]]。[[Argument_Wang_2025_CE|(Wang & McLaughlin, 2025, p. 596)]]
@@ -198,6 +199,7 @@ updated: 2027-01-01
 > |:-----|:-----|:-----|
 > | [[Self-Cultivation]] | 概念 | 将学习定义为自我完善与修身。 |
 > | [[Benevolence]] | 概念 | 提出仁作为修身的最高道德境界。 |
+> | [[Wu Wei]] | 概念 | 以“为政以德”与北极星隐喻阐发儒家道德中心的垂拱而治。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02\|(易中天, 2016, p. 61)]] |
 > | [[Junzi]] | 概念 | 建立知情意整合的[[Paradigm]]人格。 |
 > | [[Heart and Mind for Wanting to Learn]] | 概念 | 确立好学心高于纯粹知之的情感动能。 |
 > | [[Action Better Than Words]] | 概念 | 提出讷言敏行与语言的社会协调性。 |
