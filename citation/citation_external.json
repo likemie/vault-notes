@@ -15365,7 +15365,9 @@
     "Jason Beech, 2009": "Jason Beech, 2009",
     "Jason Beech, 2009b": "Jason Beech, 2009",
     "Jason, 1994": "Jason, 1994",
+    "Jaspers (1949)": "Jaspers, 1949",
     "Jaspers (1988)": "Jaspers, 1988",
+    "Jaspers, 1949": "Jaspers, 1949",
     "Jaspers, 1988": "Jaspers, 1988",
     "Jauk et al. (2013)": "Jauk et al., 2013",
     "Jauk et al., 2013": "Jauk et al., 2013",
@@ -151184,6 +151186,22 @@
       "isbn": "",
       "seen_in": [],
       "title": "Academic follow-up data on two cohorts of high-risk transfer students"
+    },
+    "Jaspers, 1949": {
+      "aliases": [
+        "Jaspers, 1949",
+        "Jaspers (1949)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Jaspers, 1949"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch01.md",
+        "wiki/concepts/educational-philosophy/Axial Age.md"
+      ],
+      "title": "历史的起源与目标"
     },
     "Jaspers, 1988": {
       "aliases": [
