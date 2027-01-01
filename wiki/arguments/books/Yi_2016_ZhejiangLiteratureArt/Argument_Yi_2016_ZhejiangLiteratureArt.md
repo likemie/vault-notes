@@ -49,9 +49,10 @@ updated: 2027-01-01
 页码按整卷 PDF 从封面起计。TXT 保留逐页标记和注释，章首图片中的图注另经文字识别。插图与地图可对照 PDF 查看。
 
 > [!textbook-overview] 章节导航
-> | 章节 | 阅读线索 | 本地文件 |
+> | 章节 | 内容概要 | 主要关联条目 |
 > |---|---|---|
-> | 第一章 这世界有救吗（6–38 页） | 从孔子对现实秩序的忧虑谈起，比较儒家、墨家和道家的回应。 | [PDF](../../../../books/Yi_2016_ZhejiangLiteratureArt/Ch01.pdf) · [TXT](../../../../output/Yi_2016_ZhejiangLiteratureArt/Ch01.txt) |
+> | 章节 | 阅读线索 | 本地文件 |
+> | [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|第一章 这世界有救吗（6–38 页）]] | 从《庄子·说剑》与轴心时代切入，比较儒家仁爱礼乐、墨家兼爱、庄子不救与韩非严刑峻法四种救世与治国方案。 | [PDF](../../../../books/Yi_2016_ZhejiangLiteratureArt/Ch01.pdf) · [TXT](../../../../output/Yi_2016_ZhejiangLiteratureArt/Ch01.txt) |
 > | 第二章 哪个社会好（39–74 页） | 比较诸子关于公平、平等与社会秩序的构想。 | [PDF](../../../../books/Yi_2016_ZhejiangLiteratureArt/Ch02.pdf) · [TXT](../../../../output/Yi_2016_ZhejiangLiteratureArt/Ch02.txt) |
 > | 第三章 君权，民权，人权（75–107 页） | 围绕君主的权力与责任，讨论民众和个人在政治秩序中的位置。 | [PDF](../../../../books/Yi_2016_ZhejiangLiteratureArt/Ch03.pdf) · [TXT](../../../../output/Yi_2016_ZhejiangLiteratureArt/Ch03.txt) |
 > | 第四章 活着为什么（108–136 页） | 从不同的人生态度出发，比较行义、使命和个人自由。 | [PDF](../../../../books/Yi_2016_ZhejiangLiteratureArt/Ch04.pdf) · [TXT](../../../../output/Yi_2016_ZhejiangLiteratureArt/Ch04.txt) |

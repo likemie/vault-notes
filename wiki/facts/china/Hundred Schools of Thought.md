@@ -1,0 +1,82 @@
+---
+title: Hundred Schools of Thought
+aliases:
+  - 百家争鸣
+  - 诸子百家
+  - 先秦诸子
+  - 九流十家
+summary: "春秋晚期至秦汉之前三百年间中国思想家集中涌现并展开跨学派论战的历史现象，以儒、墨、道、法四家影响最大，核心围绕如何救世与治国展开持续交锋。"
+type: fact
+subtype: event
+region: china
+fact_region: "china"
+fact_kind: "event"
+fact_related_count: 0
+fact_related_level: 0
+fact_related_stars: "☆"
+fact_related_color: "#fef3c7"
+tags:
+  - region/china
+  - field/chinese-philosophy
+  - theme/chinese-philosophy
+related_concepts: []
+related_theories: []
+related_methods: []
+related_instruments: []
+related_persons: []
+related_facts: []
+related_arguments: []
+confidence: medium
+status: draft
+created: 2027-01-01
+updated: 2027-01-01
+---
+
+---
+
+> [!claim] 核心定性
+> 百家争鸣是春秋晚期至秦汉之前三百年间华夏文明在[[Axial Age|轴心时代]]形成的跨学派思想大争论，因[[Confucius|孔子]]既有继承者又有强力挑战者而起，儒、墨、道、法四家围绕“这世界有救吗”与治国之道展开交锋，凝聚了华夏民族的集体智慧与共同价值。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 9–12, 38)]]
+
+> [!event-context] 事件背景
+> - **时间跨度 / 空间地理** 从春秋晚期到秦汉之前，历时约三百年，处于世界[[Axial Age|轴心时代]]（约北纬30度上下四大文明同期爆发）之中。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 9–10)]]
+> - **核心当事主体** 后世归类为儒、墨、道、法、名、杂、农、阴阳、纵横、小说“九流十家”，其中儒、墨、道、法四家影响最大，代表人物为[[Confucius|孔子]]、[[Mozi|墨子]]、老子、[[Mencius|孟子]]、[[Zhuangzi|庄子]]、[[Xunzi|荀子]]与[[Han Fei|韩非]]。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 10)]]
+> - **深层制度与社会背景** 周制度与周文化走向衰落、礼坏乐崩，天下无道；至战国晚期，社会从贵族与君子的时代转向平民与小人的时代，理想主义让位于功利主义与实用主义。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 13, 19, 38)]]
+> - **直接导火索 / 触发事件** 孔子提出“克己复礼”与[[Benevolence|仁爱]]救世主张后，墨子、庄子、韩非等挑战者群起反孔，彼此虽有分歧但均直指孔丘，由此激发延绵不绝的争鸣。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 12, 24)]]
+
+---
+
+> [!dev-timeline] 事件推进历程
+> - **轴心时代第一阶段 — 孔子立说** [[Confucius|孔子]]在周制衰微之际以仁爱与[[Ritual Propriety|礼乐]]为药方，奠定儒家纲领，成为后续诸子继承与挑战的共同焦点。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10–12, 19)]]
+> - **轴心时代第二阶段 — 儒墨道交锋** [[Mozi|墨子]]率先反孔并提出[[Impartial Love|兼爱]]，《老子》成书并承前启后，[[Mencius|孟子]]捍卫儒家仁爱，[[Zhuangzi|庄子]]则一并否定儒墨救世道德，主张无为与“不救才有救”。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 25–33)]]
+> - **轴心时代第三阶段 — 战国晚期法家后来居上** 在古希腊退出轴心舞台后，中国仍有[[Xunzi|荀子]]与[[Han Fei|韩非]]推进争鸣；韩非举起严刑峻法的“庶人剑”，成为功利与实用时代的主旋律代言人。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 37–38)]]
+
+---
+
+> [!actor-grid] 权力—立场矩阵
+> - **儒家（[[Confucius|孔子]]、[[Mencius|孟子]]、[[Xunzi|荀子]]）** 主张世界有救，以出于天性的[[Benevolence|仁爱]]为药方、以[[Ritual Propriety|礼乐]]为制度保证，秉持“知其不可而为之”的士人担当。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 17, 19–23)]]
+> - **墨家（[[Mozi|墨子]]）** 认同以爱救世，但反对礼乐与有差等的仁爱，以功利实用立场主张无差别的[[Impartial Love|兼爱]]与“兼相爱，交相利”。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 25–28, 36)]]
+> - **道家（杨朱、老子、[[Zhuangzi|庄子]]）** 认为治为乱之源、越救越没救，主张不救才有救、相忘于江湖与先存诸己而后存诸人。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 30–33)]]
+> - **法家（[[Han Fei|韩非]]）** 否定仁爱、兼爱与礼乐的治国实效，指出仁爱孝悌与国家利益相悖，主张以威胁利诱和严刑峻法实现军国之利。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 34–38)]]
+
+---
+
+> [!finding-cards] 关键历史后果
+> - **文明延续的精神支柱** 儒、墨、道三家各不相同的理想主义虽未必完全实现，却保证了中华文明不致像亚述文明与罗马文明那样随帝国崩溃而消亡。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 38)]]
+> - **共同思想文化遗产** 儒墨道的社会理想与法家的现实主张共同凝聚为华夏民族的集体智慧，并在后世持续留下深刻文化烙印。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 38)]]
+
+---
+
+> [!entry-map] 相关条目网络
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Axial Age]] | Concept | 定位先秦诸子爆发期的全球思想史分期框架 |
+> | [[Benevolence]] | Concept | 儒家提出的救世核心价值与诸子论战的中心靶标 |
+> | [[Ritual Propriety]] | Concept | 儒家维护的制度秩序及墨道法三家共同批判的对象 |
+> | [[Impartial Love]] | Concept | 墨家针对仁爱提出的无差别救世伦理 |
+> | [[Confucius]] | Person | 百家争鸣的思想起点与共同辩难对象 |
+> | [[Mozi]] | Person | 墨家创始人，反孔“三剑客”之一 |
+> | [[Zhuangzi]] | Person | 狭义道家代表，反孔“三剑客”之一 |
+> | [[Han Fei]] | Person | 狭义法家代表，反孔“三剑客”之一 |
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]以《庄子·说剑》为喻，系统对比儒、墨、道、法四家围绕救世与治国展开的思想交锋。

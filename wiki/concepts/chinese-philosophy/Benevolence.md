@@ -47,7 +47,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-22
-updated: 2026-12-21
+updated: 2027-01-01
 ---
 
 ---
@@ -112,10 +112,19 @@ updated: 2026-12-21
 
 ---
 
+> [!concept-proposition] 命题二｜仁爱以天然亲情为根基并借礼乐制度落实，在先秦救世之争中兼具常情优势与差等漏洞
+> **亲亲之爱的救世逻辑与跨学派争辩** 面对周制衰微与礼坏乐崩，儒家将出自天性的亲亲之爱作为救世药方，却遭到墨、道、法三家从逻辑自洽、乱源追溯与治国实效上的全面挑战。
+
+> [!claim] 易中天
+> **有源之水与差等死穴** 易中天指出，孔子以“克己复礼为仁”为纲领，将源自父母子女血缘亲情的“亲亲之爱”视为人皆有之的天良，并以[[Ritual Propriety|礼乐]]作为仁的制度保证，主张救世先救心。相较于[[Mozi|墨子]]缺乏人性与信仰根基的[[Impartial Love|兼爱]]，仁爱是有源之水，凭借人之常情在历史竞争中胜出；但由近及远的差等推演在逻辑上易被墨家追问出“爱自己超过爱双亲”的死穴，亦遭到[[Zhuangzi|庄子]]指责亲亲生疏、[[Han Fei|韩非]]以忠孝冲突与内容形式矛盾论加以否定。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 19–28, 31, 35–37)]]
+
+---
+
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **德性本体与整全人格** | 仁融贯具体分殊德目，引导行动者确立终身自主修养与人格实现 | [[Confucian Learning Tradition\|儒家学习传统]]、德育哲学与东亚文化心理研究 | [[Argument_Li_2012_Cambridge\|Li (2012)]] |
+> | **亲亲之爱的救世逻辑与跨学派争辩** | 仁爱以天然亲情为根基、以礼乐为制度保证，在先秦诸子论战中展现常情优势与差等逻辑漏洞 | 先秦诸子思想史与儒墨道法伦理比较 | [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天 (2016)]] |
 
 ---
 
@@ -139,12 +148,17 @@ updated: 2026-12-21
 > | [[Ritual Propriety]] | 概念 | 与仁相表里的外在规范与礼仪程序，共同维系人伦秩序与教化 |
 > | [[Four Sprouts]] | 概念 | 孟子以恻隐之心为仁之端，为仁奠定先验人性论与心性基础 |
 > | [[Establishing One's Will]] | 概念 | “为仁由己”的自主立志起点，确立个体终生追求仁德的内在方向 |
+> | [[Impartial Love]] | 概念 | 墨家主张的无差别之爱，与儒家有等差的亲亲仁爱形成直接对立（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 26–28]]） |
 > | [[Confucian Learning Tradition]] | 理论 | 以达至仁的整全人格实现为终极目标的儒家学习传统 |
 > | [[Neo-Confucianism]] | 理论 | 宋明理学与心学将仁与天理本体、致良知及知行合一贯通 |
 > | [[Confucius]] | 人物 | 确立“仁”为儒学最高道德范式与终身修养目标的开创者 |
 > | [[Mencius]] | 人物 | 提出四端心性论，系统阐发仁的内在人性根源 |
+> | [[Mozi]] | 人物 | 以兼爱与逻辑反证批判儒家仁爱的差等结构（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 25–28]]） |
+> | [[Zhuangzi]] | 人物 | 指出亲亲生疏、有爱有恨，否定儒家以仁爱救世（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 31–32]]） |
+> | [[Han Fei]] | 人物 | 以内容与形式矛盾论及忠孝冲突否定仁爱的治国实效（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 35–37]]） |
 > | [[Zhu Xi]] | 人物 | 整合理学体系，以格物致知作为知仁践仁的实修阶梯 |
 > | [[Wang Yangming]] | 人物 | 主张仁源于本具良知，在事上磨炼中践行知行合一 |
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Li_2012_Cambridge|Li (2012)]] — 系统梳理[[Confucian Learning Tradition|儒家学习传统]]的心智模型，深入辨析“仁”在儒家成人之道中的核心地位及其与西方智识导向心智模型的文化心理学差异。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]分析仁爱作为亲亲之爱与礼乐之本的救世逻辑，并比较墨家、道家与法家的反驳。

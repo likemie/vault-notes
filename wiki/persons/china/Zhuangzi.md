@@ -31,7 +31,7 @@ related_arguments: []
 confidence: medium
 status: active
 created: 2026-05-25
-updated: 2026-12-18
+updated: 2027-01-01
 ---
 
 ---
@@ -49,7 +49,7 @@ updated: 2026-12-18
 ---
 
 > [!work-line] 主要著作
-> - **战国时期 — 《庄子》** 以寓言与故事阐述道家哲学，其中《养生主》庖丁解牛等篇目成为东亚学习与技艺修养传统的核心思想资源。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 134–135)]]
+> - **战国时期 — 《庄子》** 以寓言与故事阐述道家哲学，其中《养生主》庖丁解牛等篇目成为东亚学习与技艺修养传统的核心思想资源[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 134–135)]]；《说剑》以天子剑、诸侯剑、庶人剑寓言成为先秦诸子争鸣的象征，《外物》《胠箧》《天运》《大宗师》《人间世》《在宥》则集中表达对儒墨礼乐道德的批判与无为救世观[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 8–9, 30–33)]]。
 
 ---
 
@@ -58,6 +58,12 @@ updated: 2026-12-18
 >
 > > [!thesis-quote] 《庄子·养生主》庖丁解牛（Li, 2012 转引）
 > > 魏惠王的厨师庖丁在解牛时动作精准而有节奏，他向魏惠王解释说：自己所爱好的是道，已经超越了解牛技艺；最初眼中只见全牛，三年后不再见全牛，如今则以心神感知，使刀顺着牛体自然纹理与空隙游刃而入，一把刀用了十九年、解牛数千头而刀刃仍如新磨。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 134–135)]]
+
+> [!person-thesis] 主张二｜治为乱之源且圣人不死大盗不止，不救与先存诸己方为治世之道
+> 庄子及庄子学派在[[Hundred Schools of Thought|先秦诸子]]救世之争中否定[[Benevolence|仁爱]]、[[Impartial Love|兼爱]]与[[Ritual Propriety|礼乐]]，借儒生盗墓吟诗与大盗论五德指出世俗智慧与道德反为盗贼所用。庄子将人心变坏追溯至三皇五帝治天下：有治必有乱，帝尧使民心亲而致有亲有疏、有爱有恨，继而帝舜使民心竞、夏禹使民心变，最终引发天下大骇与儒墨并起。因此，相濡以沫不如相忘于江湖，越救越没救，不救才有救；个体应坚持“先存诸己而后存诸人”，唯有重视并爱护自身超过天下者，方可托付天下。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 30–33)]]
+>
+> > [!thesis-quote] 《庄子·胠箧》《庄子·在宥》（易中天转引）
+> > 圣人不死，大盗不止。……贵以身于为天下，则可以托天下；爱以身于为天下，则可以寄天下。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 31, 33)]]
 
 ---
 
@@ -68,7 +74,9 @@ updated: 2026-12-18
 ---
 
 > [!person-network] 关系网络
-> - **同时代思想家** [[Mencius|孟子]] — 同处于战国时期，各自代表道家与儒家对人性、学习与修养路径的阐发。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 134)]]
+> - **同时代思想家** [[Mencius|孟子]] — 同处于战国时期与[[Axial Age|轴心时代]]第二阶段，各自代表道家与儒家对人性、学习与修养路径的阐发。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 134)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 10)]]
+> - **批判对象** [[Confucius|孔子]]、[[Mozi|墨子]] — 庄子为反孔“三剑客”之一，并将儒墨救世道德一并斥为引发大乱的根源。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 12, 30–31)]]
+> - **同源分流者** [[Han Fei|韩非]] — 二者皆承老子思想而向相反方向分流，庄子沿杨朱方向形成狭义道家，韩非则形成狭义法家。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 33)]]
 
 ---
 
@@ -78,8 +86,12 @@ updated: 2026-12-18
 > |---|---|---|
 > | [[Refined Mastery]] | 概念 | 庄子通过庖丁解牛寓言确立的超越感官与技巧的最高精通境界（[[Argument_Li_2012_Cambridge\|Li, 2012, pp. 134–135]]）。 |
 > | [[Learning Virtues]] | 概念 | 儒家学习美德与庄子技艺求道观在东亚学习传统中形成互补（[[Argument_Li_2012_Cambridge\|Li, 2012, p. 134]]）。 |
+> | [[Benevolence]] | 概念 | 指出亲亲之爱导致有亲有疏、有爱有恨，从根源否定儒家救世药方（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 31–32]]）。 |
+> | [[Ritual Propriety]] | 概念 | 借儒生盗墓寓言与“圣人不死，大盗不止”批判礼乐虚伪（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 30–31]]）。 |
+> | [[Hundred Schools of Thought]] | 事件 | 反孔“三剑客”之一，在先秦救世之争中代表“不救才有救”的道家立场（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 12, 30–33]]）。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Li_2012_Cambridge|Li (2012)]] — 以《庄子》庖丁解牛寓言为核心案例，剖析东亚学习传统中通过长期专注实践达致“精”（Refined Mastery）的哲学根源（pp. 134–136）。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]剖析庄子对儒墨礼乐道德的批判、“不救才有救”的逻辑及“先存诸己”的道家立场。

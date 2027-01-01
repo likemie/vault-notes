@@ -77,14 +77,14 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-22
-updated: 2026-12-15
+updated: 2027-01-01
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 中国春秋时期思想家、教育家，儒家学派创始人，后世尊为“万世师表”。
-> - **核心角色** 2,500 年东亚教育传统与社会伦理的奠基节点；在当代国家课程中被建构为[[Official Knowledge|官方知识]]的核心代表与[[Soft Power|软实力]]符号，同时作为跨文化[[Policy Borrowing|政策借用]]与边缘反思的符号参照系。
+> - **核心角色** 2,500 年东亚教育传统与社会伦理的源头节点；在当代国家课程中被建构为[[Official Knowledge|官方知识]]的核心代表与[[Soft Power|软实力]]符号，同时作为跨文化[[Policy Borrowing|政策借用]]与边缘反思的符号参照系。
 > - **代表贡献** 创办私学并宣告“有教无类”；建立以[[Self-Cultivation|修身]]、成仁与[[Junzi|君子]]理想为核心的[[Confucian Learning Tradition|儒家学习传统]]；确立以[[Heart and Mind for Wanting to Learn|好學心]]与[[Action Better Than Words|行勝於言]]为驱动的学习[[Paradigm|范式]]。
 
 > [!citation-card] 人物定位的关键来源
@@ -98,7 +98,8 @@ updated: 2026-12-15
 > - **551 BCE** 出生于鲁国陬邑（今山东曲阜）[[Argument_Li_2012_Cambridge|(Li, 2012, p. 36)]]。
 > - **前 6 世纪中后期** 编订六经（诗、书、礼、乐、易、春秋），整理前代哲学、政府、人伦、道德、历史与诗乐文本。
 > - **前 6 世纪末** 打破贵族官学垄断，创办私学，招收弟子约 3,000 人（贤人七十二），宣告“有教无类”——无论社会背景与经济阶层，人人享有受教育的权利。
-> - **479 BCE** 逝世，享年 72 岁。后世被历代帝王与学者尊称为“万世师表”[[Argument_Li_2012_Cambridge|(Li, 2012, p. 9)]]。
+> - **497 BCE–484 BCE** 周游列国十四年以推行“克己复礼”的救世主张，途中由叶返蔡时子路问津遇隐士长沮、桀溺，以“知其不可而为之”的士人担当坚持行道[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 13–17, 19)]]。
+> - **479 BCE** 鲁哀公十六年四月逝世，享年 72 岁。临终见子贡留遗言“天下无道很久了，没有人真正信奉我的主张”；汉武帝后被尊为“大成至圣先师”与“万世师表”，但其礼乐理想在帝国时代反被用以装饰秦制与汉制[[Argument_Li_2012_Cambridge|(Li, 2012, p. 9)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 13, 17–18)]]。
 > - **当代（1980s至今）** 随着[[Confucian Revival in China|儒家文化复兴]]，孔子形象被当代官方确立为中华优秀传统文化的核心符号，在全球通过[[Confucius Institute|孔子学院]]推广为国家[[Soft Power|软实力]]，并在学校课程中被打造为国家认同的正统基石[[Argument_Yu_2024_CE|(Yu & Zhao, 2024, pp. 63, 67)]]；但在具有特殊宗教传统的海外国家（如马尔代夫），其世俗[[Sage|圣贤]]名称因宗教敏感性促使对外机构采取去符号化的变通命名[[Argument_Custer_2021_AidData|(Custer et al., 2021, p. 32 注40)]]。
 
 ---
@@ -142,11 +143,13 @@ updated: 2026-12-15
 > - [[Argument_Schulte_2009_EncuentrosEducacion|Schulte (2009)]] — 记录蔡元培等学者在[[John Dewey|杜威]]访华与 1950 年代批评中对孔子权威符号的跨文化[[Recontextualization|再脉络化]]与反转调用。
 > - [[Argument_Yu_2024_CE|Yu and Zhao (2024)]] — 实证揭示当代 217 册必修教材如何将孔子塑造为中华文化等价物，以及少数民族与信教学生对其男权等级性与人类中心主义的解构。
 > - [[Argument_Ryan_2010_ChineseLearner|Ryan (2010)]] — 剖析政治[[Discourse|话语]]（如新加坡“儒家社会”）对孔子标签的过度泛化与剥离。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]将孔子定位为周制落日的“金边”，剖析“知其不可而为之”、克己复礼及反孔三剑客的挑战。
 
 ---
 
 > [!person-network] 关系网络
 > - **继承者／理论阐发者** [[Mencius|孟子]]、[[Zhu Xi|朱熹]]、[[Wang Yangming|王阳明]] — 继承并深化仁学与性善论/理学/心学体系。
+> - **先秦挑战者** [[Mozi|墨子]]、[[Zhuangzi|庄子]]、[[Han Fei|韩非]] — 分别从兼爱、无为与严刑峻法立场挑战孔子的仁爱与礼乐主张，构成反孔“三剑客”。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 12, 24–37)]]
 > - **跨文化对话与异质镜像** [[John Dewey]] — 1919 年蔡元培将其塑造为“替代性现代[[Sage|圣人]]”与孔子对比。[[Argument_Schulte_2009_EncuentrosEducacion|(Schulte, 2009, p. 75)]]
 > - **理论共振视角** [[Lev Vygotsky]] — 社会文化理论与孔子启发式对话在当代 [[Learner-Centred Education|LCE]] 改革中产生[[Selective Affinity|选择性亲和]]。[[Argument_Wang_2025_CE|(Wang & McLaughlin, 2025, p. 596)]]
 > - **当代[[Cultural Models|文化模型]]对比者** [[Jin Li|李瑾]]（Jin Li） — 区分“历史上的孔子”与后世政治化解读，系统发掘[[Heart and Mind for Wanting to Learn|好学心]]与[[Self-Cultivation|修身]]传统。[[Argument_Li_2012_Cambridge|(Li, 2012)]]

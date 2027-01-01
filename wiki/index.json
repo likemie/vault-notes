@@ -319,6 +319,16 @@
     ]
   },
   {
+    "title": "Impartial Love",
+    "type": "concept",
+    "path": "wiki/concepts/chinese-philosophy/Impartial Love.md",
+    "aliases": [
+      "兼爱",
+      "universal love",
+      "inclusive care"
+    ]
+  },
+  {
     "title": "Junzi",
     "type": "concept",
     "path": "wiki/concepts/chinese-philosophy/Junzi.md",
@@ -6085,6 +6095,15 @@
       "Heteronomy",
       "康德式自律",
       "Kantian Autonomy"
+    ]
+  },
+  {
+    "title": "Axial Age",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Axial Age.md",
+    "aliases": [
+      "轴心时代",
+      "枢纽阶段"
     ]
   },
   {
@@ -38406,6 +38425,15 @@
     ]
   },
   {
+    "title": "Han Fei",
+    "type": "person",
+    "path": "wiki/persons/china/Han Fei.md",
+    "aliases": [
+      "韩非",
+      "韩非子"
+    ]
+  },
+  {
     "title": "Hu Shi",
     "type": "person",
     "path": "wiki/persons/china/Hu Shi.md",
@@ -38482,6 +38510,14 @@
       "孟子",
       "Meng Ke",
       "孟轲"
+    ]
+  },
+  {
+    "title": "Mozi",
+    "type": "person",
+    "path": "wiki/persons/china/Mozi.md",
+    "aliases": [
+      "墨子"
     ]
   },
   {
@@ -48118,6 +48154,18 @@
       "中国防火长城",
       "中国国家防火墙",
       "GFW"
+    ],
+    "subtype": "event"
+  },
+  {
+    "title": "Hundred Schools of Thought",
+    "type": "fact",
+    "path": "wiki/facts/china/Hundred Schools of Thought.md",
+    "aliases": [
+      "百家争鸣",
+      "诸子百家",
+      "先秦诸子",
+      "九流十家"
     ],
     "subtype": "event"
   },
@@ -65305,6 +65353,11 @@
     "title": "Argument_Yi_2016_ZhejiangLiteratureArt",
     "type": "argument",
     "path": "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt.md"
+  },
+  {
+    "title": "Argument_Yi_2016_ZhejiangLiteratureArt_Ch01",
+    "type": "argument",
+    "path": "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch01.md"
   },
   {
     "title": "Argument_Zhang_2023_PHEI",
