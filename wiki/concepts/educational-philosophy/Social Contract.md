@@ -50,7 +50,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-30
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 ---
@@ -99,6 +99,14 @@ updated: 2026-12-31
 
 ---
 
+> [!concept-proposition] 命题三｜国家公权力源自全体公民私权利的有限让渡，未让渡的生命权与财产权构成公权不可逾越的底线
+> **公权力与私权利的让渡边界** 在比较先秦个人权利思想与现代法理时，权利让渡机制说明公权力的合法性与必要性以私权利为前提，任何以公共名义越界侵夺未让渡权利的行为均属非法。
+
+> [!claim] 易中天
+> **权利让渡协议与私权底线** 易中天在重释[[Yang Zhu|杨朱]][[Yang Zhu's Doctrine of Private Rights|一毛不拔]]主张时指出，国家权力是全体公民让渡权利之总和，没有私权利的让渡，公权力便既无合法性也无必要性。除去法定必须缴纳的税款，普通公民并未让渡生命权与其他财产权；军人、刑警与消防队员虽因参军入伍签订让渡协议而让渡了生命权，但同样未让渡财产权，其生命也容不得挥霍。因此，公权力绝不能以大公无私或其他名义侵犯个人私权利——没有私权便不会有公权，也不会有人权。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 101, 106)]]
+
+---
+
 > [!dev-timeline] 概念演变
 > - **1690 — 洛克历史与默示社会契约论** 洛克在《政府论》下篇主张合法政府源于历史自愿契约，并提出享受政府便利即构成默示同意（Locke, 1690, sec. 119）。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, p. 140)]]
 > - **1739–1740 — 休谟对契约论的经验批判** 大卫·休谟在《人性论》中抨击洛克社会契约论为毫无现实性的哲学虚构（Hume, 1978）。[[Argument_Sandel_2009_AllenLane_Ch06|(Sandel, 2009, p. 146)]]
@@ -124,11 +132,14 @@ updated: 2026-12-31
 > | [[Veil of Ignorance]] | 概念 | 罗尔斯用以消除签约各方权力与知识不平等、确保假设性社会契约公平性的核心思想实验装置（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 141, 150–151]]）。 |
 > | [[Difference Principle]] | 概念 | 理性各方在无知之幕假设性社会契约中选定的第二正义原则（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 151–152]]）。 |
 > | [[Obligations of Solidarity]] | 概念 | 构成社会契约框架之外的第三类道德责任，补足契约同意无法解释的共同体与历史义务（[[Argument_Sandel_2009_AllenLane_Ch09\|Sandel, 2009, pp. 223–225, 240–241]]）。 |
+> | [[Yang Zhu's Doctrine of Private Rights]] | 概念 | 从公民权利让渡与公私权边界角度呼应社会契约底线，论证公权力不得侵犯未让渡的个人生命与财产权（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03\|易中天, 2016, pp. 101, 106]]）。 |
 > | [[John Locke]] | 人物 | 早期历史性与默示社会契约论代表人物，主张合法政府源于被统治者的同意（[[Argument_Sandel_2009_AllenLane_Ch05\|Sandel, 2009, p. 139]]; [[Argument_Sandel_2009_AllenLane_Ch06\|p. 140]]）。 |
 > | [[Immanuel Kant]] | 人物 | 将原初契约从历史事实重构为理性理念，确立全体国民联合意志的立法检验标准（[[Argument_Sandel_2009_AllenLane_Ch05\|Sandel, 2009, pp. 138–139]]）。 |
 > | [[John Rawls]] | 人物 | 在《正义论》中接续康德构想，系统展开无知之幕假设性社会契约及其正义原则（[[Argument_Sandel_2009_AllenLane_Ch06\|Sandel, 2009, pp. 140–152]]）。 |
+> | [[Yang Zhu]] | 人物 | 先秦个人私权宣言提出者，其一毛不拔主张在现代法理上对应公民未让渡权利不可侵犯的契约边界（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03\|易中天, 2016, pp. 101, 105–106]]）。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch05|第 5 章]]与[[Argument_Sandel_2009_AllenLane_Ch06|第 6 章]]剖析康德与罗尔斯假设契约（pp. 138–151）；[[Argument_Sandel_2009_AllenLane_Ch09|第 9 章]]从团结义务视角批判契约主义义务论边界（pp. 223–225, 240–241）。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|第三章]]借国家权力源自公民权利让渡辨析杨朱私权论，阐明未让渡生命权与财产权对公权力的边界约束。

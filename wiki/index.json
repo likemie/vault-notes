@@ -215,6 +215,17 @@
     ]
   },
   {
+    "title": "Benevolent Governance",
+    "type": "concept",
+    "path": "wiki/concepts/chinese-philosophy/Benevolent Governance.md",
+    "aliases": [
+      "仁政",
+      "王道",
+      "王道仁政",
+      "与民同乐"
+    ]
+  },
+  {
     "title": "Chinese Learner",
     "type": "concept",
     "path": "wiki/concepts/chinese-philosophy/Chinese Learner.md",
@@ -38605,6 +38616,23 @@
     ]
   },
   {
+    "title": "King Hui of Liang",
+    "type": "person",
+    "path": "wiki/persons/china/King Hui of Liang.md",
+    "aliases": [
+      "梁惠王",
+      "魏惠王"
+    ]
+  },
+  {
+    "title": "King Xuan of Qi",
+    "type": "person",
+    "path": "wiki/persons/china/King Xuan of Qi.md",
+    "aliases": [
+      "齐宣王"
+    ]
+  },
+  {
     "title": "Laozi",
     "type": "person",
     "path": "wiki/persons/china/Laozi.md",
@@ -38670,6 +38698,14 @@
     ]
   },
   {
+    "title": "Qin Guli",
+    "type": "person",
+    "path": "wiki/persons/china/Qin Guli.md",
+    "aliases": [
+      "禽滑釐"
+    ]
+  },
+  {
     "title": "Rui Yang",
     "type": "person",
     "path": "wiki/persons/china/Rui Yang.md",
@@ -38677,6 +38713,14 @@
       "杨锐",
       "Yang Rui",
       "Yang, R."
+    ]
+  },
+  {
+    "title": "Shang Yang",
+    "type": "person",
+    "path": "wiki/persons/china/Shang Yang.md",
+    "aliases": [
+      "商鞅"
     ]
   },
   {

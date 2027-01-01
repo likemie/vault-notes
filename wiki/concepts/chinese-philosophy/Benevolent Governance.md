@@ -7,6 +7,11 @@ aliases:
   - 与民同乐
 summary: "孟子在战国诸侯争霸背景下力推的儒家治国纲领，以与民同乐、减轻民负、放宽政策与关注弱势群体为核心，上承小康中道与周文王之治，与法家横行霸道正面相对。"
 type: concept
+domain: "chinese-philosophy"
+related_count: 0
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - region/china
   - field/chinese-philosophy

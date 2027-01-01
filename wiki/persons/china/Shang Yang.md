@@ -7,6 +7,11 @@ type: person
 cssclasses:
   - person-page
 nationality: china
+person_region: "china"
+person_related_count: 0
+person_related_level: 0
+person_related_stars: "☆"
+person_related_color: "#e5e7eb"
 born: "c. 390 BCE"
 died: "338 BCE"
 lifespan: "c. 390 BCE – 338 BCE"
