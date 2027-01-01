@@ -45,7 +45,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2027-01-01
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 ---
@@ -76,6 +76,7 @@ updated: 2027-01-01
 > | **先存诸己与贵身爱身** | 个人优先于天下，唯先救自己、爱护自身者方可托付天下 | 先尊重爱护自己才能爱护社会，反对轻视生命之折腾 | 杨朱不损一毫、老子贵身寄天下、庄子先存诸己而后存诸人（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 32–33]]） |
 > | **两种[[Wu Wei\|无为]]无政府路径** | 统治者多欲有为致天下大乱，政府最好无作为或形同虚设 | 老子以三不原则与愚民政策实现小政府大社会（以无为求有为）；庄子以彻底无政府护持自然自由（以无为求无为） | 老子治理四境界与道德递降史观、庄子上如标枝民如野鹿（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02\|易中天, 2016, pp. 52–58, 72]]） |
 > | **个人私权与反对横私（[[Yang Zhu's Doctrine of Private Rights]]）** | 整体利益由个人汇成，公权力不得侵犯未让渡的个人私权 | 由一毛不拔对称推出一毛不取，反对横私天下之身与物，主张公天下之身与物 | 孟孙阳与禽滑釐之辩、杨朱人权宣言与墨子殊途同归于天下为公，庄子承接血脉转向生命价值（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03\|易中天, 2016, pp. 98–107]]） |
+> | **无用保生与率性自由（[[Usefulness of the Useless]]）** | 人最宝贵的是生命，生命的价值在于自由 | 承接杨朱死亡平等与且趣当生，跳出孔墨求有用前提，以无用保生、率性顺自然并推出己所甚欲也勿施于人 | 濠梁之辩、鼓盆而歌、栎社巨树、曳尾涂中、鹓鶵腐鼠、伯乐之罪与鲁侯养海鸟（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04\|易中天, 2016, pp. 109–113, 129–136]]） |
 
 > [!work-line] 学派代表性经典文献
 > - **战国初期 — 《老子》** 承前启后的道家经典，第十三章论贵身爱身，第三、十七、三十七、三十八、四十一、五十七、五十八、六十五章阐发无为而治、三不原则、小政府大社会与道德递降史观，思想向下分流为道家与法家。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 12, 33)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 52–58, 72)]]
@@ -105,6 +106,7 @@ updated: 2027-01-01
 > | [[Sage]] | 概念 | 庄子以“圣人不死，大盗不止”激进批判儒墨圣人道德 |
 > | [[Refined Mastery]] | 概念 | 庄子借庖丁解牛寓言阐发的技艺求道境界 |
 > | [[Yang Zhu's Doctrine of Private Rights]] | 概念 | 杨朱一毛不拔与反对横私的个人私权学说，构成道家个人本位的源头 |
+> | [[Usefulness of the Useless]] | 概念 | 庄子学派超功利的无用保生与率性自由观，确立生命与自由的最高价值（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04\|易中天, 2016, pp. 129–136]]） |
 > | [[Yang Zhu]] | 人物 | 道家开山鼻祖，提出私权论与天下为公的个人本位起点 |
 > | [[Laozi]] | 人物 | 道家承前启后的核心人物 |
 > | [[Zhuangzi]] | 人物 | 狭义道家代表人物 |
@@ -112,4 +114,4 @@ updated: 2027-01-01
 > | [[Hundred Schools of Thought]] | 事件 | 道家作为反救世与无政府立场参与先秦诸子大争论 |
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|第三章]]依次梳理道家三剑客、老庄两种无政府路径，以及杨朱私权宣言与庄子血脉承接。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|第四章]]梳理道家三剑客、老庄无政府路径、杨朱私权宣言，以及庄子无用保生与率性自由人生观。

@@ -54,7 +54,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2027-01-01
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 ---
@@ -85,6 +85,7 @@ updated: 2027-01-01
 > | **反礼乐与逻辑归谬** | 礼乐繁琐虚伪，差等之爱在逻辑上必然导致自我毁灭 | 通过巫马子之辩将差等仁爱推至爱己胜亲、损人利己与宣扬必死 | 《非乐》《非命》《非儒》三大批判与陈蔡吃猪换酒故事（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 25–28]]） |
 > | **按劳分配与机会均等** | 劳动是人与动物的本质区别，应革除无故富贵 | 主张按分工自食其力、各尽所能，[[Shangxian\|任人唯贤]]做到官无常贵而民无终贱 | 墨子步行十天十夜止楚攻宋，以及《尚贤》《节用》改革蓝图（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02\|易中天, 2016, pp. 41–49]]） |
 > | **巨子权威与[[Shangtong\|逐级尚同]]** | 人人平等社会出现分歧须逐级向上统一意志 | 村民→里长→乡长→国君→天子绝对服从，下级不反映情况受罚 | 准军事墨家团体赴火蹈刃、精于守城器械，最终与法家同归蜂蚁社会（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02\|易中天, 2016, pp. 64–69]]） |
+> | **明鬼威慑与万事莫贵于义（[[Minggui]]）** | 重功利实用且行义极难，须借鬼神赏贤罚暴约束众生与贵族 | 以敬神怕鬼威慑不义之人，但跌鼻问病（百门关一扇）与信鬼防乱暴露逻辑破绽，两助理之喻显明墨子行义无需鬼神看见 | 《明鬼下》《公孟》《贵义》《耕柱》中的活人见鬼、一家十口一人种地与巫马子之辩（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04\|易中天, 2016, pp. 119–122, 127]]） |
 
 > [!work-line] 学派代表性经典[[Document|文献]]
 > - **战国时期 — 《墨子》** 收录墨子及后学思想；《非乐》《非命》《非儒》构成三大批判，《耕柱》载巫马子之辩，《兼爱中》阐发兼相爱、交相利[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 26, 28–29, 36, 38)]]；《公输》《[[Feigong|非攻]]上》《鲁问》记止楚攻宋与批判侵略战争，《尚贤》《节用》《尚同》《备城门》《备高临》阐述平等分配、逐级尚同与守城器械[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 41–51, 67–69)]]。
@@ -116,6 +117,7 @@ updated: 2027-01-01
 > |:-----|:-----|:-----------|
 > | [[Impartial Love]] | 概念 | 墨家核心伦理与公平正义救世主张 |
 > | [[Shangtong]] | 概念 | 墨家解决平等社会意见分歧的四级逐级尚同机制，结果导向蜂蚁社会 |
+> | [[Minggui]] | 概念 | 墨子借鬼神赏贤罚暴威慑不义之人、护持万事莫贵于义的功利手段（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04\|易中天, 2016, pp. 119–122]]） |
 > | [[Benevolence]] | 概念 | 墨家集中批判的儒家差等之爱 |
 > | [[Ritual Propriety]] | 概念 | 墨家以《非乐》《非儒》猛烈抨击的礼乐制度 |
 > | [[Mozi]] | 人物 | 墨家学派创始人 |
@@ -126,4 +128,4 @@ updated: 2027-01-01
 > | [[Hundred Schools of Thought]] | 事件 | 墨家率先反孔并推动先秦诸子争鸣展开 |
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|第三章]]依次剖析墨家兼爱逻辑、社会主义苦行与尚同独裁，以及人治耳目导出的全民特务社会。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|第四章]]剖析墨家兼爱逻辑、尚同独裁与特务社会悖论，以及明鬼论漏洞与万事莫贵于义行义观。

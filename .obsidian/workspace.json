@@ -308,6 +308,12 @@
   },
   "active": "2f05aa32ab2eb42b",
   "lastOpenFiles": [
+    "books/Yi_2016_ZhejiangLiteratureArt/figures/Figure_5-5_Eight_Villainies_Ten_Faults.jpg",
+    "books/Yi_2016_ZhejiangLiteratureArt/figures/Figure_5-4_Art_of_War_Structure.jpg",
+    "books/Yi_2016_ZhejiangLiteratureArt/figures/Figure_5-3_Mawangdui_Silk_Laozi.jpg",
+    "books/Yi_2016_ZhejiangLiteratureArt/figures/Figure_5-2_Guodian_Bamboo_Laozi.jpg",
+    "books/Yi_2016_ZhejiangLiteratureArt/figures/Figure_5-1_Laozi_Portrait.jpg",
+    "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch04-326216fe/batch-007/result.json",
     "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch04-326216fe/batch-006/result.json",
     "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch04-326216fe/batch-005/result.json",
     "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch04-326216fe/batch-004/result.json",
@@ -321,8 +327,6 @@
     "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch04-326216fe/batch-007/prompt.md",
     "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch04-326216fe/batch-007/batch-result.schema.json",
     "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch04-326216fe/batch-005/prompt.md",
-    "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch04-326216fe/batch-005/batch-result.schema.json",
-    "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch04-326216fe/batch-004/batch-result.schema.json",
     "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch04-326216fe/batch-004/prompt.md",
     "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch04-326216fe/batch-001/prompt.md",
     "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch04-326216fe/batch-002/prompt.md",
@@ -350,10 +354,6 @@
     "books/Yi_2016_ZhejiangLiteratureArt/figures/Figure_2-4_Sun_Yat_sen_Liyun_Datong_Calligraphy.jpg",
     "books/Yi_2016_ZhejiangLiteratureArt/figures/Figure_2-3_Mohist_Siege_Defense_Devices.jpg",
     "books/Yi_2016_ZhejiangLiteratureArt/figures/Figure_2-2_Confucius_Meets_Laozi_Relief.jpg",
-    "books/Yi_2016_ZhejiangLiteratureArt/figures/Figure_2-1_Mozi_Stopping_Wars.jpg",
-    "books/Yi_2016_ZhejiangLiteratureArt/figures/Figure_1-4_Zhou_Ding_Gui_System.jpg",
-    "books/Yi_2016_ZhejiangLiteratureArt/figures/Figure_1-3_Confucius_Travels_Map.jpg",
-    "books/Yi_2016_ZhejiangLiteratureArt/figures/Figure_1-2_Axial_Age_Geography.jpg",
     "未命名.canvas"
   ]
 }
