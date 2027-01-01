@@ -8,7 +8,7 @@ aliases:
 summary: "墨家为解决平等社会中意见分歧而设计的自下而上统一思想与权威机制，要求下级绝对服从上级并最终统一于天子，导致墨家准军事团体滑向极权专制与蜂蚁社会。"
 type: concept
 domain: "chinese-philosophy"
-related_count: 13
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -19,6 +19,7 @@ tags:
   - theme/political-philosophy
 related_concepts:
   - "[[Discourse]]"
+  - "[[Mohist Juzi System]]"
   - "[[Wu Wei]]"
   - "[[Impartial Love]]"
 related_theories: []
@@ -66,7 +67,7 @@ updated: 2027-01-01
 > | 维度 | 墨家“尚同” | 法家“唯法” |
 > |---|---|---|
 > | 裁决依据 | 逐级统一于上级意志，最终服从天子与上天 | 奉公法、废私术，君臣上下动无非法 |
-> | 实践载体 | 民间准军事团体（巨子与墨者） | 中央集权国家组织（君主与官僚） |
+> | 实践载体 | 民间准军事团体（[[Mohist Juzi System\|巨子]]与墨者） | 中央集权国家组织（君主与官僚） |
 > | 价值初衷 | 维护公平正义与人人平等 | 维护中央集权与军国秩序 |
 > | 最终形态 | 极权主义与绝对权威下的蜂蚁社会 | [[Wu Wei\|无为]]专制下的蜂蚁社会 |
 

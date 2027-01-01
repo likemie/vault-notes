@@ -7,7 +7,7 @@ aliases:
 summary: "中文对学校同伴的称谓，字面意为一起学习的人，与西方强调平等地位的peer概念形成对比，反映东亚文化中同伴作为学习朋友的功能定位"
 type: concept
 domain: "chinese-philosophy"
-related_count: 7
+related_count: 9
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -22,18 +22,20 @@ related_concepts:
   - "[[Class Size]]"
   - "[[Homework]]"
   - "[[Philosophical Aesthetics]]"
+  - "[[Mohist Juzi System]]"
   - "[[Zero-Sum Competition]]"
 related_theories: []
 related_methods: []
 related_persons:
   - "[[Confucius]]"
+  - "[[Zigong]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Li_2012_Cambridge]]"
 confidence: medium
 status: draft
 created: 2026-05-23
-updated: 2026-11-14
+updated: 2027-01-01
 ---
 
 > [!info] 定义
@@ -75,7 +77,7 @@ updated: 2026-11-14
 > "如切如磋，如琢如磨"（Like bone carved and polished, Like jade cut and ground）
 > —《诗经》，转引自《论语》([[Argument_Li_2012_Cambridge\|Li, 2012, p.101]])
 
-这段来自《诗经》的诗句，经过孔子对子贡的教导，成为了东亚文化中同学关系的经典概括：一起研习、一起追问、一起讨论，互相帮助、互相纠正、互相学习、互相提升。一个人的同学构成了其家庭之外终身的社交圈核心——共同的学习也是共同的生活和共同的成长([[Argument_Li_2012_Cambridge|Li, 2012, p.101]])。
+这段来自《诗经》的诗句，经过孔子对[[Zigong|子贡]]的教导，成为了东亚文化中同学关系的经典概括：一起研习、一起追问、一起讨论，互相帮助、互相纠正、互相学习、互相提升。一个人的同学构成了其家庭之外终身的社交圈核心——共同的学习也是共同的生活和共同的成长([[Argument_Li_2012_Cambridge|Li, 2012, p.101]])。
 
 在高等教育中，tongxue 变为同窗（tongchuang，"共享书斋"），最终可能成为同窗好友（tongchuang haoyou，"共享书斋的好朋友"）。在日本和中文中，学友一词本身就含有"友"；韩语的校友同样含有"友"。
 
@@ -97,7 +99,7 @@ Heyman 等人比较了中[[Philosophical Aesthetics|美学]]童向同伴披露�
 
 **亲属称谓的社会延伸**。中国儿童在家庭中学会按"兄／姐／弟／妹"称呼同胞，按"伯伯／叔叔／阿姨"称呼成人，每个称谓都带有明确的责任与权利——年长者有照顾、指导、示范的责任，年幼者有尊重、听从、跟随的立场。在台湾，学生至今仍在校园中使用学長（xuezhang，"学习兄长"）、学弟（xuedi，"学习弟弟"）、学姐（xuejie，"学习姐姐"）、学妹（xuemei，"学习妹妹"）等称谓。这种基于家庭模型的社会关系使得高成就学生对低成就学生的帮助，以及低成就学生对高成就学生指导的接受，都是**理所当然的义务**——不涉及羞耻或轻视([[Argument_Li_2012_Cambridge|Li, 2012, pp.113–114]])。
 
-**可变自我观**。东亚文化不认为自我是固定的——自我通过个人努力和社会影响是可变的。因此，高成就不意味自我完全是正面的，失败也不意味自我有任何内在缺陷。"近朱者赤，近墨者黑"概括了环境对自我的影响信念([[Argument_Li_2012_Cambridge|Li, 2012, pp.109–110]])。
+**可变自我观**。东亚文化不认为自我是固定的——自我通过个人努力和社会影响是可变的。因此，高成就不意味自我完全是正面的，失败也不意味自我有任何内在缺陷。"近朱者赤，近[[Mohist Juzi System|墨者]]黑"概括了环境对自我的影响信念([[Argument_Li_2012_Cambridge|Li, 2012, pp.109–110]])。
 
 **非[[Zero-Sum Competition|零和竞争]]观**。Fülöp 发现日本学生将竞争视为与同伴互相激励、共同进步的过程——竞争对手是朋友，合作程度高，结果是所有人的成就都提高了。这与美国学生将竞争视为零和游戏的观念形成鲜明对比([[Argument_Li_2012_Cambridge|Li, 2012, pp.110–112]])。
 

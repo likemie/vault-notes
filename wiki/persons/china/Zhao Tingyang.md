@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 29
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 31
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1961"
 died: ""
 lifespan: "1961–至今"
@@ -51,7 +51,9 @@ related_methods:
   - "[[Analytic Framework]]"
 related_instruments: []
 related_persons:
+  - "[[Simon Marginson]]"
   - "[[Rui Yang]]"
+  - "[[Confucianism]]"
 related_facts:
   - "[[Belt and Road Initiative]]"
   - "[[2020 Inner Mongolia Bilingual Education Reform]]"
@@ -61,7 +63,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-25
-updated: 2026-11-14
+updated: 2027-01-01
 ---
 
 ---
@@ -85,7 +87,7 @@ updated: 2026-11-14
 > - **2016** 发表《天下：一种可能世界秩序的天下体系》，进一步深化其“旋风式”文明吸纳机制与“配天”哲学体系。[[Argument_Bulag_2024_CE|(Bulag, 2024, pp. 106–107)]]
 > - **2019** 出版《惠此中国：作为一个神性概念的中国》，结合考古发现与先秦[[Document|文献]]，系统阐发“神性中国”概念与“逐鹿中原”的历史哲学隐喻。
 > - **2021** 加州大学出版社出版其著作英文版 *All Under Heaven: The Tianxia System for a Possible World Order*，在全球政治哲学、国际关系与比较教育领域引发广泛关注与跨学科争鸣。
-> - **2022–2024** 思想被西蒙·马金森（Simon Marginson）与[[Rui Yang|杨锐]]（Yang Rui）等学者转译为比较教育学与高等教育学界的“天下启发式”[[Analytic Framework|分析框架]]；同时成为乌拉迪恩·布拉格（Uradyn E. Bulag）在《比较教育》期刊中解构同化修辞与[[Necropolitics|死亡政治]]的核心文本。[[Argument_Bulag_2024_CE|(Bulag, 2024, p. 106)]]；[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1703–1705)]]
+> - **2022–2024** 思想被[[Simon Marginson|西蒙·马金森]]（Simon Marginson）与[[Rui Yang|杨锐]]（Yang Rui）等学者转译为比较教育学与高等教育学界的“天下启发式”[[Analytic Framework|分析框架]]；同时成为乌拉迪恩·布拉格（Uradyn E. Bulag）在《比较教育》期刊中解构同化修辞与[[Necropolitics|死亡政治]]的核心文本。[[Argument_Bulag_2024_CE|(Bulag, 2024, p. 106)]]；[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1703–1705)]]
 
 ---
 
@@ -145,7 +147,7 @@ updated: 2026-11-14
 ---
 
 > [!influence-path] 影响路径
-> - **哲学与政治思想路径** 开启了当代中国学者将古典儒家天下思想系统转化为现代政治哲学[[Discourse|话语]]的热潮，引发关于普遍主义世界秩序、天下主义（[[Cosmopolitanism]]）与传统[[Tributary System|朝贡体系]]当代价值的大讨论。
+> - **哲学与政治思想路径** 开启了当代中国学者将古典[[Confucianism|儒家]]天下思想系统转化为现代政治哲学[[Discourse|话语]]的热潮，引发关于普遍主义世界秩序、天下主义（[[Cosmopolitanism]]）与传统[[Tributary System|朝贡体系]]当代价值的大讨论。
 > - **高等教育学与[[Epistemic Governance|知识治理]]路径** 被西蒙·马金森（Simon Marginson）、杨锐（Yang Rui）与许心（Xu Xin）等学者转译为“[[Tianxia Heuristic|天下启发式]][[Analytic Framework|分析框架]]”（Tianxia Heuristic），用以阐释[[Transnational Education|跨国高等教育]]中超越西方民族国家中心主义的关系性合作；周孟萱与德米尔约尔（[[Argument_Chou_Demiryol_2024_HE|Chou & Demiryol, 2024]]）进一步提炼出“以世界为中心的天下观”（world-centric tianxia），用以解析[[Belt and Road Initiative|一带一路]]跨国大学联盟中等级引领与平等互惠辩证共生的空间治理[[Ontology|本体论]]。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1703–1705)]]
 > - **政策与官方[[Grand Theory|元叙事]]路径** 与官方提出的“[[Community of Shared Future for Mankind|构建人类命运共同体]]”及“[[National Rejuvenation Narrative|中华民族伟大复兴]]”的宏大叙事形成深层学理共振，为官方论证“中华文明具有和平基因”提供了极具世界主义色彩的哲学外衣。[[Argument_Bulag_2024_CE|(Bulag, 2024, p. 106)]]
 > - **跨国翻译与批评人类学传播** 英文版著作在加州大学出版社出版后，广泛进入海外中国研究、[[Wight's Three Traditions of International Theory|国际关系理论]]与后殖民批评学术视野，成为解构中国新帝国主义想象与[[Necropolitics|死亡政治]]讨论的核心焦点文本。[[Argument_Bulag_2024_CE|(Bulag, 2024, pp. 106–107)]]

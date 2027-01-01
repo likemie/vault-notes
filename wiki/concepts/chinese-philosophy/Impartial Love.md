@@ -7,7 +7,7 @@ aliases:
 summary: "墨家学派核心伦理与社会主张，倡导不分亲疏远近、尊卑贵贱的无差别之爱，以兼相爱、交相利实现天下太平，但因缺乏先验信仰或人性常情根基而在与儒家仁爱的历史竞争中衰落。"
 type: concept
 domain: "chinese-philosophy"
-related_count: 13
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -19,6 +19,7 @@ tags:
 related_concepts:
   - "[[Benevolence]]"
   - "[[Difference Principle]]"
+  - "[[Mohist Juzi System]]"
   - "[[Sage]]"
   - "[[Wu Wei]]"
   - "[[Ritual Propriety]]"
@@ -27,8 +28,12 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[Mozi]]"
+  - "[[Mohism]]"
+  - "[[Confucianism]]"
   - "[[Mencius]]"
+  - "[[Legalism]]"
   - "[[Han Fei]]"
+  - "[[Daoism]]"
   - "[[Zhuangzi]]"
 related_facts:
   - "[[Hundred Schools of Thought]]"
@@ -45,7 +50,7 @@ updated: 2027-01-01
 ---
 
 > [!def] Impartial Love
-> 兼爱（Impartial Love）是[[Mozi|墨子]]及墨家学派提出的核心救世伦理，主张不分男女老少、亲疏远近、尊卑贵贱，对天下所有人施以一视同仁的无差别之爱，并通过“兼相爱，交相利”消除诸侯战争、大夫掠夺与庶民残害。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 26–27, 36)]]
+> 兼爱（Impartial Love）是[[Mozi|墨子]]及[[Mohism|墨家学派]]提出的核心救世伦理，主张不分男女老少、亲疏远近、尊卑贵贱，对天下所有人施以一视同仁的无差别之爱，并通过“兼相爱，交相利”消除诸侯战争、大夫掠夺与庶民残害。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 26–27, 36)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 以无差别爱人取代血缘亲疏等差，将普遍互爱与互利作为止战安民的社会秩序基础。
@@ -75,7 +80,7 @@ updated: 2027-01-01
 > - **无[[Difference Principle|差别原则]]** 不分男女老少、亲疏远近、尊卑贵贱，要求以同等尺度对待所有社会成员。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 26–27)]]
 > - **公平正义与互爱互利** 兼爱拆解为“兼”（一视同仁，讲平等，平等即公平）与“交”（有来有往，讲互利，互利即正义），构成墨家反对侵略战争、倡导按劳分配与机会均等的价值旗帜。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 45–49)]]
 > - **功利与实用导向** 兼爱之所以必要，在于其能够实现“兼相爱，交相利”，从而制止诸侯征战、大夫掠夺与庶民相残，追求天下之利与庶民之用。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 36)]]
-> - **反礼乐立场** 墨家以兼爱救世的同时，拒斥儒家繁琐虚伪的礼乐制度，形成对礼乐、天命与儒学的系统批判。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 25–26)]]
+> - **反礼乐立场** 墨家以兼爱救世的同时，拒斥[[Confucianism|儒家]]繁琐虚伪的礼乐制度，形成对礼乐、天命与儒学的系统批判。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 25–26)]]
 
 ---
 
@@ -83,7 +88,7 @@ updated: 2027-01-01
 > **无差别之爱的逻辑优势与人性困境** 围绕救世药方之争，墨家从逻辑自洽与社会实效论证兼爱优于仁爱，但儒家与后世思想史分析指出，脱离天然亲情与终极信仰的兼爱缺乏持久的人性支撑。
 
 > [!claim] 易中天
-> **无根之木的困境** 易中天指出，墨家通过巫马子之辩揭示了儒家差等之爱可能滑向爱自己超过爱双亲的逻辑死穴，展现出强大的推演能力；但[[Mencius|孟子]]以爱邻居的孩子能否与爱哥哥的孩子一样反问墨者，直击兼爱缺乏人性常情支撑的软肋。由于既无西方博爱所依赖的上帝信仰，又脱离亲亲之爱的天然情感基础，兼爱成为无根之木，最终导致墨家衰落而儒家胜出。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 27–28)]]
+> **无根之木的困境** 易中天指出，墨家通过巫马子之辩揭示了儒家差等之爱可能滑向爱自己超过爱双亲的逻辑死穴，展现出强大的推演能力；但[[Mencius|孟子]]以爱邻居的孩子能否与爱哥哥的孩子一样反问[[Mohist Juzi System|墨者]]，直击兼爱缺乏人性常情支撑的软肋。由于既无西方博爱所依赖的上帝信仰，又脱离亲亲之爱的天然情感基础，兼爱成为无根之木，最终导致墨家衰落而儒家胜出。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 27–28)]]
 
 ---
 
@@ -96,8 +101,8 @@ updated: 2027-01-01
 
 > [!critique|notitle] 外部批评
 > - **儒家常情反驳** [[Mencius|孟子]]质问墨家信徒是否真能像爱兄长之子那样爱邻人之子，指出无差别之爱违背人之常情。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 28)]]
-> - **法家实效否定** [[Han Fei|韩非]]指出，即便先王爱民如子，民众依然犯罪、君王依然杀人，无论兼爱还是仁爱在治国实践中均无实效，唯有威胁利诱与严刑峻法管用。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 37)]]
-> - **道家根源与常情批评** [[Zhuangzi|庄子]]将儒墨道德一并视为引发盗贼与世道大乱的根源，提出“[[Sage|圣人]]不死，大盗不止”，主张不爱与[[Wu Wei|无为]][[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 31–32)]]；庄子学派进一步批评墨家苦行践履“反天下之心”，强行推行则“天下不堪”[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 50)]]。
+> - **[[Legalism|法家]]实效否定** [[Han Fei|韩非]]指出，即便先王爱民如子，民众依然犯罪、君王依然杀人，无论兼爱还是仁爱在治国实践中均无实效，唯有威胁利诱与严刑峻法管用。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 37)]]
+> - **[[Daoism|道家]]根源与常情批评** [[Zhuangzi|庄子]]将儒墨道德一并视为引发盗贼与世道大乱的根源，提出“[[Sage|圣人]]不死，大盗不止”，主张不爱与[[Wu Wei|无为]][[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 31–32)]]；庄子学派进一步批评墨家苦行践履“反天下之心”，强行推行则“天下不堪”[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 50)]]。
 
 ---
 

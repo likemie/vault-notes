@@ -8,10 +8,10 @@ aliases:
 summary: "《礼记·礼运》提出的先秦理想公有社会图景，以天下为公、选贤与能、无为安宁为特征，为儒、墨、道三家所共同向往，但在历史进程中因物质匮乏与文明演进让位于小康社会。"
 type: concept
 domain: "chinese-philosophy"
-related_count: 8
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 15
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - region/china
   - field/chinese-philosophy
@@ -20,12 +20,19 @@ tags:
 related_concepts:
   - "[[Social Imaginary]]"
   - "[[Xiaokang]]"
+  - "[[Patrimonial Family-State]]"
   - "[[Wu Wei]]"
   - "[[Impartial Love]]"
+  - "[[Shangxian]]"
+  - "[[Feigong]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Legalism]]"
+  - "[[Confucianism]]"
+  - "[[Mohism]]"
+  - "[[Daoism]]"
   - "[[Laozi]]"
 related_facts:
   - "[[Hundred Schools of Thought]]"
@@ -46,7 +53,7 @@ updated: 2027-01-01
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 以公有制与自然和谐为特征的前国家理想社会，代表先秦儒、墨、道三家能够产生共鸣的最高[[Social Imaginary|社会想象]]。
 > - **用途** 用于对照[[Xiaokang|小康社会]]（天下为家），分析中国古典思想如何理解从原始公有到文明国家的演进及其道德代价。
-> - **边界** 大同在现实历史中伴随极度物质匮乏，既缺乏现实复归条件，也被法家和儒家视作一去不复返的远古阶段。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 71–74)]]
+> - **边界** 大同在现实历史中伴随极度物质匮乏，既缺乏现实复归条件，也被[[Legalism|法家]]和[[Confucianism|儒家]]视作一去不复返的远古阶段。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 71–74)]]
 
 > [!citation-card|notitle] 关键表述
 > 什么是大同？什么是小康？按照儒家的说法，前者“天下为公”，后者“天下为家”。天下为公，就是公有；天下为家，就是家有。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 71)]]
@@ -60,7 +67,7 @@ updated: 2027-01-01
 > [!contrast-table|notitle] 大同与小康对比
 > | 维度 | 大同 | [[Xiaokang\|小康]] |
 > |---|---|---|
-> | 所有制与权力归属 | 天下为公（财产与权力公有） | 天下为家（财产家有、职位世袭，家天下） |
+> | 所有制与权力归属 | 天下为公（财产与权力公有） | 天下为家（财产家有、职位世袭，[[Patrimonial Family-State\|家天下]]） |
 > | 道德与时代定位 | 道的时代（大道之行） | 德的时代（大道既隐），文明时代 |
 > | 秩序维系方式 | 讲信修睦、选贤与能、[[Wu Wei\|无为]]自安 | 筑城池、立礼义、分领地、家国一体 |
 > | 历史评价张力 | 道德纯朴但物质匮乏且难以复归 | 伴随阴谋、战争与道德代价，却是进入文明的进步与现实中道 |
@@ -68,9 +75,9 @@ updated: 2027-01-01
 ---
 
 > [!feature] 核心要素
-> - **天下为公与普遍关爱** 强调“人不独亲其亲，不独子其子”，男人有职业、女人有归宿、弱势群体有人照顾，契合墨家[[Impartial Love|兼爱]]原则。
-> - **选贤与能与讲信修睦** 倡导任人唯贤、诚信和平，呼应墨家尚贤与非攻主张，同时承载儒家对高阶德治的追怀。
-> - **无为安宁的社会状态** “谋闭而不兴，盗窃乱贼而不作”展现出无须强力干预的安宁秩序，因而同样符合道家[[Wu Wei|无为而治]]的审美与理想。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 70–71)]]
+> - **天下为公与普遍关爱** 强调“人不独亲其亲，不独子其子”，男人有职业、女人有归宿、弱势群体有人照顾，契合[[Mohism|墨家]][[Impartial Love|兼爱]]原则。
+> - **选贤与能与讲信修睦** 倡导[[Shangxian|任人唯贤]]、诚信和平，呼应墨家尚贤与[[Feigong|非攻]]主张，同时承载儒家对高阶德治的追怀。
+> - **无为安宁的社会状态** “谋闭而不兴，盗窃乱贼而不作”展现出无须强力干预的安宁秩序，因而同样符合[[Daoism|道家]][[Wu Wei|无为而治]]的审美与理想。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 70–71)]]
 
 ---
 

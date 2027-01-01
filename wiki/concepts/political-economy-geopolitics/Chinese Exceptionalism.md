@@ -6,10 +6,10 @@ aliases:
 summary: "探讨中国在历史文明传统、当代治理经验与大国崛起轨迹上自具独特性的政治与学术构想，涵盖基于天下体系的文明优越论与融合现代科学技术、发展模式与善意关照的实用主义例外论，兼具大国认同构建功能与地缘战略张力"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 28
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - concept/political-economy-geopolitics
   - geopolitics
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Organizational Legitimacy]]"
   - "[[Study Abroad]]"
   - "[[Academic Freedom]]"
+  - "[[Datong]]"
   - "[[Hard Power]]"
   - "[[STEM Education]]"
   - "[[Champ]]"
@@ -49,11 +50,12 @@ related_facts:
   - "[[ASEAN]]"
   - "[[Belt and Road Initiative]]"
 related_persons:
+  - "[[Confucianism]]"
   - "[[Rui Yang]]"
 confidence: medium
 status: draft
 created: 2026-10-20
-updated: 2026-12-21
+updated: 2027-01-01
 ---
 
 ---
@@ -87,7 +89,7 @@ updated: 2026-12-21
 ---
 
 > [!feature] 核心要素
-> - **文明自豪与[[Tianxia Heuristic|天下观]]传承** 依托儒家天下大同、和而不同与中华文明悠久底蕴，构建区别于西方现代性断裂的历史连续性认同。[[Argument_Zhu_Yang_2025_HE|(Zhu & Yang, 2025, p. 1044)]]
+> - **文明自豪与[[Tianxia Heuristic|天下观]]传承** 依托[[Confucianism|儒家]]天下[[Datong|大同]]、和而不同与中华文明悠久底蕴，构建区别于西方现代性断裂的历史连续性认同。[[Argument_Zhu_Yang_2025_HE|(Zhu & Yang, 2025, p. 1044)]]
 > - **当代治理与发展经验示范** 将快速工业化、脱贫攻坚、数字经济与基础设施建设经验转化为面向全球南方国家的治理知识输出。[[Argument_Zhu_Yang_2025_HE|(Zhu & Yang, 2025, pp. 1049, 1051)]]
 > - **科技创新与[[Hard Power|硬实力]]展演** 在顶尖高校优先扩招科学、技术、工程与数学（Science, Technology, Engineering, and Mathematics, [[STEM Education|STEM]]）专业国际留学生，以高新技术企业基地参访与前沿成果彰显大国卓越实力。[[Argument_Zhu_Yang_2025_HE|(Zhu & Yang, 2025, pp. 1051–1052)]]
 > - **善意礼遇与道德形象塑造** 对外提供全额奖学金、独立单双人公寓与高规格接待，在国际交往中践行厚往薄来的道德宽仁理念。[[Argument_Zhu_Yang_2025_HE|(Zhu & Yang, 2025, p. 1052)]]

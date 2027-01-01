@@ -8,7 +8,7 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 25
+person_related_count: 28
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -23,9 +23,12 @@ related_concepts:
   - "[[Axial Age]]"
   - "[[Impartial Love]]"
   - "[[Benevolence]]"
+  - "[[Feigong]]"
+  - "[[Shangxian]]"
   - "[[Shangtong]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Red Tape]]"
+  - "[[Mohist Juzi System]]"
   - "[[Yang Zhu's Doctrine of Private Rights]]"
   - "[[Datong]]"
   - "[[Ritual Propriety]]"
@@ -70,7 +73,7 @@ updated: 2027-01-01
 ---
 
 > [!work-line] 主要著作
-> - **先秦 — 《墨子》** 收录墨子及墨家后学言论，其中《非乐》《非命》《非儒》构成对礼乐、天命与儒学的三大批判（学界普遍认为《非儒》非墨子本人所作），《兼爱中》阐述“兼相爱，交相利”，《耕柱》记载巫马子之辩[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 26, 28–29, 36, 38)]]；《公输》《非攻上》《鲁问》记述止楚攻宋与批判侵略战争，《非乐上》《天志下》《尚贤上》《尚贤下》《节用中》阐述按劳分配与机会均等，《[[Shangtong|尚同]]上》《尚同中》建构逐级尚同机制，《备城门》《备高临》《备梯》记载城守器械与弟子禽滑釐事迹[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 41–51, 67–69)]]。
+> - **先秦 — 《墨子》** 收录墨子及墨家后学言论，其中《非乐》《非命》《非儒》构成对礼乐、天命与儒学的三大批判（学界普遍认为《非儒》非墨子本人所作），《兼爱中》阐述“兼相爱，交相利”，《耕柱》记载巫马子之辩[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 26, 28–29, 36, 38)]]；《公输》《[[Feigong|非攻]]上》《鲁问》记述止楚攻宋与批判侵略战争，《非乐上》《天志下》《[[Shangxian|尚贤]]上》《尚贤下》《节用中》阐述按劳分配与机会均等，《[[Shangtong|尚同]]上》《尚同中》建构逐级尚同机制，《备城门》《备高临》《备梯》记载城守器械与弟子禽滑釐事迹[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 41–51, 67–69)]]。
 
 ---
 
@@ -86,7 +89,7 @@ updated: 2027-01-01
 > > [!thesis-quote] 《墨子·耕柱》（易中天转述）
 > > 有一个人赞成你的主义，就有一个人来杀你；有十个人赞成，就有十个人来杀……有一个人反对你的主义，就有一个人来杀你；有十个人反对，就有十个人来杀。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 28)]]
 
-> [!person-thesis] 主张三｜追求以劳动、按劳分配与机会均等为核心的公平社会，并以巨子权威与逐级尚同统一意志
+> [!person-thesis] 主张三｜追求以劳动、按劳分配与机会均等为核心的公平社会，并以[[Mohist Juzi System|巨子]]权威与逐级尚同统一意志
 > 墨子将公平正义视作毕生追求，曾步行十天十夜赴郢都以言辩和模拟攻防劝退楚王与公输盘攻宋，痛斥列国侵略战争与“无故富贵”。墨子肯定劳动是人与动物的本质区别（“赖其力者生”），主张在分工合作（“分事”）基础上实行自食其力、按劳分配、各尽所能与“官无常贵而民无终贱”的机会均等。为在人人平等的社会与准军事墨家团体中消解意见分歧，墨子既在组织内确立对弟子握有生杀予夺之权的“巨子”绝对权威（墨者“赴火蹈刃，死不还踵”），又在政治设计上提出从里长、乡长、国君直至天子的[[Shangtong|逐级尚同]]。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 41–49, 64–69)]]
 >
 > > [!thesis-quote] 《墨子·尚贤上》《墨子·尚同中》（易中天转引）

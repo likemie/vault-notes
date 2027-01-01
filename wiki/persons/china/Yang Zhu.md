@@ -8,7 +8,7 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 12
+person_related_count: 13
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -22,6 +22,7 @@ tags:
 related_concepts:
   - "[[Yang Zhu's Doctrine of Private Rights]]"
   - "[[Datong]]"
+  - "[[Patrimonial Family-State]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -63,7 +64,7 @@ updated: 2027-01-01
 > > 人人不损一毫，人人不利天下，天下治矣。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 33)]]
 
 > [!person-thesis] 主张二｜维护个人私权而“一毛不拔”，反对“横私”而“一毛不取”，最终通向“[[Datong|天下为公]]”
-> 杨朱最具误解的主张是“拔一毛而利天下，不为也”。面对[[Mohism|墨家]]大弟子禽滑釐的质疑，杨朱以“世固非一毛之所济”回应，其弟子孟孙阳进一步借肌肤、肢体与生命的类比论证整体利益由局部之和构成，绝不能以国家天下名义任意剥夺小民的个人权利（私权）。杨朱思想的完整表述是“损一毫利天下不与也，悉天下奉一身不取也”：既反对公权力侵犯未让渡的个人生命权与财产权，又主张“一毛不取”“智之所贵，存我为贵；力之所贱，侵物为贱”，既不损人亦不损物。杨朱进而指出人只能利用而不能霸占（“横私”），反对“横私天下之身”与“横私天下之物”，主张“公天下之身，公天下之物”，从而与墨子分道扬镳后在“[[Datong|天下为公]]”处殊途同归。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 98–106)]]
+> 杨朱最具误解的主张是“拔一毛而利天下，不为也”。面对[[Mohism|墨家]]大弟子禽滑釐的质疑，杨朱以“世固非一毛之所济”回应，其弟子孟孙阳进一步借肌肤、肢体与生命的类比论证整体利益由局部之和构成，绝不能以国[[Patrimonial Family-State|家天下]]名义任意剥夺小民的个人权利（私权）。杨朱思想的完整表述是“损一毫利天下不与也，悉天下奉一身不取也”：既反对公权力侵犯未让渡的个人生命权与财产权，又主张“一毛不取”“智之所贵，存我为贵；力之所贱，侵物为贱”，既不损人亦不损物。杨朱进而指出人只能利用而不能霸占（“横私”），反对“横私天下之身”与“横私天下之物”，主张“公天下之身，公天下之物”，从而与墨子分道扬镳后在“[[Datong|天下为公]]”处殊途同归。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 98–106)]]
 >
 > > [!thesis-quote] 《列子·杨朱》（易中天转引）
 > > 损一毫利天下不与也，悉天下奉一身不取也。……智之所贵，存我为贵；力之所贱，侵物为贱。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 103–104)]]

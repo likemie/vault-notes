@@ -300,6 +300,16 @@
     ]
   },
   {
+    "title": "Feigong",
+    "type": "concept",
+    "path": "wiki/concepts/chinese-philosophy/Feigong.md",
+    "aliases": [
+      "非攻",
+      "Condemning Offensive Warfare",
+      "春秋无义战"
+    ]
+  },
+  {
     "title": "Filial Piety",
     "type": "concept",
     "path": "wiki/concepts/chinese-philosophy/Filial Piety.md",
@@ -391,6 +401,28 @@
       "学习美德",
       "Confucian learning virtues",
       "seven learning virtues"
+    ]
+  },
+  {
+    "title": "Mohist Juzi System",
+    "type": "concept",
+    "path": "wiki/concepts/chinese-philosophy/Mohist Juzi System.md",
+    "aliases": [
+      "墨家巨子制度",
+      "巨子制度",
+      "巨子",
+      "墨者"
+    ]
+  },
+  {
+    "title": "Patrimonial Family-State",
+    "type": "concept",
+    "path": "wiki/concepts/chinese-philosophy/Patrimonial Family-State.md",
+    "aliases": [
+      "家国一体",
+      "家天下",
+      "宗法封建制",
+      "中国式所有制"
     ]
   },
   {
@@ -491,6 +523,17 @@
       "逐级尚同",
       "identifying upward",
       "conforming upward"
+    ]
+  },
+  {
+    "title": "Shangxian",
+    "type": "concept",
+    "path": "wiki/concepts/chinese-philosophy/Shangxian.md",
+    "aliases": [
+      "尚贤",
+      "Elevating the Worthy",
+      "任人唯贤",
+      "墨家社会主义"
     ]
   },
   {

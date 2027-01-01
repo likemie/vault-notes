@@ -6,18 +6,34 @@ aliases:
   - 春秋无义战
 summary: "墨家反对侵略战争的核心伦理与政治主张，借日常刑罚尺度揭露王公与平民的双重道德标准，并以墨子止楚攻宋实践反战立场，与孟子春秋无义战判断及兼爱救世逻辑相互印证。"
 type: concept
+domain: "chinese-philosophy"
+related_count: 11
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - region/china
   - field/chinese-philosophy
   - theme/chinese-philosophy
   - theme/ethics
-related_concepts: []
+related_concepts:
+  - "[[Impartial Love]]"
+  - "[[Benevolence]]"
+  - "[[Shangxian]]"
+  - "[[Datong]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Mozi]]"
+  - "[[Mohism]]"
+  - "[[Confucianism]]"
+  - "[[Mencius]]"
+related_facts:
+  - "[[Hundred Schools of Thought]]"
+related_arguments:
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
 created: 2027-01-01
@@ -31,7 +47,7 @@ updated: 2027-01-01
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 以统一的是非与罪责标准否定国家名义下的侵略战争，将止杀与防御弱小视作践行公平正义的直接行动。
-> - **用途** 用于理解墨家何以从批判战争双重标准导出无差别[[Impartial Love|兼爱]]，以及先秦诸子对春秋战国兼并战争性质的共同反思。
+> - **用途** 用于理解墨家何以从批判战争双重标准导出无差别[[Impartial Love|兼爱]]，以及[[Hundred Schools of Thought|先秦诸子]]对春秋战国兼并战争性质的共同反思。
 > - **边界** 非攻反对的是大国恃强凌弱的侵略攻伐，伴随严密的守城防御技术与准军事组织准备，不同于消极放弃抵抗的绝对和平主义。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 42–43, 65, 67)]]
 
 > [!citation-card|notitle] 关键表述
@@ -39,7 +55,7 @@ updated: 2027-01-01
 
 > [!boundary]- 概念边界
 > - 区别于放弃防御的妥协 — 墨子止楚攻宋不仅依靠道义雄辩，更依托解带模拟攻防与弟子禽滑釐率三百人携带藉车、转射机、连弩车等守城器械驻守宋城的威慑力。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 42–43, 67)]]
-> - 呼应儒家“春秋无义战” — [[Mencius|孟子]]在《孟子·尽心下》亦称“春秋无义战。彼善于此，则有之矣。征者，上伐下也，敌国不相征也”，从礼制名分角度印证列国混战缺乏正义性。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 46)]]
+> - 呼应[[Confucianism|儒家]]“春秋无义战” — [[Mencius|孟子]]在《孟子·尽心下》亦称“春秋无义战。彼善于此，则有之矣。征者，上伐下也，敌国不相征也”，从礼制名分角度印证列国混战缺乏正义性。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 46)]]
 
 ---
 
