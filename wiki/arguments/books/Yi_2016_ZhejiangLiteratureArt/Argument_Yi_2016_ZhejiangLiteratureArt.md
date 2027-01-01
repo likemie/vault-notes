@@ -10,9 +10,9 @@ title: "Argument_Yi_2016_ZhejiangLiteratureArt"
 argument_key: "Argument_Yi_2016_ZhejiangLiteratureArt"
 argument_display_title: "百家争鸣"
 argument_kind: "book"
-argument_related_count: 10
-argument_related_level: 1
-argument_related_stars: "⭐"
+argument_related_count: 28
+argument_related_level: 2
+argument_related_stars: "⭐⭐"
 argument_related_color: "#ede9fe"
 book_title: "百家争鸣"
 publication_place: "杭州"
@@ -31,16 +31,34 @@ related_concepts:
   - "[[Axial Age]]"
   - "[[Benevolence]]"
   - "[[Impartial Love]]"
-  - "[[Student Attitude]]"
+  - "[[Shangtong]]"
+  - "[[Wu Wei]]"
+  - "[[Datong]]"
+  - "[[Xiaokang]]"
+  - "[[People Above the Ruler]]"
+  - "[[Fa Shu Shi]]"
+  - "[[Yang Zhu's Doctrine of Private Rights]]"
+  - "[[Dazhangfu]]"
+  - "[[Minggui]]"
+  - "[[Tianming]]"
+  - "[[Usefulness of the Useless]]"
 related_persons:
   - "[[Zhuangzi]]"
   - "[[Han Fei]]"
+  - "[[Laozi]]"
   - "[[Mencius]]"
+  - "[[Mozi]]"
+  - "[[Yang Zhu]]"
+  - "[[Hui Shi]]"
+  - "[[Confucius]]"
   - "[[Xunzi]]"
 related_facts:
   - "[[Hundred Schools of Thought]]"
 related_arguments:
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04]]"
 status: draft
 created: 2027-01-01
 updated: 2027-01-02

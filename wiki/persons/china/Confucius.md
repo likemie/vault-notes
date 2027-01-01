@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 50
+person_related_count: 59
 person_related_level: 5
 person_related_stars: "💎⭐⭐"
 person_related_color: "#ffedd5"
@@ -34,9 +34,11 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Sage]]"
   - "[[Ritual Propriety]]"
+  - "[[Tianming]]"
   - "[[Five Cardinal Relationships]]"
   - "[[Benevolence]]"
   - "[[Filial Piety]]"
+  - "[[Collapse of Ritual and Music]]"
   - "[[Dialogue in Education]]"
   - "[[Zhonghua Minzu]]"
   - "[[Selective Affinity]]"
@@ -45,6 +47,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Recontextualization]]"
+  - "[[Wu Wei]]"
   - "[[Impartial Love]]"
   - "[[Symbolic Boundary]]"
   - "[[Cultural Hierarchy]]"
@@ -57,14 +60,18 @@ related_theories:
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Confucianism]]"
+  - "[[Zilu]]"
+  - "[[Zigong]]"
   - "[[Lev Vygotsky]]"
   - "[[John Dewey]]"
   - "[[Mencius]]"
   - "[[Zhu Xi]]"
   - "[[Wang Yangming]]"
+  - "[[Laozi]]"
+  - "[[Han Fei]]"
   - "[[Mozi]]"
   - "[[Zhuangzi]]"
-  - "[[Han Fei]]"
   - "[[Jin Li]]"
 related_facts:
   - "[[Confucian Revival in China]]"
@@ -80,6 +87,8 @@ related_arguments:
   - "[[Argument_Schulte_2009_EncuentrosEducacion]]"
   - "[[Argument_Ryan_2010_ChineseLearner]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04]]"
 confidence: high
 status: active
 created: 2026-05-22
@@ -89,7 +98,7 @@ updated: 2027-01-02
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 中国春秋时期思想家、教育家，儒家学派创始人，后世尊为“万世师表”。
+> - **身份位置** 中国春秋时期思想家、教育家，[[Confucianism|儒家学派]]创始人，后世尊为“万世师表”。
 > - **核心角色** 2,500 年东亚教育传统与社会伦理的源头节点；在当代国家课程中被建构为[[Official Knowledge|官方知识]]的核心代表与[[Soft Power|软实力]]符号，同时作为跨文化[[Policy Borrowing|政策借用]]与边缘反思的符号参照系。
 > - **代表贡献** 创办私学并宣告“有教无类”；建立以[[Self-Cultivation|修身]]、成仁与[[Junzi|君子]]理想为核心的[[Confucian Learning Tradition|儒家学习传统]]；确立以[[Heart and Mind for Wanting to Learn|好學心]]与[[Action Better Than Words|行勝於言]]为驱动的学习[[Paradigm|范式]]。
 
@@ -104,8 +113,8 @@ updated: 2027-01-02
 > - **551 BCE** 出生于鲁国陬邑（今山东曲阜）[[Argument_Li_2012_Cambridge|(Li, 2012, p. 36)]]。
 > - **前 6 世纪中后期** 编订六经（诗、书、礼、乐、易、春秋），整理前代哲学、政府、人伦、道德、历史与诗乐文本。
 > - **前 6 世纪末** 打破贵族官学垄断，创办私学，招收弟子约 3,000 人（贤人七十二），宣告“有教无类”——无论社会背景与经济阶层，人人享有受教育的权利。
-> - **497 BCE–484 BCE** 周游列国十四年以推行“克己复礼”的救世主张，途中由叶返蔡时子路问津遇隐士长沮、桀溺，以“知其不可而为之”的士人担当坚持行道[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 13–17, 19)]]。
-> - **479 BCE** 鲁哀公十六年四月逝世，享年 72 岁。临终见子贡留遗言“天下无道很久了，没有人真正信奉我的主张”；汉武帝后被尊为“大成至圣先师”与“万世师表”，但其礼乐理想在帝国时代反被用以装饰秦制与汉制[[Argument_Li_2012_Cambridge|(Li, 2012, p. 9)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 13, 17–18)]]。
+> - **497 BCE–484 BCE** 周游列国十四年以推行“克己复礼”的救世主张，途中由叶返蔡时[[Zilu|子路]]问津遇隐士长沮、桀溺，以“知其不可而为之”的士人担当坚持行道[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 13–17, 19)]]。
+> - **479 BCE** 鲁哀公十六年四月逝世，享年 72 岁。临终见[[Zigong|子贡]]留遗言“天下无道很久了，没有人真正信奉我的主张”；汉武帝后被尊为“大成至圣先师”与“万世师表”，但其礼乐理想在帝国时代反被用以装饰秦制与汉制[[Argument_Li_2012_Cambridge|(Li, 2012, p. 9)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 13, 17–18)]]。
 > - **当代（1980s至今）** 随着[[Confucian Revival in China|儒家文化复兴]]，孔子形象被当代官方确立为中华优秀传统文化的核心符号，在全球通过[[Confucius Institute|孔子学院]]推广为国家[[Soft Power|软实力]]，并在学校课程中被打造为国家认同的正统基石[[Argument_Yu_2024_CE|(Yu & Zhao, 2024, pp. 63, 67)]]；但在具有特殊宗教传统的海外国家（如马尔代夫），其世俗[[Sage|圣贤]]名称因宗教敏感性促使对外机构采取去符号化的变通命名[[Argument_Custer_2021_AidData|(Custer et al., 2021, p. 32 注40)]]。
 
 ---
@@ -115,7 +124,7 @@ updated: 2027-01-02
 >   - **代表著作** 编订《六经》（诗、书、礼、乐、易、春秋），整理华夏古典人伦与制度文本。
 >   - **关键概念／方法** [[Self-Cultivation]]、[[Ritual Propriety]]。
 >   - **阶段转向** 由承袭古代既定宗法礼乐，转向探索礼乐背后的道德主体性基础。
-> - **四十不惑至五十知天命 — 创办私学与仁的体系化** 打破贵族官学垄断，提出仁与[[Junzi|君子]]理想，建立包含孝敬、[[Five Cardinal Relationships|五伦]]与讷言敏行的伦理体系。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 37–41)]]
+> - **四十不惑至五十知[[Tianming|天命]] — 创办私学与仁的体系化** 打破贵族官学垄断，提出仁与[[Junzi|君子]]理想，建立包含孝敬、[[Five Cardinal Relationships|五伦]]与讷言敏行的伦理体系。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 37–41)]]
 >   - **代表著作** 《论语》（*Analects*），由门生辑录孔子师生对话与言行录。
 >   - **关键概念／方法** [[Benevolence]]、[[Junzi]]、[[Filial Piety]]、[[Action Better Than Words]]。
 >   - **阶段转向** 突破血缘世袭特权，向平民阶层开放教育，确立“有教无类”的平民教育传统。
@@ -134,7 +143,7 @@ updated: 2027-01-02
 > > *“They who know the truth are not equal to those who love it, and they who love it are not equal to those who delight in it.”*
 
 > [!person-thesis] 主张二｜以克己复礼为救世纲领，以出自天性的亲亲之爱作为礼乐的人性根据
-> 面对周制衰微与礼坏乐崩，孔子向颜回提出“克己复礼为仁；一日克己复礼，天下归仁焉”，以仁为核心价值、以礼为政治主张，并借宰予关于三年之丧的辩论指出爱必须得到回报（三年乃免于父母之怀），确立仁为礼乐之本、礼为仁之制度保证；即便明知“道之不行”，仍以“知其不可而为之”的士人担当周游列国。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 17, 19–23)]]
+> 面对周制衰微与[[Collapse of Ritual and Music|礼坏乐崩]]，孔子向颜回提出“克己复礼为仁；一日克己复礼，天下归仁焉”，以仁为核心价值、以礼为政治主张，并借宰予关于三年之丧的辩论指出爱必须得到回报（三年乃免于父母之怀），确立仁为礼乐之本、礼为仁之制度保证；即便明知“道之不行”，仍以“知其不可而为之”的士人担当周游列国。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 17, 19–23)]]
 >
 > > [!thesis-quote] 《论语·八佾》（易中天转引）
 > > 人而不仁，如礼何？人而不仁，如乐何？[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 23)]]
@@ -159,7 +168,7 @@ updated: 2027-01-02
 
 > [!person-network] 关系网络
 > - **继承者／理论阐发者** [[Mencius|孟子]]、[[Zhu Xi|朱熹]]、[[Wang Yangming|王阳明]] — 继承并深化仁学与性善论/理学/心学体系。
-> - **问礼与施政分歧者** [[Laozi|老子]] — 史载孔子曾赴周都向老子问礼，但二人在施政方法上分歧巨大；孔子主张“为政以德”的道德中心垂拱而治，区别于老子无中心无为与韩非权力中心专制。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 56, 61)]]
+> - **问礼与施政分歧者** [[Laozi|老子]] — 史载孔子曾赴周都向老子问礼，但二人在施政方法上分歧巨大；孔子主张“为政以德”的道德中心垂拱而治，区别于老子无中心[[Wu Wei|无为]]与[[Han Fei|韩非]]权力中心专制。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 56, 61)]]
 > - **先秦挑战者** [[Mozi|墨子]]、[[Zhuangzi|庄子]]、[[Han Fei|韩非]] — 分别从[[Impartial Love|兼爱]]、无为与严刑峻法立场挑战孔子的仁爱与礼乐主张，构成反孔“三剑客”。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 12, 24–37)]]
 > - **跨文化对话与异质镜像** [[John Dewey]] — 1919 年蔡元培将其塑造为“替代性现代[[Sage|圣人]]”与孔子对比。[[Argument_Schulte_2009_EncuentrosEducacion|(Schulte, 2009, p. 75)]]
 > - **理论共振视角** [[Lev Vygotsky]] — 社会文化理论与孔子启发式对话在当代 [[Learner-Centred Education|LCE]] 改革中产生[[Selective Affinity|选择性亲和]]。[[Argument_Wang_2025_CE|(Wang & McLaughlin, 2025, p. 596)]]

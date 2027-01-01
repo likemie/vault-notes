@@ -8,21 +8,31 @@ aliases:
 summary: "墨子主张鬼神无处不在且赏贤罚暴的学说；该学说在生病因果与威慑逻辑上存在明显漏洞，实质上服务于以鬼神威慑约束不义之人、护持“万事莫贵于义”的行义使命。"
 type: concept
 domain: "chinese-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 10
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - region/china
   - field/chinese-philosophy
   - theme/chinese-philosophy
-related_concepts: []
+related_concepts:
+  - "[[Impartial Love]]"
+  - "[[Tianming]]"
+  - "[[Student Attitude]]"
+  - "[[Sage]]"
+  - "[[Rightness]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Mozi]]"
+  - "[[Mohism]]"
+  - "[[Confucius]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
 created: 2027-01-02
@@ -51,7 +61,7 @@ updated: 2027-01-02
 > [!contrast-table|notitle] 墨子明鬼论与孔子天命观对照
 > | 维度 | [[Mozi\|墨子]]明鬼论 | [[Confucius\|孔子]]天命观 |
 > |---|---|---|
-> | 对鬼神态度 | 宣扬鬼神无处不在、赏贤罚暴 | 敬鬼神而远之，存而不论 |
+> | 对鬼神[[Student Attitude\|态度]] | 宣扬鬼神无处不在、赏贤罚暴 | 敬鬼神而远之，存而不论 |
 > | 对天命态度 | 斥为暴君与懒汉推卸责任的借口（《非命》） | 将天命界定为道义使命与结果慰藉 |
 > | 价值取向 | 重功利、讲实用，做事必须求成功 | 重过程、看道义，有为而无求 |
 > | 结果托付 | 把结果交给鬼（借助鬼神威慑与奖赏） | 把命运交给天（不求如愿，但求心安）（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04\|易中天, 2016, pp. 123–127]]） |
@@ -60,7 +70,7 @@ updated: 2027-01-02
 
 > [!feature] 核心要素
 > - **赏贤罚暴的威慑机制** 主张鬼神全知全能，对官员产生不敢不廉洁、不敢玩忽职守的约束，对民众产生不敢不守法、不敢淫暴寇乱的威慑。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 119, 121)]]
-> - **百门关一扇的因果辩解漏洞** 面对学生跌鼻质疑圣人墨子为何生病，墨子辩称生病原因多端（天气、劳累等），犹如百门之屋仅关一扇，贼仍可从他门而入；此说反而导致无法证明何者属鬼神惩罚，且削弱鬼神威慑力。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 119–120)]]
+> - **百门关一扇的因果辩解漏洞** 面对学生跌鼻质疑[[Sage|圣人]]墨子为何生病，墨子辩称生病原因多端（天气、劳累等），犹如百门之屋仅关一扇，贼仍可从他门而入；此说反而导致无法证明何者属鬼神惩罚，且削弱鬼神威慑力。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 119–120)]]
 > - **信鬼与天下大乱的推论漏洞** 墨子认为天下大乱源于世人不信鬼神赏贤罚暴；然而如同警察抓坏人无需犯罪分子相信警察存在，鬼神若真实存在，其起作用亦不取决于人信与不信。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, p. 120)]]
 > - **工具性定位与万事莫贵于义** 墨子以一家十口仅一人种地自喻，明知行义太难且孤苦无援；面对巫马子质疑“人不见而助，鬼不见而富”，墨子以无论主人看见与否皆尽职的助理为喻，揭示内心充满正义者的行义无须鬼神监督，明鬼实为对付不义之人的权宜约束。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 121–122)]]
 

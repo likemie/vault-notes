@@ -9,21 +9,34 @@ aliases:
 summary: "孔子与儒家关于人生使命与外在际遇的核心概念，将天命界定为传承文明与匡正时弊的道义使命及现实碰壁后的心安依据，体现有为而无求、成事在天而谋事在人的人生态度。"
 type: concept
 domain: "chinese-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 13
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - region/china
   - field/chinese-philosophy
   - theme/chinese-philosophy
-related_concepts: []
+related_concepts:
+  - "[[Central Phenomenon]]"
+  - "[[Junzi]]"
+  - "[[Student Attitude]]"
+  - "[[Minggui]]"
+  - "[[Usefulness of the Useless]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Confucius]]"
+  - "[[Mozi]]"
+  - "[[Confucianism]]"
+  - "[[Mohism]]"
+  - "[[Zilu]]"
+  - "[[Zhuangzi]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
 created: 2027-01-02
@@ -33,19 +46,19 @@ updated: 2027-01-02
 ---
 
 > [!def] Tianming
-> 天命（Tianming / Mandate of Heaven）是[[Confucius|孔子]]人生观的核心范畴，见于《论语》中“不知命，无以为君子也”“死生有命，富贵在天”及“道之将行也与？命也。道之将废也与？命也”等表述。在孔子语境中，天命代表上天赋予的文明传承与匡正时弊之使命，同时为现实碰壁提供道义安慰，引导个体践行“有为而无求”“成事在天，谋事在人”与“不求如愿，但求心安”的处世态度。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 123–128)]]
+> 天命（Tianming / Mandate of Heaven）是[[Confucius|孔子]]人生观的[[Central Phenomenon|核心范畴]]，见于《论语》中“不知命，无以为[[Junzi|君子]]也”“死生有命，富贵在天”及“道之将行也与？命也。道之将废也与？命也”等表述。在孔子语境中，天命代表上天赋予的文明传承与匡正时弊之使命，同时为现实碰壁提供道义安慰，引导个体践行“有为而无求”“成事在天，谋事在人”与“不求如愿，但求心安”的处世[[Student Attitude|态度]]。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 123–128)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 以道义使命取代结果算计，在做事选择上立足“应该做的”而非“能够做的”，把成败际遇交由天命，把尽力耕耘留给自己。
-> - **用途** 用于澄清[[Mozi|墨子]]以消极怠工批评儒家天命论的误解，解释孔子何以一面讲天命、一面坚持“知其不可而为之”。
-> - **边界** 天命指向道义使命与随遇而安，有别于放弃努力的消极宿命论，也区别于墨家借助[[Minggui|鬼神]]谋求现实成功的功利路径。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 124–127)]]
+> - **用途** 用于澄清[[Mozi|墨子]]以消极怠工批评[[Confucianism|儒家]]天命论的误解，解释孔子何以一面讲天命、一面坚持“知其不可而为之”。
+> - **边界** 天命指向道义使命与随遇而安，有别于放弃努力的消极宿命论，也区别于[[Mohism|墨家]]借助鬼神谋求现实成功的功利路径。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 124–127)]]
 
 > [!citation-card|notitle] 关键表述
 > 天命是使命，不是宿命。……儒家虽然主张“有为”，却并不主张“有求”。他们是“有为而无求”。……总之，成事在天，谋事在人。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 125–126)]]
 
 > [!boundary]- 概念边界
 > - 区别于消极宿命论 — 墨子在《非命中》《公孟》中指责天命论是暴君与懒汉推卸责任的借口、会导致统治者不听治与百姓不从事；孔子天命观恰恰催生“知其不可而为之”的强烈使命感。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 123–125)]]
-> - 区别于[[Minggui|墨子明鬼论]] — 孔子对鬼神“敬鬼神而远之”，把命运交给天、只求问心无愧；墨子重功利实用、追求必成，把结果交给鬼神。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 123, 127)]]
+> - 区别于墨子[[Minggui|明鬼]]论 — 孔子对鬼神“敬鬼神而远之”，把命运交给天、只求问心无愧；墨子重功利实用、追求必成，把结果交给鬼神。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 123, 127)]]
 
 ---
 
@@ -83,7 +96,7 @@ updated: 2027-01-02
 > |---|---|---|
 > | [[Minggui]] | 概念 | 墨子批天命而讲明鬼，与孔子敬鬼神而远之、讲天命形成人生观对照 |
 > | [[Junzi]] | 概念 | 孔子以“不知命，无以为君子也”将知天命列为君子人格的必备条件 |
-> | [[Usefulness of the Useless]] | 概念 | 孔墨皆主张入世做事、追求有用，庄子则以无用与自由超脱二者 |
+> | [[Usefulness of the Useless]] | 概念 | 孔墨皆主张入世做事、追求有用，[[Zhuangzi\|庄子]]则以无用与自由超脱二者 |
 > | [[Confucianism]] | 学派 | 儒家核心人生观与道义担当精神的思想基石 |
 > | [[Confucius]] | 人物 | 该天命使命观的提出者与践行者 |
 > | [[Mozi]] | 人物 | 从功利与治世立场严厉批判天命论的先秦思想家 |

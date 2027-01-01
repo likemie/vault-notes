@@ -8,10 +8,10 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 28
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 32
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "c. 468 BCE"
 died: "c. 379 BCE"
 lifespan: "c. 468 BCE – c. 379 BCE"
@@ -22,10 +22,12 @@ tags:
 related_concepts:
   - "[[Axial Age]]"
   - "[[Impartial Love]]"
+  - "[[Tianming]]"
   - "[[Benevolence]]"
   - "[[Feigong]]"
   - "[[Shangxian]]"
   - "[[Shangtong]]"
+  - "[[Minggui]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Red Tape]]"
   - "[[Mohist Juzi System]]"
@@ -45,6 +47,7 @@ related_persons:
   - "[[Confucianism]]"
   - "[[Daoism]]"
   - "[[Legalism]]"
+  - "[[Qin Guli]]"
   - "[[Mencius]]"
   - "[[Yang Zhu]]"
 related_facts:
@@ -52,6 +55,7 @@ related_facts:
 related_arguments:
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
@@ -65,7 +69,7 @@ updated: 2027-01-02
 > [!person-profile] 人物档案
 > - **身份位置** 先秦[[Mohism|墨家学派]]创始人，[[Axial Age|轴心时代]]第二阶段思想家，与[[Socrates|苏格拉底]]同时代。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 25)]]
 > - **核心角色** [[Hundred Schools of Thought|百家争鸣]]中第一个站出来公开反孔的挑战者，与[[Zhuangzi|庄子]]、[[Han Fei|韩非]]并称为直指[[Confucius|孔丘]]的三剑客。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 12, 25)]]
-> - **代表贡献** 提出无差别的[[Impartial Love|兼爱]]与“兼相爱，交相利”主张；在《墨子》中形成对礼乐、天命与[[Confucianism|儒学]]的三大批判。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 26, 36)]]
+> - **代表贡献** 提出无差别的[[Impartial Love|兼爱]]与“兼相爱，交相利”主张；在《墨子》中形成对礼乐、[[Tianming|天命]]与[[Confucianism|儒学]]的三大批判。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 26, 36)]]
 
 > [!citation-card] 人物定位的关键来源
 > 墨子跟孔子有三点相同：这世界有救，救世的药方就是爱，应该以救世为己任。这是墨家与[[Daoism|道家]]和[[Legalism|法家]]的不同。但，墨子反对[[Benevolence|仁爱]]，也反对礼乐。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 25)]]
@@ -73,7 +77,7 @@ updated: 2027-01-02
 ---
 
 > [!work-line] 主要著作
-> - **先秦 — 《墨子》** 收录墨子及墨家后学言论，其中《非乐》《非命》《非儒》构成对礼乐、天命与儒学的三大批判（学界普遍认为《非儒》非墨子本人所作），《兼爱中》阐述“兼相爱，交相利”，《耕柱》记载巫马子之辩[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 26, 28–29, 36, 38)]]；《公输》《[[Feigong|非攻]]上》《鲁问》记述止楚攻宋与批判侵略战争，《非乐上》《天志下》《[[Shangxian|尚贤]]上》《尚贤下》《节用中》阐述按劳分配与机会均等，《[[Shangtong|尚同]]上》《尚同中》建构逐级尚同机制，《备城门》《备高临》《备梯》记载城守器械与弟子禽滑釐事迹[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 41–51, 67–69)]]；《明鬼下》《公孟》《贵义》集中展现[[Minggui|明鬼]]论、“万事莫贵于义”及对孔子天命论的批判[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 119–124)]]。
+> - **先秦 — 《墨子》** 收录墨子及墨家后学言论，其中《非乐》《非命》《非儒》构成对礼乐、天命与儒学的三大批判（学界普遍认为《非儒》非墨子本人所作），《兼爱中》阐述“兼相爱，交相利”，《耕柱》记载巫马子之辩[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 26, 28–29, 36, 38)]]；《公输》《[[Feigong|非攻]]上》《鲁问》记述止楚攻宋与批判侵略战争，《非乐上》《天志下》《[[Shangxian|尚贤]]上》《尚贤下》《节用中》阐述按劳分配与机会均等，《[[Shangtong|尚同]]上》《尚同中》建构逐级尚同机制，《备城门》《备高临》《备梯》记载城守器械与弟子[[Qin Guli|禽滑釐]]事迹[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 41–51, 67–69)]]；《[[Minggui|明鬼]]下》《公孟》《贵义》集中展现[[Minggui|明鬼]]论、“万事莫贵于义”及对孔子天命论的批判[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 119–124)]]。
 
 ---
 

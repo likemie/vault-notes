@@ -9,21 +9,32 @@ aliases:
 summary: "孟子提出的人格理想与修养境界，以富贵不能淫、贫贱不能移、威武不能屈与士人傲骨为外在风范，以养浩然之气及美、大、圣、神四境为内在修养路径。"
 type: concept
 domain: "chinese-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 11
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - region/china
   - field/chinese-philosophy
   - theme/chinese-philosophy
-related_concepts: []
+related_concepts:
+  - "[[Take the World Upon Oneself]]"
+  - "[[Student Attitude]]"
+  - "[[People Above the Ruler]]"
+  - "[[Self-Cultivation]]"
+  - "[[Usefulness of the Useless]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Mencius]]"
+  - "[[Confucianism]]"
+  - "[[Zhuangzi]]"
+  - "[[King Xuan of Qi]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
 created: 2027-01-02
@@ -33,19 +44,19 @@ updated: 2027-01-02
 ---
 
 > [!def] Dazhangfu
-> 大丈夫（Dazhangfu）是[[Mencius|孟子]]确立的儒家士人人格理想，核心标准体现为万物皆备于我、不怨天不尤人，以及富贵不能淫、贫贱不能移、威武不能屈的道德定力。该人格理想以士人傲骨拒斥对权贵的依附谄媚，以养浩然之气充盈内在正气，并通过美、大、圣、神四重修养境界实现以天下为己任的道义担当。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 114–118)]]
+> 大丈夫（Dazhangfu）是[[Mencius|孟子]]确立的[[Confucianism|儒家]]士人人格理想，核心标准体现为万物皆备于我、不怨天不尤人，以及富贵不能淫、贫贱不能移、威武不能屈的道德定力。该人格理想以士人傲骨拒斥对权贵的依附谄媚，以养浩然之气充盈内在正气，并通过美、大、圣、神四重修养境界实现[[Take the World Upon Oneself|以天下为己任]]的道义担当。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 114–118)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 以道德尊严高于世俗爵禄与财富为前提，塑造不骄不媚、敢于直言、以正义为担当的独立士人人格。
 > - **用途** 用于理解孟子面对战国诸侯时何以拒斥呼来唤去、坚持道德师尊立场，以及儒家将个人修养转化为公共担当的内在机制。
-> - **边界** 强调士人在道德与道义层面的傲骨，区别于目中无人的世俗傲气，也与[[Zhuangzi|庄子]]远离政治、追求个人率性自由的人生态度形成对照。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 116, 129–133)]]
+> - **边界** 强调士人在道德与道义层面的傲骨，区别于目中无人的世俗傲气，也与[[Zhuangzi|庄子]]远离政治、追求个人率性自由的人生[[Student Attitude|态度]]形成对照。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 116, 129–133)]]
 
 > [!citation-card|notitle] 关键表述
 > 万物皆备于我；不怨天，不尤人；富贵不能淫，贫贱不能移，威武不能屈。……人不可有傲气，不可无傲骨。有傲气则骄人，无傲骨则媚人。不骄不媚，是为大丈夫。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 114, 116)]]
 
 > [!boundary]- 概念边界
 > - 区别于世俗傲气 — 傲骨属于士人的气节，有傲气则骄人，无傲骨则媚人，大丈夫讲究不骄不媚。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, p. 116)]]
-> - 区别于[[Zhuangzi|庄子]]的[[Usefulness of the Useless|超功利自由观]] — 大丈夫主张以天下为己任、至大至刚地积极入世担当，庄子则拒斥世俗功名与政治责任、追求个体真实与自由。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 116, 129–136)]]
+> - 区别于[[Zhuangzi|庄子]]的超功利自由观 — 大丈夫主张以天下为己任、至大至刚地积极入世担当，庄子则拒斥世俗功名与政治责任、追求个体真实与自由。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 116, 129–136)]]
 
 ---
 

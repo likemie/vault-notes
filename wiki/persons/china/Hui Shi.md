@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 0
+person_related_count: 7
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -20,13 +20,20 @@ tags:
   - region/china
   - field/chinese-philosophy
   - theme/chinese-philosophy
-related_concepts: []
+related_concepts:
+  - "[[Usefulness of the Useless]]"
+  - "[[Epistemology]]"
+  - "[[Student Attitude]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Zhuangzi]]"
+related_facts:
+  - "[[Hundred Schools of Thought]]"
+related_arguments:
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
 created: 2027-01-02
@@ -52,7 +59,7 @@ updated: 2027-01-02
 ---
 
 > [!person-thesis] 主张一｜以名家逻辑严格追问认知边界，并以世俗人情与功名立场构成庄子超脱哲学的鲜明镜像
-> 惠施在《庄子》中展现出鲜明的名家逻辑思维与世俗入世取向。在濠梁之辩中，惠施以“你不是鱼，怎么知道鱼的快乐”和“我不是你，当然不知道你；你不是鱼，当然也不知道鱼”步步紧逼，揭示庄子在认识论上的偷换概念，却也因此显得煞风景，反衬出庄子“移情”的审美态度与“我的人生与你无关”的我行我素。在吊丧与梁相搜捕两事中，惠施坚持世俗悲哀礼法并执着于相位得失，从而衬托出庄子视生老病死如春夏秋冬的生死观与视官位如死老鼠的[[Usefulness of the Useless|超功利自由观]]。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 110–112, 131)]]
+> 惠施在《庄子》中展现出鲜明的名家逻辑思维与世俗入世取向。在濠梁之辩中，惠施以“你不是鱼，怎么知道鱼的快乐”和“我不是你，当然不知道你；你不是鱼，当然也不知道鱼”步步紧逼，揭示庄子在[[Epistemology|认识论]]上的偷换概念，却也因此显得煞风景，反衬出庄子“移情”的审美[[Student Attitude|态度]]与“我的人生与你无关”的我行我素。在吊丧与梁相搜捕两事中，惠施坚持世俗悲哀礼法并执着于相位得失，从而衬托出庄子视生老病死如春夏秋冬的生死观与视官位如死老鼠的超功利自由观。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 110–112, 131)]]
 >
 > > [!thesis-quote] 《庄子·秋水》（易中天转述）
 > > 你又不是鱼，哪里知道鱼的快乐？……我不是你，当然不知道你；你不是鱼，也当然不知道鱼。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, p. 110)]]

@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 35
-person_related_level: 3
-person_related_stars: "💎"
-person_related_color: "#ede9fe"
+person_related_count: 40
+person_related_level: 4
+person_related_stars: "💎⭐"
+person_related_color: "#fce7f3"
 born: c. 372 BCE
 died: 289 BCE
 lifespan: c. 372 BCE – 289 BCE
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Self-Cultivation]]"
   - "[[Take the World Upon Oneself]]"
   - "[[Critical Thinking Disposition]]"
+  - "[[Benevolent Governance]]"
   - "[[Benevolence]]"
   - "[[Junzi]]"
   - "[[Rightness]]"
@@ -38,6 +39,7 @@ related_concepts:
   - "[[People Above the Ruler]]"
   - "[[Multiculturalism]]"
   - "[[Discourse]]"
+  - "[[Dazhangfu]]"
   - "[[Impartial Love]]"
   - "[[Alienation]]"
 related_theories:
@@ -51,7 +53,9 @@ related_persons:
   - "[[Confucius]]"
   - "[[Zhu Xi]]"
   - "[[Socrates]]"
+  - "[[King Hui of Liang]]"
   - "[[Mohism]]"
+  - "[[King Xuan of Qi]]"
   - "[[Wang Yangming]]"
   - "[[Xunzi]]"
   - "[[Mozi]]"
@@ -65,6 +69,7 @@ related_arguments:
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04]]"
 confidence: high
 status: active
 created: 2026-05-22
@@ -88,7 +93,7 @@ updated: 2027-01-02
 > [!timeline] 生平与职涯
 > - **约 372 BCE** — 出生于邹国（今山东邹城）[[Argument_Li_2012_Cambridge\|(Li, 2012, p. 42)]]。
 > - **战国中期** — 曾短暂在齐国任大夫数年，但拒绝被任何国君“收买”或在不合道德原则的体制下服务[[Argument_Li_2012_Cambridge\|(Li, 2012, p. 45)]]。
-> - **游说诸侯时期** — 坚持作为独立教师与独立思想者的身份（在独立性上与[[Socrates\|苏格拉底]]遥相呼应），游说魏国（梁惠王）、齐国等诸侯，痛批“治国求利”的[[Utilitarianism|功利主义]]，主张施行仁政。
+> - **游说诸侯时期** — 坚持作为独立教师与独立思想者的身份（在独立性上与[[Socrates\|苏格拉底]]遥相呼应），游说魏国（[[King Hui of Liang|梁惠王]]）、齐国等诸侯，痛批“治国求利”的[[Utilitarianism|功利主义]]，主张施行[[Benevolent Governance|仁政]]。
 > - **约 289 BCE** — 逝世。后世与[[Confucius\|孔子]]并称“孔孟”，元代被官方封为“亚圣”。
 > - **当代课程选编** — 《孟子》选段在当代中小学语文与历史必修教材中被大量引入，作为“中华优秀传统文化”的[[Official Knowledge\|官方知识]]范本[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024, p. 67)]]。
 
@@ -118,7 +123,7 @@ updated: 2027-01-02
 > | 是非之心 | 辨别善恶对错的能力（distinguishing right/wrong） | → 智（wisdom） |
 
 > [!person-thesis] 主张二｜君权来自民权且民权高于君权，君主失格时人民与同宗之卿有权革命与废君
-> 孟子怀有“使先知觉后知，使先觉觉后觉”与“当今之世，舍我其谁也”的精英使命感，奔走齐、魏等国开设“国王培训班”，向齐宣王讲“与民同乐”的王道仁政，向梁惠王痛斥“率兽食人”的苛政。在政治合法性上，孟子明确确立“民为贵，社稷次之，君为轻”的次序，将民权置于政权与君权之上；同时主张君臣虽不平等但须对等（“君之视臣如手足，则臣视君如腹心”），并借尧舜禅让与《尚书·泰誓》“天视自我民视，天听自我民听”阐明“天与之，人与之”的[[People Above the Ruler|双重授权]]，使君权“名为天授，实为民授”。据此，君主若贼仁残义便沦为独夫，武王伐纣属于打倒独夫而无所谓弑君，同宗之卿在反复劝谏无效时亦可废君。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 77–86)]]
+> 孟子怀有“使先知觉后知，使先觉觉后觉”与“当今之世，舍我其谁也”的精英使命感，奔走齐、魏等国开设“国王培训班”，向[[King Xuan of Qi|齐宣王]]讲“与民同乐”的王道仁政，向梁惠王痛斥“率兽食人”的苛政。在政治合法性上，孟子明确确立“民为贵，社稷次之，君为轻”的次序，将民权置于政权与君权之上；同时主张君臣虽不平等但须对等（“君之视臣如手足，则臣视君如腹心”），并借尧舜禅让与《尚书·泰誓》“天视自我民视，天听自我民听”阐明“天与之，人与之”的[[People Above the Ruler|双重授权]]，使君权“名为天授，实为民授”。据此，君主若贼仁残义便沦为独夫，武王伐纣属于打倒独夫而无所谓弑君，同宗之卿在反复劝谏无效时亦可废君。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 77–86)]]
 >
 > > [!thesis-quote] 《孟子·尽心下》《孟子·万章上》（易中天转引）
 > > 民为贵，社稷次之，君为轻。……天与之，人与之。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 82, 86)]]
@@ -134,7 +139,7 @@ updated: 2027-01-02
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Li_2012_Cambridge|Li (2012)]] — 系统分析孟子的性善论、四端说与自得之思想对东亚学习模型的深远影响。
 > - [[Argument_Yu_2024_CE|Yu and Zhao (2024)]] — 揭示《孟子》在当代语文教材中作为[[Official Knowledge|官方知识]]的呈现方式，以及少数民族与信教学生对其男权精英取向的批判解构。
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|第三章]]分析孟子民贵君轻与“名为天授、实为民授”，在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|第四章]]阐述大丈夫人格、士人傲骨与养浩然之气。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|第三章]]分析孟子民贵君轻与“名为天授、实为民授”，在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|第四章]]阐述[[Dazhangfu|大丈夫]]人格、士人傲骨与养浩然之气。
 
 ---
 
