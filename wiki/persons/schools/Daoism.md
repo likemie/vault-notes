@@ -75,6 +75,7 @@ updated: 2027-01-01
 > | **治为乱之源** | 有治必有乱，越治越没治、越救越没救 | 三皇五帝始治→帝尧使民心亲→帝舜使民心竞→夏禹使民心变→天下大骇、儒墨皆起 | 涸辙之鱼相濡以沫远不如相忘于江湖（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 31–32]]） |
 > | **先存诸己与贵身爱身** | 个人优先于天下，唯先救自己、爱护自身者方可托付天下 | 先尊重爱护自己才能爱护社会，反对轻视生命之折腾 | 杨朱不损一毫、老子贵身寄天下、庄子先存诸己而后存诸人（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 32–33]]） |
 > | **两种[[Wu Wei\|无为]]无政府路径** | 统治者多欲有为致天下大乱，政府最好无作为或形同虚设 | 老子以三不原则与愚民政策实现小政府大社会（以无为求有为）；庄子以彻底无政府护持自然自由（以无为求无为） | 老子治理四境界与道德递降史观、庄子上如标枝民如野鹿（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02\|易中天, 2016, pp. 52–58, 72]]） |
+> | **个人私权与反对横私（[[Yang Zhu's Doctrine of Private Rights]]）** | 整体利益由个人汇成，公权力不得侵犯未让渡的个人私权 | 由一毛不拔对称推出一毛不取，反对横私天下之身与物，主张公天下之身与物 | 孟孙阳与禽滑釐之辩、杨朱人权宣言与墨子殊途同归于天下为公，庄子承接血脉转向生命价值（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03\|易中天, 2016, pp. 98–107]]） |
 
 > [!work-line] 学派代表性经典文献
 > - **战国初期 — 《老子》** 承前启后的道家经典，第十三章论贵身爱身，第三、十七、三十七、三十八、四十一、五十七、五十八、六十五章阐发无为而治、三不原则、小政府大社会与道德递降史观，思想向下分流为道家与法家。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 12, 33)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 52–58, 72)]]
@@ -103,10 +104,12 @@ updated: 2027-01-01
 > | [[Ritual Propriety]] | 概念 | 庄子讽刺礼乐为大奸大伪，老子斥礼为忠信之薄与祸乱之首 |
 > | [[Sage]] | 概念 | 庄子以“圣人不死，大盗不止”激进批判儒墨圣人道德 |
 > | [[Refined Mastery]] | 概念 | 庄子借庖丁解牛寓言阐发的技艺求道境界 |
+> | [[Yang Zhu's Doctrine of Private Rights]] | 概念 | 杨朱一毛不拔与反对横私的个人私权学说，构成道家个人本位的源头 |
+> | [[Yang Zhu]] | 人物 | 道家开山鼻祖，提出私权论与天下为公的个人本位起点 |
 > | [[Laozi]] | 人物 | 道家承前启后的核心人物 |
 > | [[Zhuangzi]] | 人物 | 狭义道家代表人物 |
 > | [[Han Fei]] | 人物 | 承老子思想反向分流形成的狭义法家代表 |
 > | [[Hundred Schools of Thought]] | 事件 | 道家作为反救世与无政府立场参与先秦诸子大争论 |
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]梳理道家三剑客与不救才有救逻辑，在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|第二章]]辨析老庄两种无政府路径、道德滑坡史观与道法转化。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|第三章]]依次梳理道家三剑客、老庄两种无政府路径，以及杨朱私权宣言与庄子血脉承接。

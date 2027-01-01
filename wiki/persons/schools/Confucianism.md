@@ -92,6 +92,7 @@ updated: 2027-01-01
 > | **仁礼互为表里（[[Ritual Propriety]]）** | 爱必须得到回报，仁为礼乐之本、礼是仁的制度保证 | 无形内在之仁孝须借外在礼乐行为彰显与培养，内容与形式如同皮毛相依 | 三年之丧（三年乃免于父母之怀）、周代列鼎列簋等级制度（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 20–23, 36]]） |
 > | **士人担当精神** | 天下无道更需挺身而出，明知不可为仍尽[[Junzi\|君子]]之责 | 以克己复礼重建社会秩序，以道义担当对抗乱世冷漠 | 孔子周游列国、子路问津遇长沮桀溺后的坚守（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 14–17]]） |
 > | **宗法[[Xiaokang\|小康]]与中道王道** | 远古[[Datong\|大同]]物质匮乏且难返，天下为家的小康是以道德代价换取的文明进步 | 以亲亲与尊尊拟制父子君臣、讲伦理对等，由道德中心垂拱而治，避开极权与无政府 | 西周宗法封建家国一体秩序与《礼记·礼运》大同小康之辨（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02\|易中天, 2016, pp. 61, 66, 70–74]]） |
+> | **民贵君轻与民授民权（[[People Above the Ruler]]）** | 民权第一、政权第二、君权第三，君权源自上天与人民双重授权 | 将君权天授转化为“名为天授，实为民授”，确立君臣对等与失格君主可革命、同宗可废君的正当性 | 孟子国王培训班、武王诛独夫殷纣与尧舜双重授权之辩（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03\|易中天, 2016, pp. 77–86]]） |
 
 > [!work-line] 学派代表性经典[[Document|文献]]
 > - **春秋战国 — 《论语》** 记录孔子及门生言行，《颜渊》《阳货》《微子》《宪问》《八佾》载克己复礼、三年之丧、子路问津与皮毛之喻[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 17–24, 36)]]；《为政》以北辰喻道德中心与垂拱而治[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 61)]]。
@@ -136,10 +137,11 @@ updated: 2027-01-01
 > | [[Datong]] | 概念 | 《礼记·礼运》中与小康对举的天下为公远古公有社会图景 |
 > | [[Wu Wei]] | 概念 | 孔子以道德中心与为政以德阐发儒家垂拱而治 |
 > | [[Impartial Love]] | 概念 | 墨家针对儒家差等仁爱提出的直接对立学说 |
+> | [[People Above the Ruler]] | 概念 | 孟子提出民贵君轻与名为天授实为民授，确立儒家民权高于君权的政治原则 |
 > | [[Confucius]] | 人物 | 儒家学派创始人 |
 > | [[Mencius]] | 人物 | 战国儒家代表，以常情反击墨家兼爱并深入阐发君权与民权 |
 > | [[Xunzi]] | 人物 | 轴心时代第三阶段儒家代表 |
 > | [[Hundred Schools of Thought]] | 事件 | 儒家作为核心靶标与主角参与的先秦思想大争鸣 |
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]剖析儒家仁礼救世逻辑，在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|第二章]]阐发宗法小康社会、大同小康之辨及兼顾君民权的中道定位。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|第三章]]依次剖析儒家仁礼救世、小康中道及孟子民贵君轻与民授民权思想。

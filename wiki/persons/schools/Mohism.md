@@ -107,7 +107,7 @@ updated: 2027-01-01
 > > - **[[Mencius|孟子]]与易中天** 指出兼爱既无西方博爱所依凭的上帝信仰，又违背爱兄之子胜于邻人之子的人之常情，沦为无根之木。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 26–28)]]
 
 > [!warning] 解释局限与未解问题
-> 墨家既未能说明凭什么必须无差别地爱所有人，其按劳分配与苦行实践又缺乏历史和人性依据（禁绝娱乐、终日劳作），被庄子学派批为反天下之心、天下不堪，在汉后历代沦为地下党；同时，为解决平等社会意见分歧而设计的逐级尚同将最高裁判权垄断于天子与[[Mohist Juzi System|巨子]]，使追求平等的和平组织在结构上滑向极权独裁与蜂蚁社会。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 27–28, 37)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 49–51, 68–69)]]
+> 墨家既未能说明凭什么必须无差别地爱所有人，其按劳分配与苦行实践又缺乏历史和人性依据（禁绝娱乐、终日劳作），被庄子学派批为反天下之心、天下不堪，在汉后历代沦为地下党；同时，为解决平等社会意见分歧而设计的逐级尚同将最高裁判权垄断于天子与[[Mohist Juzi System|巨子]]，使追求平等的和平组织在结构上滑向极权独裁与蜂蚁社会[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 27–28, 37)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 49–51, 68–69)]]。更深层的是，墨子虽为天下谋，却寄秩序于圣明人治并以使人之耳目助己视听解释天子洞察隐秘，因忽视个人权利与尊严而在逻辑上导出卧底密报与全民特务社会[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 94–96)]]。
 
 ---
 
@@ -122,7 +122,8 @@ updated: 2027-01-01
 > | [[Confucius]] | 人物 | 墨家首要批判对象 |
 > | [[Mencius]] | 人物 | 从人之常情反击墨家兼爱的儒家代表 |
 > | [[Han Fei]] | 人物 | 与墨家共享功利实用立场且同归蜂蚁社会的法家代表 |
+> | [[Yang Zhu]] | 人物 | 与主张公权的墨家形成公权与私权对立，最终在天下为公处殊途同归 |
 > | [[Hundred Schools of Thought]] | 事件 | 墨家率先反孔并推动先秦诸子争鸣展开 |
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]分析墨家兼爱逻辑与衰落根源，在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|第二章]]剖析墨家社会主义、苦行反常情及逐级尚同走向蜂蚁社会。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|第三章]]依次剖析墨家兼爱逻辑、社会主义苦行与尚同独裁，以及人治耳目导出的全民特务社会。
