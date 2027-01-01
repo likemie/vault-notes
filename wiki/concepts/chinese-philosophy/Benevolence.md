@@ -8,10 +8,10 @@ aliases:
 summary: "儒学核心概念，指通过终身修养达到的最高道德境界，超越具体德目（如孝、礼），代表最真诚、最完整的人性实现。"
 type: concept
 domain: "chinese-philosophy"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 26
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - region/china
   - theory/confucianism
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Open-Mindedness]]"
   - "[[Creativity]]"
   - "[[Heterogeneity]]"
+  - "[[Impartial Love]]"
   - "[[Paradigm]]"
   - "[[Establishing One's Will]]"
   - "[[Four Sprouts]]"
@@ -37,13 +38,19 @@ related_instruments: []
 related_persons:
   - "[[Jin Li]]"
   - "[[Confucius]]"
+  - "[[Mozi]]"
+  - "[[Zhuangzi]]"
+  - "[[Han Fei]]"
   - "[[Mencius]]"
   - "[[Cheng Brothers]]"
   - "[[Zhu Xi]]"
   - "[[Wang Yangming]]"
-related_facts: []
+related_facts:
+  - "[[Hundred Schools of Thought]]"
 related_arguments:
   - "[[Argument_Li_2012_Cambridge]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
 created: 2026-05-22
@@ -116,7 +123,7 @@ updated: 2027-01-01
 > **亲亲之爱的救世逻辑与跨学派争辩** 面对周制衰微与礼坏乐崩，儒家将出自天性的亲亲之爱作为救世药方，却遭到墨、道、法三家从逻辑自洽、乱源追溯与治国实效上的全面挑战。
 
 > [!claim] 易中天
-> **有源之水与差等死穴** 易中天指出，孔子以“克己复礼为仁”为纲领，将源自父母子女血缘亲情的“亲亲之爱”视为人皆有之的天良，并以[[Ritual Propriety|礼乐]]作为仁的制度保证，主张救世先救心。相较于[[Mozi|墨子]]缺乏人性与信仰根基的[[Impartial Love|兼爱]]，仁爱是有源之水，凭借人之常情在历史竞争中胜出；但由近及远的差等推演在逻辑上易被墨家追问出“爱自己超过爱双亲”的死穴，亦遭到[[Zhuangzi|庄子]]指责亲亲生疏、[[Han Fei|韩非]]以忠孝冲突与内容形式矛盾论加以否定。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 19–28, 31, 35–37)]]
+> **有源之水与差等死穴** 易中天指出，孔子以“克己复礼为仁”为纲领，将源自父母子女血缘亲情的“亲亲之爱”视为人皆有之的天良，并以礼乐作为仁的制度保证，主张救世先救心。相较于[[Mozi|墨子]]缺乏人性与信仰根基的[[Impartial Love|兼爱]]，仁爱是有源之水，凭借人之常情在历史竞争中胜出；但由近及远的差等推演在逻辑上易被墨家追问出“爱自己超过爱双亲”的死穴，亦遭到[[Zhuangzi|庄子]]指责亲亲生疏、[[Han Fei|韩非]]以忠孝冲突与内容形式矛盾论加以否定。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 19–28, 31, 35–37)]]
 
 ---
 
@@ -124,7 +131,7 @@ updated: 2027-01-01
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **德性本体与整全人格** | 仁融贯具体分殊德目，引导行动者确立终身自主修养与人格实现 | [[Confucian Learning Tradition\|儒家学习传统]]、德育哲学与东亚文化心理研究 | [[Argument_Li_2012_Cambridge\|Li (2012)]] |
-> | **亲亲之爱的救世逻辑与跨学派争辩** | 仁爱以天然亲情为根基、以礼乐为制度保证，在先秦诸子论战中展现常情优势与差等逻辑漏洞 | 先秦诸子思想史与儒墨道法伦理比较 | [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天 (2016)]] |
+> | **亲亲之爱的救世逻辑与跨学派争辩** | 仁爱以天然亲情为根基、以礼乐为制度保证，在[[Hundred Schools of Thought\|先秦诸子]]论战中展现常情优势与差等逻辑漏洞 | 先秦诸子思想史与儒墨道法伦理比较 | [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天 (2016)]] |
 
 ---
 

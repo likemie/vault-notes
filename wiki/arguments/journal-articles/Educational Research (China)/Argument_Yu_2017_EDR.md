@@ -64,17 +64,18 @@ related_persons:
   - "[[Aristotle]]"
 related_facts:
   - "[[OECD]]"
+  - "[[Hundred Schools of Thought]]"
 related_arguments: []
 status: active
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-01
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Yu_2017_EDR"
 argument_key: "Argument_Yu_2017_EDR"
 argument_display_title: "“率性教育”：建构与探索"
 argument_kind: "journal-article"
-argument_related_count: 41
+argument_related_count: 42
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -145,7 +146,7 @@ issuing_organization: ""
 > [!contrast-table|notitle] 先秦至宋代“性论”谱系与《中庸》解释演进
 > | 历史阶段与代表文献 | 核心人性命题 | 对“命—性—道—教”的逻辑推进 |
 > |---|---|---|
-> | **先秦诸子光谱** | 西周《尚书·召诰》“节性”、[[Confucius\|孔子]]“习性”、子思“率性”、[[Mencius\|孟子]]“养性”、告子“生性”、[[Zhuangzi\|庄子]]“返性”、[[Xunzi\|荀子]]“化性” | 构成论证“人何以受教”的多元思想原点，子思所作《中庸》被宋儒称为“群经之统会枢要”，亦被陈元晖（2001, p. 112）视作中国第一本教育哲学专著。 |
+> | **[[Hundred Schools of Thought\|先秦诸子]]光谱** | 西周《尚书·召诰》“节性”、[[Confucius\|孔子]]“习性”、子思“率性”、[[Mencius\|孟子]]“养性”、告子“生性”、[[Zhuangzi\|庄子]]“返性”、[[Xunzi\|荀子]]“化性” | 构成论证“人何以受教”的多元思想原点，子思所作《中庸》被宋儒称为“群经之统会枢要”，亦被陈元晖（2001, p. 112）视作中国第一本教育哲学专著。 |
 > | **先秦儒家以情释性**（《礼记·乐记》《郭店楚简·性自命出》） | “人生而静，天之性也；感物而动，性之欲也”；“道始于情，情生于性” | 以“水与波”喻静动关系，说明天性深藏于内而感物外化为情，确立性自天命的起点（孙希旦, 1989, p. 984; 郑玄和孔颖达, 2008, p. 1988）。 |
 > | **汉儒气禀论**（郑玄《礼记注》、孔颖达《礼记正义》） | “性者，生之质；命，人所禀受度也”；以阴阳五行与禀气清浊分圣愚、静面天性与动面人情 | 将“率”解为“循”（循其性之自然），以五行五常清浊气禀解释个性差异与性之可移、不可移（郑玄和孔颖达, 2008, pp. 1987–1989）。 |
 > | **宋代理学理气论（[[Zhu Xi\|朱熹]]《中庸章句》）** | “性，即理也”；“修，品节之也” | 将气禀清浊融入理气架构，说明先天之性虽受自天命却有欠缺，须经礼乐刑政“品节”教化方能达成天性本然（朱熹, 1983, p. 17）。 |

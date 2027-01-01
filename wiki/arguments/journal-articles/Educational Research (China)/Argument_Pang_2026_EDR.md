@@ -29,6 +29,7 @@ related_concepts:
   - "[[World-Class University]]"
   - "[[Unit of Analysis]]"
   - "[[Student Mobility]]"
+  - "[[Polis]]"
   - "[[Study Abroad]]"
   - "[[Document]]"
   - "[[Research Universities]]"
@@ -76,6 +77,7 @@ related_facts:
   - "[[GATS and Trade in Education Services]]"
   - "[[University of Bologna]]"
   - "[[American Spaces]]"
+  - "[[Hundred Schools of Thought]]"
   - "[[The Royal Society]]"
   - "[[University of Berlin]]"
   - "[[Ferry Laws]]"
@@ -89,16 +91,16 @@ sources:
 part_of:
 status: draft
 created: 2026-12-21
-updated: 2026-12-22
+updated: 2027-01-01
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Pang_2026_EDR"
 argument_key: "Argument_Pang_2026_EDR"
 argument_display_title: "文明演进视角下世界重要教育中心的当代重构与中国路径"
 argument_kind: "journal-article"
-argument_related_count: 59
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
+argument_related_count: 61
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 journal: "Educational Research (China)"
 book_title: ""
@@ -146,7 +148,7 @@ issuing_organization: ""
 > [!sample-panel]- 材料与数据快照
 > | 维度 | 具体范围 |
 > |------|----------|
-> | **历史案例覆盖** | 东亚中华文明、古希腊城邦文明、南亚佛教文明、伊斯兰阿拔斯王朝、中世纪基督教欧洲、近代英德法三国、战后美国。 |
+> | **历史案例覆盖** | 东亚中华文明、古希腊[[Polis\|城邦]]文明、南亚佛教文明、伊斯兰阿拔斯王朝、中世纪基督教欧洲、近代英德法三国、战后美国。 |
 > | **当代区域案例** | 中国、印度、阿拉伯国家（阿布扎比、卡塔尔等）、非洲部分国家、拉丁美洲部分国家，以及智利、斯洛文尼亚、土耳其等新兴[[Study Abroad\|留学]]目的地。 |
 > | **组织与平台案例** | 欧洲核子研究组织（European Organization for Nuclear Research, [[CERN]]）大型强子对撞机、[[Human Genome Project\|人类基因组计划]]、气候变化研究网络；波士顿—剑桥、苏黎世、深圳—香港—广州集群；Coursera、edX 与国家智慧教育平台。 |
 > | **核心统计来源** | OECD（2025）研发支出与国际学生流动报告、WIPO（2025）全球创新指数报告、National Science Board（2023）科技与工程出版物统计、OECD（2025）科技与创新展望。 |
@@ -236,7 +238,7 @@ issuing_organization: ""
 > [!row-contrast] 古典文明四大区域教育高地深度比较
 > | 教育高地案例 | 知识合法性来源 | 制度承载形式 | 网络扩散渠道 | 对文明演进的反向作用 |
 > |--------------|----------------|--------------|--------------|----------------------|
-> | **中华文明：[[Taixue\|长安太学]]** | 经学正统与王朝制度确认；以“五经博士”确立权威，将个体德行、政治忠诚与文化传承统一于“[[Self-Cultivation\|修身]]齐家治国平天下”与伦理教化导向 | 由“学在官府”“百家争鸣”及《学记》演进而来；汉代长安太学标志国家最高学府制度化成型 (徐建委, 2024)，与官学体系和选官制度紧密衔接 | 汉字、儒家经典、礼制与东亚文化圈传播 | 通过士人培养、价值整合与治理人才供给，反向增强中华文明的连续性与制度韧性 |
+> | **中华文明：[[Taixue\|长安太学]]** | 经学正统与王朝制度确认；以“五经博士”确立权威，将个体德行、政治忠诚与文化传承统一于“[[Self-Cultivation\|修身]]齐家治国平天下”与伦理教化导向 | 由“学在官府”“[[Hundred Schools of Thought\|百家争鸣]]”及《学记》演进而来；汉代长安太学标志国家最高学府制度化成型 (徐建委, 2024)，与官学体系和选官制度紧密衔接 | 汉字、儒家经典、礼制与东亚文化圈传播 | 通过士人培养、价值整合与治理人才供给，反向增强中华文明的连续性与制度韧性 |
 > | **古希腊文明：雅典学园与吕克昂学园** | 推动知识权威从神话叙事转向理性论证；[[Socrates\|苏格拉底]]（Socrates）对话、[[Plato\|柏拉图]]（Plato）辩证法与数学推理、[[Aristotle\|亚里士多德]]（Aristotle）逻辑分类与经验观察 | 师徒共同体与哲学探究学园，形成以辩论、分类、推理与经验观察为核心的知识组织方式 (Lawson, 2023) | 城邦政治、公民教育与跨城邦哲学交往 | 未形成现代大学制度，但为后来欧洲理性精神与学术共同体观念提供了思想源头 |
 > | **南亚文明：[[Nalanda Mahavihara\|那烂陀寺]]** | 以佛教义理为意义基础，同时吸纳因明、医学、天文学、语言学等多元学科 | 跨学科宗教教育综合体（mahāvihāra） (Kumar, 2011) | 僧侣跨区域流动与经典传播，辐射东亚与东南亚 | 形成跨区域早期学习网络与宗教—[[Knowledge Exchange\|知识交流]]传统 |
 > | **伊斯兰文明：[[House of Wisdom\|智慧宫]]（Bayt al-Hikma）** | 阿拔斯王朝时期开放吸纳希腊、波斯、印度等多源典籍并加以整合创新 | 国家支持的专门翻译与研究机构，使知识整合由个体活动上升为组织能力 (Gutas, 1998) | 统一语言媒介（阿拉伯语）与广阔商业交通网络 | 翻译、注释、保存并再创造古典知识，向欧洲传播后为文艺复兴与科学革命储备关键知识资源 |

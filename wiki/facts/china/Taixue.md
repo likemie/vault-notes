@@ -10,7 +10,7 @@ subtype: organization
 region: "china"
 fact_region: "china"
 fact_kind: "organization"
-fact_related_count: 8
+fact_related_count: 9
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dcfce7"
@@ -32,6 +32,7 @@ related_instruments: []
 related_persons: []
 related_facts:
   - "[[CORE Education]]"
+  - "[[Hundred Schools of Thought]]"
   - "[[House of Wisdom]]"
   - "[[Nalanda Mahavihara]]"
 related_arguments:
@@ -39,7 +40,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2027-01-01
 ---
 
 ---
@@ -48,7 +49,7 @@ updated: 2026-12-21
 > 长安太学（Taixue）是西汉时期确立的国家最高学府，标志中华文明官学体系的制度化成型；它以经学正统为认知依据、伦理教化为价值导向、治国理政为实践指向，成为东亚文明圈早期的[[CORE Education|核心教育]]高地 (徐建委, 2024)。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]
 
 > [!org-context] 机构背景
-> - **成立时间 / 创设背景** 设立于西汉，承接先秦“学在官府”“百家争鸣”及《学记》等教育思想与传统演变而来 (徐建委, 2024)。
+> - **成立时间 / 创设背景** 设立于西汉，承接先秦“学在官府”“[[Hundred Schools of Thought|百家争鸣]]”及《学记》等教育思想与传统演变而来 (徐建委, 2024)。
 > - **总部地点 / 业务辐射** 位于长安，借助汉字、儒家经典与礼制向东亚文化圈扩散影响。
 > - **制度属性** 深度嵌入王朝政治治理结构的国家最高学府，与官学体系和选官制度紧密衔接。
 > - **核心宗旨与职责** 设“五经博士”确立知识权威，承担“[[Self-Cultivation|修身]]齐家治国平天下”的精英培育功能，把个体德行塑造、政治忠诚与文化传承紧密结合。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]

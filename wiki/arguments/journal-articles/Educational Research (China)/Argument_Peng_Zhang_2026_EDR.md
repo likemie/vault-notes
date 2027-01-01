@@ -28,6 +28,7 @@ related_concepts:
   - "[[Ontology]]"
   - "[[Axiology]]"
   - "[[Scientific Paradigm]]"
+  - "[[Axial Age]]"
   - "[[Value Neutrality]]"
   - "[[Scientific Autarky]]"
   - "[[Paradigm]]"
@@ -89,14 +90,14 @@ sources:
 part_of:
 status: active
 created: 2026-12-21
-updated: 2026-12-30
+updated: 2027-01-01
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Peng_Zhang_2026_EDR"
 argument_key: "Argument_Peng_Zhang_2026_EDR"
 argument_display_title: "全球科技中心周期性迁移的哲学驱动与时空印鉴"
 argument_kind: "journal-article"
-argument_related_count: 57
+argument_related_count: 58
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -116,7 +117,7 @@ issuing_organization: ""
 > 全球科技中心的形成与周期性迁移是作为[[Cognitive Principle|认知法则]]的主导哲学体系在科技创新地理格局中留下的时空印鉴。以认知法则为核心的[[Philosophical Drive Model|哲学驱动理论模型]]揭示，哲学通过[[Ontology|本体论]]、方法论与[[Axiology|价值论]]三重维度对科学活动实施构成性支配，并借助教育体系完成社会化与代际传承，沿“哲学突破 → [[Scientific Paradigm|科学范式]]变革 → 技术体系增长 → 科技中心形成”的因果链条支配科技格局演进；文明之间的科技竞争归根结底是其认知法则活力、前瞻性与教育体系创新能力的竞争。
 
 > [!concept-lens] 阅读透镜
-> - **对象** 从轴心时代（古代中国、古希腊）到近代欧美（意大利、英国、法国、德国、美国）的全球科技中心形成与周期性迁移历史，以及哲学与自然科学的内在逻辑关系。
+> - **对象** 从[[Axial Age|轴心时代]]（古代中国、古希腊）到近代欧美（意大利、英国、法国、德国、美国）的全球科技中心形成与周期性迁移历史，以及哲学与自然科学的内在逻辑关系。
 > - **张力** 经济社会、制度与文化等外围协同因素解释，以及科学自足论、工具主义方法观、[[Value Neutrality|价值中立]]说与[[Scientific Autarky|科学自主]]性观念，同哲学构成性逻辑先在地位之间的深层张力。
 > - **贡献** 提出高于库恩科学[[Paradigm|范式]]的[[Cognitive Principle|认知法则]]概念，构建并论证[[Philosophical Drive Model|哲学驱动理论模型]]，确立教育体系在观念向科技转化中的核心枢纽定位，并提炼出中国建设科技强国与教育强国的哲学与教育革新启示。
 

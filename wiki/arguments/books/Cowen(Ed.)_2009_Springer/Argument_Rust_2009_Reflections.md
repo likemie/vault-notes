@@ -7,9 +7,9 @@ title: "Argument_Rust_2009_Reflections"
 argument_key: "Argument_Rust_2009_Reflections"
 argument_display_title: "Reflections on the development of comparative education"
 argument_kind: "book-chapter"
-argument_related_count: 109
-argument_related_level: 10
-argument_related_stars: "💎💎💎⭐"
+argument_related_count: 110
+argument_related_level: 11
+argument_related_stars: "💎💎💎⭐⭐"
 argument_related_color: "#fecdd3"
 authors:
   - "[[Val D. Rust|Rust, V. D.]]"
@@ -149,12 +149,13 @@ related_facts:
   - "[[World Council of Comparative Education Societies]]"
   - "[[Research Strategies in Comparative Education]]"
   - "[[UNESCO]]"
+  - "[[Hundred Schools of Thought]]"
   - "[[AIMS Programme]]"
 related_instruments: []
 confidence: high
 status: active
 created: 2026-09-29
-updated: 2026-12-09
+updated: 2027-01-01
 ---
 
 > [!question]
@@ -469,7 +470,7 @@ updated: 2026-12-09
 
 > [!finding-cards] 核心发现
 > 1. **平反[[Influences Across Cultures|跨文化影响]]考证确立了比较教育学的学术连续性** 澄清了十九世纪先驱在赴欧考察中展现的高度情境自觉与政治批判眼光，揭示美德跨大西洋互动中恶政与良教自然可分的公理，证明跨文化影响考证构成了现代[[Policy Borrowing|政策借用]]理论不可割裂的实证基石。（pp.123–126）
-> 2. **实证调查证实学科正处于理论[[Pluralism|多元主义]]的健康成熟期** 基于 UCLA 团队对主流期刊的大规模文献计量与研究者调查，揭示当代比较教育涵盖 26 种并存的理论[[Paradigm|范式]]；论述指出这种百家争鸣是摆脱冷战功能主义窒息正统的标志，构成了学科繁荣的健康多元主义（区别于无序碎片化）。（pp.130–132）
+> 2. **实证调查证实学科正处于理论[[Pluralism|多元主义]]的健康成熟期** 基于 UCLA 团队对主流期刊的大规模文献计量与研究者调查，揭示当代比较教育涵盖 26 种并存的理论[[Paradigm|范式]]；论述指出这种[[Hundred Schools of Thought|百家争鸣]]是摆脱冷战功能主义窒息正统的标志，构成了学科繁荣的健康多元主义（区别于无序碎片化）。（pp.130–132）
 > 3. **建构全球化四重响应模型揭露了教育强加的再生产本质** 突破了传统借用理论将跨国流动预设为自愿互惠的局限，正式将强制再生产纳入四维[[Analytic Framework|分析框架]]，深刻揭示了核心发达国家向发展中国家输出市场化体制所伴随的依附机制。（pp.133–134）
 > 4. **确立反思现代性神话与重返人道主义解放实践的学术使命** 尖锐指出主流比较教育合谋资本主义扩张的伦理缺陷，援引古巴在推进[[Education for All|全民教育]]中的独立突破，倡导学科摆脱跨国干涉主义，重返以主权自决与人类解放为本位的人文主义根基。（pp.134–135）
 

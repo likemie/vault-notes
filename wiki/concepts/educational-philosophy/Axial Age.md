@@ -6,21 +6,34 @@ aliases:
 summary: "雅斯贝尔斯提出的世界思想史分期概念，指约北纬30度上下犹太、印度、古希腊与华夏四大文明在四百年间集中涌现精神导师的历史时期，其提出的思想原则持续塑造人类文化传统。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 13
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - field/chinese-philosophy
   - theme/chinese-philosophy
   - theme/intellectual-history
-related_concepts: []
+related_concepts:
+  - "[[Emergence]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Confucius]]"
+  - "[[Mozi]]"
+  - "[[Socrates]]"
+  - "[[Plato]]"
+  - "[[Mencius]]"
+  - "[[Zhuangzi]]"
+  - "[[Aristotle]]"
+  - "[[Xunzi]]"
+  - "[[Han Fei]]"
+related_facts:
+  - "[[Hundred Schools of Thought]]"
+related_arguments:
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
 created: 2027-01-01
@@ -30,7 +43,7 @@ updated: 2027-01-01
 ---
 
 > [!def] Axial Age
-> 轴心时代（Axial Age），亦译作枢纽阶段，由德国哲学家雅斯贝尔斯（Karl Jaspers）在1949年出版的《历史的起源与目标》中提出，指约在北纬30度上下、历时约四百年的同一历史时期内，南亚释迦牟尼、西亚犹太先知、南欧古希腊哲学家与华夏先秦诸子集中涌现，共同塑造人类主要文化传统与精神原则的全球性思想史现象。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 10, 12)]]
+> 轴心时代（Axial Age），亦译作枢纽阶段，由德国哲学家雅斯贝尔斯（Karl Jaspers）在1949年出版的《历史的起源与目标》中提出，指约在北纬30度上下、历时约四百年的同一历史时期内，南亚释迦牟尼、西亚犹太先知、南欧古希腊哲学家与华夏[[Hundred Schools of Thought|先秦诸子]]集中[[Emergence|涌现]]，共同塑造人类主要文化传统与精神原则的全球性思想史现象。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 10, 12)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 概括四大古文明几乎同步发生思想大爆发并确立各自文化底色的历史阶段。
@@ -49,11 +62,11 @@ updated: 2027-01-01
 
 ---
 
-> [!concept-proposition] 命题一｜轴心时代的中国思想演进因孔子的继承者与挑战者并存而形成独特的多阶段争鸣格局
+> [!concept-proposition] 命题一｜轴心时代的中国思想演进因[[Confucius|孔子]]的继承者与挑战者并存而形成独特的多阶段争鸣格局
 > **华夏轴心奇观的成因** 与其他三大文明相比，中国轴心时代持续时间更长且呈现多学派正面交锋的格局，其关键动力在于围绕[[Confucius|孔子]]主张形成的继承与反驳。
 
 > [!claim] 易中天
-> **三阶段演进与反孔激发的百家争鸣** 易中天将四百年的轴心时代划分为三个阶段：第一阶段，[[Confucius|孔子]]与犹太先知、释迦牟尼、毕达哥拉斯同时，四大文明齐鸣；第二阶段，[[Mozi|墨子]]与苏格拉底同时，《老子》一书的撰著者与柏拉图同时，[[Mencius|孟子]]、[[Zhuangzi|庄子]]与亚里士多德同时，中希并肩推进；第三阶段，古希腊退出舞台，仅余中国[[Xunzi|荀子]]与[[Han Fei|韩非]]延续。之所以出现这一奇观，在于犹太先知与释迦牟尼没有对手，古希腊哲学家师弟相承，唯独孔子既有继承者，又有以墨子、庄子、韩非为代表的强力挑战者，由此引发延绵不绝的[[Hundred Schools of Thought|百家争鸣]]。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10–12)]]
+> **三阶段演进与反孔激发的百家争鸣** 易中天将四百年的轴心时代划分为三个阶段：第一阶段，[[Confucius|孔子]]与犹太先知、释迦牟尼、毕达哥拉斯同时，四大文明齐鸣；第二阶段，[[Mozi|墨子]]与[[Socrates|苏格拉底]]同时，《老子》一书的撰著者与[[Plato|柏拉图]]同时，[[Mencius|孟子]]、[[Zhuangzi|庄子]]与[[Aristotle|亚里士多德]]同时，中希并肩推进；第三阶段，古希腊退出舞台，仅余中国[[Xunzi|荀子]]与[[Han Fei|韩非]]延续。之所以出现这一奇观，在于犹太先知与释迦牟尼没有对手，古希腊哲学家师弟相承，唯独孔子既有继承者，又有以墨子、庄子、韩非为代表的强力挑战者，由此引发延绵不绝的[[Hundred Schools of Thought|百家争鸣]]。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10–12)]]
 
 ---
 

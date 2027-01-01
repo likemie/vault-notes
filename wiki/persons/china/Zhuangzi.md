@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 0
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 15
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "c. 369 BCE"
 died: "286 BCE"
 lifespan: "c. 369 BCE – 286 BCE"
@@ -21,13 +21,28 @@ tags:
   - region/china
   - theory/taoism
   - field/chinese-philosophy
-related_concepts: []
+related_concepts:
+  - "[[Refined Mastery]]"
+  - "[[Learning Virtues]]"
+  - "[[Sage]]"
+  - "[[Benevolence]]"
+  - "[[Impartial Love]]"
+  - "[[Axial Age]]"
+  - "[[Ritual Propriety]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Mencius]]"
+  - "[[Confucius]]"
+  - "[[Mozi]]"
+  - "[[Han Fei]]"
+related_facts:
+  - "[[Hundred Schools of Thought]]"
+related_arguments:
+  - "[[Argument_Li_2012_Cambridge]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: active
 created: 2026-05-25
@@ -39,7 +54,7 @@ updated: 2027-01-01
 > [!person-profile] 人物档案
 > - **身份位置** 战国时期道家思想家（约前 369–前 286），名周，与[[Mencius|孟子]]同时代。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 134)]]
 > - **核心角色** 以丰富寓言阐发道家自然之道与技艺哲学，其通过长期专注实践超越感官与技巧本身、达到与对象融为一体的思想，深刻塑造了东亚学习传统对精熟与创造的理解。
-> - **代表贡献** 著《庄子》，通过庖丁解牛等寓言提出[[Refined Mastery|精通（Refined Mastery）]]的境界论，为东亚熟能生巧、精进不懈的学习观念提供哲学基石。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 134–136)]]
+> - **代表贡献** 著《庄子》，通过庖丁解牛等寓言提出精通（[[Refined Mastery]]）的境界论，为东亚熟能生巧、精进不懈的学习观念提供哲学基石。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 134–136)]]
 
 > [!citation-card] 人物定位的关键来源
 > 庄子通过庖丁解牛等寓言阐发了通过长期专注实践达到精通（精）的理念，这种精通体现为练习者与对象之间“以神遇而不以目视”的深度融合境界。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 134–135)]]
@@ -49,18 +64,18 @@ updated: 2027-01-01
 ---
 
 > [!work-line] 主要著作
-> - **战国时期 — 《庄子》** 以寓言与故事阐述道家哲学，其中《养生主》庖丁解牛等篇目成为东亚学习与技艺修养传统的核心思想资源[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 134–135)]]；《说剑》以天子剑、诸侯剑、庶人剑寓言成为先秦诸子争鸣的象征，《外物》《胠箧》《天运》《大宗师》《人间世》《在宥》则集中表达对儒墨礼乐道德的批判与无为救世观[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 8–9, 30–33)]]。
+> - **战国时期 — 《庄子》** 以寓言与故事阐述道家哲学，其中《养生主》庖丁解牛等篇目成为东亚学习与技艺修养传统的核心思想资源[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 134–135)]]；《说剑》以天子剑、诸侯剑、庶人剑寓言成为[[Hundred Schools of Thought|先秦诸子]]争鸣的象征，《外物》《胠箧》《天运》《大宗师》《人间世》《在宥》则集中表达对儒墨礼乐道德的批判与无为救世观[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 8–9, 30–33)]]。
 
 ---
 
 > [!person-thesis] 主张一｜长期专注实践能够超越机械重复，达到“以神遇而不以目视”的精通境界
-> 庄子在学习与技艺过程上提出[[Refined Mastery|精通（Refined Mastery, 精）]]的境界论。机械重复无法通达真正的精通；唯有经历从看见整体、局部拆解到超越感官依赖的长期专注修习，练习者才能顺应事物自然纹理与空隙，实现主体心神与实践对象的深度融合。这种将技艺升华为“道”的理念，与儒家强调勤奋温习的[[Learning Virtues|学习美德]]相互补充，共同塑造了东亚文化中“精”与“熟能生巧”的价值取向。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 134–136)]]
+> 庄子在学习与技艺过程上提出精通（Refined Mastery, 精）的境界论。机械重复无法通达真正的精通；唯有经历从看见整体、局部拆解到超越感官依赖的长期专注修习，练习者才能顺应事物自然纹理与空隙，实现主体心神与实践对象的深度融合。这种将技艺升华为“道”的理念，与儒家强调勤奋温习的[[Learning Virtues|学习美德]]相互补充，共同塑造了东亚文化中“精”与“熟能生巧”的价值取向。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 134–136)]]
 >
 > > [!thesis-quote] 《庄子·养生主》庖丁解牛（Li, 2012 转引）
 > > 魏惠王的厨师庖丁在解牛时动作精准而有节奏，他向魏惠王解释说：自己所爱好的是道，已经超越了解牛技艺；最初眼中只见全牛，三年后不再见全牛，如今则以心神感知，使刀顺着牛体自然纹理与空隙游刃而入，一把刀用了十九年、解牛数千头而刀刃仍如新磨。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 134–135)]]
 
-> [!person-thesis] 主张二｜治为乱之源且圣人不死大盗不止，不救与先存诸己方为治世之道
-> 庄子及庄子学派在[[Hundred Schools of Thought|先秦诸子]]救世之争中否定[[Benevolence|仁爱]]、[[Impartial Love|兼爱]]与[[Ritual Propriety|礼乐]]，借儒生盗墓吟诗与大盗论五德指出世俗智慧与道德反为盗贼所用。庄子将人心变坏追溯至三皇五帝治天下：有治必有乱，帝尧使民心亲而致有亲有疏、有爱有恨，继而帝舜使民心竞、夏禹使民心变，最终引发天下大骇与儒墨并起。因此，相濡以沫不如相忘于江湖，越救越没救，不救才有救；个体应坚持“先存诸己而后存诸人”，唯有重视并爱护自身超过天下者，方可托付天下。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 30–33)]]
+> [!person-thesis] 主张二｜治为乱之源且[[Sage|圣人]]不死大盗不止，不救与先存诸己方为治世之道
+> 庄子及庄子学派在[[Hundred Schools of Thought|先秦诸子]]救世之争中否定[[Benevolence|仁爱]]、[[Impartial Love|兼爱]]与礼乐，借儒生盗墓吟诗与大盗论五德指出世俗智慧与道德反为盗贼所用。庄子将人心变坏追溯至三皇五帝治天下：有治必有乱，帝尧使民心亲而致有亲有疏、有爱有恨，继而帝舜使民心竞、夏禹使民心变，最终引发天下大骇与儒墨并起。因此，相濡以沫不如相忘于江湖，越救越没救，不救才有救；个体应坚持“先存诸己而后存诸人”，唯有重视并爱护自身超过天下者，方可托付天下。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 30–33)]]
 >
 > > [!thesis-quote] 《庄子·胠箧》《庄子·在宥》（易中天转引）
 > > 圣人不死，大盗不止。……贵以身于为天下，则可以托天下；爱以身于为天下，则可以寄天下。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 31, 33)]]

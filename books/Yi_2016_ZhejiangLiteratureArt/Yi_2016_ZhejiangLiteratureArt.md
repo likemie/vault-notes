@@ -1,6 +1,8 @@
 ---
 citation: "易中天. (2016). 百家争鸣. 浙江文艺出版社."
-extracted_to: []
+extracted_to:
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01]]"
 processed_date: 2027-01-01
 ---
 

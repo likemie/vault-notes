@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 44
-person_related_level: 4
-person_related_stars: "💎⭐"
-person_related_color: "#fce7f3"
+person_related_count: 50
+person_related_level: 5
+person_related_stars: "💎⭐⭐"
+person_related_color: "#ffedd5"
 born: "551 BCE"
 died: "479 BCE"
 lifespan: "551 BCE – 479 BCE"
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Recontextualization]]"
+  - "[[Impartial Love]]"
   - "[[Symbolic Boundary]]"
   - "[[Cultural Hierarchy]]"
   - "[[Multiculturalism]]"
@@ -61,6 +62,9 @@ related_persons:
   - "[[Mencius]]"
   - "[[Zhu Xi]]"
   - "[[Wang Yangming]]"
+  - "[[Mozi]]"
+  - "[[Zhuangzi]]"
+  - "[[Han Fei]]"
   - "[[Jin Li]]"
 related_facts:
   - "[[Confucian Revival in China]]"
@@ -69,11 +73,13 @@ related_facts:
   - "[[Gaokao]]"
 related_arguments:
   - "[[Argument_Li_2012_Cambridge]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01]]"
   - "[[Argument_Yu_2024_CE]]"
   - "[[Argument_Custer_2021_AidData]]"
   - "[[Argument_Wang_2025_CE]]"
   - "[[Argument_Schulte_2009_EncuentrosEducacion]]"
   - "[[Argument_Ryan_2010_ChineseLearner]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: high
 status: active
 created: 2026-05-22
@@ -149,7 +155,7 @@ updated: 2027-01-01
 
 > [!person-network] 关系网络
 > - **继承者／理论阐发者** [[Mencius|孟子]]、[[Zhu Xi|朱熹]]、[[Wang Yangming|王阳明]] — 继承并深化仁学与性善论/理学/心学体系。
-> - **先秦挑战者** [[Mozi|墨子]]、[[Zhuangzi|庄子]]、[[Han Fei|韩非]] — 分别从兼爱、无为与严刑峻法立场挑战孔子的仁爱与礼乐主张，构成反孔“三剑客”。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 12, 24–37)]]
+> - **先秦挑战者** [[Mozi|墨子]]、[[Zhuangzi|庄子]]、[[Han Fei|韩非]] — 分别从[[Impartial Love|兼爱]]、无为与严刑峻法立场挑战孔子的仁爱与礼乐主张，构成反孔“三剑客”。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 12, 24–37)]]
 > - **跨文化对话与异质镜像** [[John Dewey]] — 1919 年蔡元培将其塑造为“替代性现代[[Sage|圣人]]”与孔子对比。[[Argument_Schulte_2009_EncuentrosEducacion|(Schulte, 2009, p. 75)]]
 > - **理论共振视角** [[Lev Vygotsky]] — 社会文化理论与孔子启发式对话在当代 [[Learner-Centred Education|LCE]] 改革中产生[[Selective Affinity|选择性亲和]]。[[Argument_Wang_2025_CE|(Wang & McLaughlin, 2025, p. 596)]]
 > - **当代[[Cultural Models|文化模型]]对比者** [[Jin Li|李瑾]]（Jin Li） — 区分“历史上的孔子”与后世政治化解读，系统发掘[[Heart and Mind for Wanting to Learn|好学心]]与[[Self-Cultivation|修身]]传统。[[Argument_Li_2012_Cambridge|(Li, 2012)]]

@@ -7,7 +7,7 @@ aliases:
 summary: "以认知法则为核心解释全球科技中心形成与周期性迁移的理论模型，主张哲学通过本体论、方法论与价值论三重构成性支配先行划定科学范式的前提、边界与坐标，并经由教育体系传播内化，依次驱动科学范式变革、技术体系爆发与科技中心形成。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 36
+theory_related_count: 37
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Epoché]]"
   - "[[Falsification]]"
+  - "[[Axial Age]]"
   - "[[Value Neutrality]]"
   - "[[Scientific Autarky]]"
   - "[[Discourse]]"
@@ -62,7 +63,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-21
-updated: 2026-12-30
+updated: 2027-01-01
 ---
 
 ---
@@ -81,7 +82,7 @@ updated: 2026-12-30
 > [!theory-origin] 提出者如何形成理论
 > - **提出者与原始文本** 彭道林与张雨瑶在《教育研究》2026 年第 6 期发表《全球科技中心周期性迁移的哲学驱动与时空印鉴》，正式建构基于认知法则的哲学驱动理论模型。[[Argument_Peng_Zhang_2026_EDR|(彭道林和张雨瑶, 2026)]]
 > - **原初问题** 既有研究对汤浅现象的解释多聚焦轨迹计量或经济、制度与文化等协同因素，说明了科学繁荣的社会土壤，却[[Epoché|悬置]]了究竟由何种先在秩序决定特定文明的科学疆域、有效性标准与创新方向这一根本问题。
-> - **理论资源与材料** 理论资源综合库恩科学革命结构、当代科学哲学对科学概念生态的反思（Laplane et al., 2019）、[[David Hume|休谟]]因果怀疑论、[[Immanuel Kant|康德]]先验哲学、波普尔[[Falsification|证伪主义]]与[[Martin Heidegger|海德格尔]]现代技术座架批判；历史材料覆盖轴心时代中国与古希腊，以及 16 世纪至 20 世纪意大利、英国、法国、德国与美国七个文明案例。
+> - **理论资源与材料** 理论资源综合库恩科学革命结构、当代科学哲学对科学概念生态的反思（Laplane et al., 2019）、[[David Hume|休谟]]因果怀疑论、[[Immanuel Kant|康德]]先验哲学、波普尔[[Falsification|证伪主义]]与[[Martin Heidegger|海德格尔]]现代技术座架批判；历史材料覆盖[[Axial Age|轴心时代]]中国与古希腊，以及 16 世纪至 20 世纪意大利、英国、法国、德国与美国七个文明案例。
 > - **形成路径** 先在概念层区分科学、技术与科技中心，将认知法则确立为高于科学范式的哲学母体；继而提炼本体论、方法论与价值论三重支配维度及教育枢纽机制；最后以长时段文明史案例作经验印证，并通过批判科学自足论、工具主义方法观、[[Value Neutrality|价值中立]]说与[[Scientific Autarky|科学自主]]性幻象完成逻辑必然性论证。
 
 ---

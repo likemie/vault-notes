@@ -8,7 +8,7 @@ aliases:
 summary: "自 16 世纪以来世界科技中心以 80 至 120 年为周期依次从意大利转移至英国、法国、德国与美国的宏观历史规律，揭示科技创新地理格局周期性重组的时空特征，也是科学史、科学社会学与教育哲学探究文明创新动力的核心经验议题。"
 type: concept
 domain: "science-policy"
-related_count: 25
+related_count: 26
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Innovation Ecosystem]]"
   - "[[World Higher Education Center]]"
   - "[[Humboldtian Model of Higher Education]]"
+  - "[[Axial Age]]"
 related_theories:
   - "[[Philosophical Drive Model]]"
 related_methods:
@@ -52,7 +53,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2027-01-01
 ---
 
 ---
@@ -105,4 +106,4 @@ updated: 2026-12-21
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Peng_Zhang_2026_EDR|彭道林和张雨瑶 (2026)]] — 将汤浅现象纳入轴心时代至近代欧美的长时段历史考察，论证哲学认知法则突破与教育枢纽转化构成全球科技中心周期性迁移的根本元规则。
+> - [[Argument_Peng_Zhang_2026_EDR|彭道林和张雨瑶 (2026)]] — 将汤浅现象纳入[[Axial Age|轴心时代]]至近代欧美的长时段历史考察，论证哲学认知法则突破与教育枢纽转化构成全球科技中心周期性迁移的根本元规则。

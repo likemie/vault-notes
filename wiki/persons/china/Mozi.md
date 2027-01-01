@@ -8,10 +8,10 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 0
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 15
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "c. 468 BCE"
 died: "c. 379 BCE"
 lifespan: "c. 468 BCE – c. 379 BCE"
@@ -19,13 +19,28 @@ tags:
   - region/china
   - field/chinese-philosophy
   - theme/chinese-philosophy
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Axial Age]]"
+  - "[[Impartial Love]]"
+  - "[[Benevolence]]"
+  - "[[Pragmatic Paradigm]]"
+  - "[[Red Tape]]"
+  - "[[Ritual Propriety]]"
+related_theories:
+  - "[[Utilitarianism]]"
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Socrates]]"
+  - "[[Zhuangzi]]"
+  - "[[Han Fei]]"
+  - "[[Confucius]]"
+  - "[[Mencius]]"
+related_facts:
+  - "[[Hundred Schools of Thought]]"
+related_arguments:
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
 created: 2027-01-01
@@ -35,12 +50,12 @@ updated: 2027-01-01
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 先秦墨家学派创始人，[[Axial Age|轴心时代]]第二阶段思想家，与苏格拉底同时代。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 25)]]
+> - **身份位置** 先秦墨家学派创始人，[[Axial Age|轴心时代]]第二阶段思想家，与[[Socrates|苏格拉底]]同时代。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 25)]]
 > - **核心角色** [[Hundred Schools of Thought|百家争鸣]]中第一个站出来公开反孔的挑战者，与[[Zhuangzi|庄子]]、[[Han Fei|韩非]]并称为直指[[Confucius|孔丘]]的“三剑客”。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 12, 25)]]
-> - **代表贡献** 提出无差别的[[Impartial Love|兼爱]]与“兼相爱，交相利”主张；在《墨子》中形成对[[Ritual Propriety|礼乐]]、天命与儒学的“三大批判”。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 26, 36)]]
+> - **代表贡献** 提出无差别的[[Impartial Love|兼爱]]与“兼相爱，交相利”主张；在《墨子》中形成对礼乐、天命与儒学的“三大批判”。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 26, 36)]]
 
 > [!citation-card] 人物定位的关键来源
-> 墨子跟孔子有三点相同：这世界有救，救世的药方就是爱，应该以救世为己任。这是墨家与道家和法家的不同。但，墨子反对仁爱，也反对礼乐。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 25)]]
+> 墨子跟孔子有三点相同：这世界有救，救世的药方就是爱，应该以救世为己任。这是墨家与道家和法家的不同。但，墨子反对[[Benevolence|仁爱]]，也反对礼乐。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 25)]]
 
 ---
 
@@ -50,13 +65,13 @@ updated: 2027-01-01
 ---
 
 > [!person-thesis] 主张一｜救世应以无差别的兼爱取代有等差的仁爱，并以功利实效实现天下太平
-> 墨子认为世界之所以陷入混乱源于缺乏爱，因此与儒家共享以爱救世的使命感，但坚决反对以血缘亲情为起点、存在亲疏等差的[[Benevolence|仁爱]]，提出不分男女老少、亲疏远近、尊卑贵贱的[[Impartial Love|兼爱]]。其立论具有鲜明的功利主义与实用主义特征，着眼于“天下之利”与“庶民之用”，认为只要做到“兼相爱，交相利”，诸侯不战、大夫不掠、庶民不相残，天下便可太平。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 25–27, 36)]]
+> 墨子认为世界之所以陷入混乱源于缺乏爱，因此与儒家共享以爱救世的使命感，但坚决反对以血缘亲情为起点、存在亲疏等差的[[Benevolence|仁爱]]，提出不分男女老少、亲疏远近、尊卑贵贱的[[Impartial Love|兼爱]]。其立论具有鲜明的[[Utilitarianism|功利主义]]与[[Pragmatic Paradigm|实用主义]]特征，着眼于“天下之利”与“庶民之用”，认为只要做到“兼相爱，交相利”，诸侯不战、大夫不掠、庶民不相残，天下便可太平。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 25–27, 36)]]
 >
 > > [!thesis-quote] 《墨子·兼爱中》（易中天转述）
 > > 只要做到“兼相爱，交相利”，诸侯之间就不战争，大夫之间就不掠夺，庶民之间就不残害，天下也就太平。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 36)]]
 
 > [!person-thesis] 主张二｜儒家礼乐虚伪无用，差等之爱在逻辑上必然导出损人利己的困境
-> 墨子与墨家学派善用逻辑推演反驳儒家，将“割不正不食，席不正不坐”等[[Ritual Propriety|礼乐]]规范视作虚伪无聊的繁文缛节，并通过编撰陈蔡困厄故事讽刺儒家言行不一。在《耕柱》的巫马子之辩中，墨家从儒家由远及近的爱之等差进一步推出“爱自己超过爱双亲”与“损人利己”，并论证一旦公开宣扬此主义，赞成者会杀之以自利、反对者会杀之以除妖言，从而在逻辑上击中仁爱学说的死穴。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 25–28)]]
+> 墨子与墨家学派善用逻辑推演反驳儒家，将“割不正不食，席不正不坐”等礼乐规范视作虚伪无聊的[[Red Tape|繁文缛节]]，并通过编撰陈蔡困厄故事讽刺儒家言行不一。在《耕柱》的巫马子之辩中，墨家从儒家由远及近的爱之等差进一步推出“爱自己超过爱双亲”与“损人利己”，并论证一旦公开宣扬此主义，赞成者会杀之以自利、反对者会杀之以除妖言，从而在逻辑上击中仁爱学说的死穴。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 25–28)]]
 >
 > > [!thesis-quote] 《墨子·耕柱》（易中天转述）
 > > 有一个人赞成你的主义，就有一个人来杀你；有十个人赞成，就有十个人来杀……有一个人反对你的主义，就有一个人来杀你；有十个人反对，就有十个人来杀。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 28)]]

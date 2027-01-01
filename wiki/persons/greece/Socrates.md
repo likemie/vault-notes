@@ -8,10 +8,10 @@ cssclasses:
   - person-page
 nationality: greece
 person_region: "greece"
-person_related_count: 29
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 32
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "c. 470 BCE"
 died: "399 BCE"
 lifespan: "c. 470 BCE – 399 BCE"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Socratic Elenchus]]"
   - "[[Socratic Dialogue]]"
   - "[[Meno]]"
+  - "[[Polis]]"
   - "[[Epistemology]]"
   - "[[Socratic Irony]]"
   - "[[Empiricism]]"
@@ -43,6 +44,7 @@ related_concepts:
   - "[[Effective Teaching]]"
   - "[[Creativity]]"
   - "[[Open-Mindedness]]"
+  - "[[Axial Age]]"
 related_theories:
   - "[[Virtue Epistemology]]"
 related_methods: []
@@ -52,7 +54,8 @@ related_persons:
   - "[[Xenophon]]"
   - "[[Confucius]]"
   - "[[Friedrich Nietzsche]]"
-related_facts: []
+related_facts:
+  - "[[The Birth of Tragedy]]"
 related_arguments:
   - "[[Argument_Li_2012_Cambridge]]"
   - "[[Argument_Naeem_2026_Episteme]]"
@@ -61,7 +64,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-22
-updated: 2026-12-21
+updated: 2027-01-01
 ---
 
 ---
@@ -81,7 +84,7 @@ updated: 2026-12-21
 > [!timeline] 生平与职涯
 > - **约 470 BCE** 出生于雅典平民家庭，父亲索弗罗尼斯科斯为石匠兼雕刻师，母亲淮纳瑞特为助产士（苏格拉底日后常以此比拟自己的哲学[[Socratic Dialogue|助产术]]）。
 > - **约 431–404 BCE** 伯罗奔尼撒战争爆发，苏格拉底作为雅典重装步兵三次应征参战（波提狄亚、德利翁与安菲波利斯战役），在残酷严寒与溃败逆境中展现出非凡的身体耐力与救助战友的高尚勇气。
-> - **约 420–399 BCE** 长年在雅典街头、集市广场（Agora）与体育馆流连，以“自知自己无知”的反讽姿态，向政客、智者、诗人、军人及青年发起永无休止的哲学反诘，以此检验城邦公民的灵魂。
+> - **约 420–399 BCE** 长年在雅典街头、集市广场（Agora）与体育馆流连，以“自知自己无知”的反讽姿态，向政客、智者、诗人、军人及青年发起永无休止的哲学反诘，以此检验[[Polis|城邦]]公民的灵魂。
 > - **399 BCE** 被雅典法庭以“不敬城邦之神”和“腐蚀雅典青年”两项罪名提起公诉，经五百人陪审团审判被定罪并判处死刑。他在法庭上发表了震铄古今的自我辩护词（《申辩篇》）。
 > - **399 BCE 临终** 在狱中有充分机会越狱流亡，但他坚决拒绝，主张公民应当恪守法律契约，最终在弟子们的悲泣中平静而勇敢地服下毒芹汁自尽，享年约 70 岁[[Argument_Li_2012_Cambridge|(Li, 2012, p. 32)]]。
 
@@ -130,7 +133,7 @@ updated: 2026-12-21
 > - **跨国／跨领域传播** 在中西比较视域下，苏格拉底与[[Confucius|孔子]]构成了人类古代轴心文明互为镜像的至圣先师[[Argument_Li_2012_Cambridge|(Li, 2012, p. 164)]]；在当代人工智能教育技术中，纳伊姆通过解构其几何诱导的收敛预设缺陷，推动了智能导师从苏格拉底式向心理治疗式交互[[Paradigm|范式]]的现代转型[[Argument_Naeem_2026_Episteme|(Naeem, 2026, pp. 280–281)]]。
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch07|Hammermeister (2002, Ch. 7)]] — 评述[[Friedrich Nietzsche|尼采]]在《悲剧的诞生》中将苏格拉底斥为以科学乐观主义终结希腊悲剧的罪魁，并指出此评判失之公允且不符史实（pp. 140–141, 233 n.12）。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch07|Hammermeister (2002, Ch. 7)]] — 评述[[Friedrich Nietzsche|尼采]]在《[[The Birth of Tragedy|悲剧的诞生]]》中将苏格拉底斥为以科学乐观主义终结希腊悲剧的罪魁，并指出此评判失之公允且不符史实（pp. 140–141, 233 n.12）。
 
 ---
 
@@ -177,4 +180,4 @@ updated: 2026-12-21
 > | [[Socratic Elenchus]] | 概念 | 实践以步步紧逼的反讽与归谬法瓦解虚妄常识的哲学反诘法。 |
 > | [[Academic Freedom]] | 概念 | 其不惜身死捍卫哲学探索与真理表达的殉道事迹，成为现代学术自由的伦理基石。 |
 > | [[Plato]] | 人物 | 苏格拉底最重要的门徒，以其为主角撰写了大量流传至今的哲学对话录。 |
-> | [[Confucius]] | 人物 | 东西方轴心时代人类精神导师的镜像对比，展现求知与求仁的两种文明路径。 |
+> | [[Confucius]] | 人物 | 东西方[[Axial Age\|轴心时代]]人类精神导师的镜像对比，展现求知与求仁的两种文明路径。 |
