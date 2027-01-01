@@ -5074,5 +5074,23 @@
       "sentence": "战国晚期历史已从贵族和君子的时代转变为平民和小人的时代，理想主义成为绝响，功利主义与实用主义成为主旋律，从商鞅到韩非的法家后来居上正是时代精神使然。",
       "target": "wiki/theories/educational-philosophy/Utilitarianism.md"
     }
+  ],
+  "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch02.md": [
+    {
+      "sentence": "涉及文献与注疏",
+      "target": "wiki/concepts/research-methodology/Document.md"
+    },
+    {
+      "sentence": "墨子把大家平等过苦日子等同于幸福，忽视民众既要平等也要过好日子的愿望；《庄子·天下》遂直批墨家“反天下之心”，“以此教人，恐不爱人；以此自行，固不爱己”，强制推行则“天下不堪”。",
+      "target": "wiki/concepts/educational-philosophy/Eudaimonia.md"
+    },
+    {
+      "sentence": "庄子与老子同属道家且共享无为话语，却形成两种截然不同的无政府主义：庄子追求彻底取消政府干预的自然自由，老子则主张保留政府而克制作为，经由寡欲与愚民实现民众自治的大治。",
+      "target": "wiki/concepts/research-methodology/Discourse.md"
+    },
+    {
+      "sentence": "例如《老子·第四十一章》（高明编为第四十章）通行本作“大器晚成”，长沙马王堆出土帛书《老子》乙本则作“大器免成”，意为最大的器物无需人为制造，更契合老子辩证法。",
+      "target": "wiki/concepts/research-methodology/Artefact.md"
+    }
   ]
 }
