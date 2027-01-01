@@ -1,0 +1,65 @@
+---
+authors:
+  - "易中天（Yi, Z.）"
+source_language: zh
+summary: "《易中天中华史》第六卷选取儒家、墨家、道家和法家的争论，围绕如何治国与如何做人组织材料，并比较诸子关于社会秩序、人性和个人生活的判断。"
+type: argument
+subtype: monograph
+publication_type: book
+title: "Argument_Yi_2016_ZhejiangLiteratureArt"
+argument_key: "Argument_Yi_2016_ZhejiangLiteratureArt"
+argument_display_title: "百家争鸣"
+argument_kind: "book"
+argument_related_count: 0
+argument_related_level: 0
+argument_related_stars: "☆"
+argument_related_color: "#ede9fe"
+book_title: "百家争鸣"
+publication_place: "杭州"
+publisher: "浙江文艺出版社"
+year: 2016
+isbn: "978-7-5339-4314-1"
+citation: "易中天. (2016). 百家争鸣. 浙江文艺出版社."
+citation_aliases:
+  - "易中天, 2016"
+  - "易中天 (2016)"
+tags:
+  - theme/chinese-philosophy
+sources: []
+status: draft
+created: 2027-01-01
+updated: 2027-01-01
+---
+
+## 全书定位
+
+> [!monograph-profile] 讨论对象
+> 《百家争鸣》是《易中天中华史》第六卷。易中天（Yi Zhongtian）从《庄子·说剑》引入先秦诸子的争论，集中讨论儒、墨、道、法四家。（PDF 第 8–12 页）
+
+## 研究问题与核心主张
+
+> [!question] 全书问题
+> 先秦诸子如何回答治国与做人这两个问题？他们对人性的不同判断如何影响各自的主张？（PDF 第 196–200 页）
+
+> [!monograph-thesis] 全书核心主张
+> 易中天把诸子争论归纳为治国和做人两个方面。他认为，诸子对人性与处世方法的判断各有分歧，秦汉以后的制度选择也没有为这些争论留下最终答案。（PDF 第 196–200 页）
+
+## 章节推进
+
+页码按整卷 PDF 从封面起计。TXT 保留逐页标记和注释，章首图片中的图注另经文字识别。插图与地图可对照 PDF 查看。
+
+> [!textbook-overview] 章节导航
+> | 章节 | 阅读线索 | 本地文件 |
+> |---|---|---|
+> | 第一章 这世界有救吗（6–38 页） | 从孔子对现实秩序的忧虑谈起，比较儒家、墨家和道家的回应。 | [PDF](../../../../books/Yi_2016_ZhejiangLiteratureArt/Ch01.pdf) · [TXT](../../../../output/Yi_2016_ZhejiangLiteratureArt/Ch01.txt) |
+> | 第二章 哪个社会好（39–74 页） | 比较诸子关于公平、平等与社会秩序的构想。 | [PDF](../../../../books/Yi_2016_ZhejiangLiteratureArt/Ch02.pdf) · [TXT](../../../../output/Yi_2016_ZhejiangLiteratureArt/Ch02.txt) |
+> | 第三章 君权，民权，人权（75–107 页） | 围绕君主的权力与责任，讨论民众和个人在政治秩序中的位置。 | [PDF](../../../../books/Yi_2016_ZhejiangLiteratureArt/Ch03.pdf) · [TXT](../../../../output/Yi_2016_ZhejiangLiteratureArt/Ch03.txt) |
+> | 第四章 活着为什么（108–136 页） | 从不同的人生态度出发，比较行义、使命和个人自由。 | [PDF](../../../../books/Yi_2016_ZhejiangLiteratureArt/Ch04.pdf) · [TXT](../../../../output/Yi_2016_ZhejiangLiteratureArt/Ch04.txt) |
+> | 第五章 生存之道（137–169 页） | 从柔弱、用兵和自强等线索讨论诸子对生存处境的回答。 | [PDF](../../../../books/Yi_2016_ZhejiangLiteratureArt/Ch05.pdf) · [TXT](../../../../output/Yi_2016_ZhejiangLiteratureArt/Ch05.txt) |
+> | 第六章 制度与人性（170–200 页） | 比较孟子、荀子和韩非对人性的理解，追问这些判断如何影响治国主张。 | [PDF](../../../../books/Yi_2016_ZhejiangLiteratureArt/Ch06.pdf) · [TXT](../../../../output/Yi_2016_ZhejiangLiteratureArt/Ch06.txt) |
+> | 后记 能做河伯也不错（201–204 页） | 回顾易中天读先秦诸子的经历，并说明全卷留下的议题。 | [PDF](../../../../books/Yi_2016_ZhejiangLiteratureArt/Afterword.pdf) · [TXT](../../../../output/Yi_2016_ZhejiangLiteratureArt/Afterword.txt) |
+> | 附录 本卷人物年表（205–207 页） | 按时间列出本卷涉及的人物与部分事件。 | [PDF](../../../../books/Yi_2016_ZhejiangLiteratureArt/Chronology.pdf) · [TXT](../../../../output/Yi_2016_ZhejiangLiteratureArt/Chronology.txt) |
+
+## 来源
+
+- [[books/Yi_2016_ZhejiangLiteratureArt/Yi_2016_ZhejiangLiteratureArt|Yi_2016_ZhejiangLiteratureArt]]
