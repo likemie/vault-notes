@@ -10,6 +10,10 @@ title: "Argument_Yi_2016_ZhejiangLiteratureArt_Ch04"
 argument_key: "Argument_Yi_2016_ZhejiangLiteratureArt_Ch04"
 argument_display_title: "百家争鸣"
 argument_kind: "book-chapter"
+argument_related_count: 0
+argument_related_level: 0
+argument_related_stars: "☆"
+argument_related_color: "#fef3c7"
 book_title: "百家争鸣"
 publication_place: "杭州"
 publisher: "浙江文艺出版社"

@@ -1,12 +1,28 @@
 {
   "recentFiles": [
     {
-      "basename": "01_FrontMatter_Introduction",
-      "path": "output/Heinonen_2025_PerspectivaPress_英汉对照/01_FrontMatter_Introduction.md"
+      "basename": "Argument_Yi_2016_ZhejiangLiteratureArt_Ch01",
+      "path": "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch01.md"
+    },
+    {
+      "basename": "Argument_Yi_2016_ZhejiangLiteratureArt_Ch02",
+      "path": "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch02.md"
+    },
+    {
+      "basename": "Argument_Yi_2016_ZhejiangLiteratureArt_Ch04",
+      "path": "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch04.md"
+    },
+    {
+      "basename": "Argument_Yi_2016_ZhejiangLiteratureArt",
+      "path": "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt.md"
     },
     {
       "basename": "Argument_Sandel_2009_AllenLane_Ch02",
       "path": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch02.md"
+    },
+    {
+      "basename": "01_FrontMatter_Introduction",
+      "path": "output/Heinonen_2025_PerspectivaPress_英汉对照/01_FrontMatter_Introduction.md"
     },
     {
       "basename": "Argument_Sandel_2009_AllenLane_Ch03",
@@ -183,22 +199,6 @@
     {
       "basename": "template-argument-edited-volume",
       "path": "wiki/templates/template-argument-edited-volume.md"
-    },
-    {
-      "basename": "template-argument-textbook",
-      "path": "wiki/templates/template-argument-textbook.md"
-    },
-    {
-      "basename": "template-argument-monograph",
-      "path": "wiki/templates/template-argument-monograph.md"
-    },
-    {
-      "basename": "Argument_Wen_2025_JESHNU",
-      "path": "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
-    },
-    {
-      "basename": "Argument_Peng_2024_JES",
-      "path": "wiki/arguments/journal-articles/Journal of Educational Studies/Argument_Peng_2024_JES.md"
     }
   ],
   "omittedPaths": [],
