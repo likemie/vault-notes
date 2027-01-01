@@ -49,7 +49,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-05-25
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 ---
@@ -67,7 +67,7 @@ updated: 2027-01-01
 ---
 
 > [!work-line] 主要著作
-> - **战国时期 — 《庄子》** 以寓言与故事阐述道家哲学，其中《养生主》庖丁解牛等篇目成为东亚学习与技艺修养传统的核心思想资源[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 134–135)]]；《说剑》以天子剑、诸侯剑、庶人剑寓言成为[[Hundred Schools of Thought|先秦诸子]]争鸣的象征，《外物》《胠箧》《天运》《大宗师》《人间世》《在宥》集中表达对儒墨礼乐道德的批判与[[Wu Wei|无为]]救世观[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 8–9, 30–33)]]；《天地》以“上如标枝，民如野鹿”阐发彻底的无政府理想，《天下》批评墨家苦行“反天下之心”[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 50–52)]]。
+> - **战国时期 — 《庄子》** 以寓言与故事阐述道家哲学，其中《养生主》庖丁解牛等篇目成为东亚学习与技艺修养传统的核心思想资源[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 134–135)]]；《说剑》以天子剑、诸侯剑、庶人剑寓言成为[[Hundred Schools of Thought|先秦诸子]]争鸣的象征，《外物》《胠箧》《天运》《大宗师》《人间世》《在宥》集中表达对儒墨礼乐道德的批判与[[Wu Wei|无为]]救世观[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 8–9, 30–33)]]；《天地》以“上如标枝，民如野鹿”阐发彻底的无政府理想，《天下》批评墨家苦行“反天下之心”[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 50–52)]]；《秋水》《至乐》《天道》《列御寇》《马蹄》《达生》借濠梁观鱼、鼓盆而歌、栎社大树、曳尾涂中、鹓鶵腐鼠与伯乐驯马等寓言阐发看透生死、[[Usefulness of the Useless|无用之用]]与率性自由的人生观[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 110–112, 129–136)]]。
 
 ---
 
@@ -89,6 +89,12 @@ updated: 2027-01-01
 > > [!thesis-quote] 《庄子·天地》（易中天转引）
 > > 上如标枝，民如野鹿。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 52)]]
 
+> [!person-thesis] 主张四｜生命最宝贵且价值在于自由，以无用之用与率性生活实现真实而自由
+> 庄子在人生意义问题上跳出儒家[[Tianming|天命]]担当与墨家[[Minggui|明鬼]]行义的共同实用前提，曾短暂任宋国蒙地漆园吏后终身不仕。他借濠梁观鱼展现“移情”审美态度与“我的人生与你无关”的立场，借妻死鼓盆而歌将生老病死视如春夏秋冬；进而以匠石见大树、濮水垂钓辞楚相（曳尾涂中）、鹓鶵讽[[Hui Shi|惠施]]与牺牲之牛阐发[[Usefulness of the Useless|无用之用]]，以马蹄伯乐之罪、祭祀之猪、鲁侯养海鸟与笼中野鸡论证“率性”即秉承天赋、顺其自然，并在孔子“己所不欲，勿施于人”之外逻辑推演出“己所甚欲，也勿施于人”。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 109–112, 129–136)]]
+>
+> > [!thesis-quote] 《庄子·马蹄》《庄子·秋水》（易中天转述）
+> > 人最宝贵的是生命，生命的价值在于自由。因此，每个人都应该真实而自由地活着。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 109, 136)]]
+
 ---
 
 > [!influence-path] 影响路径
@@ -100,6 +106,7 @@ updated: 2027-01-01
 > [!person-network] 关系网络
 > - **同时代思想家** [[Mencius|孟子]] — 同处于战国时期与[[Axial Age|轴心时代]]第二阶段，各自代表道家与儒家对人性、学习与修养路径的阐发。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 134)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 10)]]
 > - **批判对象** [[Confucius|孔子]]、[[Mozi|墨子]] — 庄子为反孔“三剑客”之一，并将儒墨救世道德一并斥为引发大乱的根源。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 12, 30–31)]]
+> - **挚友与论敌** [[Hui Shi|惠施]] — 宋国名家学者与梁国国相，在濠梁观鱼、妻死吊丧与梁相搜捕等经典对话中与庄子针锋相对，衬托出庄子的审美移情、生死超脱与超功利立场。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 110–112, 131)]]
 > - **同源分流者** [[Laozi|老子]]、[[Han Fei|韩非]]、[[Yang Zhu|杨朱]] — 庄子与韩非皆承老子思想而向相反方向分流；庄子与杨朱一脉相承、承接杨朱思想血脉并发展出“相忘于江湖”与彻底无政府的理想，区别于老子小政府大社会，更与韩非中央集权法家针锋相对。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 33)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 57, 61)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 103, 106)]]
 
 ---
@@ -113,11 +120,13 @@ updated: 2027-01-01
 > | [[Benevolence]] | 概念 | 指出亲亲之爱导致有亲有疏、有爱有恨，从根源否定儒家救世药方（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 31–32]]）。 |
 > | [[Ritual Propriety]] | 概念 | 借儒生盗墓寓言与“圣人不死，大盗不止”批判礼乐虚伪（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 30–31]]）。 |
 > | [[Wu Wei]] | 概念 | 提出“上如标枝，民如野鹿”的彻底无政府主义与“以无为求无为”理想（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02\|易中天, 2016, pp. 52, 57]]）。 |
+> | [[Usefulness of the Useless]] | 概念 | 以栎社树、曳尾涂中与率性寓言阐发超功利的无用之用与真实自由观（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04\|易中天, 2016, pp. 129–136]]）。 |
 > | [[Yang Zhu's Doctrine of Private Rights]] | 概念 | 承接杨朱“人人不损一毫”的道家源头，以“相忘于江湖”诗意追问生命价值（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03\|易中天, 2016, pp. 103, 106–107]]）。 |
+> | [[Hui Shi]] | 人物 | 与惠施在濠梁观鱼、鼓盆而歌与梁相风波中展开经典辩难（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04\|易中天, 2016, pp. 110–112, 131]]）。 |
 > | [[Hundred Schools of Thought]] | 事件 | 反孔“三剑客”之一，在先秦救世之争中代表“不救才有救”的道家立场（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 12, 30–33]]）。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Li_2012_Cambridge|Li (2012)]] — 以《庄子》庖丁解牛寓言为核心案例，剖析东亚学习传统中通过长期专注实践达致“精”（Refined Mastery）的哲学根源（pp. 134–136）。
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|第三章]]依次剖析庄子反儒墨不救立场、彻底无政府主义，以及其承接杨朱血脉转向生命价值之问。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|第四章]]剖析庄子不救立场、彻底无政府主义、承接杨朱血脉，以及无用之用与真实自由人生观。

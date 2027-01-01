@@ -68,7 +68,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-22
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 ---
@@ -134,7 +134,7 @@ updated: 2027-01-01
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Li_2012_Cambridge|Li (2012)]] — 系统分析孟子的性善论、四端说与自得之思想对东亚学习模型的深远影响。
 > - [[Argument_Yu_2024_CE|Yu and Zhao (2024)]] — 揭示《孟子》在当代语文教材中作为[[Official Knowledge|官方知识]]的呈现方式，以及少数民族与信教学生对其男权精英取向的批判解构。
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|第三章]]系统分析孟子“国王培训班”、民贵君轻、君臣对等与“名为天授、实为民授”的民权思想。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|第三章]]分析孟子民贵君轻与“名为天授、实为民授”，在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|第四章]]阐述大丈夫人格、士人傲骨与养浩然之气。
 
 ---
 
@@ -178,5 +178,6 @@ updated: 2027-01-01
 > | [[Self-Cultivation]] | 概念 | 提出“自得之”，将修身责任赋予每一个个体。 |
 > | [[Take the World Upon Oneself]] | 概念 | 确立知识分子以天下为己任的独立批判天职。 |
 > | [[People Above the Ruler]] | 概念 | 提出“民为贵，社稷次之，君为轻”与“名为天授，实为民授”，确立民权高于君权的政治原则。 |
+> | [[Dazhangfu]] | 概念 | 提出“富贵不能淫，贫贱不能移，威武不能屈”的大丈夫理想、天下三达尊与养浩然之气（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04\|易中天, 2016, pp. 114–117]]）。 |
 > | [[Official Knowledge]] | 概念 | 其著作《孟子》在当代语文教材中被选为官方知识正统。 |
 > | [[Confucian Learning Tradition]] | 理论 | 为儒家学习传统提供了系统的性善论哲学基础。 |

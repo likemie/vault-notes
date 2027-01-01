@@ -42,7 +42,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2027-01-01
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 ---
@@ -76,7 +76,7 @@ updated: 2027-01-01
 > - **历史接受与污名化路径** 由于中国历史上长期实行“家有”（家庭或家族所有）而非个人私有制，缺乏私产与私权基础，“群体意识”成为文化核心，杨朱私权论发表后虽震惊天下，却很快遭到污名化与妖魔化，且因不少学者视《列子》为伪书，其思想长期未受重视。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 102, 106)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]将杨朱定位为道家开山鼻祖，在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|第三章]]重释其“一毛不拔”为维护个人私权、反对“横私”的人权宣言。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]定位杨朱为道家鼻祖，在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|第三章]]重释一毛不拔为私权宣言，在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|第四章]]溯源其生死平等与“且趣当生”对庄子的启迪。
 
 ---
 

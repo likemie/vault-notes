@@ -265,6 +265,18 @@
     ]
   },
   {
+    "title": "Dazhangfu",
+    "type": "concept",
+    "path": "wiki/concepts/chinese-philosophy/Dazhangfu.md",
+    "aliases": [
+      "大丈夫",
+      "浩然之气",
+      "养浩然之气",
+      "士人傲骨",
+      "美大圣神"
+    ]
+  },
+  {
     "title": "Establishing One's Will",
     "type": "concept",
     "path": "wiki/concepts/chinese-philosophy/Establishing One's Will.md",
@@ -412,6 +424,17 @@
       "学习美德",
       "Confucian learning virtues",
       "seven learning virtues"
+    ]
+  },
+  {
+    "title": "Minggui",
+    "type": "concept",
+    "path": "wiki/concepts/chinese-philosophy/Minggui.md",
+    "aliases": [
+      "明鬼",
+      "墨子鬼神论",
+      "赏贤而罚暴",
+      "万事莫贵于义"
     ]
   },
   {
@@ -577,6 +600,18 @@
     ]
   },
   {
+    "title": "Tianming",
+    "type": "concept",
+    "path": "wiki/concepts/chinese-philosophy/Tianming.md",
+    "aliases": [
+      "天命",
+      "天命观",
+      "天命论",
+      "Mandate of Heaven",
+      "Heavenly Mandate"
+    ]
+  },
+  {
     "title": "Tongxue",
     "type": "concept",
     "path": "wiki/concepts/chinese-philosophy/Tongxue.md",
@@ -584,6 +619,17 @@
       "同學",
       "learning peer",
       "learning friend"
+    ]
+  },
+  {
+    "title": "Usefulness of the Useless",
+    "type": "concept",
+    "path": "wiki/concepts/chinese-philosophy/Usefulness of the Useless.md",
+    "aliases": [
+      "无用之用",
+      "没用才好",
+      "曳尾涂中",
+      "伯乐之罪"
     ]
   },
   {
@@ -38585,6 +38631,15 @@
       "H.-W. Shen",
       "Shen, H.-W.",
       "H. W. Shen"
+    ]
+  },
+  {
+    "title": "Hui Shi",
+    "type": "person",
+    "path": "wiki/persons/china/Hui Shi.md",
+    "aliases": [
+      "惠施",
+      "惠子"
     ]
   },
   {

@@ -57,7 +57,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2027-01-01
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 ---
@@ -73,7 +73,7 @@ updated: 2027-01-01
 ---
 
 > [!work-line] 主要著作
-> - **先秦 — 《墨子》** 收录墨子及墨家后学言论，其中《非乐》《非命》《非儒》构成对礼乐、天命与儒学的三大批判（学界普遍认为《非儒》非墨子本人所作），《兼爱中》阐述“兼相爱，交相利”，《耕柱》记载巫马子之辩[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 26, 28–29, 36, 38)]]；《公输》《[[Feigong|非攻]]上》《鲁问》记述止楚攻宋与批判侵略战争，《非乐上》《天志下》《[[Shangxian|尚贤]]上》《尚贤下》《节用中》阐述按劳分配与机会均等，《[[Shangtong|尚同]]上》《尚同中》建构逐级尚同机制，《备城门》《备高临》《备梯》记载城守器械与弟子禽滑釐事迹[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 41–51, 67–69)]]。
+> - **先秦 — 《墨子》** 收录墨子及墨家后学言论，其中《非乐》《非命》《非儒》构成对礼乐、天命与儒学的三大批判（学界普遍认为《非儒》非墨子本人所作），《兼爱中》阐述“兼相爱，交相利”，《耕柱》记载巫马子之辩[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 26, 28–29, 36, 38)]]；《公输》《[[Feigong|非攻]]上》《鲁问》记述止楚攻宋与批判侵略战争，《非乐上》《天志下》《[[Shangxian|尚贤]]上》《尚贤下》《节用中》阐述按劳分配与机会均等，《[[Shangtong|尚同]]上》《尚同中》建构逐级尚同机制，《备城门》《备高临》《备梯》记载城守器械与弟子禽滑釐事迹[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 41–51, 67–69)]]；《明鬼下》《公孟》《贵义》集中展现[[Minggui|明鬼]]论、“万事莫贵于义”及对孔子天命论的批判[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 119–124)]]。
 
 ---
 
@@ -108,7 +108,7 @@ updated: 2027-01-01
 > - **跨学派共振路径** 其功利主义与实用主义取向与[[Han Fei|韩非]]所代表的法家形成跨阵营同情，二者分别讲天下之利／庶民之用与军国之利／君主之用，韩非亦曾为《墨子》文风质朴重实用辩护。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 36, 38)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|第三章]]依次剖析墨子兼爱逻辑、墨家社会主义与逐级尚同，以及人治与“使人之耳目助己视听”何以导向特务社会。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|第四章]]剖析墨子兼爱逻辑、逐级尚同与特务社会悖论，以及明鬼论的漏洞与“万事莫贵于义”行义观。
 
 ---
 
@@ -129,7 +129,8 @@ updated: 2027-01-01
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
 > | [[Impartial Love]] | 概念 | 提出不分亲疏尊卑的无差别之爱作为救世与公平正义的药方 |
-| [[Shangtong]] | 概念 | 提出逐级尚同机制解决平等社会的分歧，结果导向极权与蜂蚁社会 |
+> | [[Shangtong]] | 概念 | 提出逐级尚同机制解决平等社会的分歧，结果导向极权与蜂蚁社会 |
+> | [[Minggui]] | 概念 | 宣扬鬼神赏贤罚暴作为约束不义之人、护持“万事莫贵于义”的外在威慑工具（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04\|易中天, 2016, pp. 119–122]]） |
 > | [[Benevolence]] | 概念 | 猛烈批判儒家差等之爱，揭示其可能滑向自利的逻辑漏洞 |
 > | [[Ritual Propriety]] | 概念 | 以《非乐》《非儒》批判礼乐虚伪无用 |
 > | [[Axial Age]] | 概念 | 轴心时代第二阶段的中国代表思想家 |
