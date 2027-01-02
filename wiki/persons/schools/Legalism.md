@@ -44,7 +44,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2027-01-01
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 ---
@@ -74,6 +74,7 @@ updated: 2027-01-01
 > | **威慑治国（庶人剑）** | 驱使民众守法的关键在于让人害怕与利益权衡 | 以威胁利诱与严刑峻法约束行为，实现军国之利与君主之用 | 浪子畏官府抓捕变乖、伍子胥以构陷威胁迫使守关吏放人（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, p. 37]]） |
 > | **中央集权与[[Wu Wei\|无为专制]]** | 权力与中央集权是君主无为的前提，人不治而法来治 | 君主居权力中心保尊贵、明智与安全，清除五蠹之民并寄治乱于法术赏罚 | 商鞅法办太子师傅以证法律面前人人平等，造就蜂王与工蜂式蜂蚁社会（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02\|易中天, 2016, pp. 59–68]]） |
 > | **君权至上与两面三刀（[[Fa Shu Shi]]）** | 战国进入争于气力的豪夺时代，唯利益协调可成霸王 | 以赏罚刑德二柄为两面，以势立威、术驭臣（暗藏）、法制民（公开）为三刀 | 卜皮谏梁惠王慈惠亡国、韩非教材专助君主守住王冠并排斥民权（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03\|易中天, 2016, pp. 88–92]]） |
+> | **丛林人心与八奸十过防范** | 人心险恶且生存如在丛林，最难对付的是身边人 | 否定示弱、逍遥、中庸与自强等生存方案，以八奸十过之术防范臣下与君失，并进一步指向作为制度的法 | 《韩非子·内储说下》晋文公烤肉缠发、郑袖割鼻与李季捉奸三则惨剧，以及八奸十过体系（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天, 2016, pp. 165–169]]） |
 
 > [!work-line] 学派代表性经典文献
 > - **战国晚期 — 《韩非子》** 法家集大成之作，《难一》《外储说左上》《解老》阐发内容与形式矛盾论，《五蠹》《说林上》以忠孝冲突、威慑事例与清除五蠹论证严刑峻法[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 34–38)]]；《扬权》《主道》《大体》《有度》系统阐述君主无为专制、中央集权与唯法原则[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 59–63, 68)]]。
@@ -115,4 +116,4 @@ updated: 2027-01-01
 > | [[Hundred Schools of Thought]] | 事件 | 法家在战国晚期后来居上、举起庶人剑参与思想争鸣 |
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|第三章]]依次剖析法家反儒庶人剑、无为专制蜂蚁社会及两面三刀君权至上治术。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|三章]]及[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五章]]剖析法家反儒庶人剑、无为专制、两面三刀治术及八奸十过丛林防范。

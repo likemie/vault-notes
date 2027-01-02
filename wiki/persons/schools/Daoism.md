@@ -77,6 +77,7 @@ updated: 2027-01-02
 > | **两种[[Wu Wei\|无为]]无政府路径** | 统治者多欲有为致天下大乱，政府最好无作为或形同虚设 | 老子以三不原则与愚民政策实现小政府大社会（以无为求有为）；庄子以彻底无政府护持自然自由（以无为求无为） | 老子治理四境界与道德递降史观、庄子上如标枝民如野鹿（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02\|易中天, 2016, pp. 52–58, 72]]） |
 > | **个人私权与反对横私（[[Yang Zhu's Doctrine of Private Rights]]）** | 整体利益由个人汇成，公权力不得侵犯未让渡的个人私权 | 由一毛不拔对称推出一毛不取，反对横私天下之身与物，主张公天下之身与物 | 孟孙阳与禽滑釐之辩、杨朱人权宣言与墨子殊途同归于天下为公，庄子承接血脉转向生命价值（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03\|易中天, 2016, pp. 98–107]]） |
 > | **无用保生与率性自由（[[Usefulness of the Useless]]）** | 人最宝贵的是生命，生命的价值在于自由 | 承接杨朱死亡平等与且趣当生，跳出孔墨求有用前提，以无用保生、率性顺自然并推出己所甚欲也勿施于人 | 濠梁之辩、鼓盆而歌、栎社巨树、曳尾涂中、鹓鶵腐鼠、伯乐之罪与鲁侯养海鸟（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04\|易中天, 2016, pp. 109–113, 129–136]]） |
+> | **老庄两种活法与无情[[Tiandao\|天道]]（[[Weakness Overcoming Strength]] · [[Qiwulun]] · [[Xiaoyaoyou]]）** | 天道无情、刚亡弱存，但老庄在处世活法上截然分道 | 老子借水与雌性之喻、勇于不敢与正言若反构筑为之下的韬晦与反战兵道；庄子以齐物论物无贵贱与逍遥游拒斥伪装与社会头衔 | 商容舌存齿亡、天地不仁以万物为刍狗、野猫黄鼠狼落网、空心大葫芦与旷野大树（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天, 2016, pp. 139–156, 159–160]]） |
 
 > [!work-line] 学派代表性经典文献
 > - **战国初期 — 《老子》** 承前启后的道家经典，第十三章论贵身爱身，第三、十七、三十七、三十八、四十一、五十七、五十八、六十五章阐发无为而治、三不原则、小政府大社会与道德递降史观，思想向下分流为道家与法家。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 12, 33)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 52–58, 72)]]
@@ -107,6 +108,10 @@ updated: 2027-01-02
 > | [[Refined Mastery]] | 概念 | 庄子借庖丁解牛寓言阐发的技艺求道境界 |
 > | [[Yang Zhu's Doctrine of Private Rights]] | 概念 | 杨朱一毛不拔与反对横私的个人私权学说，构成道家个人本位的源头 |
 > | [[Usefulness of the Useless]] | 概念 | 庄子学派超功利的无用保生与率性自由观，确立生命与自由的最高价值（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04\|易中天, 2016, pp. 129–136]]） |
+> | [[Weakness Overcoming Strength]] | 概念 | 老子以刚亡弱存、上善若水、勇于不敢与正言若反构筑的弱者生存与反战兵道（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天, 2016, pp. 139–151, 159–160]]） |
+> | [[Qiwulun]] | 概念 | 庄子以道观之、物无贵贱的本体平等观（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天, 2016, pp. 154–155]]） |
+> | [[Xiaoyaoyou]] | 概念 | 庄子拒绝伪装与害人头衔的自由生活之道，与老子为之下形成道家内部分岔（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天, 2016, pp. 155–156]]） |
+> | [[Tiandao]] | 概念 | 老子以天地不仁、以万物为刍狗界定客观无情且无为的天道规律（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天, 2016, pp. 152–154]]） |
 > | [[Yang Zhu]] | 人物 | 道家开山鼻祖，提出私权论与天下为公的个人本位起点 |
 > | [[Laozi]] | 人物 | 道家承前启后的核心人物 |
 > | [[Zhuangzi]] | 人物 | 狭义道家代表人物 |
@@ -114,4 +119,4 @@ updated: 2027-01-02
 > | [[Hundred Schools of Thought]] | 事件 | 道家作为反救世与无政府立场参与先秦诸子大争论 |
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|第四章]]梳理道家三剑客、老庄无政府路径、杨朱私权宣言，以及庄子无用保生与率性自由人生观。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五章]]梳理道家三剑客、老庄无政府与两种活法、杨朱私权宣言，以及无用自由与柔弱兵道。
