@@ -135,6 +135,12 @@ updated: 2027-01-02
 > > [!thesis-quote] 《孟子·滕文公下》《孟子·公孙丑上》（易中天转引）
 > > 富贵不能淫，贫贱不能移，威武不能屈。……我善养吾浩然之气。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 114, 116)]]
 
+> [!person-thesis] 主张四｜以水之就下论证人性向善而非人性本善，借四端确立仁义礼智的共同人性基础
+> 面对告子“食、色，性也”与人性如水无分东西的自然人性论，孟子反对将人与动物共有的自然属性称为人性，主张在社会性层面谈论人性，并反以水性向下喻示“人性之善也，犹水之就下也”。孟子持有的观点是“人性向善”而非“人性本善”：向善只是一种内在倾向与可能性（“可以为善”），具体善恶受环境与条件影响（“其势则然也”）及个人取舍（“求则得之，舍则失之”）。人人固有的恻隐、羞恶、恭敬、是非[[Four Sprouts|四端]]构成共同人性并导出仁义礼智共同价值，由此“人皆可以为尧舜”；但既否认天性为人性又主张善端固有之，留下了由[[Xunzi|荀子]]以[[Xing and Wei|性伪之分]]填补的理论漏洞。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, pp. 177–181)]]
+>
+> > [!thesis-quote] 《孟子·告子上》（易中天转引）
+> > 人性之善也，犹水之就下也。人无有不善，水无有不下。……求则得之，舍则失之。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, pp. 179–180)]]
+
 ---
 
 > [!influence-path] 影响路径
@@ -146,7 +152,7 @@ updated: 2027-01-02
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Li_2012_Cambridge|Li (2012)]] — 系统分析孟子的性善论、四端说与自得之思想对东亚学习模型的深远影响。
 > - [[Argument_Yu_2024_CE|Yu and Zhao (2024)]] — 揭示《孟子》在当代语文教材中作为[[Official Knowledge|官方知识]]的呈现方式，以及少数民族与信教学生对其男权精英取向的批判解构。
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|第三章]]分析孟子民贵君轻与“名为天授、实为民授”，在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|第四章]]阐述[[Dazhangfu|大丈夫]]人格、士人傲骨与养浩然之气。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|第三]]、[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|四]]、[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|六章]]依次分析孟子民贵君轻、[[Dazhangfu|大丈夫]]人格，以及与告子辩论确立人性向善与四端漏洞。
 
 ---
 

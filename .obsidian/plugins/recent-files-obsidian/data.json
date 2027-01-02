@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "draft",
+      "path": "output/est-2026-annual-report/draft.md"
+    },
+    {
       "basename": "Argument_Yi_2016_ZhejiangLiteratureArt_Ch01",
       "path": "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch01.md"
     },
@@ -55,10 +59,6 @@
     {
       "basename": "Hammermeister_2002_Ch10_Adorno",
       "path": "books/Hammermeister_2002_Cambridge/bilingual/Hammermeister_2002_Ch10_Adorno.md"
-    },
-    {
-      "basename": "draft",
-      "path": "output/est-2026-annual-report/draft.md"
     },
     {
       "basename": "Argument_Zhao_2018_TeachersCollegePress",

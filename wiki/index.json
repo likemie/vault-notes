@@ -525,6 +525,19 @@
     ]
   },
   {
+    "title": "Rule of Virtue and Rule of Law",
+    "type": "concept",
+    "path": "wiki/concepts/chinese-philosophy/Rule of Virtue and Rule of Law.md",
+    "aliases": [
+      "德治与法治",
+      "礼治与刑治",
+      "以德治国与以法治国",
+      "德主刑辅",
+      "以法治国以德育人",
+      "Confucian-Legalist Governance Debate"
+    ]
+  },
+  {
     "title": "Sage",
     "type": "concept",
     "path": "wiki/concepts/chinese-philosophy/Sage.md",
@@ -699,6 +712,19 @@
     "aliases": [
       "逍遥游",
       "Free and Easy Wandering"
+    ]
+  },
+  {
+    "title": "Xing and Wei",
+    "type": "concept",
+    "path": "wiki/concepts/chinese-philosophy/Xing and Wei.md",
+    "aliases": [
+      "性伪之分",
+      "化性起伪",
+      "化性而起伪",
+      "荀子性恶论",
+      "人性有恶",
+      "Distinction between Xing and Wei"
     ]
   },
   {
@@ -65751,6 +65777,11 @@
     "title": "Argument_Yi_2016_ZhejiangLiteratureArt_Ch05",
     "type": "argument",
     "path": "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch05.md"
+  },
+  {
+    "title": "Argument_Yi_2016_ZhejiangLiteratureArt_Ch06",
+    "type": "argument",
+    "path": "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch06.md"
   },
   {
     "title": "Argument_Zhang_2023_PHEI",

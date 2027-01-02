@@ -77,7 +77,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch01.md",
+                "file": "output/est-2026-annual-report/draft.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -85,7 +85,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Argument_Yi_2016_ZhejiangLiteratureArt_Ch01"
+              "title": "draft"
             }
           }
         ],
@@ -308,6 +308,13 @@
   },
   "active": "2f05aa32ab2eb42b",
   "lastOpenFiles": [
+    "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch06.md",
+    "output/est-2026-annual-report/2026年度报告_一体推进教育科技人才发展.docx",
+    "wiki/concepts/chinese-philosophy/Rule of Virtue and Rule of Law.md",
+    "wiki/concepts/chinese-philosophy/Xing and Wei.md",
+    "books/Yi_2016_ZhejiangLiteratureArt/figures/Figure_6-1_Han_Fei_Portrait.jpg",
+    "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch01.md",
+    "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch05-3c37356e/batch-007/result.json",
     "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch05-3c37356e/batch-006/result.json",
     "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch05-3c37356e/batch-005/result.json",
     "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch05-3c37356e/batch-004/result.json",
@@ -319,11 +326,8 @@
     "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch05-3c37356e/batch-006/prompt.md",
     "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch05-3c37356e/batch-006/batch-result.schema.json",
     "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch05-3c37356e/batch-005/prompt.md",
-    "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch05-3c37356e/batch-005/batch-result.schema.json",
     "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch05-3c37356e/batch-004/prompt.md",
-    "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch05-3c37356e/batch-004/batch-result.schema.json",
     "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch05-3c37356e/batch-003/prompt.md",
-    "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch05-3c37356e/batch-002/batch-result.schema.json",
     "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch05-3c37356e/batch-001/prompt.md",
     "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch05-3c37356e/batch-002/prompt.md",
     "wiki/facts/china/Imperial Posthumous Honors of Confucius.md",
@@ -346,14 +350,10 @@
     "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch04-326216fe/batch-001/prompt.md",
     "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch04-326216fe/batch-002/prompt.md",
     "output/related-updates/Argument_Yi_2016_ZhejiangLiteratureArt_Ch04-326216fe/batch-003/prompt.md",
-    "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch02.md",
-    "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch04.md",
-    "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt.md",
     "books/Yi_2016_ZhejiangLiteratureArt/figures/Figure_4-1_Zhuangzi_Portrait.jpg",
     "books/Yi_2016_ZhejiangLiteratureArt/figures/Figure_3-2_Mencius_Meeting_the_King.jpg",
     "books/Yi_2016_ZhejiangLiteratureArt/figures/Figure_3-1_Mencius_Portrait.jpg",
     "books/Yi_2016_ZhejiangLiteratureArt/figures/Figure_2-4_Sun_Yat_sen_Liyun_Datong_Calligraphy.jpg",
-    "books/Yi_2016_ZhejiangLiteratureArt/figures/Figure_2-3_Mohist_Siege_Defense_Devices.jpg",
     "未命名.canvas"
   ]
 }

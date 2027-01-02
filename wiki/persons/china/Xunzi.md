@@ -50,7 +50,7 @@ updated: 2027-01-02
 
 > [!work-line] 主要著作
 > - **战国末期 — 《荀子·劝学》** 系统论证学习的必要性、积累效应与专一持久的学习态度，在 1970 年代亦曾被收入中国中学统一语文教材。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 17)]]
-> - **战国末期 — 《荀子·天论》《解蔽》** 在百家争鸣尾声代表儒家算总账，以天行有常、天道自为与制天命而用之回应道家挑战，确立君子有常体与自强精神。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 161–165)]]
+> - **战国末期 — 《荀子·天论》《解蔽》《正名》《性恶》《非相》《礼论》** 在百家争鸣尾声代表儒家算总账，以天行有常、天道自为与制天命而用之回应道家挑战，并以[[Xing and Wei|性伪之分]]与化性起伪填补孟子人性论漏洞、阐明尊礼与秩序文明主张。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 161–165)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, pp. 182–185, 196–197)]]
 
 ---
 
@@ -67,6 +67,12 @@ updated: 2027-01-02
 >
 > > [!thesis-quote] 《荀子·天论》（易中天转引）
 > > 天行有常，不为尧存，不为桀亡。……从天而颂之，孰与制天命而用之。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 162, 165)]]
+
+> [!person-thesis] 主张三｜以性伪之分确立人性有恶与善能胜恶，主张圣人立君权礼法以化性起伪
+> 为填补[[Mencius|孟子]]四端说既否定自然天性又主张善端固有之的理论漏洞，荀子将人性拆分为先天的自然属性（性，生之所以然者谓之性，属恶）与后天的社会属性（伪，可学而能、可事而成谓之伪，属善）。荀子的性恶论实为“人性有恶”，区别于[[Han Fei|韩非]]的“人性本恶”：正因人性兼含性与伪，普通人凭借社会性改造自然性（[[Xing and Wei|化性起伪]]），便能“涂之人可以为禹”，与孟子“人皆可以为尧舜”殊途同归。荀子将恶视作须严加防范的火，提出由圣人设立君权、明确礼义、制定法度、加重刑罚以求天下出于治、合于善，在尊礼与追求秩序文明的同时已显现法家集权的先声。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, pp. 182–185, 196–197)]]
+>
+> > [!thesis-quote] 《荀子·正名》《荀子·性恶》（易中天转引）
+> > 生之所以然者谓之性。……可学而能，可事而成，谓之伪。……涂之人可以为禹。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, pp. 182, 184)]]
 
 ---
 
@@ -90,10 +96,11 @@ updated: 2027-01-02
 > | [[Learning Virtues]] | 概念 | 荀子“锲而不舍，金石可镂”奠定了持之以恒学习美德的经典表述（[[Argument_Li_2012_Cambridge\|Li, 2012, p. 142]]）。 |
 > | [[Tiandao]] | 概念 | 提出天行有常、天道自为与制天命而用之，扭转儒家在天道论争中的守势（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天, 2016, pp. 161–165]]）。 |
 > | [[Junzi]] | 概念 | 以君子有常体、敬其在己者确立自强不息精神（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天, 2016, pp. 163–164]]）。 |
+> | [[Xing and Wei]] | 概念 | 以性伪之分与化性起伪界定人性有恶与善能胜恶，衔接儒家礼义教化与法家君权刑罚（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06\|易中天, 2016, pp. 182–185]]）。 |
 > | [[Confucian Learning Tradition]] | 理论 | 荀子与孟子共同为其提供“改造人性”与“扩充善端”的双重理论支柱（[[Argument_Li_2012_Cambridge\|Li, 2012, pp. 42–43]]）。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Li_2012_Cambridge|Li (2012)]] — 梳理荀子性恶论与《劝学篇》在儒家学习传统中的地位，分析其如何与孟子性善论共同证成学习美德（pp. 17, 42–43, 142）。
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五章]]剖析荀子如何以天道自为、君子自强与制天命而用之回应道家并影响《易传》。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五]]、[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|六章]]剖析荀子天道自为与君子自强，以及性伪之分、化性起伪和尊礼集权倾向。

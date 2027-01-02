@@ -106,6 +106,12 @@ updated: 2027-01-02
 > > [!thesis-quote] 《韩非子·内储说下》（易中天转述）
 > > 人心险恶。人，是世界上最可怕的动物。如果不明白这一点，你的死期就在眼前。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, p. 167)]]
 
+> [!person-thesis] 主张六｜人性本恶且人是靠不住的，治国唯靠严刑峻法的法治三原则与斗争哲学
+> 在其师[[Xunzi|荀子]]承认人性有恶的临界点上再进一步，韩非以弥子瑕与卫灵公、郑武公伐胡、卫国夫妻祷告、父母重男轻女、王后太子盼君死、吴起吮疽、马车铺与棺材铺、伯乐相马等一系列故事，揭示一切人际关系皆以趋利避害和“计算之心”为底色（“君臣之交，计也”），从而确立“人性本恶”与“冰炭不同器而久”的斗争哲学方法论。既然人靠不住、自觉行善者境内不什数，便须以制度防止作恶：韩非提出赏莫如厚而信、罚莫如重而必、法莫如一而固的[[Rule of Virtue and Rule of Law|法治三原则]]，进而主张以法为教、以吏为师、以斩首为勇，把国民塑造成服从王法的“王资”。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, pp. 172–175, 186–194, 197)]]
+>
+> > [!thesis-quote] 《韩非子·显学》《韩非子·饰邪》《韩非子·五蠹》（易中天转引）
+> > 恃人之为吾善也，境内不什数；用人不得为非，一国可使齐。……君以计畜臣，臣以计事君。君臣之交，计也。……赏莫如厚而信，使民利之；罚莫如重而必，使民畏之；法莫如一而固，使民知之。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, pp. 188–189, 193)]]
+
 ---
 
 > [!influence-path] 影响路径
@@ -113,7 +119,7 @@ updated: 2027-01-02
 > - **思想渊源路径** 与[[Zhuangzi|庄子]]同承老子思想源头而朝相反方向流淌，形成狭义法家；在重实用、讲功利层面上与[[Mozi|墨子]]相互同情。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 33, 36)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|三章]]及[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五章]]剖析韩非反儒逻辑、无为专制、两面三刀治术，以及人心险恶与八奸十过防范之道。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|三]]、[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|五]]、[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|六章]]系统剖析韩非反儒逻辑、无为专制、两面三刀、防范之术及人性本恶与法治三原则。
 
 ---
 
@@ -136,4 +142,5 @@ updated: 2027-01-02
 > | [[Fa Shu Shi]] | 概念 | 提出刑德二柄与势、术、法“两面三刀”治术，服务于君权至上与蜂蚁社会 |
 > | [[Shangtong]] | 概念 | 以“唯法”与中央集权建构的蜂蚁社会，与墨家逐级尚同殊途同归 |
 > | [[Axial Age]] | 概念 | 轴心时代第三阶段延续华夏思想争论的代表人物 |
+> | [[Rule of Virtue and Rule of Law]] | 概念 | 以人性本恶与法治三原则构成先秦刑治一极的代表主张（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06\|易中天, 2016, pp. 186–194]]） |
 > | [[Hundred Schools of Thought]] | 事件 | 战国晚期法家后来居上、举起庶人剑的代表人物 |
