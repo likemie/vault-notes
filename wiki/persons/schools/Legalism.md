@@ -63,6 +63,7 @@ updated: 2027-01-02
 > [!timeline] 学派演进里程碑
 > - **战国中前期** 商鞅开启法家变革实践，推动功利与实用取向在列国竞争中崛起。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 38)]]
 > - **战国晚期（轴心时代第三阶段）** [[Han Fei|韩非]]作为狭义法家代表，承老子思想反向分流并融合寓言与逻辑，彻底否定仁爱、兼爱与礼乐，以严刑峻法的庶人剑成为战国晚期时代精神代言人。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 33–38)]]
+> - **秦汉及以后** 法家凭霸道助推走向秦汉并一度胜出，但独尊地位昙花一现；汉初贵黄老、武帝尊儒学后，历朝治术转为兼取儒法、杂用王霸，法家与儒家共同充当执政党，位居幕后白脸。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, p. 198)]]
 
 ---
 
@@ -75,6 +76,7 @@ updated: 2027-01-02
 > | **中央集权与[[Wu Wei\|无为专制]]** | 权力与中央集权是君主无为的前提，人不治而法来治 | 君主居权力中心保尊贵、明智与安全，清除五蠹之民并寄治乱于法术赏罚 | 商鞅法办太子师傅以证法律面前人人平等，造就蜂王与工蜂式蜂蚁社会（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02\|易中天, 2016, pp. 59–68]]） |
 > | **君权至上与两面三刀（[[Fa Shu Shi]]）** | 战国进入争于气力的豪夺时代，唯利益协调可成霸王 | 以赏罚刑德二柄为两面，以势立威、术驭臣（暗藏）、法制民（公开）为三刀 | 卜皮谏梁惠王慈惠亡国、韩非教材专助君主守住王冠并排斥民权（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03\|易中天, 2016, pp. 88–92]]） |
 > | **丛林人心与八奸十过防范** | 人心险恶且生存如在丛林，最难对付的是身边人 | 否定示弱、逍遥、中庸与自强等生存方案，以八奸十过之术防范臣下与君失，并进一步指向作为制度的法 | 《韩非子·内储说下》晋文公烤肉缠发、郑袖割鼻与李季捉奸三则惨剧，以及八奸十过体系（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天, 2016, pp. 165–169]]） |
+> | **人性本恶、法治三原则与斗争哲学（[[Rule of Virtue and Rule of Law]]）** | 跨过荀子人性有恶临界点，认定趋利避害、君臣之交计也；矛盾非黑即白（冰炭不同器而久） | 提出赏厚而信、罚重而必、法一而固三原则，以制度防恶取代道德教化，但其立法精神服务君主专制 | 吴起吮疽、棺材铺、伯乐相马，以及以法为教、以吏为师、视民为王资（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06\|易中天, 2016, pp. 186–194, 197]]） |
 
 > [!work-line] 学派代表性经典文献
 > - **战国晚期 — 《韩非子》** 法家集大成之作，《难一》《外储说左上》《解老》阐发内容与形式矛盾论，《五蠹》《说林上》以忠孝冲突、威慑事例与清除五蠹论证严刑峻法[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 34–38)]]；《扬权》《主道》《大体》《有度》系统阐述君主无为专制、中央集权与唯法原则[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 59–63, 68)]]。
@@ -106,6 +108,7 @@ updated: 2027-01-02
 > |:-----|:-----|:-----------|
 > | [[Wu Wei]] | 概念 | 韩非将老子君主无为改造为中央集权与法治保障下的无为专制 |
 > | [[Fa Shu Shi]] | 概念 | 法家以刑德二柄与势术法两面三刀护持君权至上、排斥民权的治术体系 |
+> | [[Rule of Virtue and Rule of Law]] | 概念 | 法家以法治三原则与严刑峻法构成先秦刑治一极，后世与儒家兼取儒法、杂用王霸（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06\|易中天, 2016, pp. 191–198]]） |
 > | [[Shangtong]] | 概念 | 法家唯法集权与墨家逐级尚同虽路径相反，却同归蜂蚁社会 |
 > | [[Benevolence]] | 概念 | 法家以内容形式矛盾论与忠孝冲突彻底否定的儒家核心价值 |
 > | [[Ritual Propriety]] | 概念 | 法家斥为给仁爱遮丑的虚假形式装饰 |
@@ -116,4 +119,4 @@ updated: 2027-01-02
 > | [[Hundred Schools of Thought]] | 事件 | 法家在战国晚期后来居上、举起庶人剑参与思想争鸣 |
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|三章]]及[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五章]]剖析法家反儒庶人剑、无为专制、两面三刀治术及八奸十过丛林防范。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|三]]、[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|五]]、[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|六章]]剖析法家庶人剑、无为专制、两面三刀、八奸十过、人性本恶、法治三原则及秦汉后白脸定位。

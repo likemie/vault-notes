@@ -109,10 +109,11 @@ updated: 2027-01-02
 
 > [!influence-path] 影响路径
 > - **思想交锋路径** 率先向[[Confucius|孔子]]发起挑战，以严密逻辑推动儒墨辩论，并促使[[Mencius|孟子]]等后世儒者从人之常情回应兼爱。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 12, 25, 28)]]
-> - **跨学派共振路径** 其功利主义与实用主义取向与[[Han Fei|韩非]]所代表的法家形成跨阵营同情，二者分别讲天下之利／庶民之用与军国之利／君主之用，韩非亦曾为《墨子》文风质朴重实用辩护。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 36, 38)]]
+> - **跨学派共振路径** 其功利主义与实用主义取向与[[Han Fei|韩非]]所代表的法家形成跨阵营同情，二者分别讲天下之利／庶民之用与军国之利／君主之用，韩非亦曾为《墨子》文风质朴重实用辩护[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 36, 38)]]；二者在主张平等却双双走向专制、同讲君权上殊途同归。
+> - **秦汉后底层流传路径** 墨家在治国道路上主张人治与帝道（回到尧舜），秦汉以后退出官方意识形态，转入社会底层暗中流行，成为由梁山好汉与江湖帮会部分践行其公平正义主张的地下党。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, pp. 198–199)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|第四章]]剖析墨子兼爱逻辑、逐级尚同与特务社会悖论，以及明鬼论的漏洞与“万事莫贵于义”行义观。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|四]]、[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|六章]]剖析墨子兼爱、尚同特务社会、明鬼行义，以及从平等走向专制与秦汉后转入江湖底层。
 
 ---
 

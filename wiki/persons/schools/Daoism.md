@@ -65,6 +65,7 @@ updated: 2027-01-02
 > - **战国初期** 杨朱作为道家开山鼻祖提出“人人不损一毫，人人不利天下，天下治矣”，确立个人本位起点。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 33)]]
 > - **战国初期（轴心时代第二阶段）** 《老子》成书（略晚于墨子与杨朱，与柏拉图同时），提出“贵以身为天下，若可寄天下；爱以身为天下，若可托天下”，承前启后并开启道法分流。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 12, 33)]]
 > - **战国中期（轴心时代第二阶段）** [[Zhuangzi|庄子]]与孟子、亚里士多德同时，沿杨朱方向发展出狭义道家，借寓言猛烈批判儒墨礼乐道德并提出不救才有救与先存诸己。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 30–33)]]
+> - **秦汉及以后** 道家在治国道路上讲天道自治（回太古），汉初贵黄老，武帝尊儒后转为在野党，偶参政议政而多与佛家轮流坐庄，在学界与士林形成儒道互补、三教合流格局；在轴心时代跨文明坐标中，老子之道仍属伦理学之后，庄子以天然为平等、率性为自由亦因缺乏制度保障而难以落地。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, pp. 198–199)]]
 
 ---
 
@@ -119,4 +120,4 @@ updated: 2027-01-02
 > | [[Hundred Schools of Thought]] | 事件 | 道家作为反救世与无政府立场参与先秦诸子大争论 |
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五章]]梳理道家三剑客、老庄无政府与两种活法、杨朱私权宣言，以及无用自由与柔弱兵道。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|六章]]梳理道家三剑客、老庄无政府与两种活法、杨朱私权、无用自由，以及秦汉后在野党格局与自由平等局限。

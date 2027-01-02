@@ -73,7 +73,7 @@ updated: 2027-01-02
 > [!timeline] 学派演进里程碑
 > - **战国初期（轴心时代第二阶段）** [[Mozi|墨子]]创立墨家，与[[Socrates|苏格拉底]]同时代，率先反孔并提出无差别兼爱，开启儒墨正面交锋。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 25–26)]]
 > - **战国中后期** 墨家后学以巫马子之辩与陈蔡困厄故事强化对儒家逻辑漏洞与礼乐虚伪的批判；同时在重实用、讲功利层面上与法家形成跨阵营同情。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 25–28, 36, 38)]]
-> - **秦汉之际** 因兼爱缺乏终极信仰与人之常情支撑而一落千丈，在历史竞争中败给儒家，但其社会理想仍留存于华夏集体思想遗产之中。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 28, 38)]]
+> - **秦汉及以后** 因兼爱缺乏终极信仰与人之常情支撑而衰落，且主张平等却因人治尚同与法家同归君权专制；秦汉以后退出官方意识形态，转入社会底层暗中流行，成为由梁山好汉与江湖帮会部分践行的地下党。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 28, 38)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, pp. 198–199)]]
 
 ---
 
@@ -128,4 +128,4 @@ updated: 2027-01-02
 > | [[Hundred Schools of Thought]] | 事件 | 墨家率先反孔并推动先秦诸子争鸣展开 |
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|第四章]]剖析墨家兼爱逻辑、尚同独裁与特务社会悖论，以及明鬼论漏洞与万事莫贵于义行义观。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|四]]、[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|六章]]剖析墨家兼爱、尚同特务社会、明鬼行义，以及秦汉后转入底层江湖成为地下党。

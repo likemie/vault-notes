@@ -125,6 +125,11 @@ updated: 2027-01-02
 
 ---
 
+> [!critique] 批评索引
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|易中天 (2016, p. 199)]] — 肯定庄子以[[Xiaoyaoyou|逍遥游]]追求自由、以[[Qiwulun|齐物论]]追求平等的思想高度，但指出其平等构想在现实中无法实现，自由亦属于制度建构而非天赋自然；以天然为平等、以率性为自由，最终既无自由也无平等。
+
+---
+
 > [!entry-map] 条目关联
 >
 > | 条目 | 类型 | 贡献 |
@@ -145,4 +150,4 @@ updated: 2027-01-02
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Li_2012_Cambridge|Li (2012)]] — 以《庄子》庖丁解牛寓言为核心案例，剖析东亚学习传统中通过长期专注实践达致“精”（Refined Mastery）的哲学根源（pp. 134–136）。
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五章]]剖析庄子不救立场、彻底无政府主义、无用之用与率性自由，以及齐物论和逍遥游活法。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|六章]]剖析庄子不救立场、无政府、无用之用、齐物逍遥活法，并评析其自由平等观的现实局限。

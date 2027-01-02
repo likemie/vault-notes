@@ -81,7 +81,7 @@ updated: 2027-01-02
 > - **春秋晚期（[[Axial Age|轴心时代]]第一阶段）** [[Confucius|孔子]]提出克己复礼为仁的纲领，周游列国十四年（前 497–前 484），成为先秦诸子继承与挑战的共同中心。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10–15, 19)]]
 > - **战国中期（轴心时代第二阶段）** [[Mencius|孟子]]以爱邻人之子能否同于爱兄之子的常情反问回应墨家挑战，维护有源之水的亲亲仁爱。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 28)]]
 > - **战国晚期（轴心时代第三阶段）** [[Xunzi|荀子]]继续推进儒学发展；儒家与墨、道三家的社会理想共同维系了中华文明的延续。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 38)]]
-> - **汉武帝以后** 礼乐制度进入帝国时代未被废除，儒学成为官方意识形态，孔子被尊为大成至圣先师，但在政治实践中被用以装饰秦制与汉制。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 17–18, 29)]]
+> - **汉武帝以后** 礼乐制度进入帝国时代未被废除，儒学成为官方意识形态，孔子被尊为大成至圣先师；此后历朝治术兼取儒法、杂用王霸，儒家与法家共同充当执政党，儒家位居台前红脸，学界与士林则呈现儒道互补、三教合流。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 17–18, 29)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, p. 198)]]
 
 ---
 
@@ -95,6 +95,7 @@ updated: 2027-01-02
 > | **民贵君轻与民授民权（[[People Above the Ruler]]）** | 民权第一、政权第二、君权第三，君权源自上天与人民双重授权 | 将君权天授转化为“名为天授，实为民授”，确立君臣对等与失格君主可革命、同宗可废君的正当性 | 孟子国王培训班、武王诛独夫殷纣与尧舜双重授权之辩（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03\|易中天, 2016, pp. 77–86]]） |
 > | **大丈夫傲骨与天命使命（[[Dazhangfu]] · [[Tianming]]）** | 道德尊严高于爵禄，天命即文明传承与匡正时弊之道义使命 | 孟子以天下三达尊、养浩然之气与美大圣神四境担当天下；孔子以选择应该做的、有为而无求安顿成败 | 孟子拒托疾以召与平陆问责孔距心，孔子受困匡地、公伯寮构陷与历代追封素王（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04\|易中天, 2016, pp. 114–118, 123–128]]） |
 > | **人道中庸与天道自强（[[The Doctrine of the Mean]] · [[Tiandao]]）** | 孔子立足近处人道主张不走极端、不唱高调；荀子以天道自为填补孔孟天道空白 | 孔子以过犹不及、文质彬彬与以直报怨回应老子正言若反；荀子以天行有常、君子有常体与制天命而用之重塑自强精神 | 《论语》以直报怨与《荀子·天论》敬其在己者，深刻影响《易传》自强不息（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天, 2016, pp. 157–165]]） |
+> | **人性向善、性伪之分与德治礼治（[[Four Sprouts]] · [[Xing and Wei]] · [[Rule of Virtue and Rule of Law]]）** | 孟子主张人性向善（非本善），荀子以性伪之分确立人性有恶（非本恶）与善能胜恶 | 孟子引水重仁义德治，荀子防火重礼乐君权并孕育法家；孔子反对晋国铸刑鼎，主张道之以德、齐之以礼以达有耻且格 | 孟告水喻之辩、涂之人可以为禹、公元前 513 年晋国铸刑鼎争议与秦汉后兼取儒法（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06\|易中天, 2016, pp. 177–185, 191–194, 198]]） |
 
 > [!work-line] 学派代表性经典[[Document|文献]]
 > - **春秋战国 — 《论语》** 记录孔子及门生言行，《颜渊》《阳货》《微子》《宪问》《八佾》载克己复礼、三年之丧、子路问津与皮毛之喻[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 17–24, 36)]]；《为政》以北辰喻道德中心与垂拱而治[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 61)]]。
@@ -144,10 +145,12 @@ updated: 2027-01-02
 > | [[Tianming]] | 概念 | 孔子将天命界定为道义使命与心安依据，践行有为而无求（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04\|易中天, 2016, pp. 123–128]]） |
 > | [[The Doctrine of the Mean]] | 概念 | 孔子立足近处人道提出不走极端、不唱高调的中庸之德与以直报怨（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天, 2016, pp. 157–160]]） |
 > | [[Tiandao]] | 概念 | 荀子以天行有常、天道自为与制天命而用之扭转儒家在天道论争中的守势（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天, 2016, pp. 161–165]]） |
+> | [[Xing and Wei]] | 概念 | 荀子以性伪之分与化性起伪填补孟子人性向善论的逻辑漏洞，同时开启礼法集权倾向（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06\|易中天, 2016, pp. 182–185]]） |
+> | [[Rule of Virtue and Rule of Law]] | 概念 | 孔子以德治礼治与有耻且格构成先秦德法之辩一极，秦汉后与法家杂用王霸（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06\|易中天, 2016, pp. 191–198]]） |
 > | [[Confucius]] | 人物 | 儒家学派创始人 |
 > | [[Mencius]] | 人物 | 战国儒家代表，以常情反击墨家兼爱并深入阐发君权与民权 |
 > | [[Xunzi]] | 人物 | 轴心时代第三阶段儒家代表 |
 > | [[Hundred Schools of Thought]] | 事件 | 儒家作为核心靶标与主角参与的先秦思想大争鸣 |
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五章]]剖析儒家仁礼救世、小康中道、孟子民权与大丈夫、孔子天命中庸，以及荀子天道自强。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|六章]]剖析儒家仁礼救世、小康中道、孟子民权、天命中庸、荀子天道自强、孟荀人性论及德治礼治。
