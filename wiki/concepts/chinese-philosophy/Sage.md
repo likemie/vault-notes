@@ -173,7 +173,7 @@ updated: 2027-01-02
 ---
 
 > [!dev-timeline] 概念演变
-> - **公元前 5 世纪 — 先秦德性原型确立** [[Confucius|孔子]]确立尧、舜、禹、周公等历史圣人典范，以[[Benevolence|仁爱]]界定圣人境界，但自谦未达；[[Mencius|孟子]]提出“人皆可以为尧舜”，奠定普遍成圣的性善论潜能。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 42)]]
+> - **公元前 5 世纪 — 先秦德性原型确立** [[Confucius|孔子]]确立尧、舜、禹、周公等历史圣人典范，以[[Benevolence|仁爱]]界定圣人境界，但自谦未达；[[Mencius|孟子]]提出人皆可以为尧舜，确立普遍成圣的向善潜能；战国晚期[[Xunzi|荀子]]一方面以[[Xing and Wei|化性起伪]]推出涂之人可以为禹，与孟子殊途同归，另一方面因认定先天之恶须靠防范镇压，赋予圣人设立君权、明确礼义、制定法度、加重刑罚的制度创造角色，使法家集权倾向由此显露。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 42)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, pp. 180, 184–185)]]
 > - **11 世纪 — 宋代理学“学以至圣”** [[Cheng Brothers|二程]]与[[Zhu Xi|朱熹]]将成圣从遥远图腾转化为系统[[Self-Cultivation|修身]]工夫，以《大学》[[The Great Learning|八条目]]规范格物、致知、诚意、正心、修齐治平的成圣通途。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 44–46)]]
 > - **16 世纪 — 明代心学平民化转向** [[Wang Yangming|王阳明]]倡导演绎“心即理”与“致良知”，宣示“满街人都是圣人”，只要知行合一，贩夫走卒皆可成圣。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 46–47)]]
 > - **1919 年 — 五四时期现代圣人重构** 蔡元培在孔子诞辰与[[John Dewey|杜威]]六十寿辰演说中将[[John Dewey|杜威]]塑造为提倡民主与科学创造的“现代圣人”，完成传统圣人原型的现代性批判性重构。[[Argument_Schulte_2009_EncuentrosEducacion|(Schulte, 2009, p. 75)]]
@@ -227,10 +227,12 @@ updated: 2027-01-02
 > | [[The Great Learning]] | 概念 | 经典[[Document\|文献]]依据：确立格物、致知、诚意、正心、修身、齐家、治国、平天下之成圣通途。 |
 > | [[Engineering Mindset]] | 概念 | 现代治理对照：工程思维强调实战交付与现实激励，破除传统道德教条。 |
 > | [[Red Tape]] | 概念 | 制度病理反思：以道德禁欲假设要求公职人员容易诱发繁文缛节与人才流失。 |
+> | [[Xing and Wei]] | 概念 | 荀子赋予圣人设立君权、礼义、法度、刑罚以化性起伪的制度使命，同时推出涂之人可以为禹（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06\|易中天, 2016, pp. 184–185]]）。 |
 > | [[Confucian Learning Tradition]] | 理论 | 文化理论母体：确立以德性完善和天下关怀为核心的东亚学习传统模型。 |
 > | [[Neo-Confucianism]] | 理论 | 理论推进[[Paradigm\|范式]]：程朱理学与陆王心学推动了圣人概念的平民化与心性化。 |
 > | [[Confucius]] | 人物 | 儒家学派创立者：确立圣人作为最高道德典范的经典地位。 |
-> | [[Mencius]] | 人物 | 性善论阐发者：提出“人皆可以为尧舜”，奠定人人成圣的内在潜能。 |
+> | [[Mencius]] | 人物 | 性善论阐发者：提出人皆可以为尧舜，确立人人成圣的内在潜能。 |
+> | [[Xunzi]] | 人物 | 提出涂之人可以为禹，并主张由圣人设君权、礼义、法度、刑罚以化性起伪（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06\|易中天, 2016, pp. 184–185]]）。 |
 > | [[Zhuangzi]] | 人物 | 道家批判者：以“圣人不死，大盗不止”反讽儒墨圣人道德为大盗所用（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 30–31]]）。 |
 > | [[Zhu Xi]] | 人物 | 理学集大成者：编纂《四书》并将大学八条目整合为普遍成圣的工夫体系。 |
 > | [[Wang Yangming]] | 人物 | 心学集大成者：以致良知与知行合一打破门第学问壁垒，实现平民化成圣。 |
@@ -245,5 +247,5 @@ updated: 2027-01-02
 > - [[Argument_Li_2012_Cambridge|Li (2012)]] — 系统剖析儒家传统中圣人作为最高德性追求的[[Epistemology|认识论]]演进及其对东亚学习心理的影响（pp. 41–47, 144）。
 > - [[Argument_Schulte_2009_EncuentrosEducacion|Schulte (2009)]] — 探讨蔡元培等学者在跨文化交流中将[[John Dewey|杜威]]重塑为象征民主与科学的“现代圣人”（p. 75）。
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|Karp & Zamiska (2025, Ch. 16)]] — 批判将公职人员预设为圣人或神职人员的禁欲假设，论证权责对称薪酬的制度必要性（pp. 179–189）。
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]解析庄子对儒墨圣人道德的激进批判，在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五章]]借圣人不仁、以百姓为刍狗阐释老子无为统治者形象。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一]]、[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|五]]、[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|六章]]依次剖析庄子批圣、老子无为圣人，以及荀子圣人设君权礼法与涂之人可以为禹。
 

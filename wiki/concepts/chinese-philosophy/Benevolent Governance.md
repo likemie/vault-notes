@@ -47,6 +47,7 @@ updated: 2027-01-02
 > - 区别于法家霸道 — [[Han Fei|韩非]]编入法家教材的霸道否定仁义与慈惠，主张争于气力、以[[Fa Shu Shi|两面三刀]]护持君权；孟子王道仁政则坚持以仁义替代功利。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 77, 88–90)]]
 > - 区别于苛政率兽食人 — 统治者若厨房有肥肉、马厩有骏马而民众面有菜色、田有尸体，便等同于政治杀人，彻底丧失为民父母的资格。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 79–80)]]
 > - 区别于道家老子式王道 — [[Laozi|老子]]亦谈王道与王者之师，但立足[[Weakness Overcoming Strength|弱者生存]]与天道规律，要求大国像江河下游一样谦恭居下、去甚去奢去泰、守持慈俭与不敢为天下先（不打第一枪），有别于孟子立足宗法伦理与积极施惠的王道仁政。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 144–145, 151)]]
+> - 依附君主之德的帝王局限与秦汉杂用王霸 — 孔子的君君、臣臣、父父、子子同样面向君主之德，使儒家王道与法家王法同受帝王政治框架约束；在先秦四家道路中，儒家王道意在回到商周，秦汉以后历朝治术则转为兼取儒法、杂用王霸。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, pp. 194, 198)]]
 
 ---
 
@@ -89,9 +90,10 @@ updated: 2027-01-02
 > | [[Benevolence]] | 概念 | 仁爱是仁政施政纲领的道德起点 |
 > | [[Fa Shu Shi]] | 概念 | 韩非法家护持君权至上的霸道治术，与孟子王道仁政直接对立 |
 > | [[Weakness Overcoming Strength]] | 概念 | 老子以居下不争、慈俭与不敢为天下先构筑道家王道，与儒家积极施政的王道仁政形成路径差异（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天, 2016, pp. 144–145, 151]]） |
+> | [[Rule of Virtue and Rule of Law]] | 概念 | 儒家王道与法家王法在德治与法治之辩中形成两难，秦汉后合流为兼取儒法、杂用王霸（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06\|易中天, 2016, pp. 194, 198]]） |
 > | [[Mencius]] | 人物 | 奔走齐魏开设国王培训班、系统阐发王道仁政的战国儒家代表 |
 > | [[Confucianism]] | 学派 | 以王道仁政回应战国乱世与极权专制的先秦核心学派 |
 > | [[Hundred Schools of Thought]] | 事件 | 王道仁政与霸道法治之争是先秦治国论争的重要主线 |
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|第二]]、[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|三章]]剖析孟子王道仁政与碰壁逻辑，在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五章]]对照老子居下不争的道家王道。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|第二]]、[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|三]]、[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|五]]、[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|六章]]剖析孟子王道仁政、老子道家王道、王道王法两难与秦汉杂用王霸。

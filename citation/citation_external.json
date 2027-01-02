@@ -33681,6 +33681,7 @@
     "Wilson & McLean (1994)": "Wilson & McLean, 1994",
     "Wilson & McLean, 1994": "Wilson & McLean, 1994",
     "Wilson (1978)": "Wilson, 1978",
+    "Wilson (1993)": "Wilson, 1993",
     "Wilson (1994)": "Wilson, 1994",
     "Wilson (1998)": "Wilson, 1998",
     "Wilson (2005)": "Wilson, 2005",
@@ -33698,6 +33699,7 @@
     "Wilson et al., 2018": "Wilson et al., 2018",
     "Wilson et al., 2019": "Wilson et al., 2019",
     "Wilson, 1978": "Wilson, 1978",
+    "Wilson, 1993": "Wilson, 1993",
     "Wilson, 1994": "Wilson, 1994",
     "Wilson, 1998": "Wilson, 1998",
     "Wilson, 2005": "Wilson, 2005",
@@ -35879,6 +35881,8 @@
     "施特雷克与希伦, 2005": "施特雷克与希伦, 2005",
     "昆士兰 (2013)": "昆士兰, 2013",
     "昆士兰, 2013": "昆士兰, 2013",
+    "易中天 (2009)": "易中天, 2009",
+    "易中天, 2009": "易中天, 2009",
     "是由 (2009)": "是由, 2009",
     "是由, 2009": "是由, 2009",
     "是练宏 (2016)": "是练宏, 2016",
@@ -35948,7 +35952,9 @@
     "李汉林等 (2005)": "李汉林等, 2005",
     "李汉林等, 2005": "李汉林等, 2005",
     "李泽厚 (1985)": "李泽厚, 1985",
+    "李泽厚 (1998)": "李泽厚, 1998",
     "李泽厚, 1985": "李泽厚, 1985",
+    "李泽厚, 1998": "李泽厚, 1998",
     "李涛和邬志辉 (2015)": "李涛和邬志辉, 2015",
     "李涛和邬志辉, 2015": "李涛和邬志辉, 2015",
     "李瑾 (2012)": "李瑾, 2012",
@@ -35977,6 +35983,8 @@
     "李锋亮, 2006": "李锋亮, 2006",
     "李锋亮和王瑜琪 (2021)": "李锋亮和王瑜琪, 2021",
     "李锋亮和王瑜琪, 2021": "李锋亮和王瑜琪, 2021",
+    "李零 (2007)": "李零, 2007",
+    "李零, 2007": "李零, 2007",
     "李雷和李倩 (2023)": "李雷和李倩, 2023",
     "李雷和李倩, 2023": "李雷和李倩, 2023",
     "李靖华等 (2025)": "李靖华等, 2025",
@@ -35993,6 +36001,8 @@
     "杜瑞军, 2021": "杜瑞军, 2021",
     "杜育红和赵冉 (2018)": "杜育红和赵冉, 2018",
     "杜育红和赵冉, 2018": "杜育红和赵冉, 2018",
+    "杨伯峻 (1980)": "杨伯峻, 1980",
+    "杨伯峻, 1980": "杨伯峻, 1980",
     "杨善华和孙飞宇 (2005)": "杨善华和孙飞宇, 2005",
     "杨善华和孙飞宇, 2005": "杨善华和孙飞宇, 2005",
     "杨小微等 (2019)": "杨小微等, 2019",
@@ -36541,6 +36551,8 @@
     "钱春琳等, 2025": "钱春琳等, 2025",
     "钱晓烨等 (2010)": "钱晓烨等, 2010",
     "钱晓烨等, 2010": "钱晓烨等, 2010",
+    "钱穆 (1963)": "钱穆, 1963",
+    "钱穆, 1963": "钱穆, 1963",
     "闫广芬和杜剑涛 (2022)": "闫广芬和杜剑涛, 2022",
     "闫广芬和杜剑涛, 2022": "闫广芬和杜剑涛, 2022",
     "闵尊涛等 (2018)": "闵尊涛等, 2018",
@@ -286612,6 +286624,21 @@
       "seen_in": [],
       "title": "Relationship of diagnostic-cooperative teaching approach to mathematics achievement and personal-social adjustment of inner city intermediate students"
     },
+    "Wilson, 1993": {
+      "aliases": [
+        "Wilson, 1993",
+        "Wilson (1993)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wilson, 1993"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/chinese-philosophy/Four Sprouts.md"
+      ],
+      "title": "The Moral Sense"
+    },
     "Wilson, 1994": {
       "aliases": [
         "Wilson, 1994",
@@ -302542,6 +302569,21 @@
       ],
       "title": ""
     },
+    "易中天, 2009": {
+      "aliases": [
+        "易中天, 2009",
+        "易中天 (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "易中天, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch06.md"
+      ],
+      "title": "先秦诸子百家争鸣"
+    },
     "是由, 2009": {
       "aliases": [
         "是由, 2009",
@@ -303072,6 +303114,21 @@
       ],
       "title": "中国古代思想史论"
     },
+    "李泽厚, 1998": {
+      "aliases": [
+        "李泽厚, 1998",
+        "李泽厚 (1998)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "李泽厚, 1998"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch06.md"
+      ],
+      "title": "论语今读"
+    },
     "李涛和邬志辉, 2015": {
       "aliases": [
         "李涛和邬志辉, 2015",
@@ -303286,6 +303343,21 @@
       ],
       "title": "研究生教育在创新驱动经济增长中的作用"
     },
+    "李零, 2007": {
+      "aliases": [
+        "李零, 2007",
+        "李零 (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "李零, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch06.md"
+      ],
+      "title": "丧家狗"
+    },
     "李雷和李倩, 2023": {
       "aliases": [
         "李雷和李倩, 2023",
@@ -303408,6 +303480,21 @@
         "wiki/theories/political-economy-geopolitics/Capital-Skill Complementarity.md"
       ],
       "title": "教育在经济增长中的作用：要素积累、效率提升抑或资本互补？"
+    },
+    "杨伯峻, 1980": {
+      "aliases": [
+        "杨伯峻, 1980",
+        "杨伯峻 (1980)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "杨伯峻, 1980"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch06.md"
+      ],
+      "title": "论语译注"
     },
     "杨善华和孙飞宇, 2005": {
       "aliases": [
@@ -307548,6 +307635,21 @@
         "wiki/arguments/journal-articles/Education and Economy/Argument_Zong_Fan_Wang_2026_EduEcon.md"
       ],
       "title": "人力资本对我国区域创新及经济增长的影响——基于空间计量的实证研究"
+    },
+    "钱穆, 1963": {
+      "aliases": [
+        "钱穆, 1963",
+        "钱穆 (1963)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "钱穆, 1963"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch06.md"
+      ],
+      "title": "论语新解"
     },
     "闫广芬和杜剑涛, 2022": {
       "aliases": [
