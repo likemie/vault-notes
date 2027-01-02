@@ -277,6 +277,16 @@
     ]
   },
   {
+    "title": "Eight Villainies and Ten Faults",
+    "type": "concept",
+    "path": "wiki/concepts/chinese-philosophy/Eight Villainies and Ten Faults.md",
+    "aliases": [
+      "八奸十过",
+      "八奸",
+      "十过"
+    ]
+  },
+  {
     "title": "Establishing One's Will",
     "type": "concept",
     "path": "wiki/concepts/chinese-philosophy/Establishing One's Will.md",
@@ -602,6 +612,19 @@
       "以天下为己任",
       "taking on the weight of the world",
       "taking the world upon oneself"
+    ]
+  },
+  {
+    "title": "The Art of War",
+    "type": "concept",
+    "path": "wiki/concepts/chinese-philosophy/The Art of War.md",
+    "aliases": [
+      "孙子兵法",
+      "Art of War",
+      "兵形象水",
+      "将帅五危",
+      "五危",
+      "不可胜在己"
     ]
   },
   {

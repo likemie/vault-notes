@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 26
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 36
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "c. 280 BCE"
 died: "233 BCE"
 lifespan: "c. 280 BCE – 233 BCE"
@@ -28,9 +28,15 @@ related_concepts:
   - "[[Impartial Love]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Sage]]"
+  - "[[Tiandao]]"
+  - "[[The Doctrine of the Mean]]"
+  - "[[Xing and Wei]]"
   - "[[Junzi]]"
+  - "[[Tianming]]"
+  - "[[Benevolent Governance]]"
   - "[[Ritual Propriety]]"
   - "[[Shangtong]]"
+  - "[[Rule of Virtue and Rule of Law]]"
 related_theories:
   - "[[Utilitarianism]]"
 related_methods: []
@@ -43,6 +49,8 @@ related_persons:
   - "[[Zhuangzi]]"
   - "[[Confucianism]]"
   - "[[Confucius]]"
+  - "[[King Hui of Liang]]"
+  - "[[Shang Yang]]"
   - "[[Zigong]]"
   - "[[Mencius]]"
   - "[[Mohism]]"
@@ -52,6 +60,8 @@ related_arguments:
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
@@ -95,19 +105,19 @@ updated: 2027-01-02
 > > 事在四方，要在中央。[[Sage|圣人]]执要，四方来效。……明君无为于上，群臣竦（悚）惧乎下。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 60)]]
 
 > [!person-thesis] 主张四｜以利益最大化取代仁义忠孝，借刑德“二柄”与“势术法”维护君权至上
-> 韩非将历史演进概括为“上古竞于道德，中世逐于智谋，当今争于气力”，指出战国时代人际与国际关系皆归结为赤裸裸的利益争夺，连亲生父子兄弟亦可相残（楚成王为子逼死、齐桓公杀兄），因此仁义道德与君仁臣忠皆无效用。韩非借法家卜皮劝诫梁惠王“慈惠亡国”（有过不罪、无功受赏）之例，断言只要协调君主称霸与臣下富贵的利益最大化，便能“君不仁，臣不忠，则可以霸王矣”。为防止臣下觊觎王冠，韩非系统提出[[Fa Shu Shi|两面三刀]]之术：以赏罚（刑德二柄）威胁利诱，以威势立威、以暗藏心底的权术“潜御群臣”、以公之于众的法规“一民之轨”，服务于君权至上与君主唯一，其体系中全无民权位置。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 88–92)]]
+> 韩非将历史演进概括为“上古竞于道德，中世逐于智谋，当今争于气力”，指出战国时代人际与国际关系皆归结为赤裸裸的利益争夺，连亲生父子兄弟亦可相残（楚成王为子逼死、齐桓公杀兄），因此仁义道德与君仁臣忠皆无效用。韩非借法家卜皮劝诫[[King Hui of Liang|梁惠王]]“慈惠亡国”（有过不罪、无功受赏）之例，断言只要协调君主称霸与臣下富贵的利益最大化，便能“君不仁，臣不忠，则可以霸王矣”。为防止臣下觊觎王冠，韩非系统提出[[Fa Shu Shi|两面三刀]]之术：以赏罚（刑德二柄）威胁利诱，以威势立威、以暗藏心底的权术“潜御群臣”、以公之于众的法规“一民之轨”，服务于君权至上与君主唯一，其体系中全无民权位置。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 88–92)]]
 >
 > > [!thesis-quote] 《韩非子·五蠹》《韩非子·六反》（易中天转引）
 > > 上古竞于道德，中世逐于智谋，当今争于气力。……君不仁，臣不忠，则可以霸王矣！[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 89–90)]]
 
 > [!person-thesis] 主张五｜人心险恶且生存如在丛林，唯靠防范身边人的八奸十过之术与制度之法
-> 与其师[[Xunzi|荀子]]乐观主张制天命而用之相反，韩非认定真正难对付的是居心叵测、笑里藏刀的身边人，无论王侯还是草民皆置身丛林。韩非在《内储说下》中连举晋文公烤肉缠发（厨师磕头自陈三死罪脱险）、楚怀王宠姬遭王后郑袖构陷割鼻、燕人李季捉奸反被浇狗血三则惨剧，指出老子示弱、庄子逍遥、孔子中庸、荀子自强皆难保身，生存之道唯在防范。《韩非子》由此系统总结人臣欺君窃国的八奸与人君丧权失位的十过之术，并进一步强调比权术更根本的是作为制度的法。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 165–169)]]
+> 与其师[[Xunzi|荀子]]乐观主张[[Tiandao|制天命而用之]]相反，韩非认定真正难对付的是居心叵测、笑里藏刀的身边人，无论王侯还是草民皆置身丛林。韩非在《内储说下》中连举晋文公烤肉缠发（厨师磕头自陈三死罪脱险）、楚怀王宠姬遭王后郑袖构陷割鼻、燕人李季捉奸反被浇狗血三则惨剧，指出老子示弱、庄子逍遥、孔子[[The Doctrine of the Mean|中庸]]、荀子自强皆难保身，生存之道唯在防范。《韩非子》由此系统总结人臣欺君窃国的八奸与人君丧权失位的十过之术，并进一步强调比权术更根本的是作为制度的法。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 165–169)]]
 >
 > > [!thesis-quote] 《韩非子·内储说下》（易中天转述）
 > > 人心险恶。人，是世界上最可怕的动物。如果不明白这一点，你的死期就在眼前。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, p. 167)]]
 
 > [!person-thesis] 主张六｜人性本恶且人是靠不住的，治国唯靠严刑峻法的法治三原则与斗争哲学
-> 在其师[[Xunzi|荀子]]承认人性有恶的临界点上再进一步，韩非以弥子瑕与卫灵公、郑武公伐胡、卫国夫妻祷告、父母重男轻女、王后太子盼君死、吴起吮疽、马车铺与棺材铺、伯乐相马等一系列故事，揭示一切人际关系皆以趋利避害和“计算之心”为底色（“君臣之交，计也”），从而确立“人性本恶”与“冰炭不同器而久”的斗争哲学方法论。既然人靠不住、自觉行善者境内不什数，便须以制度防止作恶：韩非提出赏莫如厚而信、罚莫如重而必、法莫如一而固的[[Rule of Virtue and Rule of Law|法治三原则]]，进而主张以法为教、以吏为师、以斩首为勇，把国民塑造成服从王法的“王资”。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, pp. 172–175, 186–194, 197)]]
+> 在其师[[Xunzi|荀子]]承认[[Xing and Wei|人性有恶]]的临界点上再进一步，韩非以弥子瑕与卫灵公、郑武公伐胡、卫国夫妻祷告、父母重男轻女、王后太子盼君死、吴起吮疽、马车铺与棺材铺、伯乐相马等一系列故事，揭示一切人际关系皆以趋利避害和“计算之心”为底色（“君臣之交，计也”），从而确立“人性本恶”与“冰炭不同器而久”的斗争哲学方法论。既然人靠不住、自觉行善者境内不什数，便须以制度防止作恶：韩非提出赏莫如厚而信、罚莫如重而必、法莫如一而固的法治三原则，进而主张以法为教、以吏为师、以斩首为勇，把国民塑造成服从王法的“王资”。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, pp. 172–175, 186–194, 197)]]
 >
 > > [!thesis-quote] 《韩非子·显学》《韩非子·饰邪》《韩非子·五蠹》（易中天转引）
 > > 恃人之为吾善也，境内不什数；用人不得为非，一国可使齐。……君以计畜臣，臣以计事君。君臣之交，计也。……赏莫如厚而信，使民利之；罚莫如重而必，使民畏之；法莫如一而固，使民知之。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, pp. 188–189, 193)]]
@@ -115,7 +125,7 @@ updated: 2027-01-02
 ---
 
 > [!influence-path] 影响路径
-> - **时代思潮路径** 从商鞅到韩非，法家在战国晚期由贵族[[Junzi|君子]]时代转向平民小人时代的过程中后来居上，成为功利主义与实用主义主旋律的代言人。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 38)]]
+> - **时代思潮路径** 从[[Shang Yang|商鞅]]到韩非，法家在战国晚期由贵族[[Junzi|君子]]时代转向平民小人时代的过程中后来居上，成为功利主义与实用主义主旋律的代言人。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 38)]]
 > - **思想渊源路径** 与[[Zhuangzi|庄子]]同承老子思想源头而朝相反方向流淌，形成狭义法家；在重实用、讲功利层面上与[[Mozi|墨子]]相互同情。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 33, 36)]]
 
 > [!evidence-grid-a] 相关研究索引
@@ -124,11 +134,11 @@ updated: 2027-01-02
 ---
 
 > [!person-network] 关系网络
-> - **师承** [[Xunzi|荀子]] — 师承战国晚期儒家大师荀子，却反转其制天命的乐观自然观，转向丛林防人与法治制度。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 165–169)]]
+> - **师承** [[Xunzi|荀子]] — 师承战国晚期儒家大师荀子，却反转其制[[Tianming|天命]]的乐观自然观，转向丛林防人与法治制度。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 165–169)]]
 > - **核心批判对象** [[Confucius|孔子]] — 韩非以内容与形式矛盾论否定仁爱与礼乐，与孔子和[[Zigong|子贡]]的内容与形式统一论针锋相对。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 34–36)]]
 > - **功利实用同道与论敌** [[Mozi|墨子]] — 墨法立场对立却共享功利主义与实用主义，韩非曾为《墨子》重实用而质朴辩护，但否定兼爱的治国实效。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 36–38)]]
 > - **同源分流与权谋转化者** [[Laozi|老子]]、[[Zhuangzi|庄子]] — 韩非从老子的弱者权谋中结出强者权谋与中央集权果实，与沿老子另一分支走向无政府自由的庄子形成鲜明分流。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 33)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 57–61)]]
-> - **君权与民权对立面** [[Mencius|孟子]] — 韩非主张霸道与君权至上，孟子主张王道仁政与民权高于君权，二人如同一枚硬币的正反两面。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 86, 89, 105)]]
+> - **君权与民权对立面** [[Mencius|孟子]] — 韩非主张霸道与君权至上，孟子主张[[Benevolent Governance|王道仁政]]与民权高于君权，二人如同一枚硬币的正反两面。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 86, 89, 105)]]
 
 ---
 

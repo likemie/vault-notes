@@ -10,22 +10,36 @@ aliases:
 summary: "荀子将人性拆分为先天自然属性（性，属恶）与后天社会属性（伪，属善）的双重结构，并提出化性起伪，主张通过礼义教化、君权与法度以社会性改造自然性。"
 type: concept
 domain: "chinese-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 14
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - region/china
   - field/chinese-philosophy
   - theme/chinese-philosophy
   - theme/moral-psychology
-related_concepts: []
+related_concepts:
+  - "[[Four Sprouts]]"
+  - "[[Sage]]"
+  - "[[Fa Shu Shi]]"
+  - "[[Tiandao]]"
+  - "[[Ritual Propriety]]"
+  - "[[Rule of Virtue and Rule of Law]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Xunzi]]"
+  - "[[Mencius]]"
+  - "[[Han Fei]]"
+  - "[[Legalism]]"
+  - "[[Confucianism]]"
+related_facts:
+  - "[[Hundred Schools of Thought]]"
+related_arguments:
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
 created: 2027-01-02
@@ -40,13 +54,13 @@ updated: 2027-01-02
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 将自然天性（性）与人为教化（伪）作分析性切割，确立“恶来自性、善来自伪”的双层人性结构。
 > - **用途** 解释仁义道德与向善之心的后天来源，填补[[Mencius|孟子]][[Four Sprouts|四端]]说既否认自然天性为人性、又主张善端“我固有之”的逻辑缺口。
-> - **边界** 荀子主张“人性有恶”（自然属性恶、社会属性善），区别于[[Han Fei|韩非]]彻底否定善的“人性本恶”；同时，将恶视作先天存在也使荀子走向圣人设君权、礼义、法度、刑罚的治理路径。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, pp. 183–185)]]
+> - **边界** 荀子主张“人性有恶”（自然属性恶、社会属性善），区别于[[Han Fei|韩非]]彻底否定善的“人性本恶”；同时，将恶视作先天存在也使荀子走向[[Sage|圣人]]设君权、礼义、法度、刑罚的治理路径。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, pp. 183–185)]]
 
 > [!citation-card|notitle] 关键表述
 > 孟子的人性论，是“人性向善”，不是“人性本善”。荀子的人性论，也是“人性有恶”，而不是“人性本恶”。本恶，是韩非的主张，不是荀子的。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, p. 183)]]
 
 > [!boundary]- 概念边界
-> - 区别于[[Four Sprouts|孟子人性向善]] — 孟子将善视作人性中固有的倾向（如水之就下），主张积极引导与养护；荀子将恶视作先天的自然属性（如火须防范），主张后天改造与镇压。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, pp. 179–180, 184)]]
+> - 区别于孟子人性向善 — 孟子将善视作人性中固有的倾向（如水之就下），主张积极引导与养护；荀子将恶视作先天的自然属性（如火须防范），主张后天改造与镇压。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, pp. 179–180, 184)]]
 > - 区别于[[Han Fei|韩非]]人性本恶 — 荀子在“性”之外保留了向善且能胜恶的“伪”，普通人仍可通过化性起伪成为禹；韩非则跨过“人性有恶”的临界点，认定人性本恶、人际唯利是图。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, pp. 183–188)]]
 
 ---
@@ -69,8 +83,8 @@ updated: 2027-01-02
 
 ---
 
-> [!concept-proposition] 命题一｜性伪之分填补了孟子人性论的逻辑漏洞，却也在承认人性有恶的临界点上开启了通向法家集权的通道
-> **人性双层结构与儒法转折** 围绕先秦儒家如何既论证道德的人性依据又解释现实之恶，荀子通过切割自然性与社会性完成了儒学内部修补，同时在治理手段上为学生韩非提供了转折跳板。
+> [!concept-proposition] 命题一｜性伪之分填补了孟子人性论的逻辑漏洞，却也在承认人性有恶的临界点上开启了通向[[Legalism|法家]]集权的通道
+> **人性双层结构与儒法转折** 围绕先秦[[Confucianism|儒家]]如何既论证道德的人性依据又解释现实之恶，荀子通过切割自然性与社会性完成了儒学内部修补，同时在治理手段上为学生韩非提供了转折跳板。
 
 > [!claim] 易中天
 > **从修补孟子漏洞到孕育法家集权** 易中天指出，孟子在反驳告子时主张谈人性须谈社会性而非动物天性，却又宣称恻隐、羞恶、恭敬、是非四心“我固有之、非由外铄”，留下了社会性何以天生的逻辑漏洞。荀子以性伪之分堵住这一缺口：将善归于后天教化的社会属性（伪），将恶归于先天自然属性（性），从而提出“人性有恶”与“化性起伪”，在“涂之人可以为禹”处与孟子殊途同归。然而，荀子一旦承认人性中存在先天之恶，便将治国视为防范与改造恶的战斗，转而依靠圣人设立君权、礼义、法度与刑罚，使专制集权与法家治术呼之欲出；学生韩非在此临界点上再跨一步，遂由“人性有恶”质变为“人性本恶”。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, pp. 181–186)]]

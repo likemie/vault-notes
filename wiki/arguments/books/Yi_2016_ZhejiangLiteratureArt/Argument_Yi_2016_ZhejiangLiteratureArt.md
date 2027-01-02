@@ -10,9 +10,9 @@ title: "Argument_Yi_2016_ZhejiangLiteratureArt"
 argument_key: "Argument_Yi_2016_ZhejiangLiteratureArt"
 argument_display_title: "百家争鸣"
 argument_kind: "book"
-argument_related_count: 28
-argument_related_level: 2
-argument_related_stars: "⭐⭐"
+argument_related_count: 39
+argument_related_level: 3
+argument_related_stars: "💎"
 argument_related_color: "#ede9fe"
 book_title: "百家争鸣"
 publication_place: "杭州"
@@ -42,6 +42,14 @@ related_concepts:
   - "[[Minggui]]"
   - "[[Tianming]]"
   - "[[Usefulness of the Useless]]"
+  - "[[Weakness Overcoming Strength]]"
+  - "[[Qiwulun]]"
+  - "[[Xiaoyaoyou]]"
+  - "[[The Doctrine of the Mean]]"
+  - "[[Tiandao]]"
+  - "[[Four Sprouts]]"
+  - "[[Xing and Wei]]"
+  - "[[Rule of Virtue and Rule of Law]]"
 related_persons:
   - "[[Zhuangzi]]"
   - "[[Han Fei]]"
@@ -51,6 +59,7 @@ related_persons:
   - "[[Yang Zhu]]"
   - "[[Hui Shi]]"
   - "[[Confucius]]"
+  - "[[Sunzi]]"
   - "[[Xunzi]]"
 related_facts:
   - "[[Hundred Schools of Thought]]"
@@ -59,6 +68,8 @@ related_arguments:
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06]]"
 status: draft
 created: 2027-01-01
 updated: 2027-01-02

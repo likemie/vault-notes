@@ -10,7 +10,7 @@ aliases:
 summary: "韩非为护持君主王冠与君权至上而构建的法家治术体系，以赏罚（刑德二柄）为“两面”，以威势立威、权术驭臣、法规制民为“三刀”，旨在将臣民塑造成服从君主的蜂蚁社会。"
 type: concept
 domain: "chinese-philosophy"
-related_count: 15
+related_count: 17
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[People Above the Ruler]]"
   - "[[Wu Wei]]"
   - "[[Shangtong]]"
+  - "[[Rule of Virtue and Rule of Law]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -40,6 +41,7 @@ related_facts:
 related_arguments:
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft

@@ -11,9 +11,9 @@ subtype: event
 region: china
 fact_region: "china"
 fact_kind: "event"
-fact_related_count: 36
-fact_related_level: 3
-fact_related_stars: "💎"
+fact_related_count: 46
+fact_related_level: 4
+fact_related_stars: "💎⭐"
 fact_related_color: "#fef3c7"
 tags:
   - region/china
@@ -28,16 +28,23 @@ related_concepts:
   - "[[Benevolence]]"
   - "[[Impartial Love]]"
   - "[[Wu Wei]]"
+  - "[[Tiandao]]"
+  - "[[Xing and Wei]]"
   - "[[People Above the Ruler]]"
   - "[[Dazhangfu]]"
   - "[[Tianming]]"
+  - "[[The Doctrine of the Mean]]"
   - "[[Shangtong]]"
   - "[[Minggui]]"
   - "[[Yang Zhu's Doctrine of Private Rights]]"
   - "[[Datong]]"
+  - "[[Weakness Overcoming Strength]]"
   - "[[Usefulness of the Useless]]"
+  - "[[Qiwulun]]"
+  - "[[Xiaoyaoyou]]"
   - "[[Fa Shu Shi]]"
   - "[[Ritual Propriety]]"
+  - "[[Rule of Virtue and Rule of Law]]"
 related_theories:
   - "[[Utilitarianism]]"
 related_methods: []
@@ -55,10 +62,13 @@ related_persons:
   - "[[Mohism]]"
   - "[[Daoism]]"
   - "[[Yang Zhu]]"
+  - "[[Sunzi]]"
   - "[[Hui Shi]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
@@ -84,7 +94,7 @@ updated: 2027-01-02
 > [!dev-timeline] 事件推进历程
 > - **轴心时代第一阶段 — 孔子立说** [[Confucius|孔子]]在周制衰微之际以仁爱与礼乐为药方，奠定[[Confucianism|儒家]]纲领，成为后续诸子继承与挑战的共同焦点。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10–12, 19)]]
 > - **轴心时代第二阶段 — 儒墨道交锋** [[Mozi|墨子]]率先反孔并提出[[Impartial Love|兼爱]]，《老子》成书并承前启后，[[Mencius|孟子]]捍卫儒家仁爱，[[Zhuangzi|庄子]]则一并否定儒墨救世道德，主张[[Wu Wei|无为]]与不救才有救。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 25–33)]]
-> - **轴心时代第三阶段 — 战国晚期[[Legalism|法家]]后来居上与制度人性终局** 在古希腊退出轴心舞台后，中国仍有[[Xunzi|荀子]]与[[Han Fei|韩非]]推进争鸣：荀子针对孔孟避谈天道与人性的缺口出面算总账，以[[Tiandao|天道自为]]确立君子自强，并以[[Xing and Wei|性伪之分]]界定人性有恶；韩非则举起严刑峻法的庶人剑，推进至人性本恶与[[Rule of Virtue and Rule of Law|法治三原则]]，凭借霸道契合秦汉转型而暂时胜出，后世遂形成兼取儒法、杂用王霸的格局。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 37–38)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 161–169)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, pp. 182–198)]]
+> - **轴心时代第三阶段 — 战国晚期[[Legalism|法家]]后来居上与制度人性终局** 在古希腊退出轴心舞台后，中国仍有[[Xunzi|荀子]]与[[Han Fei|韩非]]推进争鸣：荀子针对孔孟避谈[[Tiandao|天道]]与人性的缺口出面算总账，以[[Tiandao|天道自为]]确立君子自强，并以[[Xing and Wei|性伪之分]]界定人性有恶；韩非则举起严刑峻法的庶人剑，推进至人性本恶与法治三原则，凭借霸道契合秦汉转型而暂时胜出，后世遂形成兼取儒法、杂用王霸的格局。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 37–38)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 161–169)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, pp. 182–198)]]
 
 ---
 

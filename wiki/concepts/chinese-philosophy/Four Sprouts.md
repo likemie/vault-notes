@@ -4,13 +4,14 @@ aliases: ["四端", "siduan", "four beginnings"]
 summary: "孟子提出的性善论基础，四种先天的道德萌芽，恻隐之心，羞恶之心，辞让之心，是非之心，为修身提供人性论依据"
 type: concept
 domain: "chinese-philosophy"
-related_count: 9
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 12
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags: ["region/china", "theory/confucianism", "field/chinese-philosophy", "theme/moral-psychology"]
 related_concepts:
   - "[[Self-Cultivation]]"
+  - "[[Xing and Wei]]"
   - "[[Sage]]"
   - "[[Tiandao]]"
 related_theories:
@@ -20,10 +21,12 @@ related_methods: []
 related_persons:
   - "[[Mencius]]"
   - "[[Confucius]]"
+  - "[[Xunzi]]"
   - "[[Wang Yangming]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Li_2012_Cambridge]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06]]"
 confidence: medium
 status: draft
 created: 2026-05-25

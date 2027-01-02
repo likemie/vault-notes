@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 41
+person_related_count: 43
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Ritual Propriety]]"
   - "[[People Above the Ruler]]"
   - "[[Dazhangfu]]"
+  - "[[Xing and Wei]]"
   - "[[Multiculturalism]]"
   - "[[Discourse]]"
   - "[[Impartial Love]]"
@@ -57,8 +58,8 @@ related_persons:
   - "[[King Hui of Liang]]"
   - "[[Mohism]]"
   - "[[King Xuan of Qi]]"
-  - "[[Wang Yangming]]"
   - "[[Xunzi]]"
+  - "[[Wang Yangming]]"
   - "[[Mozi]]"
   - "[[Legalism]]"
   - "[[Han Fei]]"
@@ -70,6 +71,7 @@ related_arguments:
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: high
 status: active

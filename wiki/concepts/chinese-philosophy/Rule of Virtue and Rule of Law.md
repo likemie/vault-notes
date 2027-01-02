@@ -10,22 +10,37 @@ aliases:
 summary: "先秦儒家德治（礼治）与法家法治（刑治）围绕治国根本手段展开的持续争论，聚焦羞耻自律与赏罚威慑的实效分歧、法家立法精神的专制局限，以及后世兼取儒法与现代以法治国、以德育人的分野。"
 type: concept
 domain: "chinese-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 15
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - region/china
   - field/chinese-philosophy
   - theme/chinese-philosophy
   - theme/political-philosophy
-related_concepts: []
+related_concepts:
+  - "[[Xing and Wei]]"
+  - "[[Fa Shu Shi]]"
+  - "[[Student Attitude]]"
+  - "[[Benevolent Governance]]"
+  - "[[Ritual Propriety]]"
+  - "[[Critical Junctures]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Confucianism]]"
+  - "[[Legalism]]"
+  - "[[Confucius]]"
+  - "[[Han Fei]]"
+  - "[[Mencius]]"
+  - "[[Xunzi]]"
+related_facts:
+  - "[[Hundred Schools of Thought]]"
+related_arguments:
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
 created: 2027-01-02
@@ -39,7 +54,7 @@ updated: 2027-01-02
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 对比依靠道德引导与礼仪规范培养羞耻自律（不想作恶），与依靠厚赏重罚及公开刑律迫使民众服从（不敢作恶）的两种治理逻辑。
-> - **用途** 透视人性假设（人性向善、人性有恶、人性本恶）如何直接转化为不同的国家制度方案，并识别古代刑治与现代法治的本质差异。
+> - **用途** 透视人性假设（人性向善、[[Xing and Wei|人性有恶]]、人性本恶）如何直接转化为不同的国家制度方案，并识别古代刑治与现代法治的本质差异。
 > - **边界** 先秦“法治”属于服务君主专制的王法与刑治，区别于现代以制约公权与保障权利为根基的法治；先秦“德治”依托宗法礼制，缺乏现代公共治理的操作性。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, pp. 192–194)]]
 
 > [!citation-card|notitle] 关键表述
@@ -54,11 +69,11 @@ updated: 2027-01-02
 > [!tension-table|notitle] 孔子德治（礼治） vs 韩非法治（刑治）
 > | 维度 | [[Confucius\|孔子]]（德治／礼治） | [[Han Fei\|韩非]]（法治／刑治） |
 > |---|---|---|
-> | **治理手段** | 道之以德，齐之以礼（道德引导与礼仪规范） | 道之以政，齐之以刑；赏罚两面与势术法三刀 |
+> | **治理手段** | 道之以德，齐之以礼（道德引导与礼仪规范） | 道之以政，齐之以刑；赏罚两面与[[Fa Shu Shi\|势术法]]三刀 |
 > | **心理机制** | 有耻且格（培养羞耻心与自觉遵守道德律令，不想作恶） | 利之与畏之（以厚赏与重罚对应人性趋利避害，不敢作恶） |
-> | **法律公开态度** | 反对晋国铸刑鼎，担忧“民在鼎矣，何以尊贵”，以护持尊尊礼治 | 主张“法莫如显”“使民知之”，执法统一且立法持久公开 |
+> | **法律公开[[Student Attitude\|态度]]** | 反对晋国铸刑鼎，担忧“民在鼎矣，何以尊贵”，以护持尊尊礼治 | 主张“法莫如显”“使民知之”，执法统一且立法持久公开 |
 > | **人性前提** | 相信道德教化可行，[[Mencius\|孟子]]进一步确立人性向善 | 认定人性本恶，自觉行善者“境内不什数” |
-> | **终极局限** | 依托宗法君主之德（王道），缺乏现代制度可操作性 | 立法精神服务君主专制（王法），以法为教、以吏为师，视民为“王资”（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06\|易中天, 2016, pp. 191–194]]） |
+> | **终极局限** | 依托宗法君主之德（[[Benevolent Governance\|王道]]），缺乏现代制度可操作性 | 立法精神服务君主专制（王法），以法为教、以吏为师，视民为“王资”（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06\|易中天, 2016, pp. 191–194]]） |
 
 ---
 
@@ -91,7 +106,7 @@ updated: 2027-01-02
 > | [[Fa Shu Shi]] | 概念 | 韩非两面三刀治术与法治三原则共同构成先秦刑治的核心制度工具 |
 > | [[Ritual Propriety]] | 概念 | 儒家德治得以落地的礼仪规范与尊尊制度基础 |
 > | [[Benevolent Governance]] | 概念 | 儒家以德治国、行王道仁政的政治理想表达 |
-> | [[Xing and Wei]] | 概念 | 荀子兼采礼义教化与君权法度刑罚，成为德治向法治过渡的关键节点 |
+> | [[Xing and Wei]] | 概念 | [[Xunzi\|荀子]]兼采礼义教化与君权法度刑罚，成为德治向法治过渡的[[Critical Junctures\|关键节点]] |
 > | [[Confucius]] | 人物 | 反对晋国铸刑鼎、提出“道之以德，齐之以礼，有耻且格”的德治开创者 |
 > | [[Han Fei]] | 人物 | 提出法治三原则与“以法为教、以吏为师”的先秦刑治集大成者 |
 > | [[Confucianism]] | 学派 | 主张德治与王道，秦汉后与法家共同构成历朝治术的台前红脸 |
