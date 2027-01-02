@@ -78,6 +78,11 @@ updated: 2027-01-02
 
 ---
 
+> [!warning|limits] 适用局限
+> 易中天指出，逍遥游代表庄子对自由的价值追求，但庄子对自由的理解存在根本局限：自由属于制度与社会建构，而无从归结为天赋或自然界自带的属性；以率性为自由、以天然为平等，在缺乏制度保障的现实中最终既无自由也无平等。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, p. 199)]]
+
+---
+
 > [!entry-map] 条目关联
 > | 条目 | 类型 | 关系 |
 > |---|---|---|
@@ -88,4 +93,4 @@ updated: 2027-01-02
 > | [[Daoism]] | 学派 | 先秦道家内部与老子权谋生存路径并行的自由精神脉络 |
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五章]]以两种活法两种道对比庄子逍遥游与老子为之下，展现庄子拒绝伪装与头衔符号的自由生活观。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五章]]对比庄子逍遥游与老子为之下，在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|第六章]]指出以率性为自由缺乏制度保障的局限。

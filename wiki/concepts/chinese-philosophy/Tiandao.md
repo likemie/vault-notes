@@ -79,7 +79,7 @@ updated: 2027-01-02
 > - **老子的无情天道与刍狗之喻** 刍狗兼有草与狗、祭祀牺牲（刍豢）及草扎刍灵三解，皆极轻贱；天地创造万物却漠然视之，说明天下之至柔，驰骋天下之至坚纯属客观规律，天将救之，以慈卫之源于规律使然，以为天道有情纯属自作多情。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 152–153)]]
 > - **荀子的天行有常与天地人三常** 《荀子·天论》指出，自然界不因尧而存、不因桀而亡，天不因人怕冷而取消冬季，地不因人怕远而缩减辽阔，君子亦不因小人聒噪而停止行动，由此确立天有常道矣，地有常数矣，君子有常体矣。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 162–163)]]
 > - **敬其在己者的君子自强** 君子与小人的分水岭在于君子敬其在己者（尊重自身不懈努力）、小人慕其在天者（空盼自然恩赐）；荀子的生存之道是自力更生与奋发图强，后来凝结为《周易·乾卦·象辞》天行健，君子以自强不息的民族精神。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 163–164)]]
-> - **制天命而用之的积极自然观** 荀子进一步提出大天而思之，孰与物畜而制之；从天而颂之，孰与制天命而用之；望时而待之，孰与应时而使之，主张人类可以控制、利用并役使自然，成为世界的主人。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, p. 165)]]
+> - **制天命而用之的积极自然观** 荀子进一步提出大天而思之，孰与物畜而制之；从天而颂之，孰与制天命而用之；望时而待之，孰与应时而使之，主张人类可以控制、利用并役使自然，成为世界的主人[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, p. 165)]]。这种人定胜天的天论与其[[Xing and Wei|化性起伪]]的人论高度统一：既然人能战胜自然，便能以社会性（伪）改造恶的天性（性）[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, pp. 183–184)]]。
 
 ---
 
@@ -105,9 +105,10 @@ updated: 2027-01-02
 > | [[Weakness Overcoming Strength]] | 概念 | 老子以无情天道为柔弱胜刚强和正言若反的客观依据（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天, 2016, pp. 152–153, 159–160]]） |
 > | [[Wu Wei]] | 概念 | 老子由天地不仁，以万物为刍狗推出君主无为而民自治（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天, 2016, pp. 153–154]]） |
 > | [[Junzi]] | 概念 | 荀子提出君子有常体与敬其在己者，将天道自为落实为君子自强（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天, 2016, p. 163]]） |
+> | [[Xing and Wei]] | 概念 | 荀子人定胜天的天论与化性起伪中以社会性改造自然性的人论高度统一（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06\|易中天, 2016, pp. 183–184]]） |
 > | [[Laozi]] | 人物 | 提出天地不仁，以万物为刍狗与天道无为 |
 > | [[Xunzi]] | 人物 | 提出天行有常、天道自为与制天命而用之，完成儒家天道观建构 |
 > | [[Confucius]] | 人物 | 侧重人道与天命，未系统讨论天道 |
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五章]]对照老子天道无情无为、孔子不讲天道与荀子天道自为及制天命而用之，揭示自强不息精神的思想来源。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五]]、[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|六章]]对照老子天道无为与荀子天道自为，并说明荀子天论与化性起伪人论的高度统一。

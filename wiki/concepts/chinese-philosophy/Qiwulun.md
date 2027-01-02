@@ -81,6 +81,11 @@ updated: 2027-01-02
 
 ---
 
+> [!warning|limits] 适用局限
+> 易中天指出，齐物论代表庄子对平等的价值追求，与[[Xiaoyaoyou|逍遥游]]的自由主张并立；但在现实层面，以天然为平等的齐物构想无法落地，脱离制度保障而诉诸自然率性，最终只能既无自由也无平等。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, p. 199)]]
+
+---
+
 > [!entry-map] 条目关联
 > | 条目 | 类型 | 关系 |
 > |---|---|---|
@@ -91,4 +96,4 @@ updated: 2027-01-02
 > | [[Daoism]] | 学派 | 先秦道家战国中期转向个体精神自由的核心代表理念 |
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五章]]借鲲鹏燕雀、西施丑女与刍狗之喻阐释庄子齐物论，并将其与老子寡情之道对照。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五章]]借鲲鹏燕雀与刍狗之喻阐释庄子齐物论，在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|第六章]]指出以天然为平等在现实中难以实现的局限。

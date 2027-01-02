@@ -79,8 +79,8 @@ updated: 2027-01-02
 > > [!thesis-quote] 《老子·第三十八章》（易中天转引）
 > > 失道而后德，失德而后仁，失仁而后义，失义而后礼；夫礼者，忠信之薄，而乱之首。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 72)]]
 
-> [!person-thesis] 主张三｜以刚亡弱存、勇于不敢与无情天道构筑弱者生存、大国王道与反战兵道
-> 贯穿《老子》的生存原则是商容舌存齿亡所点破的刚亡而弱存。老子借水之至柔不争（上善若水）与雌性以静胜牡推出大国应像江河下游一样谦恭居下、守持慈、俭、不敢为天下先；在用兵上视兵为不祥之器，以勇于不敢界定大勇若怯，与[[Sunzi|孙子]]专攻空隙的兵法划清界线；并以天地不仁、以万物为刍狗揭示[[Tiandao|天道]]客观无情，由此推导出圣人不管而民自治的君主无为以及正言若反的思维方法。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 139–154, 159–160)]]
+> [!person-thesis] 主张三｜以刚亡弱存、勇于不敢与无情天道构筑弱者生存、大国王道与正言若反方法论
+> 贯穿《老子》的生存原则是商容舌存齿亡所点破的刚亡而弱存。老子借水之至柔不争（上善若水）与雌性以静胜牡推出大国应像江河下游一样谦恭居下、守持慈、俭、不敢为天下先；在用兵上视兵为不祥之器，以勇于不敢界定大勇若怯，与[[Sunzi|孙子]]专攻空隙的兵法划清界线；并以天地不仁、以万物为刍狗揭示[[Tiandao|天道]]客观无情，由此推导出圣人不管而民自治的君主无为以及正言若反的方法论[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 139–154, 159–160)]]。依据祸兮福之所倚，福兮祸之所伏（《第五十八章》）的矛盾互转逻辑，善恶可以在一定条件下相互转化，因此老子不谈人性善恶；而在[[Axial Age|轴心时代]]跨文明坐标中，老子的道仍停留在世俗生活范围，属于中国的伦理学之后而非古希腊的物理学之后[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|(易中天, 2016, pp. 197, 199)]]。
 >
 > > [!thesis-quote] 《老子·第五章》《老子·第七十三章》（易中天转引）
 > > 天地不仁，以万物为刍狗。……勇于敢则杀，勇于不敢则活。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 150, 152)]]
@@ -92,7 +92,7 @@ updated: 2027-01-02
 > - **法家转化路径** 老子面向弱势群体的权谋与君主无为思想被[[Han Fei|韩非]]吸收并改造为中央集权下的强者权谋与无为专制，结出法家果实。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 57–61)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]、[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|第二章]]与[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五章]]分别剖析老子思想分流、无为而治小政府，以及柔弱胜刚强、反战兵道与无情天道。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一]]、[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|二]]、[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|五]]、[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch06|六章]]剖析老子思想分流、无为小政府、柔弱胜刚强、正言若反方法论与伦理学之后定位。
 
 ---
 
