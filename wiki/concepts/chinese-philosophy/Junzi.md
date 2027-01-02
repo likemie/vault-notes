@@ -55,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-22
-updated: 2026-11-14
+updated: 2027-01-02
 ---
 
 ---
@@ -101,6 +101,7 @@ updated: 2026-11-14
 > - **内在宁静与从容创生的行为流露** 君子在自身之中保持宁静安详，面对外界诱惑与逆境处变不惊；其行事是发自内省仁德的自发、从容与富有[[Creativity|创造性]]，有别于受制于外在规训的被动勉强。
 > - **家庭伦理与公民忠诚的链条贯通** 儒家君子将微观家庭孝悌（孝顺父母、忠于家庭、悉心抚幼）与宏观国家政治忠诚紧密连结，构建起从修身、齐家到治国、平天下的同心圆伦理链条。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch18|(Karp & Zamiska, 2025, p. 215)]]
 > - **作为城邦抵御地缘脆弱性的实质道德锚点** 在现代[[Geopolitics|地缘政治]]竞争中，君子品格为小国与面临动荡的社会提供了超越单一财富追逐的[[Hard Belief|硬信念]]，成为抵御外部危机与内部虚无的坚实支柱。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch18|(Karp & Zamiska, 2025, pp. 215–216)]]
+> - **文质彬彬的中庸平衡与敬其在己者的自强常体** 孔子在《论语·雍也》中以文质兼备、不野不史界定君子（文质彬彬，然后君子）；战国晚期[[Xunzi|荀子]]在《天论》中提出君子有常体，以敬其在己者（尊重自身不懈努力）与小人慕其在天者（空盼自然恩赐）划清界线，后续凝结为《周易·乾卦·象辞》天行健、君子以自强不息的精神传统。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 157–158, 163–164)]]
 
 > [!logic-map]- 君子修身与治国理政的逻辑结构
 > ```mermaid
@@ -139,7 +140,8 @@ updated: 2026-11-14
 ---
 
 > [!dev-timeline] 概念演变
-> - **公元前 5 世纪 — [[Confucius|孔子]]重塑君子内涵** [[Confucius|孔子]]打破西周以来君子专指血统贵族（君之子）的旧制，将其改造为任何人皆可通过[[Self-Cultivation|修身]]达到的道德典范。
+> - **公元前 5 世纪 — [[Confucius|孔子]]重塑君子内涵** [[Confucius|孔子]]打破西周以来君子专指血统贵族（君之子）的旧制，将其改造为任何人皆可通过[[Self-Cultivation|修身]]达到的道德典范，并以文质彬彬界定君子的修养分寸。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 157–158)]]
+> - **战国晚期 — [[Xunzi|荀子]]确立君子常体与自强精神** 荀子以[[Tiandao|天道自为]]推出君子有常体与敬其在己者，赋予君子自力更生、奋发图强的品格，深刻影响《易传》天行健、君子以自强不息传统。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 163–164)]]
 > - **宋明时期 — 理学心性修养深化** [[Zhu Xi|朱熹]]、[[Wang Yangming|王阳明]]等理学家将君子之道推向心性本体，强调存天理、灭人欲的内在工夫。
 > - **2012 年 — 文化心理学与角色伦理[[Paradigm|范式]]** [[Argument_Li_2012_Cambridge|Li (2012)]] 结合安乐哲与罗思文的角色伦理学，将君子界定为兼具审美优雅、从容创生与关爱他人的“典范人物”。
 > - **2025 年 — 现代政治哲学与国家治理拓展** [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch18|Karp & Zamiska (2025)]] 结合[[Lee Kuan Yew|李光耀]]新加坡治理经验，将儒家君子阐发为超越[[John Rawls|罗尔斯]]形式[[Value Neutrality|价值中立]]、维系[[Geopolitics|地缘政治]]生存与国家凝聚力的实质性公民美德。
@@ -162,6 +164,18 @@ updated: 2026-11-14
 
 ---
 
+> [!entry-map] 条目关联
+> | 条目 | 类型 | 关系 |
+> |---|---|---|
+> | [[Sage]] | 概念 | 儒家人格谱系中高于君子的至高境界，君子为现实中可企及的道德典范 |
+> | [[Self-Cultivation]] | 概念 | 个体从普通人成长为君子的核心终身修养路径 |
+> | [[The Doctrine of the Mean]] | 概念 | 孔子以文质彬彬、不走极端界定君子修养分寸（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天, 2016, pp. 157–158]]） |
+> | [[Tiandao]] | 概念 | 荀子由天道自为推出君子有常体与敬其在己者的自强精神（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天, 2016, pp. 163–164]]） |
+> | [[Confucius]] | 人物 | 去贵族化重塑君子道德内涵的核心奠定者 |
+> | [[Xunzi]] | 人物 | 以天行有常确立君子常体与自强不息精神的战国儒家大师（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天, 2016, pp. 163–164]]） |
+> | [[Lee Kuan Yew]] | 人物 | 将儒家君子品格确立为现代新加坡国家建设与公民美德锚点 |
+
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Li_2012_Cambridge|Li (2012)]] — 阐析儒家君子作为典范人物的审美[[Self-Cultivation|修身]]维度、角色自如践行与去贵族化演变。
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch18|Karp & Zamiska (2025, Ch. 18)]] — 结合[[Lee Kuan Yew|李光耀]]新加坡治理实践，论证儒家君子美德作为实质道德锚点对超越形式中立与重铸[[Technological Republic|技术共和国]]的不可替代性。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五章]]梳理孔子文质彬彬君子观与荀子君子有常体、敬其在己者的自强精神。

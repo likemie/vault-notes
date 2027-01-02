@@ -168,7 +168,7 @@ updated: 2027-01-02
 > - [[Argument_Schulte_2009_EncuentrosEducacion|Schulte (2009)]] — 记录蔡元培等学者在[[John Dewey|杜威]]访华与 1950 年代批评中对孔子权威符号的跨文化[[Recontextualization|再脉络化]]与反转调用。
 > - [[Argument_Yu_2024_CE|Yu and Zhao (2024)]] — 实证揭示当代 217 册必修教材如何将孔子塑造为中华文化等价物，以及少数民族与信教学生对其男权等级性与人类中心主义的解构。
 > - [[Argument_Ryan_2010_ChineseLearner|Ryan (2010)]] — 剖析政治[[Discourse|话语]]（如新加坡“儒家社会”）对孔子标签的过度泛化与剥离。
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]、[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|第二章]]与[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|第四章]]分别剖析孔子克己复礼、道德中心垂拱而治，以及天命使命观与有为而无求。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一]]、[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|二]]、[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|四]]、[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|五章]]剖析孔子克己复礼、道德垂拱、天命使命，以及人道中庸与以直报怨。
 
 ---
 
@@ -216,6 +216,7 @@ updated: 2027-01-02
 > | [[Benevolence]] | 概念 | 提出仁作为修身的最高道德境界。 |
 > | [[Wu Wei]] | 概念 | 以“为政以德”与北极星隐喻阐发儒家道德中心的垂拱而治。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02\|(易中天, 2016, p. 61)]] |
 > | [[Tianming]] | 概念 | 将天命界定为文明传承与匡正时弊的道义使命，践行有为而无求与不求如愿但求心安。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04\|(易中天, 2016, pp. 123–127)]] |
+> | [[The Doctrine of the Mean]] | 概念 | 立足近处人道提出不走极端（过犹不及、文质彬彬）与不唱高调（以直报怨、以德报德）的中庸之德。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|(易中天, 2016, pp. 157–160)]] |
 > | [[Junzi]] | 概念 | 建立知情意整合的[[Paradigm]]人格。 |
 > | [[Heart and Mind for Wanting to Learn]] | 概念 | 确立好学心高于纯粹知之的情感动能。 |
 > | [[Action Better Than Words]] | 概念 | 提出讷言敏行与语言的社会协调性。 |

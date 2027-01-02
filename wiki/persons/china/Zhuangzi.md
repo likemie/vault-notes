@@ -81,7 +81,7 @@ updated: 2027-01-02
 ---
 
 > [!work-line] 主要著作
-> - **战国时期 — 《庄子》** 以寓言与故事阐述道家哲学，其中《养生主》庖丁解牛等篇目成为东亚学习与技艺修养传统的核心思想资源[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 134–135)]]；《说剑》以天子剑、诸侯剑、庶人剑寓言成为[[Hundred Schools of Thought|先秦诸子]]争鸣的象征，《外物》《胠箧》《天运》《大宗师》《人间世》《在宥》集中表达对儒墨礼乐道德的批判与[[Wu Wei|无为]]救世观[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 8–9, 30–33)]]；《天地》以“上如标枝，民如野鹿”阐发彻底的无政府理想，《天下》批评[[Mohism|墨家]]苦行“反天下之心”[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 50–52)]]；《秋水》《至乐》《[[Tiandao|天道]]》《列御寇》《马蹄》《达生》借濠梁观鱼、鼓盆而歌、栎社大树、[[Usefulness of the Useless|曳尾涂中]]、鹓鶵腐鼠与伯乐驯马等寓言阐发看透生死、[[Usefulness of the Useless|无用之用]]与率性自由的人生观[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 110–112, 129–136)]]。
+> - **战国时期 — 《庄子》** 以寓言与故事阐述道家哲学，其中《养生主》庖丁解牛等篇目成为东亚学习与技艺修养传统的核心思想资源[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 134–135)]]；《说剑》以天子剑、诸侯剑、庶人剑寓言成为[[Hundred Schools of Thought|先秦诸子]]争鸣的象征，《外物》《胠箧》《天运》《大宗师》《人间世》《在宥》集中表达对儒墨礼乐道德的批判与[[Wu Wei|无为]]救世观[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 8–9, 30–33)]]；《天地》以“上如标枝，民如野鹿”阐发彻底的无政府理想，《天下》批评[[Mohism|墨家]]苦行“反天下之心”[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 50–52)]]；《秋水》《至乐》《[[Tiandao|天道]]》《列御寇》《马蹄》《达生》阐发看透生死、[[Usefulness of the Useless|无用之用]]与率性自由[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 110–112, 129–136)]]；《齐物论》《逍遥游》《骈拇》《应帝王》则以物无贵贱与拒斥伪装头衔划开与老子为之下迥异的自由活法[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 154–156)]]。
 
 ---
 
@@ -135,6 +135,8 @@ updated: 2027-01-02
 > | [[Ritual Propriety]] | 概念 | 借儒生盗墓寓言与“圣人不死，大盗不止”批判礼乐虚伪（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 30–31]]）。 |
 > | [[Wu Wei]] | 概念 | 提出“上如标枝，民如野鹿”的彻底无政府主义与“以无为求无为”理想（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02\|易中天, 2016, pp. 52, 57]]）。 |
 > | [[Usefulness of the Useless]] | 概念 | 以栎社树、曳尾涂中与率性寓言阐发超功利的无用之用与真实自由观（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04\|易中天, 2016, pp. 129–136]]）。 |
+> | [[Qiwulun]] | 概念 | 以道观之、物无贵贱，破除世俗贵贱与是非执念（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天, 2016, pp. 154–155]]）。 |
+> | [[Xiaoyaoyou]] | 概念 | 拒斥老子为之下式的伪装韬晦与社会头衔，以空心大葫芦与旷野大树象征自由生活（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天, 2016, pp. 155–156]]）。 |
 > | [[Yang Zhu's Doctrine of Private Rights]] | 概念 | 承接杨朱“人人不损一毫”的道家源头，以“相忘于江湖”诗意追问生命价值（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03\|易中天, 2016, pp. 103, 106–107]]）。 |
 > | [[Hui Shi]] | 人物 | 与惠施在濠梁观鱼、鼓盆而歌与梁相风波中展开经典辩难（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04\|易中天, 2016, pp. 110–112, 131]]）。 |
 > | [[Hundred Schools of Thought]] | 事件 | 反孔“三剑客”之一，在先秦救世之争中代表“不救才有救”的道家立场（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01\|易中天, 2016, pp. 12, 30–33]]）。 |
@@ -143,4 +145,4 @@ updated: 2027-01-02
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Li_2012_Cambridge|Li (2012)]] — 以《庄子》庖丁解牛寓言为核心案例，剖析东亚学习传统中通过长期专注实践达致“精”（Refined Mastery）的哲学根源（pp. 134–136）。
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|第四章]]剖析庄子不救立场、彻底无政府主义、承接杨朱血脉，以及无用之用与真实自由人生观。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五章]]剖析庄子不救立场、彻底无政府主义、无用之用与率性自由，以及齐物论和逍遥游活法。

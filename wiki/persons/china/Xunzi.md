@@ -31,7 +31,7 @@ related_arguments: []
 confidence: medium
 status: active
 created: 2026-05-25
-updated: 2026-12-18
+updated: 2027-01-02
 ---
 
 ---
@@ -50,6 +50,7 @@ updated: 2026-12-18
 
 > [!work-line] 主要著作
 > - **战国末期 — 《荀子·劝学》** 系统论证学习的必要性、积累效应与专一持久的学习态度，在 1970 年代亦曾被收入中国中学统一语文教材。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 17)]]
+> - **战国末期 — 《荀子·天论》《解蔽》** 在百家争鸣尾声代表儒家算总账，以天行有常、天道自为与制天命而用之回应道家挑战，确立君子有常体与自强精神。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 161–165)]]
 
 ---
 
@@ -61,6 +62,12 @@ updated: 2026-12-18
 > >
 > > *Keep on carving unflaggingly, and metal and stone will be engraved.*
 
+> [!person-thesis] 主张二｜天行有常且天道自为，君子应敬其在己者、自强不息并制天命而用之
+> 面对孔子讲[[Tianming|天命]]不讲天道、孟子批墨不批道导致儒家在与道家争鸣中落于下风的局面，荀子接过道家以天道说人道的思想武器，却将天道无为改写为[[Tiandao|天道自为]]：自然规律不为尧存、不为桀亡，天有常道、地有常数、[[Junzi|君子]]有常体。君子敬其在己者而不慕其在天者，进而提出制天命而用之的乐观自然观，深刻影响了《易传》天行健、君子以自强不息的民族精神。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 161–165)]]
+>
+> > [!thesis-quote] 《荀子·天论》（易中天转引）
+> > 天行有常，不为尧存，不为桀亡。……从天而颂之，孰与制天命而用之。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 162, 165)]]
+
 ---
 
 > [!influence-path] 影响路径
@@ -71,6 +78,7 @@ updated: 2026-12-18
 
 > [!person-network] 关系网络
 > - **学派先驱与同侪** [[Confucius|孔子]]、[[Mencius|孟子]] — 同属早期儒家三大代表人物，荀子在人性论上与孟子形成鲜明对话。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 17, 42–43)]]
+> - **学生** [[Han Fei|韩非]] — 师承荀子却反转其制天命的乐观自然观，以人心险恶推出防范之术与法治制度。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 165–169)]]
 
 ---
 
@@ -80,9 +88,12 @@ updated: 2026-12-18
 > |---|---|---|
 > | [[Four Sprouts]] | 概念 | 孟子性善论核心概念，与荀子性恶论构成儒家学习必要性论证的对照两极（[[Argument_Li_2012_Cambridge\|Li, 2012, pp. 42–43]]）。 |
 > | [[Learning Virtues]] | 概念 | 荀子“锲而不舍，金石可镂”奠定了持之以恒学习美德的经典表述（[[Argument_Li_2012_Cambridge\|Li, 2012, p. 142]]）。 |
+> | [[Tiandao]] | 概念 | 提出天行有常、天道自为与制天命而用之，扭转儒家在天道论争中的守势（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天, 2016, pp. 161–165]]）。 |
+> | [[Junzi]] | 概念 | 以君子有常体、敬其在己者确立自强不息精神（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天, 2016, pp. 163–164]]）。 |
 > | [[Confucian Learning Tradition]] | 理论 | 荀子与孟子共同为其提供“改造人性”与“扩充善端”的双重理论支柱（[[Argument_Li_2012_Cambridge\|Li, 2012, pp. 42–43]]）。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Li_2012_Cambridge|Li (2012)]] — 梳理荀子性恶论与《劝学篇》在儒家学习传统中的地位，分析其如何与孟子性善论共同证成学习美德（pp. 17, 42–43, 142）。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五章]]剖析荀子如何以天道自为、君子自强与制天命而用之回应道家并影响《易传》。

@@ -47,7 +47,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2027-01-01
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 ---
@@ -79,6 +79,12 @@ updated: 2027-01-01
 > > [!thesis-quote] 《老子·第三十八章》（易中天转引）
 > > 失道而后德，失德而后仁，失仁而后义，失义而后礼；夫礼者，忠信之薄，而乱之首。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 72)]]
 
+> [!person-thesis] 主张三｜以刚亡弱存、勇于不敢与无情天道构筑弱者生存、大国王道与反战兵道
+> 贯穿《老子》的生存原则是商容舌存齿亡所点破的刚亡而弱存。老子借水之至柔不争（上善若水）与雌性以静胜牡推出大国应像江河下游一样谦恭居下、守持慈、俭、不敢为天下先；在用兵上视兵为不祥之器，以勇于不敢界定大勇若怯，与[[Sunzi|孙子]]专攻空隙的兵法划清界线；并以天地不仁、以万物为刍狗揭示[[Tiandao|天道]]客观无情，由此推导出圣人不管而民自治的君主无为以及正言若反的思维方法。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 139–154, 159–160)]]
+>
+> > [!thesis-quote] 《老子·第五章》《老子·第七十三章》（易中天转引）
+> > 天地不仁，以万物为刍狗。……勇于敢则杀，勇于不敢则活。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 150, 152)]]
+
 ---
 
 > [!influence-path] 影响路径
@@ -86,12 +92,13 @@ updated: 2027-01-01
 > - **法家转化路径** 老子面向弱势群体的权谋与君主无为思想被[[Han Fei|韩非]]吸收并改造为中央集权下的强者权谋与无为专制，结出法家果实。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 57–61)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]梳理老子承前启后的思想分流，在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|第二章]]辨析其无为而治、小政府大社会与道德滑坡史观。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]、[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|第二章]]与[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五章]]分别剖析老子思想分流、无为而治小政府，以及柔弱胜刚强、反战兵道与无情天道。
 
 ---
 
 > [!person-network] 关系网络
 > - **问礼与分歧者** [[Confucius|孔子]] — 史载孔子曾向老子问礼，但二人在施政主张上分歧巨大，老子以无为与道德退化论反衬儒家仁礼教化。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 56, 72)]]
+> - **兵道对照者** [[Sunzi|孙子]] — 年代早于《老子》成书，二者同以水喻兵并崇尚无，但孙子立足抓敌五危谋胜，老子立足勇于不敢与反战克制。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 146–151)]]
 > - **道家继承者** [[Zhuangzi|庄子]] — 同样反感干预，但老子主张有政府而无作为（以无为求有为），庄子则进一步主张无政府（以无为求无为）。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 57)]]
 > - **法家转化者** [[Han Fei|韩非]] — 继承老子君主无为与权谋思路，将其由弱者智慧转化为中央集权下的强者权谋。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 57–61)]]
 
@@ -101,6 +108,8 @@ updated: 2027-01-01
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
 > | [[Wu Wei]] | 概念 | 提出“以无为求有为”的不治之治与“小政府，大社会”政治理想 |
+> | [[Weakness Overcoming Strength]] | 概念 | 以刚亡弱存、上善若水、勇于不敢与正言若反构筑弱者生存与反战兵道（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天, 2016, pp. 139–151, 159–160]]） |
+> | [[Tiandao]] | 概念 | 以天地不仁、以万物为刍狗界定客观无情且无为的天道规律（[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天, 2016, pp. 152–154]]） |
 > | [[Datong]] | 概念 | 以“道的时代”与“失道而后德”的退化谱系批判脱离大道的礼法社会 |
 > | [[Xiaokang]] | 概念 | 将礼乐与道德制度视为大道既隐、忠信之薄后的次级产物 |
 > | [[Ritual Propriety]] | 概念 | 批判礼为忠信之薄与祸乱之首，反对以繁复礼法干预民心 |

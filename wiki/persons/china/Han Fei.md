@@ -56,7 +56,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2027-01-01
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 ---
@@ -100,6 +100,12 @@ updated: 2027-01-01
 > > [!thesis-quote] 《韩非子·五蠹》《韩非子·六反》（易中天转引）
 > > 上古竞于道德，中世逐于智谋，当今争于气力。……君不仁，臣不忠，则可以霸王矣！[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 89–90)]]
 
+> [!person-thesis] 主张五｜人心险恶且生存如在丛林，唯靠防范身边人的八奸十过之术与制度之法
+> 与其师[[Xunzi|荀子]]乐观主张制天命而用之相反，韩非认定真正难对付的是居心叵测、笑里藏刀的身边人，无论王侯还是草民皆置身丛林。韩非在《内储说下》中连举晋文公烤肉缠发（厨师磕头自陈三死罪脱险）、楚怀王宠姬遭王后郑袖构陷割鼻、燕人李季捉奸反被浇狗血三则惨剧，指出老子示弱、庄子逍遥、孔子中庸、荀子自强皆难保身，生存之道唯在防范。《韩非子》由此系统总结人臣欺君窃国的八奸与人君丧权失位的十过之术，并进一步强调比权术更根本的是作为制度的法。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 165–169)]]
+>
+> > [!thesis-quote] 《韩非子·内储说下》（易中天转述）
+> > 人心险恶。人，是世界上最可怕的动物。如果不明白这一点，你的死期就在眼前。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, p. 167)]]
+
 ---
 
 > [!influence-path] 影响路径
@@ -107,11 +113,12 @@ updated: 2027-01-01
 > - **思想渊源路径** 与[[Zhuangzi|庄子]]同承老子思想源头而朝相反方向流淌，形成狭义法家；在重实用、讲功利层面上与[[Mozi|墨子]]相互同情。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 33, 36)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一章]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|第三章]]依次剖析韩非的反儒逻辑、君主无为专制与蜂蚁社会，以及二柄与势术法护持君权至上的治术。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|第一]]至[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|三章]]及[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五章]]剖析韩非反儒逻辑、无为专制、两面三刀治术，以及人心险恶与八奸十过防范之道。
 
 ---
 
 > [!person-network] 关系网络
+> - **师承** [[Xunzi|荀子]] — 师承战国晚期儒家大师荀子，却反转其制天命的乐观自然观，转向丛林防人与法治制度。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 165–169)]]
 > - **核心批判对象** [[Confucius|孔子]] — 韩非以内容与形式矛盾论否定仁爱与礼乐，与孔子和[[Zigong|子贡]]的内容与形式统一论针锋相对。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 34–36)]]
 > - **功利实用同道与论敌** [[Mozi|墨子]] — 墨法立场对立却共享功利主义与实用主义，韩非曾为《墨子》重实用而质朴辩护，但否定兼爱的治国实效。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 36–38)]]
 > - **同源分流与权谋转化者** [[Laozi|老子]]、[[Zhuangzi|庄子]] — 韩非从老子的弱者权谋中结出强者权谋与中央集权果实，与沿老子另一分支走向无政府自由的庄子形成鲜明分流。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 33)]]; [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 57–61)]]
