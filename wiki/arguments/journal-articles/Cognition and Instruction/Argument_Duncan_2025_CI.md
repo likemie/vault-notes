@@ -46,6 +46,8 @@ related_concepts:
   - "[[Study Population and Sample]]"
   - "[[Reflexivity]]"
   - "[[Habitus]]"
+  - "[[Aesthetic Semblance]]"
+  - "[[Qiwulun]]"
   - "[[Variable]]"
   - "[[Formative Assessment]]"
   - "[[Business as Usual]]"
@@ -83,14 +85,14 @@ sources:
 part_of:
 status: draft
 created: 2026-09-10
-updated: 2026-12-12
+updated: 2027-01-02
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Duncan_2025_CI"
 argument_key: "Argument_Duncan_2025_CI"
 argument_display_title: "Evaluating the quality of argumentation: The role of epistemic ideals and reliable processes"
 argument_kind: "journal-article"
-argument_related_count: 53
+argument_related_count: 55
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -372,8 +374,8 @@ AIR 模型由[[Clark A. Chinn|克拉克·钦]]（[[Clark A. Chinn]]）等学者�
 > | **1. 观测视线无物理遮挡** | Andy & Raj 指出海水深度、浑浊与光线折射阻碍肉眼辨识。 | 观察必须在清晰、无遮挡且距离适宜的条件下进行，必要时借助专业探测仪器。 |
 > | **2. 测量结果的情境合理性** | Candace 指出辽阔海洋中仅记录“两条鱼”违背生态物理常识。 | 评估观测数据时必须对照物理现实与种群基数，异常低值指示测量程序失效而非物种灭绝。 |
 > | **3. [[Systematic Sampling\|系统抽样]] vs 休闲闲逛** | Erica 指出旅馆住客只是随机散步漫游，缺乏预设搜寻路线。 | 野外种群估算必须依托严格预设的时间、样线（Transects）与系统网格抽样。 |
-> | **4. 观察者的专业鉴别素养** | Erica & Natalie 指出普通游客缺乏鉴别物种的专业眼光，极易误判。 | 观测人员必须具备合格的分类学资质，排除相似物种的混淆假象。 |
-> | **5. 对齐物种生活习性与行为规律** | Regina, Brianna & James 指出狐狸避人、水域产卵洄游与巢穴空间分布。 | 观测方案与样带布设必须紧密贴合物种生命周期、活动节律与迁徙习性，保障观测机会。 |
+> | **4. 观察者的专业鉴别素养** | Erica & Natalie 指出普通游客缺乏鉴别物种的专业眼光，极易误判。 | 观测人员必须具备合格的分类学资质，排除相似物种的混淆[[Aesthetic Semblance\|假象]]。 |
+> | **5. 对[[Qiwulun\|齐物]]种生活习性与行为规律** | Regina, Brianna & James 指出狐狸避人、水域产卵洄游与巢穴空间分布。 | 观测方案与样带布设必须紧密贴合物种生命周期、活动节律与迁徙习性，保障观测机会。 |
 
 ---
 

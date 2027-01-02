@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 5
+person_related_count: 8
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -23,9 +23,12 @@ tags:
   - theme/observational-methods
   - region/france
 related_concepts:
-  - "[[Co-invention]]"
-  - "[[Champ]]"
+  - "[[Individual Variability]]"
   - "[[Paradigm]]"
+  - "[[Higher-Order Thinking Skills]]"
+  - "[[Weakness Overcoming Strength]]"
+  - "[[Champ]]"
+  - "[[Achievement and Aptitude Tests]]"
 related_theories: []
 related_methods:
   - "[[Experimental Research]]"
@@ -37,15 +40,15 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-12-19
+updated: 2027-01-02
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 法国心理学家、实验心理生理学家与现代心理测量学先驱；巴黎索邦大学心理生理学实验室主任，《心理学年鉴》（*L'Année psychologique*）联合创始人。
-> - **核心角色** 实验心理学与个体差异研究的开拓者；在 19 世纪末至 20 世纪初的经典观察科学时代，比奈倡导通过长期、敏锐且未被预设偏见遮蔽的直接野外与临床行为观察，探索人类和动物外显行为背后潜藏的心智机制。
-> - **代表贡献** 与西奥多·西蒙（Théodore Simon）合作研制世界上首套标准化智力测验量表（比奈-西蒙量表），奠定了现代[[Experimental Research|实验心理学]]与行为观察学的实证基石。
+> - **核心角色** 实验心理学与[[Individual Variability|个体差异]]研究的开拓者；在 19 世纪末至 20 世纪初的经典观察科学时代，比奈倡导通过长期、敏锐且未被预设偏见遮蔽的直接野外与临床行为观察，探索人类和动物外显行为背后潜藏的心智机制。
+> - **代表贡献** 与西奥多·西蒙（Théodore Simon）合作研制世界上首套标准化智力测验量表（比奈-西蒙量表），奠定了现代实验心理学与行为观察学的实证基石。
 
 ---
 
@@ -64,12 +67,12 @@ updated: 2026-12-19
 ---
 
 > [!person-thesis] 主张一｜长期、敏锐且紧密的直接观察是揭示人类与动物心智机制的实证基础
-> 比奈在 19 世纪末至 20 世纪初的心智与个体差异研究中，坚持从长期、贴近现场的直接行为观察出发捕捉高阶思维与认知发展的细微规律。这种以持久注视发掘隐蔽行为机制的观察传统，构成了比奈研制实用智力测验并开创现代心理测量与实验心理学的方法论基础。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch10|(Karp & Zamiska, 2025, p. 116)]]
+> 比奈在 19 世纪末至 20 世纪初的心智与个体差异研究中，坚持从长期、贴近现场的直接行为观察出发捕捉[[Higher-Order Thinking Skills|高阶思维]]与认知发展的细微规律。这种以持久注视发掘隐蔽行为机制的观察传统，构成了比奈研制实用智力测验并开创现代心理测量与实验心理学的方法论基础。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch10|(Karp & Zamiska, 2025, p. 116)]]
 >
 > > [!thesis-quote] 卡普与扎米斯卡评述比奈的野外观察传统（2025, p. 116）
-> > 包括法国心理学家阿尔弗雷德·比奈在内的早期自然科学与心智研究学者，都是田野中敏锐至极的观察家。潜藏在他们所研究的动物与人类行为之下的秘密对多数人而言是隐形的，但只要能够足够紧密且足够持久地注视，这些秘密就唾手可得。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch10|(Karp & Zamiska, 2025, p. 116)]]
+> > 包括法国心理学家阿尔弗雷德·比奈在内的早期自然科学与心智研究学者，都是田野中敏锐至极的观察家。潜藏在他们所研究的动物与人类行[[Weakness Overcoming Strength|为之下]]的秘密对多数人而言是隐形的，但只要能够足够紧密且足够持久地注视，这些秘密就唾手可得。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch10|(Karp & Zamiska, 2025, p. 116)]]
 > >
-> > *These earlier generations of scientists of the natural world, including the French psychologist Alfred Binet, were observers in the field, and keen ones. The mysteries underlying the behavior of the animals and humans that they were studying, invisible to most, were there for the taking, at least to anyone who was capable of looking closely and for a sufficiently long time.*
+> > *These earlier generations of scientists of the natural world, including the French psychologist Alfred Binet, were observers in the [[Champ|field]], and keen ones. The mysteries underlying the behavior of the animals and humans that they were studying, invisible to most, were there for the taking, at least to anyone who was capable of looking closely and for a sufficiently long time.*
 
 ---
 

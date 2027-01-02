@@ -26,6 +26,7 @@ related_concepts:
   - "[[Multiculturalism]]"
   - "[[Second-generation Ethnic Policy]]"
   - "[[Champ]]"
+  - "[[Tiandao]]"
   - "[[Parteilichkeit]]"
   - "[[Grand Theory]]"
   - "[[Pragmatic Paradigm]]"
@@ -55,14 +56,14 @@ sources:
 part_of:
 status: draft
 created: 2026-05-25
-updated: 2026-12-14
+updated: 2027-01-02
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Bulag_2024_CE"
 argument_key: "Argument_Bulag_2024_CE"
 argument_display_title: "The wheel of history and minorities' 'self-sacrifice' for the Chinese nation"
 argument_kind: "journal-article"
-argument_related_count: 34
+argument_related_count: 35
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -209,7 +210,7 @@ citation_aliases:
 > - **费孝通的多元一体格局与起源神话**
 >   利用考古学和神话将中国国界自然化，将 56 个民族追溯到共同的远古起源。该论述基于他的差序格局理论，强调中华民族是一个自然的、无意识（自在的）整合过程，直到鸦片战争后被西方唤醒（自觉的），在叙事中将非汉族政权的征服包装为仰慕汉文化自愿同化，赋予汉人以唯一的联合主体地位。
 > - **[[Zhao Tingyang\|赵汀阳]]的[[Tianxia Heuristic|天下体系]]与逐鹿神学**
->   将前现代的中国描绘为与天道对齐、具有神性（shenxing zhongguo）且向全球开放的文明秩序。他将历史上北方征服者的入侵美化为逐鹿中原的猎鹿博弈，认为少数民族的文化消亡是对中国文字和文化致命吸引力的臣服，从而将文化消亡（[[Necropolitics\|死亡政治]]）美化为少数民族自己追求上升转化的自愿选择。
+>   将前现代的中国描绘为与[[Tiandao|天道]]对齐、具有神性（shenxing zhongguo）且向全球开放的文明秩序。他将历史上北方征服者的入侵美化为逐鹿中原的猎鹿博弈，认为少数民族的文化消亡是对中国文字和文化致命吸引力的臣服，从而将文化消亡（[[Necropolitics\|死亡政治]]）美化为少数民族自己追求上升转化的自愿选择。
 > - **[[Pan Yue\|潘岳]]的[[Wuhu Ruhua\|五胡入华]]与融合叙事**
 >   将传统的五胡乱华改写为五胡入华，将被迫同化包装为少数民族的自愿选择。他论证说北方的少数民族政权在历史中实质扮演了汉身份的原创者与捍卫者角色。这种奥威尔式双重思想通过对一个字的改写，将被迫同化彻底重塑为极具道德感的族群融合。
 

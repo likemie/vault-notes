@@ -10,7 +10,7 @@ aliases:
 summary: "韩非为护持君主王冠与君权至上而构建的法家治术体系，以赏罚（刑德二柄）为“两面”，以威势立威、权术驭臣、法规制民为“三刀”，旨在将臣民塑造成服从君主的蜂蚁社会。"
 type: concept
 domain: "chinese-philosophy"
-related_count: 13
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -20,6 +20,7 @@ tags:
   - theme/chinese-philosophy
   - theme/political-philosophy
 related_concepts:
+  - "[[Benevolent Governance]]"
   - "[[People Above the Ruler]]"
   - "[[Wu Wei]]"
   - "[[Shangtong]]"
@@ -38,6 +39,7 @@ related_facts:
   - "[[Hundred Schools of Thought]]"
 related_arguments:
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
@@ -59,7 +61,7 @@ updated: 2027-01-02
 > 势立威，术驭臣，法制民，都是人君手中的指挥刀。……君权至上，君主唯一，这就是法家。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 91–92)]]
 
 > [!boundary]- 概念边界
-> - 区别于儒家王道仁政 — [[Mencius|孟子]]讲王道仁政与[[People Above the Ruler|民贵君轻]]，韩非则断言“君不仁，臣不忠，则可以霸王矣”，彻底剥离道德温情。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 89–90)]]
+> - 区别于儒家[[Benevolent Governance|王道仁政]] — [[Mencius|孟子]]讲王道仁政与[[People Above the Ruler|民贵君轻]]，韩非则断言“君不仁，臣不忠，则可以霸王矣”，彻底剥离道德温情。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 89–90)]]
 > - 区别于[[Mohism|墨家]]为天下谋 — [[Mozi|墨子]]以兴天下之利，除天下之害反对轻易动刀，法家则完全为君主谋，专为君主提供两面三刀。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 93–94)]]
 
 ---

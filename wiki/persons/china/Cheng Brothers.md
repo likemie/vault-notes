@@ -13,7 +13,7 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 10
+person_related_count: 13
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -22,6 +22,8 @@ died: "1085 / 1107"
 lifespan: "程颢 1032–1085；程颐 1033–1107"
 tags: ["region/china", "theory/confucianism", "field/chinese-philosophy"]
 related_concepts:
+  - "[[Learning Strategies]]"
+  - "[[Tiandao]]"
   - "[[Sage]]"
   - "[[Junzi]]"
   - "[[The Great Learning]]"
@@ -30,6 +32,7 @@ related_theories:
   - "[[Confucian Learning Tradition]]"
 related_methods: []
 related_persons:
+  - "[[Confucianism]]"
   - "[[Confucius]]"
   - "[[Mencius]]"
   - "[[Zhu Xi]]"
@@ -40,19 +43,19 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-25
-updated: 2026-10-22
+updated: 2027-01-02
 ---
 
 
 
 > [!person-profile] 人物档案
-> - **身份位置** 程颢（1032-1085）与程颐（1033-1107）是北宋时期的儒家思想家，[[Neo-Confucianism\|宋明理学]]（[[Neo-Confucianism]]）的开创者。二程在[[Confucian Learning Tradition\|儒家学习传统]]经历了近千年的边缘化之后，重新开启了孔孟的学习传统，将其推进到一个新的理论高度([[Argument_Li_2012_Cambridge\|Li, 2012, p.43]])。
+> - **身份位置** 程颢（1032-1085）与程颐（1033-1107）是北宋时期的[[Confucianism|儒家]]思想家，[[Neo-Confucianism\|宋明理学]]（[[Neo-Confucianism]]）的开创者。二程在[[Confucian Learning Tradition\|儒家学习传统]]经历了近千年的边缘化之后，重新开启了孔孟的学习传统，将其推进到一个新的理论高度([[Argument_Li_2012_Cambridge\|Li, 2012, p.43]])。
 
 > [!tip] 核心思想
 > 二程最核心的理论贡献是"天理"概念的引入。他们论证，[[Confucius\|孔子]]所倡导的"道"代表了"天理"（heavenly principle），这一原理贯穿宇宙万物，包括人的道德本性。遵循此道即是达到最高的道德原理([[Argument_Li_2012_Cambridge\|Li, 2012, p.43]])。
 
 > [!abstract|notitle]
-> 二程提出了一套更为具体的学习方法和过程。他们认为，要遵循天道，学习者必须：
+> 二程提出了一套更为具体的[[Learning Strategies|学习方法]]和过程。他们认为，要遵循[[Tiandao|天道]]，学习者必须：
 
 - 格物（investigating things）——探究事物及其原理
 - 致知（extending knowledge）——由此扩展自己的知识
@@ -69,7 +72,7 @@ updated: 2026-10-22
 
 - 二程的思想深刻影响了南宋[[Zhu Xi|朱熹]]（1130-1200），形成了"程朱学派"（Cheng-Zhu School），成为[[Neo-Confucianism|宋明理学]]中最具影响力的思想流派([[Argument_Li_2012_Cambridge|Li, 2012, pp.43-44]])。
 - 朱熹将二程的格物致知学说整合进《[[The Great Learning]]》，构建了从格物到平天下的八条目学习路径([[Argument_Li_2012_Cambridge|Li, 2012, p.44]])。
-- 程朱学派强调"读书"为学的核心方式，同时借鉴佛教的静坐冥想方法，发展出儒家学习者"静坐深思"的修行方式([[Argument_Li_2012_Cambridge|Li, 2012, p.44]])。
+- 程朱学派强调"读书"为学的核心方式，同时借鉴佛教的静坐冥想方法，发展出[[Confucianism|儒家]]学习者"静坐深思"的修行方式([[Argument_Li_2012_Cambridge|Li, 2012, p.44]])。
 
 > [!example] 轶事：程门立雪
 > 二程在宋代有一名学生，从南方远道而来求学。一个寒冷的冬日，这位学生与朋友一同前往程颢的住所，到达后发现老师正在午睡。他决定在门外等候。天开始下雪。朋友无法忍受寒冷，恳求他叫醒老师，但这位学生坚持等待。当老师醒来时，看到两人已被雪覆盖。程颢被学生的真诚深深打动。这一"程门立雪"的故事代代相传，成为[[Confucian Learning Tradition\|儒家学习传统]]中"诚意"与"尊师"的典范([[Argument_Li_2012_Cambridge\|Li, 2012, p.49]])。

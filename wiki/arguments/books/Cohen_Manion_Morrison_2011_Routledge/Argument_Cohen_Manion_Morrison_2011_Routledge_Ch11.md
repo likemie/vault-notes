@@ -11,7 +11,7 @@ title: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch11"
 argument_key: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch11"
 argument_display_title: "Research Methods in Education · Ch11"
 argument_kind: "book-chapter"
-argument_related_count: 92
+argument_related_count: 95
 argument_related_level: 9
 argument_related_stars: "💎💎💎"
 argument_related_color: "#fecdd3"
@@ -56,6 +56,7 @@ related_concepts:
   - "[[Cumulative Innovation]]"
   - "[[Causality]]"
   - "[[Discourse]]"
+  - "[[Student Attitude]]"
   - "[[Artefact]]"
   - "[[Self-spectator]]"
   - "[[Informed Consent]]"
@@ -114,6 +115,7 @@ related_methods:
   - "[[Audiovisual, Social Media, and Digital Materials]]"
   - "[[Making the Familiar Strange]]"
   - "[[Progressive Focussing]]"
+  - "[[Thematic Analysis]]"
   - "[[Discourse Analysis]]"
   - "[[Domain Analysis]]"
   - "[[Sample Size Determination]]"
@@ -122,14 +124,15 @@ related_methods:
   - "[[Autoethnography]]"
   - "[[Longitudinal Study]]"
 related_persons: []
-related_facts: []
+related_facts:
+  - "[[Recommendation-Based Graduate Admission System]]"
 related_arguments: []
 sources:
   - "[[books/Cohen_Manion_Morrison_2011_Routledge/Cohen_Manion_Morrison_2011_Routledge|Cohen_Manion_Morrison_2011_Routledge]]"
 part_of: "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
 status: draft
 created: 2026-06-24
-updated: 2026-11-15
+updated: 2027-01-02
 ---
 > [!knowledge-map] 第11章：[[Concept Mapping\|概念地图]]
 > ![](https://img.mylikemie.icu/books/Cohen_Manion_Morrison_2011_Routledge/figures/Figure_11-1_Concept_Map.jpg)
@@ -290,7 +293,7 @@ Lofland（1971）提出自然主义方法旨在回答三个核心问题：社会
 > | 人和关系 | 人群构成、角色分配和人际互动模式。 |
 > | 行为、行动和活动 | 可观察的外显行为、日常实践和仪式化活动。 |
 > | 言语行为 | 人们说了什么、如何说的，以及[[Discourse\|话语]]背后的文化规则。 |
-> | 心理立场 | 态度、信念、情感和意义归因。 |
+> | 心理立场 | [[Student Attitude\|态度]]、信念、情感和意义归因。 |
 > | 历史 | 个人和群体的历史脉络、事件序列和集体记忆。 |
 > | 物理对象 | [[Artefact\|物质文化]]、人工制品及其在社会生活中的功能。 |
 
@@ -649,7 +652,7 @@ Silverman（1993, pp. 92–93）补充了访谈的六项用途：
 > [!seq-table] 方法整合的五个理由（Mason, 2002）
 > | 理由 | 说明 |
 > |------|------|
-> | 探索现象的不同元素 | 确保研究者了解各部分如何相互关联。 |
+> | 探索现象的不同元素 | 确[[Recommendation-Based Graduate Admission System\|保研]]究者了解各部分如何相互关联。 |
 > | 回答不同的研究问题 | 不同问题可能需要不同方法。 |
 > | 从不同视角回答同一问题 | 以不同方式、从不同角度审视同一问题。 |
 > | 给予分析深度或广度 | 根据目标调整分析的层次。 |
@@ -687,7 +690,7 @@ Silverman（1993, pp. 92–93）补充了访谈的六项用途：
 > [!contrast-table] 质性数据分析的两条路径（Maxwell, 2005）
 > | 维度 | 范畴化策略 | 连接策略 |
 > |------|-----------|----------|
-> | 操作方式 | 编码为组织性、实质性-描述性、理论性范畴；主题分析。 | 叙事分析、片段、[[Discourse Analysis\|话语分析]]和剖面。 |
+> | 操作方式 | 编码为组织性、实质性-描述性、理论性范畴；[[Thematic Analysis\|主题分析]]。 | 叙事分析、片段、[[Discourse Analysis\|话语分析]]和剖面。 |
 > | 核心目标 | 将数据分类、归组、抽象化。 | 将数据置于情境中，保持原始完整性的完好。 |
 > | 风险 | 切割和重组数据可能破坏原始情境。 | 难以跨案例系统比较。 |
 
@@ -825,7 +828,7 @@ Larsson（2009, p. 36）最终论证：**质性研究概括化的责任在于受
 ---
 
 > [!citation-card] 卓越的[[Research Tool|研究工具]]
-> 研究者是卓越的研究工具。行为和态度通常在跨情境中不稳定，而研究者可能在塑造情境中发挥关键作用，这成为分析的核心……我们发展的用来解释所研究人群行为的理论，也应在相关时适用于我们自身作为研究者的活动。（p.409，引自 Hammersley & Atkinson, 1983, pp. 18–19）
+> 研究者是卓越的研究工具。行为和[[Student Attitude|态度]]通常在跨情境中不稳定，而研究者可能在塑造情境中发挥关键作用，这成为分析的核心……我们发展的用来解释所研究人群行为的理论，也应在相关时适用于我们自身作为研究者的活动。（p.409，引自 Hammersley & Atkinson, 1983, pp. 18–19）
 > *He or she [the researcher] is the research instrument par excellence. The fact that behaviour and attitudes are often not stable across contexts and that the researcher may play a part in shaping the context becomes central to the analysis... The theories we develop to explain the behaviour of the people we study should also, where relevant, be applied to our own activities as researchers.*
 
 > [!citation-card] 边际性管理

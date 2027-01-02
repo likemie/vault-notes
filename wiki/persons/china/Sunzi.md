@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 0
+person_related_count: 5
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -22,13 +22,18 @@ tags:
   - region/china
   - field/chinese-philosophy
   - theme/chinese-philosophy
-related_concepts: []
+related_concepts:
+  - "[[Homework]]"
+  - "[[Weakness Overcoming Strength]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Laozi]]"
+related_facts:
+  - "[[Hundred Schools of Thought]]"
+related_arguments:
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05]]"
 confidence: medium
 status: draft
 created: 2027-01-02
@@ -39,8 +44,8 @@ updated: 2027-01-02
 
 > [!person-profile] 人物档案
 > - **身份位置** 先秦军事思想家，名孙武，曾任吴王阖闾的军事顾问、教官与将领，生活年代早于《[[Laozi|老子]]》一书的成书时期。
-> - **核心角色** 中国古典兵法体系的开创性代表，其“兵形象水”“形兵之极，至于无形”与“不可胜在己，可胜在敌”构成先秦诸子讨论战争谋略、胜负逻辑与水喻思维的重要参照。
-> - **代表贡献** 著《孙子兵法》十三篇（涵盖战争准备、用兵规则、实战作业、地形研判与特种作战五大板块），提出兵形象水、将帅五危与立于不败的军事思想。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 146–149)]]
+> - **核心角色** 中国古典兵法体系的开创性代表，其“兵形象水”“形兵之极，至于无形”与“不可胜在己，可胜在敌”构成[[Hundred Schools of Thought|先秦诸子]]讨论战争谋略、胜负逻辑与水喻思维的重要参照。
+> - **代表贡献** 著《孙子兵法》十三篇（涵盖战争准备、用兵规则、实战[[Homework|作业]]、地形研判与特种作战五大板块），提出兵形象水、将帅五危与立于不败的军事思想。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 146–149)]]
 
 ---
 
@@ -50,7 +55,7 @@ updated: 2027-01-02
 ---
 
 > [!person-thesis] 主张一｜用兵如水般避实击虚、因敌制胜，最高境界在于行云流水与无形
-> 孙子将指挥作战比作水流运行：水避高趋下、因地制流，用兵则避实击虚、因敌制胜；仗无固定打法，能顺应敌情变化牵制对手即为“用兵如神”，指挥的极致在于不露形迹的“无形”。与[[Laozi|老子]]“上善若水”的谦恭不争不同，孙子取法于水意在专挑敌人虚弱空隙下手。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 146–147)]]
+> 孙子将指挥作战比作水流运行：水避高趋下、因地制流，用兵则避实击虚、因敌制胜；仗无固定打法，能顺应敌情变化牵制对手即为“用兵如神”，指挥的极致在于不露形迹的“无形”。与[[Laozi|老子]]“[[Weakness Overcoming Strength|上善若水]]”的谦恭不争不同，孙子取法于水意在专挑敌人虚弱空隙下手。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 146–147)]]
 >
 > > [!thesis-quote] 《孙子兵法·虚实》
 > > 兵形象水。……兵无常势，水无常形，能因敌变化而取胜者，谓之神。……形兵之极，至于无形。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 146–147)]]

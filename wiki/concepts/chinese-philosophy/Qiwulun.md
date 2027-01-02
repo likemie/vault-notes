@@ -8,22 +8,36 @@ aliases:
 summary: "庄子哲学中以道观之、物无贵贱的本体平等观，主张鲲鹏与燕雀、西施与丑女乃至刍狗在道的面前一律平等，反对执着人为高下与名利是非之争。"
 type: concept
 domain: "chinese-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 14
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - region/china
   - field/chinese-philosophy
   - theme/chinese-philosophy
   - theory/daoism
-related_concepts: []
+related_concepts:
+  - "[[Mimesis]]"
+  - "[[Xiaoyaoyou]]"
+  - "[[Wu Wei]]"
+  - "[[Sage]]"
+  - "[[Usefulness of the Useless]]"
+  - "[[Tiandao]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Philosophical Analysis in Education]]"
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Zhuangzi]]"
+  - "[[Laozi]]"
+  - "[[Daoism]]"
+  - "[[Han Fei]]"
+related_facts:
+  - "[[Hundred Schools of Thought]]"
+related_arguments:
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
 created: 2027-01-02
@@ -33,7 +47,7 @@ updated: 2027-01-02
 ---
 
 > [!def] Qiwulun
-> 齐物论（Qiwulun / Equalization of Things）是[[Zhuangzi|庄子]]哲学中关于万物价值平等的核心观点，主张“以道观之，物无贵贱”。在道的视域下，个体应当把自身如实看作原本的模样——鲲鹏即鲲鹏、燕雀即燕雀、西施即西施、丑女即丑女、刍狗即刍狗——万物之间没有尊卑贵贱之分，由此消解盲目模仿、彼此贬抑与世俗是非之争。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 154–155)]]
+> 齐物论（Qiwulun / Equalization of Things）是[[Zhuangzi|庄子]]哲学中关于万物价值平等的核心观点，主张“以道观之，物无贵贱”。在道的视域下，个体应当把自身如实看作原本的模样——鲲鹏即鲲鹏、燕雀即燕雀、西施即西施、丑女即丑女、刍狗即刍狗——万物之间没有尊卑贵贱之分，由此消解盲目[[Mimesis|模仿]]、彼此贬抑与世俗是非之争。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 154–155)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 以自然本真的“道”为尺度，破除世俗强加于万物之上的等级贵贱、美丑优劣与大知小知之分。
@@ -52,18 +66,18 @@ updated: 2027-01-02
 
 ---
 
-> [!concept-proposition] 命题一｜庄子以物无贵贱的齐物立场将道家视角从君主治术转向个体本真，开启与老子寡情之道迥异的有情之道
-> **从君主无为到万物平等** 同样主张君无为，老子与庄子因情感底色与观察视角不同，在如何安顿卑微个体上走出了两条不同道路。
+> [!concept-proposition] 命题一｜庄子以物无贵贱的齐物立场将[[Daoism|道家]]视角从君主治术转向个体本真，开启与老子寡情之道迥异的有情之道
+> **从君主[[Wu Wei|无为]]到万物平等** 同样主张君无为，老子与庄子因情感底色与观察视角不同，在如何安顿卑微个体上走出了两条不同道路。
 
 > [!claim] 易中天
-> **以道观之的平等观化解“刍狗”之冷** 易中天对比先秦诸子的冷热气质，指出[[Laozi|老子]]寡情、[[Han Fei|韩非]]冷峻，老子直言“天地不仁，以万物为刍狗”“圣人不仁，以百姓为刍狗”，其道冷冰冰；庄子则充满情趣，借《齐物论》提出万物在道面前一律平等，哪怕原本是刍狗亦如实看作刍狗而无贵贱之别。这一平等观使个体摆脱对权贵评价、名利符号与世俗智辩的执迷，直接通向不装、自由的[[Xiaoyaoyou|逍遥游]]。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 154–156)]]
+> **以道观之的平等观化解“刍狗”之冷** 易中天对比[[Hundred Schools of Thought|先秦诸子]]的冷热气质，指出[[Laozi|老子]]寡情、[[Han Fei|韩非]]冷峻，老子直言“天地不仁，以万物为刍狗”“[[Sage|圣人]]不仁，以百姓为刍狗”，其道冷冰冰；庄子则充满情趣，借《齐物论》提出万物在道面前一律平等，哪怕原本是刍狗亦如实看作刍狗而无贵贱之别。这一平等观使个体摆脱对权贵评价、名利符号与世俗智辩的执迷，直接通向不装、自由的[[Xiaoyaoyou|逍遥游]]。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 154–156)]]
 
 ---
 
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **从君主无为到万物平等** | 以“物无贵贱”扭转老子冷峻的统治者视角，确立庄子个体本真与万物平等立场 | 先秦道家老庄比较与庄子哲学分析 | [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天 (2016)]] |
+> | **从君主无为到万物平等** | 以“物无贵贱”扭转老子冷峻的统治者视角，确立庄子个体本真与万物平等立场 | 先秦道家老庄比较与庄子[[Philosophical Analysis in Education\|哲学分析]] | [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天 (2016)]] |
 
 ---
 

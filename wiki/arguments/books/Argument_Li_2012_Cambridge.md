@@ -7,7 +7,7 @@ title: "Argument_Li_2012_Cambridge"
 argument_key: "Argument_Li_2012_Cambridge"
 argument_display_title: "Cultural Foundations of Learning: East and West"
 argument_kind: "book"
-argument_related_count: 212
+argument_related_count: 216
 argument_related_level: 21
 argument_related_stars: "💎💎💎💎💎💎💎"
 argument_related_color: "#fecdd3"
@@ -86,12 +86,14 @@ related_concepts:
   - "[[Benevolence]]"
   - "[[The Doctrine of the Mean]]"
   - "[[Take the World Upon Oneself]]"
+  - "[[Benevolent Governance]]"
   - "[[Study Abroad]]"
   - "[[Document]]"
   - "[[Student-Teacher Relationship]]"
   - "[[Eudaimonia]]"
   - "[[Learning Styles]]"
   - "[[Establishing One's Will]]"
+  - "[[Tianming]]"
   - "[[Open-Mindedness]]"
   - "[[Central Question]]"
   - "[[Scientific Method]]"
@@ -231,7 +233,9 @@ related_persons:
   - "[[Cheng Brothers]]"
   - "[[Zhu Xi]]"
   - "[[Wang Yangming]]"
+  - "[[King Hui of Liang]]"
   - "[[Laozi]]"
+  - "[[Sunzi]]"
   - "[[Catherine Lewis]]"
   - "[[Kai-Ming Cheng]]"
   - "[[Zhuangzi]]"
@@ -246,7 +250,7 @@ sources:
 part_of: []
 status: draft
 created: 2026-05-21
-updated: 2027-01-01
+updated: 2027-01-02
 year: 2012
 doi: ""
 citation_aliases:
@@ -840,14 +844,14 @@ Li 将西方知识传统分解为四个主题，它们构成一个**从"认识�
 > [!abstract] 核心命题
 > 自我修养从个人出发，逐步扩展到人类生活的更大领域，超越了单纯的个人成就。Li 将此视为儒家学习传统中"从个人出发但高度社会性"的核心逻辑(pp.46-49)。
 
-> [!example] 孟子会见梁惠王：一个具体案例
+> [!example] 孟子会见[[King Hui of Liang|梁惠王]]：一个具体案例
 > Li 引用了《孟子》开篇的场景来展示"[[Take the World Upon Oneself\|以天下为己任]]"的实际运作(pp.46-47)：
 > 
 > 孟子去见梁惠王。王说："老先生，你不远千里而来，一定有什么有利于我国的高见吧？"
 > 
 > 孟子回答："王何必说利呢？只要讲仁和义就够了。"
 > 
-> 孟子接着推理：如果国王以"利"为治理原则，那么大臣们就会追求自己的私利，下级官员也会如此……很快整个王国每个人都在为自己打算。那么谁来照顾那些不能照顾自己的病人、穷人和需要帮助的人？因此国王不应以自利为优先，而应为人民提供关怀和仁政。
+> 孟子接着推理：如果国王以"利"为治理原则，那么大臣们就会追求自己的私利，下级官员也会如此……很快整个王国每个人都在为自己打算。那么谁来照顾那些不能照顾自己的病人、穷人和需要帮助的人？因此国王不应以自利为优先，而应为人民提供关怀和[[Benevolent Governance|仁政]]。
 > 
 > > [!tip] 这个案例展示了"以天下为己任"的关键特征
 > > 一个个体——没有政治权力、没有军队、没有财富——**仅凭道德原则的坚持**，当面挑战权力，试图让君王转向仁政。这就是孟子所说的"承担天下的重量"(p.47)。
@@ -957,7 +961,7 @@ Li 将西方知识传统分解为四个主题，它们构成一个**从"认识�
 > [!tip] 孔子本人的学习路径
 > Li 以孔子对自己一生的回顾来结束画像(p.58)：
 > 
-> "吾十有五而志于学，三十而立，四十而不惑，五十而知天命，六十而耳顺，七十而从心所欲，不逾矩。"
+> "吾十有五而志于学，三十而立，四十而不惑，五十而知[[Tianming|天命]]，六十而耳顺，七十而从心所欲，不逾矩。"
 > 
 > Li 的解读：孔子每十年左右达到一个自我转化的里程碑——十五岁真诚立志学习，三十岁确立自我，四十岁对道路不再怀疑，五十岁与天地和谐，六十岁能同理倾听所有人，七十岁在任何情境中都不再纠结于如何行动。
 > 
@@ -1085,7 +1089,7 @@ Li 在第 3 章开篇便提出了[[Central Question|核心研究问题]]："Do t
 2. **中国[[Family Structure and Achievement|家庭结构]]的[[Typicality|特殊性]]**。虽然核家庭正在成为主流，但在中国，核家庭"更多是一种居住安排，而非西方定义中的真正核结构"。祖父母甚至亲戚共同抚养儿童的模式仍很普遍——就连生活在美国的华人移民也是如此(p.73)。这意味着：**文化信念的传递者是一个扩展的关系网络**，远远超出父母两人。
 
 > [!example] 奶奶是如何传递学习信念的？
-> 一位中国奶奶不会对孙子说"孔夫子曰学习要刻苦"。但她会做以下事情：
+> 一位中国奶奶不会对[[Sunzi|孙子]]说"孔夫子曰学习要刻苦"。但她会做以下事情：
 > - 每天问"[[Homework\|作业]]做完了吗？"
 > - 看到孙子玩时说"先写完作业再玩"
 > - 孙子考了 95 分时，她说"那 5 分丢在哪了？下次要更仔细"

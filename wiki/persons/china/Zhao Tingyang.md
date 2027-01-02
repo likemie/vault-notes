@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 31
+person_related_count: 33
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -32,6 +32,8 @@ related_concepts:
   - "[[Ontology]]"
   - "[[Unit of Analysis]]"
   - "[[Sinicisation]]"
+  - "[[Tiandao]]"
+  - "[[Tianming]]"
   - "[[Retrotopia]]"
   - "[[Cosmopolitanism]]"
   - "[[Transnational Education]]"
@@ -63,7 +65,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-25
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 ---
@@ -114,8 +116,8 @@ updated: 2027-01-01
 > 赵汀阳的思想以建构超越西方威斯特伐利亚民族国家主权的“[[Tianxia Heuristic|天下体系]]”为轴心，融通全球制度哲学、文明发生学与政治神学，形成了一套解释世界秩序与中华文明连续性的理论体系：
 > 
 > - **无外部的世界政治** 主张突破以民族国家主权为核心、将世界割裂为“我们”与“他们”排他性二元的传统秩序，将“世界”本身确立为最高的政治与[[Unit of Analysis|分析单位]]，致力于构建一个消解制度“外部性”的天下世界制度，先确立全人类的共同利益，再界定主权国家权益。([[Argument_Bulag_2024_CE|Bulag, 2024, p. 106]]；[[Argument_Chou_Demiryol_2024_HE|Chou & Demiryol, 2024, pp. 1703–1704]])
-> - **“配天”神学与文明旋风模型** 将古代中国表述为与天道唯一对齐相配（“配天”）的开放文明。这个“神性中国”没有固定物理边界，呈现为具备巨大向心力的“文明旋风”，依靠文化与制度的道德感召力不断吸引并卷入周边族群，使其汇入华夏文明母体。([[Argument_Bulag_2024_CE|Bulag, 2024, pp. 106–107]])
-> - **“逐鹿中原”与征服的竞技化** 借用“逐鹿中原”的历史意象重新框定内陆亚洲族群对中原的入侵征服，主张族群入侵旨在争夺象征天命之“鹿”，属于争夺文明主导权的竞技游戏；征服的归宿在于征服者自愿接受文明感召并实现“[[Sinicisation|中国化]]”，历史上的征服者皆未能脱离并最终融入华夏文明之中。([[Argument_Bulag_2024_CE|Bulag, 2024, p. 107]])
+> - **“配天”神学与文明旋风模型** 将古代中国表述为与[[Tiandao|天道]]唯一对齐相配（“配天”）的开放文明。这个“神性中国”没有固定物理边界，呈现为具备巨大向心力的“文明旋风”，依靠文化与制度的道德感召力不断吸引并卷入周边族群，使其汇入华夏文明母体。([[Argument_Bulag_2024_CE|Bulag, 2024, pp. 106–107]])
+> - **“逐鹿中原”与征服的竞技化** 借用“逐鹿中原”的历史意象重新框定内陆亚洲族群对中原的入侵征服，主张族群入侵旨在争夺象征[[Tianming|天命]]之“鹿”，属于争夺文明主导权的竞技游戏；征服的归宿在于征服者自愿接受文明感召并实现“[[Sinicisation|中国化]]”，历史上的征服者皆未能脱离并最终融入华夏文明之中。([[Argument_Bulag_2024_CE|Bulag, 2024, p. 107]])
 > - **文化死亡作为自愿牺牲与“成为”** 在天下[[Discourse|话语]]建构下，少数民族文化和族群特性的消亡脱离了强制同化或国家暴力的范畴，而被阐释为少数民族出于对华夏文明优越性的仰慕而做出的自愿“自我牺牲”，属于一种追求向更高文明形态转化的文化“成为”（becoming）。([[Argument_Bulag_2024_CE|Bulag, 2024, p. 107]])
 > - **汉字的神性符号整合力** 强调汉字（Hanzi）跨方言、跨地域的表意属性，认为汉字为神性中国奠定了超验感召力与多族群整合的物质符号基石。([[Argument_Bulag_2024_CE|Bulag, 2024, p. 107]])
 

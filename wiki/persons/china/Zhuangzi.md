@@ -24,6 +24,7 @@ tags:
 related_concepts:
   - "[[Refined Mastery]]"
   - "[[Wu Wei]]"
+  - "[[Tiandao]]"
   - "[[Usefulness of the Useless]]"
   - "[[Learning Virtues]]"
   - "[[Sage]]"
@@ -31,7 +32,6 @@ related_concepts:
   - "[[Impartial Love]]"
   - "[[Tianming]]"
   - "[[Minggui]]"
-  - "[[Student Attitude]]"
   - "[[Axial Age]]"
   - "[[Ritual Propriety]]"
   - "[[Yang Zhu's Doctrine of Private Rights]]"
@@ -81,7 +81,7 @@ updated: 2027-01-02
 ---
 
 > [!work-line] 主要著作
-> - **战国时期 — 《庄子》** 以寓言与故事阐述道家哲学，其中《养生主》庖丁解牛等篇目成为东亚学习与技艺修养传统的核心思想资源[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 134–135)]]；《说剑》以天子剑、诸侯剑、庶人剑寓言成为[[Hundred Schools of Thought|先秦诸子]]争鸣的象征，《外物》《胠箧》《天运》《大宗师》《人间世》《在宥》集中表达对儒墨礼乐道德的批判与[[Wu Wei|无为]]救世观[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 8–9, 30–33)]]；《天地》以“上如标枝，民如野鹿”阐发彻底的无政府理想，《天下》批评[[Mohism|墨家]]苦行“反天下之心”[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 50–52)]]；《秋水》《至乐》《天道》《列御寇》《马蹄》《达生》借濠梁观鱼、鼓盆而歌、栎社大树、[[Usefulness of the Useless|曳尾涂中]]、鹓鶵腐鼠与伯乐驯马等寓言阐发看透生死、[[Usefulness of the Useless|无用之用]]与率性自由的人生观[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 110–112, 129–136)]]。
+> - **战国时期 — 《庄子》** 以寓言与故事阐述道家哲学，其中《养生主》庖丁解牛等篇目成为东亚学习与技艺修养传统的核心思想资源[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 134–135)]]；《说剑》以天子剑、诸侯剑、庶人剑寓言成为[[Hundred Schools of Thought|先秦诸子]]争鸣的象征，《外物》《胠箧》《天运》《大宗师》《人间世》《在宥》集中表达对儒墨礼乐道德的批判与[[Wu Wei|无为]]救世观[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 8–9, 30–33)]]；《天地》以“上如标枝，民如野鹿”阐发彻底的无政府理想，《天下》批评[[Mohism|墨家]]苦行“反天下之心”[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 50–52)]]；《秋水》《至乐》《[[Tiandao|天道]]》《列御寇》《马蹄》《达生》借濠梁观鱼、鼓盆而歌、栎社大树、[[Usefulness of the Useless|曳尾涂中]]、鹓鶵腐鼠与伯乐驯马等寓言阐发看透生死、[[Usefulness of the Useless|无用之用]]与率性自由的人生观[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 110–112, 129–136)]]。
 
 ---
 

@@ -35664,6 +35664,8 @@
     "康德 (2005)": "康德, 2005",
     "康德, 1997": "康德, 1997",
     "康德, 2005": "康德, 2005",
+    "康有为 (1984)": "康有为, 1984",
+    "康有为, 1984": "康有为, 1984",
     "廖青 (2019)": "廖青, 2019",
     "廖青, 2019": "廖青, 2019",
     "建制与亲北京媒体 (2019)": "建制与亲北京媒体, 2019",
@@ -35945,6 +35947,8 @@
     "李永刚, 2025": "李永刚, 2025",
     "李汉林等 (2005)": "李汉林等, 2005",
     "李汉林等, 2005": "李汉林等, 2005",
+    "李泽厚 (1985)": "李泽厚, 1985",
+    "李泽厚, 1985": "李泽厚, 1985",
     "李涛和邬志辉 (2015)": "李涛和邬志辉, 2015",
     "李涛和邬志辉, 2015": "李涛和邬志辉, 2015",
     "李瑾 (2012)": "李瑾, 2012",
@@ -36243,6 +36247,8 @@
     "科恩等人, 2011": "科恩等人, 2011",
     "秦玉友等 (2014)": "秦玉友等, 2014",
     "秦玉友等, 2014": "秦玉友等, 2014",
+    "程国政 (2008)": "程国政, 2008",
+    "程国政, 2008": "程国政, 2008",
     "程妙婷和靳玉乐 (2025)": "程妙婷和靳玉乐, 2025",
     "程妙婷和靳玉乐, 2025": "程妙婷和靳玉乐, 2025",
     "程猛和康永久 (2016)": "程猛和康永久, 2016",
@@ -36521,6 +36527,8 @@
     "郝文武, 2024": "郝文武, 2024",
     "郭丛斌和黄诗茜 (2025)": "郭丛斌和黄诗茜, 2025",
     "郭丛斌和黄诗茜, 2025": "郭丛斌和黄诗茜, 2025",
+    "郭沫若 (1945)": "郭沫若, 1945",
+    "郭沫若, 1945": "郭沫若, 1945",
     "配合 (2010)": "配合, 2010",
     "配合, 2010": "配合, 2010",
     "里兹维与林加德 (2009)": "里兹维与林加德, 2009",
@@ -297943,6 +297951,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch02.md",
+        "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch05.md",
         "wiki/concepts/chinese-philosophy/Mohist Juzi System.md"
       ],
       "title": "中国哲学简史"
@@ -300928,6 +300937,21 @@
       ],
       "title": "论教育学"
     },
+    "康有为, 1984": {
+      "aliases": [
+        "康有为, 1984",
+        "康有为 (1984)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "康有为, 1984"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch05.md"
+      ],
+      "title": "论语注"
+    },
     "廖青, 2019": {
       "aliases": [
         "廖青, 2019",
@@ -303030,6 +303054,21 @@
         "wiki/concepts/sociology-of-education/Institutional Embeddedness.md"
       ],
       "title": "组织和制度变迁的社会过程——一种拟议的综合分析"
+    },
+    "李泽厚, 1985": {
+      "aliases": [
+        "李泽厚, 1985",
+        "李泽厚 (1985)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "李泽厚, 1985"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch05.md"
+      ],
+      "title": "中国古代思想史论"
     },
     "李涛和邬志辉, 2015": {
       "aliases": [
@@ -305289,6 +305328,21 @@
       ],
       "title": "谁的非智力负担更重——中小学生课业不感兴趣程度、期望压力与焦虑水平调查研究"
     },
+    "程国政, 2008": {
+      "aliases": [
+        "程国政, 2008",
+        "程国政 (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "程国政, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch05.md"
+      ],
+      "title": "孙子兵法知识地图"
+    },
     "程妙婷和靳玉乐, 2025": {
       "aliases": [
         "程妙婷和靳玉乐, 2025",
@@ -307385,6 +307439,21 @@
         "wiki/facts/china/1952 Reorganization of Chinese Universities.md"
       ],
       "title": "增量还是提质: 博士生教育对企业创新的影响"
+    },
+    "郭沫若, 1945": {
+      "aliases": [
+        "郭沫若, 1945",
+        "郭沫若 (1945)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "郭沫若, 1945"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Yi_2016_ZhejiangLiteratureArt/Argument_Yi_2016_ZhejiangLiteratureArt_Ch05.md"
+      ],
+      "title": "青铜时代"
     },
     "配合, 2010": {
       "aliases": [

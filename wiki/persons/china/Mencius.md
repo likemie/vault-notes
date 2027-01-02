@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 40
+person_related_count: 41
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Take the World Upon Oneself]]"
   - "[[Critical Thinking Disposition]]"
   - "[[Benevolent Governance]]"
+  - "[[Tiandao]]"
   - "[[Benevolence]]"
   - "[[Junzi]]"
   - "[[Rightness]]"
@@ -37,9 +38,9 @@ related_concepts:
   - "[[Humility]]"
   - "[[Ritual Propriety]]"
   - "[[People Above the Ruler]]"
+  - "[[Dazhangfu]]"
   - "[[Multiculturalism]]"
   - "[[Discourse]]"
-  - "[[Dazhangfu]]"
   - "[[Impartial Love]]"
   - "[[Alienation]]"
 related_theories:
@@ -68,8 +69,8 @@ related_arguments:
   - "[[Argument_Yu_2024_CE]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03]]"
-  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: high
 status: active
 created: 2026-05-22
@@ -101,7 +102,7 @@ updated: 2027-01-02
 
 > [!thought-timeline] 思想发展
 > - **早期修养与承袭孔学 — 确立人性论问题意识** 认为孔学预设了人与禽兽的本质区别，即人类内含的道德感，由此展开对性善论的系统论证[[Argument_Li_2012_Cambridge|(Li, 2012, p. 42)]]。
-> - **游历诸侯与[[Four Sprouts|四端]]说体系化 — 提出“自得之”与仁政** 总结四种先天道德萌芽（[[Four Sprouts|四端]]），主张道德自我完善对所有人开放，呼吁君主以仁义替代功利；在与[[Mohism|墨家]]信徒辩论时以常情反问捍卫儒家[[Benevolence|仁爱]][[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 28)]]。
+> - **游历诸侯与[[Four Sprouts|四端]]说体系化 — 提出“自得之”与仁政** 总结四种先[[Tiandao|天道]]德萌芽（[[Four Sprouts|四端]]），主张道德自我完善对所有人开放，呼吁君主以仁义替代功利；在与[[Mohism|墨家]]信徒辩论时以常情反问捍卫儒家[[Benevolence|仁爱]][[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 28)]]。
 > - **晚年著书立说 — 确立“[[Take the World Upon Oneself|以天下为己任]]”的知识分子天职** 与弟子编纂《孟子》（*Mencius*），后被[[Zhu Xi|朱熹]]列入四书、成为[[Civil Service Examination|科举]]必读与当代语文必修教材核心语料，将[[Self-Cultivation|修身]]推展至政治与社会担当，确立儒家知识分子独立批判的精神传统[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 43–46)]]; [[Argument_Yu_2024_CE|(Yu & Zhao, 2024, p. 67)]]。
 
 ---
@@ -128,7 +129,7 @@ updated: 2027-01-02
 > > [!thesis-quote] 《孟子·尽心下》《孟子·万章上》（易中天转引）
 > > 民为贵，社稷次之，君为轻。……天与之，人与之。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 82, 86)]]
 
-> [!person-thesis] 主张三｜以天下三达尊与养浩然之气挺立士人傲骨，做不骄不媚的大丈夫
+> [!person-thesis] 主张三｜以天下三达尊与[[Dazhangfu|养浩然之气]]挺立士人傲骨，做不骄不媚的大丈夫
 > 在人生意义问题上，孟子主张做富贵不能淫、贫贱不能移、威武不能屈的[[Dazhangfu|大丈夫]]。面对[[King Xuan of Qi|齐宣王]]借感冒“托疾以召”，孟子装病拒见，提出天下三达尊（爵位、年龄、道德），阐明平治天下首重道德、国君理应登门求教，并主张游说诸侯须先“说大人则藐之，勿视其巍巍然”，保持不骄不媚的士人傲骨。通过养浩然之气，人格可依次通达美、大、圣、神四重修养境界；孟子视察齐国平陆时以失职战士与牧牛羊之喻三问地方官孔距心迫其认罪，回都后又直言令齐宣王认错，展现胸怀浩然正气的侠义坦荡。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 114–118)]]
 >
 > > [!thesis-quote] 《孟子·滕文公下》《孟子·公孙丑上》（易中天转引）

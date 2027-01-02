@@ -11,9 +11,9 @@ subtype: event
 region: china
 fact_region: "china"
 fact_kind: "event"
-fact_related_count: 16
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 36
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#fef3c7"
 tags:
   - region/china
@@ -22,10 +22,21 @@ tags:
 related_concepts:
   - "[[Axial Age]]"
   - "[[Collective Intelligence]]"
+  - "[[Collapse of Ritual and Music]]"
   - "[[Junzi]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Benevolence]]"
   - "[[Impartial Love]]"
+  - "[[Wu Wei]]"
+  - "[[People Above the Ruler]]"
+  - "[[Dazhangfu]]"
+  - "[[Tianming]]"
+  - "[[Shangtong]]"
+  - "[[Minggui]]"
+  - "[[Yang Zhu's Doctrine of Private Rights]]"
+  - "[[Datong]]"
+  - "[[Usefulness of the Useless]]"
+  - "[[Fa Shu Shi]]"
   - "[[Ritual Propriety]]"
 related_theories:
   - "[[Utilitarianism]]"
@@ -34,13 +45,22 @@ related_instruments: []
 related_persons:
   - "[[Confucius]]"
   - "[[Mozi]]"
+  - "[[Laozi]]"
   - "[[Mencius]]"
   - "[[Zhuangzi]]"
   - "[[Xunzi]]"
   - "[[Han Fei]]"
+  - "[[Confucianism]]"
+  - "[[Legalism]]"
+  - "[[Mohism]]"
+  - "[[Daoism]]"
+  - "[[Yang Zhu]]"
+  - "[[Hui Shi]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
@@ -55,24 +75,24 @@ updated: 2027-01-02
 
 > [!event-context] 事件背景
 > - **时间跨度 / 空间地理** 从春秋晚期到秦汉之前，历时约三百年，处于世界[[Axial Age|轴心时代]]（约北纬30度上下四大文明同期爆发）之中。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 9–10)]]
-> - **核心当事主体** 后世归类为儒、墨、道、法、名、杂、农、阴阳、纵横、小说九流十家，其中儒、墨、道、法四家影响最大，代表人物为[[Confucius|孔子]]、[[Mozi|墨子]]、老子、[[Mencius|孟子]]、[[Zhuangzi|庄子]]、[[Xunzi|荀子]]与[[Han Fei|韩非]]。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 10)]]
-> - **深层制度与社会背景** 周制度与周文化走向衰落、礼坏乐崩，天下无道；至战国晚期，社会从贵族与[[Junzi|君子]]的时代转向平民与小人的时代，理想主义让位于[[Utilitarianism|功利主义]]与[[Pragmatic Paradigm|实用主义]]。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 13, 19, 38)]]
+> - **核心当事主体** 后世归类为儒、墨、道、法、名、杂、农、阴阳、纵横、小说九流十家，其中儒、墨、道、法四家影响最大，代表人物为[[Confucius|孔子]]、[[Mozi|墨子]]、[[Laozi|老子]]、[[Mencius|孟子]]、[[Zhuangzi|庄子]]、[[Xunzi|荀子]]与[[Han Fei|韩非]]。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, p. 10)]]
+> - **深层制度与社会背景** 周制度与周文化走向衰落、[[Collapse of Ritual and Music|礼坏乐崩]]，天下无道；至战国晚期，社会从贵族与[[Junzi|君子]]的时代转向平民与小人的时代，理想主义让位于[[Utilitarianism|功利主义]]与[[Pragmatic Paradigm|实用主义]]。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 13, 19, 38)]]
 > - **直接导火索 / 触发事件** 孔子提出克己复礼与[[Benevolence|仁爱]]救世主张后，墨子、庄子、韩非等挑战者群起反孔，彼此虽有分歧但均直指孔丘，由此激发延绵不绝的争鸣。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 12, 24)]]
 
 ---
 
 > [!dev-timeline] 事件推进历程
-> - **轴心时代第一阶段 — 孔子立说** [[Confucius|孔子]]在周制衰微之际以仁爱与礼乐为药方，奠定儒家纲领，成为后续诸子继承与挑战的共同焦点。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10–12, 19)]]
-> - **轴心时代第二阶段 — 儒墨道交锋** [[Mozi|墨子]]率先反孔并提出[[Impartial Love|兼爱]]，《老子》成书并承前启后，[[Mencius|孟子]]捍卫儒家仁爱，[[Zhuangzi|庄子]]则一并否定儒墨救世道德，主张无为与不救才有救。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 25–33)]]
-> - **轴心时代第三阶段 — 战国晚期法家后来居上** 在古希腊退出轴心舞台后，中国仍有[[Xunzi|荀子]]与[[Han Fei|韩非]]推进争鸣；韩非举起严刑峻法的庶人剑，成为功利与实用时代的主旋律代言人。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 37–38)]]
+> - **轴心时代第一阶段 — 孔子立说** [[Confucius|孔子]]在周制衰微之际以仁爱与礼乐为药方，奠定[[Confucianism|儒家]]纲领，成为后续诸子继承与挑战的共同焦点。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10–12, 19)]]
+> - **轴心时代第二阶段 — 儒墨道交锋** [[Mozi|墨子]]率先反孔并提出[[Impartial Love|兼爱]]，《老子》成书并承前启后，[[Mencius|孟子]]捍卫儒家仁爱，[[Zhuangzi|庄子]]则一并否定儒墨救世道德，主张[[Wu Wei|无为]]与不救才有救。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 25–33)]]
+> - **轴心时代第三阶段 — 战国晚期[[Legalism|法家]]后来居上** 在古希腊退出轴心舞台后，中国仍有[[Xunzi|荀子]]与[[Han Fei|韩非]]推进争鸣；韩非举起严刑峻法的庶人剑，成为功利与实用时代的主旋律代言人。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 10, 37–38)]]
 
 ---
 
 > [!actor-grid] 权力—立场矩阵
 > - **儒家（[[Confucius|孔子]]、[[Mencius|孟子]]、[[Xunzi|荀子]]）** 主张世界有救，以出于天性的[[Benevolence|仁爱]]为药方、以礼乐为制度保证，秉持“知其不可而为之”的士人担当[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 17, 19–23)]]；在权力归属上，孟子提出[[People Above the Ruler|民贵君轻]]与“名为天授，实为民授”，坚决捍卫民权[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 82–86, 105)]]；在人生意义上，孟子倡[[Dazhangfu|大丈夫]]傲骨与养浩然之气，孔子以[[Tianming|天命]]为道义使命、践行有为而无求[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 114–118, 123–128)]]。
-> - **墨家（[[Mozi|墨子]]）** 认同以爱救世，但反对礼乐与有差等的仁爱，以功利实用立场主张无差别的[[Impartial Love|兼爱]]与“兼相爱，交相利”[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 25–28, 36)]]；在公私权之争中主张公权、为天下谋，却因人治尚同忽视个人权利而滑向全民特务社会[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 94–96, 105)]]；在人生观上秉持万事莫贵于义，并借[[Minggui|明鬼]]赏罚威慑不义之人[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 119–122, 127)]]。
-> - **道家（[[Yang Zhu|杨朱]]、老子、[[Zhuangzi|庄子]]）** 认为治为乱之源、越救越没救，主张不救才有救、相忘于江湖与先存诸己而后存诸人[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 30–33)]]；其中杨朱以[[Yang Zhu's Doctrine of Private Rights|一毛不拔]]与墨子针锋相对，维护个人私权并反对横私，最终在天下为公处与墨子殊途同归[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 98, 103–105)]]；在人生意义上，杨朱看透生死、主张且趣当生，庄子则跳出孔墨求有用前提，以[[Usefulness of the Useless|无用之用]]与率性自由确立生命与自由的最高价值[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 109–113, 129–136)]]。
-> - **法家（[[Han Fei|韩非]]）** 否定仁爱、兼爱与礼乐的治国实效，主张以威胁利诱和严刑峻法实现军国之利[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 34–38)]]；在权力归属上坚决保护君权至上，以[[Fa Shu Shi|刑德二柄与势术法]]两面三刀建成无民权的蜂蚁社会[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 90–92, 105)]]。
+> - **[[Mohism|墨家]]（[[Mozi|墨子]]）** 认同以爱救世，但反对礼乐与有差等的仁爱，以功利实用立场主张无差别的[[Impartial Love|兼爱]]与“兼相爱，交相利”[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 25–28, 36)]]；在公私权之争中主张公权、为天下谋，却因人治[[Shangtong|尚同]]忽视个人权利而滑向全民特务社会[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 94–96, 105)]]；在人生观上秉持[[Minggui|万事莫贵于义]]，并借[[Minggui|明鬼]]赏罚威慑不义之人[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 119–122, 127)]]。
+> - **[[Daoism|道家]]（[[Yang Zhu|杨朱]]、老子、[[Zhuangzi|庄子]]）** 认为治为乱之源、越救越没救，主张不救才有救、相忘于江湖与先存诸己而后存诸人[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 30–33)]]；其中杨朱以[[Yang Zhu's Doctrine of Private Rights|一毛不拔]]与墨子针锋相对，维护个人私权并反对横私，最终在[[Datong|天下为公]]处与墨子殊途同归[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 98, 103–105)]]；在人生意义上，杨朱看透生死、主张且趣当生，庄子则跳出孔墨求有用前提，以[[Usefulness of the Useless|无用之用]]与率性自由确立生命与自由的最高价值[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 109–113, 129–136)]]。
+> - **法家（[[Han Fei|韩非]]）** 否定仁爱、兼爱与礼乐的治国实效，主张以威胁利诱和严刑峻法实现军国之利[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01|(易中天, 2016, pp. 34–38)]]；在权力归属上坚决保护君权至上，以刑德[[Fa Shu Shi|二柄]]与势术法两面三刀建成无民权的蜂蚁社会[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch03|(易中天, 2016, pp. 90–92, 105)]]。
 
 ---
 

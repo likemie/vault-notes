@@ -11,22 +11,34 @@ aliases:
 summary: "老子哲学中以柔弱、不争、居下与勇于不敢为核心的生存之道与王道原则，借水与雌性之喻阐明刚硬易折、柔弱持久的天道规律，并以正言若反的方式转化为兵道与治国克制。"
 type: concept
 domain: "chinese-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 12
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - region/china
   - field/chinese-philosophy
   - theme/chinese-philosophy
   - theory/daoism
-related_concepts: []
+related_concepts:
+  - "[[Benevolent Governance]]"
+  - "[[Xiaoyaoyou]]"
+  - "[[Tiandao]]"
+  - "[[Wu Wei]]"
+  - "[[The Doctrine of the Mean]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Laozi]]"
+  - "[[Sunzi]]"
+  - "[[Zhuangzi]]"
+  - "[[Daoism]]"
+  - "[[Confucius]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
 created: 2027-01-02
@@ -36,12 +48,12 @@ updated: 2027-01-02
 ---
 
 > [!def] Weakness Overcoming Strength
-> 弱者生存与柔弱胜刚强（Weakness Overcoming Strength）是贯穿《[[Laozi|老子]]》一书的核心生存原则与政治智慧，源于商容舌存齿亡之喻所点破的“刚亡而弱存”，在《老子》中展开为“弱之胜强，柔之胜刚”“上善若水”“牝恒以静胜牡”“大邦者，下流也”及“正言若反”等命题。该原则以谦恭自下、不争克制与“勇于不敢”作为立足乱世的根本方法，既指向大国的王道克制，也在用兵上体现为“懂兵而不用兵”的兵道。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 139–145, 150–151, 159–160)]]
+> 弱者生存与柔弱胜刚强（Weakness Overcoming Strength）是贯穿《[[Laozi|老子]]》一书的核心生存原则与政治智慧，源于商容舌存齿亡之喻所点破的“刚亡而弱存”，在《老子》中展开为“弱之胜强，柔之胜刚”“上善若水”“牝恒以静胜牡”“大邦者，下流也”及“正言若反”等命题。该原则以谦恭自下、不争克制与“勇于不敢”作为立足乱世的根本方法，既指向大国的[[Benevolent Governance|王道]]克制，也在用兵上体现为“懂兵而不用兵”的兵道。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 139–145, 150–151, 159–160)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 以柔弱、居下、被动、不争与节制顺应“天择物竞，弱者生存”的自然规律，通过降低姿态与避免锋芒实现长久存续。
 > - **用途** 用于区分老子“上善若水”与[[Sunzi|孙子]]“兵形象水”在兵道与兵法上的分岔，以及老子“为之下”与[[Zhuangzi|庄子]]“[[Xiaoyaoyou|逍遥游]]”在生存姿态上的差异。
-> - **边界** 该原则建立在“天道无情”的客观规律之上，有别于消极怯懦的本能退缩，也区别于专挑敌人弱点进攻的权谋兵法。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 147–155)]]
+> - **边界** 该原则建立在“[[Tiandao|天道]]无情”的客观规律之上，有别于消极怯懦的本能退缩，也区别于专挑敌人弱点进攻的权谋兵法。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 147–155)]]
 
 > [!citation-card|notitle] 关键表述
 > 刚硬的就灭亡，柔弱的就存活。天择物竞，弱者生存。……因为真正的勇敢，是“敢不”。敢做固然了不起，敢不却更需要勇气。事实上，不敢不过本能，敢不才是境界。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 140, 150)]]
@@ -71,7 +83,7 @@ updated: 2027-01-02
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **弱者智慧的王道与兵道转化** | 以刚亡弱存、居下不争与勇于不敢贯通老子生存之道、王道克制与兵道立场 | 先秦道家政治哲学与兵家比较 | [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天 (2016)]] |
+> | **弱者智慧的王道与兵道转化** | 以刚亡弱存、居下不争与勇于不敢贯通老子生存之道、王道克制与兵道立场 | 先秦[[Daoism\|道家]]政治哲学与兵家比较 | [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05\|易中天 (2016)]] |
 
 ---
 
@@ -87,4 +99,4 @@ updated: 2027-01-02
 > | [[Daoism]] | 学派 | 先秦道家在战国早期围绕弱者生存形成的代表性思想形态 |
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五章]]拆解老子刚亡弱存、上善若水、勇于不敢与正言若反，并与孙子兵法、庄子逍遥游及孔子中庸对照。
+> - [[Argument_Yi_2016_ZhejiangLiteratureArt|易中天 (2016)]] — 在[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|第五章]]拆解老子刚亡弱存、上善若水、勇于不敢与正言若反，并与孙子兵法、庄子逍遥游及[[Confucius|孔子]]中庸对照。

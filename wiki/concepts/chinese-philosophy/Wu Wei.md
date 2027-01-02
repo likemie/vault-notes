@@ -8,7 +8,7 @@ aliases:
 summary: "先秦政治哲学中关于统治者克制干预的治理原则，在老子、庄子、孔子与韩非体系中分别演化为小政府大社会、无政府自然自由、道德垂拱而治与集权法治专制四种形态。"
 type: concept
 domain: "chinese-philosophy"
-related_count: 11
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -19,6 +19,9 @@ tags:
   - theme/political-philosophy
 related_concepts:
   - "[[Xiaokang]]"
+  - "[[Shangxian]]"
+  - "[[Sage]]"
+  - "[[Weakness Overcoming Strength]]"
   - "[[Datong]]"
   - "[[Shangtong]]"
 related_theories: []
@@ -29,11 +32,16 @@ related_persons:
   - "[[Zhuangzi]]"
   - "[[Confucius]]"
   - "[[Han Fei]]"
+  - "[[Daoism]]"
+  - "[[Legalism]]"
   - "[[Mozi]]"
+  - "[[Confucianism]]"
+  - "[[Mohism]]"
 related_facts:
   - "[[Hundred Schools of Thought]]"
 related_arguments:
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05]]"
   - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
@@ -49,7 +57,7 @@ updated: 2027-01-02
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 统治者减少或放弃亲力亲为的直接干预，使社会秩序依靠民众自治、自然本性、道德感召或既定法令自行运转。
 > - **用途** 用于区分先秦儒、道、法三家在看似相近的“无为”表述背后，围绕权力中心、制度保障与民权空间形成的根本分歧。
-> - **边界** 无为在不同学派中对应不同制度前提，脱离权力结构与目标取向笼统谈论无为，容易混淆道家自由主义与法家极权专制。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 57, 60–62)]]
+> - **边界** 无为在不同学派中对应不同制度前提，脱离权力结构与目标取向笼统谈论无为，容易混淆[[Daoism|道家]]自由主义与[[Legalism|法家]]极权专制。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 57, 60–62)]]
 
 > [!citation-card|notitle] 关键表述
 > 老子是“以无为求有为”，庄子是“以无为求无为”，[[Mozi|墨子]]是“以有为求有为”。至于“以有为求无为”，则将由禅宗来代表。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 57)]]
@@ -71,9 +79,9 @@ updated: 2027-01-02
 ---
 
 > [!feature] 核心要素
-> - **道家老子式无为（以无为求有为）** 认为天下大乱源于统治者多欲有为，主张以“不尚贤、不贵难得之货、不见可欲”三不原则与“虚其心，实其腹”压低社会欲望，通过“君不治则民自治”实现大治[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 53–57)]]。这一立场在“圣人不仁，以百姓为刍狗”中表述得更为冷峻：君主效法无情天地，对百姓不爱不恨、撒手不管（有别于践踏迫害），从而达成“君无为，则民自治；君无情，则民自富；君无能，则民自由”[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 153–154)]]。
+> - **道家老子式无为（以无为求有为）** 认为天下大乱源于统治者多欲有为，主张以“不[[Shangxian|尚贤]]、不贵难得之货、不见可欲”三不原则与“虚其心，实其腹”压低社会欲望，通过“君不治则民自治”实现大治[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 53–57)]]。这一立场在“[[Sage|圣人]]不仁，以百姓为刍狗”中表述得更为冷峻：君主效法无情天地，对百姓不爱不恨、撒手不管（有别于践踏迫害），从而达成“君无为，则民自治；君无情，则民自富；君无能，则民自由”[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 153–154)]]。
 > - **道家庄子式无为（以无为求无为）** 将政府与领导视作树顶枝叶（“上如标枝”），存在却不管事，以此保证民众如野鹿般自然与自由，构成彻底的无政府主义。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 52, 57, 61)]]
-> - **儒家孔子式无为（道德垂拱）** 主张执政者以德为政、做出道德表率，如同北极星居其所而众星拱之，使良政自然而然形成。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 61)]]
+> - **[[Confucianism|儒家]]孔子式无为（道德垂拱）** 主张执政者以德为政、做出道德表率，如同北极星居其所而众星拱之，使良政自然而然形成。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, p. 61)]]
 > - **法家韩非式无为（无为的专制）** 以中央集权与绝对权力为前提，君主为保持尊贵、明智与神秘安全而高居无为，仅行“使鸡司夜，令狸执鼠”的用人控权之责，具体治理悉数交由法令与赏罚执行。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 59–62)]]
 
 ---
@@ -82,7 +90,7 @@ updated: 2027-01-02
 > **无为的制度转向与权谋分化** 围绕君主为何以及如何无为，道家与法家表面共享相似的治术语言，却因所代表的强弱立场与集权前提相反，导向完全不同的社会秩序。
 
 > [!claim] 易中天
-> **弱者权谋到强者专制的转化** 易中天指出，[[Han Fei|韩非]]的君主无为直接脱胎于[[Laozi|老子]]的权谋，认为君主无为方能独尊（裁判员不当运动员）、明智（君闲而臣忙）且安全（掩藏底牌令群臣悚惧）。但老子代表弱势群体、强调柔弱胜刚强并追求“小政府，大社会”，韩非则代表强势君主、主张“事在四方，要在中央”。当权力与中央集权成为无为的前提与保障，并辅以清除“五蠹之民”和“寄治乱于法术”的制度安排，无为便转化为“人不专制，法来专制”的蜂蚁社会。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 59–62)]]
+> **弱者权谋到强者专制的转化** 易中天指出，[[Han Fei|韩非]]的君主无为直接脱胎于[[Laozi|老子]]的权谋，认为君主无为方能独尊（裁判员不当运动员）、明智（君闲而臣忙）且安全（掩藏底牌令群臣悚惧）。但老子代表弱势群体、强调[[Weakness Overcoming Strength|柔弱胜刚强]]并追求“小政府，大社会”，韩非则代表强势君主、主张“事在四方，要在中央”。当权力与中央集权成为无为的前提与保障，并辅以清除“五蠹之民”和“寄治乱于法术”的制度安排，无为便转化为“人不专制，法来专制”的蜂蚁社会。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch02|(易中天, 2016, pp. 59–62)]]
 
 ---
 
@@ -97,7 +105,7 @@ updated: 2027-01-02
 > | 条目 | 类型 | 关系 |
 > |---|---|---|
 > | [[Datong]] | 概念 | 儒家大同之世中“谋闭而不兴，盗窃乱贼而不作”的图景与道家无为而治相契合 |
-> | [[Shangtong]] | 概念 | 墨家逐级尚同与法家无为专制虽路径不同，却殊途同归于蜂蚁社会 |
+> | [[Shangtong]] | 概念 | [[Mohism\|墨家]]逐级尚同与法家无为专制虽路径不同，却殊途同归于蜂蚁社会 |
 > | [[Laozi]] | 人物 | 提出“以无为求有为”的不治之治与“小政府，大社会”理念 |
 > | [[Zhuangzi]] | 人物 | 提出“上如标枝，民如野鹿”的彻底无政府主义无为观 |
 > | [[Han Fei]] | 人物 | 将老子君主无为改造为以中央集权和法治为保障的无为专制 |

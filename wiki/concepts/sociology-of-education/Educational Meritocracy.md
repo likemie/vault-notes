@@ -11,10 +11,10 @@ aliases:
 summary: "将标准化考试成绩作为衡量个人能力与努力的客观标尺，并据此进行课程分流、高等教育选拔与社会经济地位分配的制度与意识形态安排，在为社会流动提供形式平等合法性的同时，深层加剧阶层优势再生产并固化应试教学体制"
 type: concept
 domain: "sociology-of-education"
-related_count: 39
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - theme/stratification
   - theme/inequality
@@ -24,6 +24,7 @@ tags:
 related_concepts:
   - "[[Socioeconomic Status]]"
   - "[[Cultural Capital]]"
+  - "[[Tiandao]]"
   - "[[Teacher Beliefs]]"
   - "[[Paradigm]]"
   - "[[Determinism]]"
@@ -68,7 +69,7 @@ related_persons:
 confidence: high
 status: draft
 created: 2026-11-18
-updated: 2026-12-20
+updated: 2027-01-02
 ---
 
 ---
@@ -77,7 +78,7 @@ updated: 2026-12-20
 > 教育唯才是用制（Educational Meritocracy）指称一种将学业测试成绩视作个人能力（Talent / Ability）与努力（Effort）的客观量度，并依据公开、标准化的考试分数分配优质教育机会、文凭资格与[[Socioeconomic Status|社会经济地位]]的制度安排与意识形态体系。该机制通过形式上的程序公平超越基于出身、族群或家族关系的传统特权继承，但在实践中常因家庭[[Cultural Capital|文化资本]]与课外补习资源的阶层分化，转而将既有社会不平等合法化为个人才能的自然差异。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, pp. 453–455)]]
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 指涉以统考成绩为唯一分配准绳的学力分流机制与“天道酬勤、唯才是举”的制度文化信仰。
+> - **含义** 指涉以统考成绩为唯一分配准绳的学力分流机制与“[[Tiandao|天道]]酬勤、唯才是举”的制度文化信仰。
 > - **用途** 帮助研究者揭示宏观社会流动承诺与微观应试压力、阶层资本再生产之间的结构性张力。
 > - **边界** 聚焦于教育选拔与文凭回报的制度化链接，不适用于缺乏统一测评与分流机制的非正式社群化评价。
 

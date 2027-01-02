@@ -10,7 +10,7 @@ subtype: event
 region: china
 fact_region: "china"
 fact_kind: "event"
-fact_related_count: 0
+fact_related_count: 6
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
@@ -18,13 +18,19 @@ tags:
   - region/china
   - field/chinese-philosophy
   - theme/chinese-philosophy
-related_concepts: []
+related_concepts:
+  - "[[Tianming]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Confucius]]"
+  - "[[Confucianism]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch01]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: draft
 created: 2027-01-02
@@ -34,7 +40,7 @@ updated: 2027-01-02
 ---
 
 > [!claim] 核心定性
-> 历代帝王追封孔子是自汉平帝元始元年（公元元年）至清世祖顺治十四年（1657 年）横跨一千六百余年的王朝礼制演变。[[Confucius|孔子]]生前虽未能实现匡扶正道、救民水火的政治抱负，但在后世被百代王朝尊为素王与先师，泽及整个民族并贯穿中华史，构成其[[Tianming|天命]]在历史长河中实现的另一种表现。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 126–127)]]
+> 历代帝王追封[[Confucius|孔子]]是自汉平帝元始元年（公元元年）至清世祖顺治十四年（1657 年）横跨一千六百余年的王朝礼制演变。[[Confucius|孔子]]生前虽未能实现匡扶正道、救民水火的政治抱负，但在后世被百代王朝尊为素王与先师，泽及整个民族并贯穿中华史，构成其[[Tianming|天命]]在历史长河中实现的另一种表现。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch04|(易中天, 2016, pp. 126–127)]]
 
 > [!event-context] 事件背景
 > - **时间跨度 / 空间地理** 公元元年（汉平帝元始元年）至 1657 年（清世祖顺治十四年），覆盖汉、北魏、北周、隋、唐、武周、宋、元、明、清历代中原王朝。

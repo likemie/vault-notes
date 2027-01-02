@@ -7,20 +7,24 @@ aliases:
 summary: "相传由子思所作的儒家经典，宋儒尊为群经之统会枢要，陈元晖视作中国第一本教育哲学专著；其开篇天命之谓性、率性之谓道、修道之谓教确立了儒家教化思想的公理范式。"
 type: concept
 domain: "chinese-philosophy"
-related_count: 10
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - region/china
   - field/chinese-philosophy
   - theory/confucianism
   - theme/educational-philosophy
 related_concepts:
+  - "[[Tianming]]"
   - "[[Categorical Imperative]]"
+  - "[[Tiandao]]"
   - "[[Free-spirited Education]]"
   - "[[Paradigm]]"
   - "[[Sage]]"
+  - "[[Junzi]]"
+  - "[[Weakness Overcoming Strength]]"
   - "[[Creativity]]"
   - "[[The Great Learning]]"
   - "[[Self-Cultivation]]"
@@ -28,11 +32,17 @@ related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Confucianism]]"
   - "[[Zhu Xi]]"
+  - "[[Confucius]]"
+  - "[[Laozi]]"
+  - "[[Daoism]]"
   - "[[Yu Wei]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Yu_2017_EDR]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05]]"
+  - "[[Argument_Yi_2016_ZhejiangLiteratureArt]]"
 confidence: medium
 status: active
 created: 2026-12-18
@@ -42,10 +52,10 @@ updated: 2027-01-02
 ---
 
 > [!def] The Doctrine of the Mean
-> **《中庸》（The Doctrine of the Mean）** 是《礼记》中的儒家经典著作，相传为子思所作，宋儒尊称为群经之统会枢要，现代教育学者陈元晖则视其为中国的第一本教育哲学专著（陈元晖, 2001, p. 112）。其开篇三言“天命之谓性，率性之谓道，修道之谓教”以[[Categorical Imperative|定言命令]]式的公理架构界定了天命、人性、道路与教化之间的内在关系，奠定了后世儒家论证人何以受教以及如何施教的逻辑前提。[[Argument_Yu_2017_EDR|(于伟, 2017)]]
+> **《中庸》（The Doctrine of the Mean）** 是《礼记》中的[[Confucianism|儒家]]经典著作，相传为子思所作，宋儒尊称为群经之统会枢要，现代教育学者陈元晖则视其为中国的第一本教育哲学专著（陈元晖, 2001, p. 112）。其开篇三言“[[Tianming|天命]]之谓性，率性之谓道，修道之谓教”以[[Categorical Imperative|定言命令]]式的公理架构界定了天命、人性、道路与教化之间的内在关系，奠定了后世儒家论证人何以受教以及如何施教的逻辑前提。[[Argument_Yu_2017_EDR|(于伟, 2017)]]
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 兼具儒家心性形而上学经典与古典教育哲学总纲的双重定位，以性—道—教三联框架贯穿天道自然与后天教化。
+> - **含义** 兼具儒家心性形而上学经典与古典教育哲学总纲的双重定位，以性—道—教三联框架贯穿[[Tiandao|天道]]自然与后天教化。
 > - **用途** 为理解中国古代人性论向教育学说的转化提供核心文本坐标，也为当代[[Free-spirited Education|率性教育]]等本土教育理念提供历史合法性与文化资源。
 > - **边界** 其开篇三言高度凝练而未作直接逻辑推演，具体教育学意涵依赖先秦至宋儒的长期注解链条方得以展开。
 
@@ -64,7 +74,7 @@ updated: 2027-01-02
 > - **天命之谓性** 人之本性由天命自然赋予，深藏于内，感于外物激发而动为“情”，构成人受教的先天起点（郑玄和孔颖达, 2008, p. 1988）。
 > - **率性之谓道** 郑玄与[[Zhu Xi|朱熹]]均将“率”解为“循”，意指人物各循其性之自然，日用事物之间皆有当行之路（朱熹, 1983, p. 17）。
 > - **修道之谓教** 因人类禀气清浊有异，先天之性尚有欠缺，故须由[[Sage|圣人]]以礼、乐、刑、政“品节之”，借后天教化达成天性本然（朱熹, 1983, p. 17）。[[Argument_Yu_2017_EDR|(于伟, 2017)]]
-> - **孔子处世之德的“中”与“庸”** 在《论语》中，[[Confucius|孔子]]将中庸称为德的最高境界（“中庸之为德也，其至矣乎”）：**中**指不走极端、恰到好处（“过犹不及”），做人上须平衡“质胜文则野”与“文胜质则史”，达到“文质彬彬，然后[[Junzi|君子]]”；**庸**指不唱高调，以普遍可行的“以直报怨，以德报德”取代容易造就伪君子的“以德报怨”及恶性循环的“以怨报怨”。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 157–159)]]
+> - **[[Confucius|孔子]]处世之德的“中”与“庸”** 在《论语》中，[[Confucius|孔子]]将中庸称为德的最高境界（“中庸之为德也，其至矣乎”）：**中**指不走极端、恰到好处（“过犹不及”），做人上须平衡“质胜文则野”与“文胜质则史”，达到“文质彬彬，然后[[Junzi|君子]]”；**庸**指不唱高调，以普遍可行的“以直报怨，以德报德”取代容易造就伪君子的“以德报怨”及恶性循环的“以怨报怨”。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 157–159)]]
 
 ---
 
@@ -74,8 +84,8 @@ updated: 2027-01-02
 > [!claim] [[Argument_Yu_2017_EDR|于伟 (2017)]]
 > **注疏史演进回答了人性来源、个性差异与社会性养成三大教育问题** 先秦儒家以“情”释“性”，将性情比作水与波的静动关系；汉代经学引入阴阳五行与气禀清浊说，以“天性自然”确立顺应与保护天性的前提，并以“人情”感物不同解释个性差异；宋代[[Zhu Xi|朱熹]]将其纳入“性即理也”的理气架构，以“修，品节之也”化解“性道合一为何还须施教”的逻辑追问，论证先天之性须经后天教化与社会性培育方可大成。[[Argument_Yu_2017_EDR|(于伟, 2017)]]
 
-> [!concept-proposition] 命题二｜孔子中庸之道立足近处的人道，以不走极端与不唱高调区别于老子立足天道的正言若反
-> **人道中庸与天道反调的分岔** 在先秦儒道处世原则的交锋中，中庸以人情可行与分寸适度为标准，与道家反常合道的思维路径形成对照。
+> [!concept-proposition] 命题二｜孔子中庸之道立足近处的人道，以不走极端与不唱高调区别于[[Laozi|老子]]立足天道的[[Weakness Overcoming Strength|正言若反]]
+> **人道中庸与天道反调的分岔** 在先秦儒道处世原则的交锋中，中庸以人情可行与分寸适度为标准，与[[Daoism|道家]]反常合道的思维路径形成对照。
 
 > [!claim] [[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|易中天 (2016)]]
 > **以直报怨体现中庸之“庸”，与老子“报怨以德”分属人道与天道** 易中天剖析《论语·宪问》“以德报怨，何以报德”之问，指出“以德报怨”出自《老子·第六十三章》“报怨以德”；老子讲此语属于“正言若反”的反调，意在借反话得[[Tiandao|天道]]（报的是怨，得的是德）。孔子则因“天道远，人道近”，反对提倡大多数人做不到的道德高标（引康有为《论语注》谓唱高调只能造就伪君子），故提出“以直报怨，以德报德”——按应不应该、能不能够决定回报方式，使人人皆可践行。[[Argument_Yi_2016_ZhejiangLiteratureArt_Ch05|(易中天, 2016, pp. 158–160)]]

@@ -5,7 +5,7 @@ aliases:
 summary: "鲍曼提出的概念，指将理想社会定位于被偷走或遗弃但未死的过去的乌托邦想象，用于分析中国的中华民族复兴话语"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 12
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -16,6 +16,7 @@ tags:
 related_concepts:
   - "[[Discourse]]"
   - "[[Zhonghua Minzu]]"
+  - "[[Tiandao]]"
   - "[[Nationalism]]"
   - "[[Paradigm]]"
   - "[[Grand Theory]]"
@@ -34,7 +35,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-25
-updated: 2026-11-11
+updated: 2027-01-02
 ---
 
 ---
@@ -71,7 +72,7 @@ updated: 2026-11-11
 > 费孝通（Fei Xiaotong, 1988）提出的“中华民族多元一体”格局，将中华民国的国家领土边界投射回古代，将所有 56 个民族限定在今日国界之内。他将中华民族从“自在”（自然的、无意识的整合）到“自觉”（被西方的冲击唤醒）的转变归因于鸦片战争的冲击，而非民族的内在发展，在叙事中赋予汉人以唯一的联合主体地位。([[Argument_Bulag_2024_CE\|Bulag, 2024, p. 105]])
 
 > [!claim] [[Zhao Tingyang\|赵汀阳]]（Zhao Tingyang）：[[Tianxia Heuristic|天下体系]]与神性中国
-> 赵汀阳（Zhao Tingyang）将前现代的中国描绘为与天道对齐、具有神性（shenxing zhongguo）且向全球开放的“天下”文明秩序。他将北方征服者的入侵美化为“逐鹿中原”的猎鹿博弈（stag-hunting），认为少数民族的文化消亡是对中国文字和文化致命吸引力的臣服，从而将文化消亡（[[Necropolitics\|死亡政治]]）美化为少数民族自愿上升转化的选择。([[Argument_Bulag_2024_CE\|Bulag, 2024, pp. 106–107]])
+> 赵汀阳（Zhao Tingyang）将前现代的中国描绘为与[[Tiandao|天道]]对齐、具有神性（shenxing zhongguo）且向全球开放的“天下”文明秩序。他将北方征服者的入侵美化为“逐鹿中原”的猎鹿博弈（stag-hunting），认为少数民族的文化消亡是对中国文字和文化致命吸引力的臣服，从而将文化消亡（[[Necropolitics\|死亡政治]]）美化为少数民族自愿上升转化的选择。([[Argument_Bulag_2024_CE\|Bulag, 2024, pp. 106–107]])
 
 > [!claim] [[Pan Yue\|潘岳]]（Pan Yue）：[[Wuhu Ruhua\|五胡入华]]与融合叙事
 > 潘岳（Pan Yue）将被迫同化包装为少数民族的自愿选择，把传统的“五胡乱华”改写为“五胡入华”。他论证北方少数民族政权不仅不是汉文化的破坏者，反而是汉身份的原创者与捍卫者。这种奥威尔式的双重思想，通过改写历史叙事将被迫同化彻底重塑为极具道德感的族群融合。([[Argument_Bulag_2024_CE\|Bulag, 2024, pp. 107–108]])

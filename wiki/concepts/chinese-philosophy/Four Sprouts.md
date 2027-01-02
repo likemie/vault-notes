@@ -4,7 +4,7 @@ aliases: ["四端", "siduan", "four beginnings"]
 summary: "孟子提出的性善论基础，四种先天的道德萌芽，恻隐之心，羞恶之心，辞让之心，是非之心，为修身提供人性论依据"
 type: concept
 domain: "chinese-philosophy"
-related_count: 8
+related_count: 9
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -12,6 +12,7 @@ tags: ["region/china", "theory/confucianism", "field/chinese-philosophy", "theme
 related_concepts:
   - "[[Self-Cultivation]]"
   - "[[Sage]]"
+  - "[[Tiandao]]"
 related_theories:
   - "[[Confucian Learning Tradition]]"
   - "[[Neo-Confucianism]]"
@@ -26,7 +27,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-25
-updated: 2026-10-22
+updated: 2027-01-02
 ---
 
 > [!info] 定义
@@ -57,5 +58,5 @@ updated: 2026-10-22
 - [[Neo-Confucianism]] 中的心学传统（[[Wang Yangming|王阳明]]）：良知即四端的进一步发展，"致良知"与"知行合一"是通向[[Sage|圣人]]境界的路径([[Argument_Li_2012_Cambridge|Li, 2012, pp.44-45]])。
 
 > [!success] 实证发现
-> 现代心理学研究为[[Mencius\|孟子]]关于先天道德感的论断提供了支持。研究发现，非常年幼的婴儿就能对其他处于痛苦中的婴儿表现出共情（empathy）反应，这支持了人类具有先天性道德感知能力的观点([[Argument_Li_2012_Cambridge\|Li, 2012, p.61,引自Wilson, 1993]])。
+> 现代心理学研究为[[Mencius\|孟子]]关于先[[Tiandao|天道]]德感的论断提供了支持。研究发现，非常年幼的婴儿就能对其他处于痛苦中的婴儿表现出共情（empathy）反应，这支持了人类具有先天性道德感知能力的观点([[Argument_Li_2012_Cambridge\|Li, 2012, p.61,引自Wilson, 1993]])。
 
